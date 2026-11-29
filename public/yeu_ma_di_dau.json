@@ -1,0 +1,3026 @@
+{
+  "totalChapters": 754,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Thính Thiên Giám (Bản sửa đổi)"
+    },
+    {
+      "num": 2,
+      "title": "Lò Tạo Hóa"
+    },
+    {
+      "num": 3,
+      "title": "Đao Thái Âm Đoạn Hồn"
+    },
+    {
+      "num": 4,
+      "title": "Quỷ Ăn Khí"
+    },
+    {
+      "num": 5,
+      "title": "Nhà Liệm"
+    },
+    {
+      "num": 6,
+      "title": "Đan Dược Thiên Quan Ban Phúc"
+    },
+    {
+      "num": 7,
+      "title": "Tìm ma ở trạm dịch"
+    },
+    {
+      "num": 8,
+      "title": "Nhà họ Chung kỳ quái"
+    },
+    {
+      "num": 9,
+      "title": "Đồng tiền trừ tà"
+    },
+    {
+      "num": 10,
+      "title": "Anh Linh"
+    },
+    {
+      "num": 11,
+      "title": "Âm sai bỏ chạy"
+    },
+    {
+      "num": 12,
+      "title": "Sau lưng có hung thần"
+    },
+    {
+      "num": 13,
+      "title": "Chuông đồng xanh"
+    },
+    {
+      "num": 14,
+      "title": "Mười năm công lực"
+    },
+    {
+      "num": 15,
+      "title": "Bí mật ít người biết"
+    },
+    {
+      "num": 16,
+      "title": "Con cóc trên giấy"
+    },
+    {
+      "num": 17,
+      "title": "Gõ cửa giữa đêm"
+    },
+    {
+      "num": 18,
+      "title": "Du Tinh"
+    },
+    {
+      "num": 19,
+      "title": "Cha tìm đến cửa"
+    },
+    {
+      "num": 20,
+      "title": "Vinh quy về làng"
+    },
+    {
+      "num": 21,
+      "title": "Lục Thị"
+    },
+    {
+      "num": 22,
+      "title": "Quẻ Đồng Nhân"
+    },
+    {
+      "num": 23,
+      "title": "Ta đồng ý"
+    },
+    {
+      "num": 24,
+      "title": "Chém quỷ cờ bạc"
+    },
+    {
+      "num": 25,
+      "title": "Hắc Long Khiêng Quan Tài"
+    },
+    {
+      "num": 26,
+      "title": "Nhìn sắc mặt ta mà hành động"
+    },
+    {
+      "num": 27,
+      "title": "Kho báu bị ma quỷ giấu đi"
+    },
+    {
+      "num": 28,
+      "title": "Sơn Khôi"
+    },
+    {
+      "num": 29,
+      "title": "Tiểu thư nhà họ Hoàng"
+    },
+    {
+      "num": 30,
+      "title": "Cô gái nhảy tháp"
+    },
+    {
+      "num": 31,
+      "title": "Chờ ma trong khuê phòng"
+    },
+    {
+      "num": 32,
+      "title": "Nhà quyền quý sâu như biển"
+    },
+    {
+      "num": 33,
+      "title": "Nhìn kìa, phi đao"
+    },
+    {
+      "num": 34,
+      "title": "Vụ án vẫn chưa kết thúc"
+    },
+    {
+      "num": 35,
+      "title": "Cháu ngoại"
+    },
+    {
+      "num": 36,
+      "title": "Cả sân thơm nức mùi thịt"
+    },
+    {
+      "num": 37,
+      "title": "Người biến mất"
+    },
+    {
+      "num": 38,
+      "title": "Vị khách không mời mà đến"
+    },
+    {
+      "num": 39,
+      "title": "Thập Cấp Phù Đồ"
+    },
+    {
+      "num": 40,
+      "title": "Vào tháp"
+    },
+    {
+      "num": 41,
+      "title": "Đường âm đóng lại"
+    },
+    {
+      "num": 42,
+      "title": "Ngọc Bội Song Ngư"
+    },
+    {
+      "num": 43,
+      "title": "Điều tra lại y quán"
+    },
+    {
+      "num": 44,
+      "title": "Còn mặt mũi nào nữa!"
+    },
+    {
+      "num": 45,
+      "title": "Hợp Bán Lô Đầu"
+    },
+    {
+      "num": 46,
+      "title": "Chân ngôn"
+    },
+    {
+      "num": 47,
+      "title": "Lời mời"
+    },
+    {
+      "num": 48,
+      "title": "Huyện Cát Tường"
+    },
+    {
+      "num": 49,
+      "title": "Ta thay bệ hạ phân ưu"
+    },
+    {
+      "num": 50,
+      "title": "Trao đổi vụ án"
+    },
+    {
+      "num": 51,
+      "title": "Chu Gia Truân Tử"
+    },
+    {
+      "num": 52,
+      "title": "Sát quỷ đồng tử"
+    },
+    {
+      "num": 53,
+      "title": "Trực đêm"
+    },
+    {
+      "num": 54,
+      "title": "Gió Quỷ Con"
+    },
+    {
+      "num": 55,
+      "title": "Trời giận, người oán"
+    },
+    {
+      "num": 56,
+      "title": "Cả nhà bị chém đầu"
+    },
+    {
+      "num": 57,
+      "title": "Ai đã nói cho nó biết?"
+    },
+    {
+      "num": 58,
+      "title": "Đồng dao"
+    },
+    {
+      "num": 59,
+      "title": "Nhân quả, chính là như vậy"
+    },
+    {
+      "num": 60,
+      "title": "Ta cam lòng chịu phạt"
+    },
+    {
+      "num": 61,
+      "title": "Cậu muốn thưởng cho cháu à"
+    },
+    {
+      "num": 62,
+      "title": "Mèo Huyền"
+    },
+    {
+      "num": 63,
+      "title": "Đời người nổi trôi, chẳng còn gì để nói"
+    },
+    {
+      "num": 64,
+      "title": "Linh Quan Xung Ách"
+    },
+    {
+      "num": 65,
+      "title": "Thảm án thư sinh"
+    },
+    {
+      "num": 66,
+      "title": "Phố xá"
+    },
+    {
+      "num": 67,
+      "title": "Có chỗ nào không ổn"
+    },
+    {
+      "num": 68,
+      "title": "Lần đầu tiên thẩm vấn tại công đường"
+    },
+    {
+      "num": 69,
+      "title": "Chúng muốn ra ngoài"
+    },
+    {
+      "num": 70,
+      "title": "Phương Tướng Thị"
+    },
+    {
+      "num": 71,
+      "title": "Đại nhân, xin dừng bước!"
+    },
+    {
+      "num": 72,
+      "title": "Vụ án năm ấy"
+    },
+    {
+      "num": 73,
+      "title": "Than Giao Long Trấn Áp Uế Khí"
+    },
+    {
+      "num": 74,
+      "title": "Khách tìm đến cửa"
+    },
+    {
+      "num": 75,
+      "title": "Ác Quỷ Đòi Mạng"
+    },
+    {
+      "num": 76,
+      "title": "Người biến mất rồi"
+    },
+    {
+      "num": 77,
+      "title": "Mèo đen lên mộ"
+    },
+    {
+      "num": 78,
+      "title": "Yêu quái nuôi lợn"
+    },
+    {
+      "num": 79,
+      "title": "Gọi hồn"
+    },
+    {
+      "num": 80,
+      "title": "Quỷ dữ bái lạy"
+    },
+    {
+      "num": 81,
+      "title": "Bia mộ"
+    },
+    {
+      "num": 82,
+      "title": "Cảnh giới Luyện Cốt"
+    },
+    {
+      "num": 83,
+      "title": "Tần Tấn Kiếp"
+    },
+    {
+      "num": 84,
+      "title": "Người dâng hương"
+    },
+    {
+      "num": 85,
+      "title": "Cỗ xe âm giới"
+    },
+    {
+      "num": 86,
+      "title": "Tân nương ma, tân lang quỷ"
+    },
+    {
+      "num": 87,
+      "title": "Chắc chắn có uẩn khúc"
+    },
+    {
+      "num": 88,
+      "title": "Thôn Đông Mạnh"
+    },
+    {
+      "num": 89,
+      "title": "Tìm được người cần tìm"
+    },
+    {
+      "num": 90,
+      "title": "Chờ Âm Xa"
+    },
+    {
+      "num": 91,
+      "title": "Ta đoán sai rồi!"
+    },
+    {
+      "num": 92,
+      "title": "Thiếu Niên Kỳ Lạ"
+    },
+    {
+      "num": 93,
+      "title": "Chu Trọng Sinh"
+    },
+    {
+      "num": 94,
+      "title": "Lão trâu rơi lệ"
+    },
+    {
+      "num": 95,
+      "title": "Ngẩng đầu ba thước có thần linh"
+    },
+    {
+      "num": 96,
+      "title": "Đừng diễn nữa"
+    },
+    {
+      "num": 97,
+      "title": "Căn nhà chắn ngang đường"
+    },
+    {
+      "num": 98,
+      "title": "Gã Ăn Mày Tới Cửa"
+    },
+    {
+      "num": 99,
+      "title": "Chấn Nhiếp Yêu Tà"
+    },
+    {
+      "num": 100,
+      "title": "Trâu Trắng Tuyết Lĩnh"
+    },
+    {
+      "num": 101,
+      "title": "Yêu quái Sơn Tiêu"
+    },
+    {
+      "num": 102,
+      "title": "Ngôi nhà cũ của nhà họ Chu"
+    },
+    {
+      "num": 103,
+      "title": "Có phải ác mộng không?"
+    },
+    {
+      "num": 104,
+      "title": "Thăm dò"
+    },
+    {
+      "num": 105,
+      "title": "Vào mộng"
+    },
+    {
+      "num": 106,
+      "title": "Pháp Tướng Trấn Ác"
+    },
+    {
+      "num": 107,
+      "title": "Cương Thi Bay"
+    },
+    {
+      "num": 108,
+      "title": "Thiết Úy Vạn Phật Tử"
+    },
+    {
+      "num": 109,
+      "title": "Chuyện trong nha môn"
+    },
+    {
+      "num": 110,
+      "title": "Ngủ đêm ở huyện nha"
+    },
+    {
+      "num": 111,
+      "title": "Dưới tấm vải trắng"
+    },
+    {
+      "num": 112,
+      "title": "Mua bán"
+    },
+    {
+      "num": 113,
+      "title": "Có chuyện giấu ta"
+    },
+    {
+      "num": 114,
+      "title": "Chàng trai nghìn mặt"
+    },
+    {
+      "num": 115,
+      "title": "Kẻ Âm Nhân"
+    },
+    {
+      "num": 116,
+      "title": "Lạc Đầu Thị"
+    },
+    {
+      "num": 117,
+      "title": "Sức mạnh của hai con trâu"
+    },
+    {
+      "num": 118,
+      "title": "Ngôi nhà tụ âm"
+    },
+    {
+      "num": 119,
+      "title": "Vụ án chết đuối"
+    },
+    {
+      "num": 120,
+      "title": "Kim Cang Hoành Luyện"
+    },
+    {
+      "num": 121,
+      "title": "Hầu Đức Tài"
+    },
+    {
+      "num": 122,
+      "title": "Vạn Phật Tử"
+    },
+    {
+      "num": 123,
+      "title": "Giết hắn, đoạt lấy đại ấn (Nửa đêm nay lên kệ)"
+    },
+    {
+      "num": 124,
+      "title": "Tiếp Vỏ Đạn lại sắp lên kệ rồi"
+    },
+    {
+      "num": 125,
+      "title": "Sa vào ngục tối"
+    },
+    {
+      "num": 126,
+      "title": "Tự tay kết liễu"
+    },
+    {
+      "num": 127,
+      "title": "Thứ ta muốn bảo vệ"
+    },
+    {
+      "num": 128,
+      "title": "Dạy học"
+    },
+    {
+      "num": 129,
+      "title": "Câu lươn ban đêm (Cầu nguyệt phiếu nào)"
+    },
+    {
+      "num": 130,
+      "title": "Đại Ấn Của Vương Thất Lân (Xin Vé Tháng Lần Nữa)"
+    },
+    {
+      "num": 131,
+      "title": "Quan mới nhậm chức"
+    },
+    {
+      "num": 132,
+      "title": "Nằm Chờ Ma Quỷ"
+    },
+    {
+      "num": 133,
+      "title": "Tạm thời tránh mũi nhọn"
+    },
+    {
+      "num": 134,
+      "title": "Nó muốn ra ngoài"
+    },
+    {
+      "num": 135,
+      "title": "Kẻ địch trong nhà"
+    },
+    {
+      "num": 136,
+      "title": "Cảm ơn mọi người đã ủng hộ, đôi lời muốn nói"
+    },
+    {
+      "num": 137,
+      "title": "Sống tiết kiệm (1/5)"
+    },
+    {
+      "num": 138,
+      "title": "Lòng không ngay thẳng, kiếm ắt thành tà (2/5)"
+    },
+    {
+      "num": 139,
+      "title": "Nghĩa khí ngút trời (3/5)"
+    },
+    {
+      "num": 140,
+      "title": "Bữa tiệc nhà Tri huyện (4/5)"
+    },
+    {
+      "num": 141,
+      "title": "Mơ mơ hồ hồ được tặng một cô nương (5/5)"
+    },
+    {
+      "num": 142,
+      "title": "Chỉ mong có được công bằng (1/5)"
+    },
+    {
+      "num": 143,
+      "title": "Động Nước (2/5)"
+    },
+    {
+      "num": 144,
+      "title": "Ngươi có ước nguyện gì (3/5)"
+    },
+    {
+      "num": 145,
+      "title": "Công đường mở phiên xử (4/5)"
+    },
+    {
+      "num": 146,
+      "title": "Đại khoái nhân tâm (5/5)"
+    },
+    {
+      "num": 147,
+      "title": "Lên đường tới thành Thập Miếu (Cầu đặt mua)"
+    },
+    {
+      "num": 148,
+      "title": "Ngôi miếu nhỏ giữa núi rừng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 149,
+      "title": "Duyên phận (Xin phiếu đề cử)"
+    },
+    {
+      "num": 150,
+      "title": "Sư Tử Hiếu (Mong mọi người ủng hộ)"
+    },
+    {
+      "num": 151,
+      "title": "Chia quân dò đường (5/5)"
+    },
+    {
+      "num": 152,
+      "title": "Nhờ mọi người ủng hộ một chút, xin cảm ơn tất cả mọi người!"
+    },
+    {
+      "num": 153,
+      "title": "Đủ loại tin tức (1/5 cầu nguyệt phiếu)"
+    },
+    {
+      "num": 154,
+      "title": "Mua la (Cầu đăng ký)"
+    },
+    {
+      "num": 155,
+      "title": "Miếu Vô Vọng (Mong mọi người ủng hộ)"
+    },
+    {
+      "num": 156,
+      "title": "Máu đỏ nhuộm kín vòm trời (Cầu đăng ký)"
+    },
+    {
+      "num": 157,
+      "title": "Ta ngửa bài rồi (Vỏ Đạn cảm ơn mọi người đã ủng hộ)"
+    },
+    {
+      "num": 158,
+      "title": "Thế đánh như chẻ tre (Ủng hộ bản chính chủ)"
+    },
+    {
+      "num": 159,
+      "title": "Không ngoảnh đầu lại (Cầu đăng ký)"
+    },
+    {
+      "num": 160,
+      "title": "Hóa thân thành Phật bảo (Mong mọi người ủng hộ)"
+    },
+    {
+      "num": 161,
+      "title": "Đêm hỏi lão hòa thượng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 162,
+      "title": "Lại thêm một quyển kinh Phật (Vỏ Đạn đang trên đường cong mông chạy tới)"
+    },
+    {
+      "num": 163,
+      "title": "Chân Ngôn Thứ Tư (1/5)"
+    },
+    {
+      "num": 164,
+      "title": "Xông vào Quy Túc Ấp (Cầu đăng ký!)"
+    },
+    {
+      "num": 165,
+      "title": "Mai phục (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 166,
+      "title": "Vẫn còn sống (Cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 167,
+      "title": "*** (5/5)"
+    },
+    {
+      "num": 168,
+      "title": "Phá dỡ và khoanh tròn (1/5 cầu đăng ký)"
+    },
+    {
+      "num": 169,
+      "title": "Gã đàn ông gánh rau (Xin phiếu đề cử)"
+    },
+    {
+      "num": 170,
+      "title": "Đứa trẻ thông minh (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 171,
+      "title": "Nàng Dâu Thướt Tha (Mong Mọi Người Ủng Hộ)"
+    },
+    {
+      "num": 172,
+      "title": "Bóng người trong gương (5/5)"
+    },
+    {
+      "num": 173,
+      "title": "Nhà người bán hàng rong (Cầu đăng ký)"
+    },
+    {
+      "num": 174,
+      "title": "Chuyện nhỏ, dễ như trở bàn tay (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 175,
+      "title": "Nó ở trong gương (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 176,
+      "title": "Gương tà (Cầu ủng hộ)"
+    },
+    {
+      "num": 177,
+      "title": "Đòn quyền độc đáo (5/5)"
+    },
+    {
+      "num": 178,
+      "title": "Có gì đó không ổn (Cầu đăng ký)"
+    },
+    {
+      "num": 179,
+      "title": "Đại nhân biến mất"
+    },
+    {
+      "num": 180,
+      "title": "Phòng giam và hoa (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 181,
+      "title": "Điều tra khách điếm (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 182,
+      "title": "Ngôi nhà dữ bị phong kín (Chương dài, mong mọi người ủng hộ)"
+    },
+    {
+      "num": 183,
+      "title": "Đến từng người một (Chương dài, cầu phiếu!)"
+    },
+    {
+      "num": 184,
+      "title": "Thành Vân Châu (Vẫn là mười nghìn chương mỗi ngày)"
+    },
+    {
+      "num": 185,
+      "title": "Minh Vương Đầu Ngựa (Chương dài, cầu vé tháng)"
+    },
+    {
+      "num": 186,
+      "title": "Mười lăm năm trước (Đại chương, cầu đăng ký!)"
+    },
+    {
+      "num": 187,
+      "title": "Ba mươi sáu vị Đế Hoàng Hoàn (Chương dài, cầu đặt mua!)"
+    },
+    {
+      "num": 188,
+      "title": "Khai Khiếu (Vạn chương cầu ủng hộ bản chính)"
+    },
+    {
+      "num": 189,
+      "title": "Đao pháp của Hầu Tái Lôi (Chương dài, cầu đặt mua)"
+    },
+    {
+      "num": 190,
+      "title": "Bắt được người rồi (Chương dài, mong mọi người ủng hộ)"
+    },
+    {
+      "num": 191,
+      "title": "Chuyện nọ nối tiếp chuyện kia (Chương lớn, mong mọi người ủng hộ đăng ký!)"
+    },
+    {
+      "num": 192,
+      "title": "Ngày rằm tháng Bảy (Đại chương, mong mọi người ủng hộ)"
+    },
+    {
+      "num": 193,
+      "title": "Âm Sai Đêm Đêm Đến (Chương dài, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 194,
+      "title": "Lão Gia Thủy Thần (Chương lớn, mong mọi người đăng ký đọc)"
+    },
+    {
+      "num": 195,
+      "title": "Ra tay trừng trị đôi chút (Đại chương, mong mọi người đăng ký ủng hộ)"
+    },
+    {
+      "num": 196,
+      "title": "Tránh đầu sóng ngọn gió, điều tra một vụ án (Cầu đặt mua, vạn chương cập nhật)"
+    },
+    {
+      "num": 197,
+      "title": "Người tốt có thể bị người đời bắt nạt, nhưng chẳng thể qua mắt ông trời (Đại chương, cầu đăng ký)"
+    },
+    {
+      "num": 198,
+      "title": "Thiên Vương Luân Hồi (Chương lớn, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 199,
+      "title": "Lão hòa thượng trong bụi lau sậy"
+    },
+    {
+      "num": 200,
+      "title": "Chùa Đa Văn (Đại chương, mong mọi người ủng hộ)"
+    },
+    {
+      "num": 201,
+      "title": "Chân thành xin phiếu, mong mọi người ủng hộ"
+    },
+    {
+      "num": 202,
+      "title": "Thư sinh tìm đến miếu (Chương dài, mong mọi người đặt mua ủng hộ)"
+    },
+    {
+      "num": 203,
+      "title": "Dọn sạch Đa Văn Tự (Chương lớn, mong mọi người ủng hộ)"
+    },
+    {
+      "num": 204,
+      "title": "Ta, trông có giống người không? (Chương dài, mong mọi người ủng hộ!)"
+    },
+    {
+      "num": 205,
+      "title": "Cửu Lục (Chương lớn, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 206,
+      "title": "Bỏ nhà ra đi (Chương dài, cầu đăng ký)"
+    },
+    {
+      "num": 207,
+      "title": "Lần đầu tham gia hội nghị chung (Chương lớn, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 208,
+      "title": "Công tử Hoàng (Chương dài, cầu đặt mua!)"
+    },
+    {
+      "num": 209,
+      "title": "Thủ đoạn của nương tử (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 210,
+      "title": "Kêu gọi mọi người cùng đứng lên (Một chương cực dài!)"
+    },
+    {
+      "num": 211,
+      "title": "Hòn đảo cô độc giữa dòng sông (Cầu đặt mua)"
+    },
+    {
+      "num": 212,
+      "title": "Đại Lý Tự tiếp quản (Chương lớn, cầu đặt mua!)"
+    },
+    {
+      "num": 213,
+      "title": "Bí mật về Thính Thiên Giám (Chương dài, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 214,
+      "title": "Bí mật trong chậu hoa (Thêm chương bạc)"
+    },
+    {
+      "num": 215,
+      "title": "Cầu xin vé tháng! Bắt đầu từ hôm nay, chính thức bước vào đợt tăng chương liên tục, kéo dài đến hết tháng, cố gắng giữ vững thứ hạng trên bảng xếp hạng vé tháng!"
+    },
+    {
+      "num": 216,
+      "title": "Mời Thần Ăn Lương Thực (Cầu Đặt Mua)"
+    },
+    {
+      "num": 217,
+      "title": "Khóa Âm (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 218,
+      "title": "Chữ viết trên giấy (Thêm chương cảm ơn mọi người đã ủng hộ)"
+    },
+    {
+      "num": 219,
+      "title": "Học viện Nguyên Nguyên (Chương lớn, mong mọi người đặt mua ủng hộ!)"
+    },
+    {
+      "num": 220,
+      "title": "Chuyện cũ năm xưa (Cầu phiếu)"
+    },
+    {
+      "num": 221,
+      "title": "Truy bắt tri huyện (Thêm chương cảm ơn các minh chủ)"
+    },
+    {
+      "num": 222,
+      "title": "Lý đại nhân muôn năm (Cầu đăng ký)"
+    },
+    {
+      "num": 223,
+      "title": "Quan lớn tề tựu (Cầu đăng ký đọc tiếp)"
+    },
+    {
+      "num": 224,
+      "title": "Tết Trung Thu (Thêm chương để cảm ơn mọi người đã ủng hộ)"
+    },
+    {
+      "num": 225,
+      "title": "Lần này không xin nguyệt phiếu nữa, giới thiệu một cuốn sách"
+    },
+    {
+      "num": 226,
+      "title": "Đêm trăng Trung thu tặng hai vị họ Lưu và họ Tào"
+    },
+    {
+      "num": 227,
+      "title": "Bình Dương phủ, Thiết úy"
+    },
+    {
+      "num": 228,
+      "title": "Một lớp da nhà sư (Cuối tháng thêm chương, cảm ơn mọi người!)"
+    },
+    {
+      "num": 229,
+      "title": "Làm người, phải biết dựa vào chính mình (Chương dài, cầu đăng ký)"
+    },
+    {
+      "num": 230,
+      "title": "Đều phải đi cả rồi (Vỏ Đạn gửi ngàn nụ hôn)"
+    },
+    {
+      "num": 231,
+      "title": "Tìm kiếm Đại Tiên (Cầu đăng ký)"
+    },
+    {
+      "num": 232,
+      "title": "Đại nương tử, Nhị nương tử (Xin phiếu đề cử)"
+    },
+    {
+      "num": 233,
+      "title": "chưởng quầy Đặng thật giả (Lại xin độc giả ủng hộ!)"
+    },
+    {
+      "num": 234,
+      "title": "Đại tiên xuống thăm địa huyệt (Tha thiết cầu đăng ký)"
+    },
+    {
+      "num": 235,
+      "title": "Cô dâu trong rừng (Chương dài, cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 236,
+      "title": "Mở công đường tra hỏi (Xin phiếu đề cử)"
+    },
+    {
+      "num": 237,
+      "title": "Màn kịch lớn bắt đầu (Xin tiếp tục ủng hộ bằng lượt đăng ký)"
+    },
+    {
+      "num": 238,
+      "title": "Lên đường nhận chức (Xin thêm phiếu!)"
+    },
+    {
+      "num": 239,
+      "title": "Nói đôi lời về cốt truyện quyển thứ ba"
+    },
+    {
+      "num": 240,
+      "title": "Xác chết già trong sơn thôn"
+    },
+    {
+      "num": 241,
+      "title": "Yến tiệc nhà họ Võ (Cầu đặt mua)"
+    },
+    {
+      "num": 242,
+      "title": "Ngọn lửa đầu tiên (Cầu đặt mua nhé)"
+    },
+    {
+      "num": 243,
+      "title": "Quan triều đình, không được tự ý dùng hình phạt riêng (Xin hãy ủng hộ bản chính)"
+    },
+    {
+      "num": 244,
+      "title": "Ấn nhỏ ở thôn Quế Hoa (Cầu đăng ký!)"
+    },
+    {
+      "num": 245,
+      "title": "Thánh đồng nhà họ Vương (Mời ủng hộ tại Qidian Trung Văn)"
+    },
+    {
+      "num": 246,
+      "title": "Hạ Vũ Cửu Đỉnh (Mời đăng ký bản chính thức)"
+    },
+    {
+      "num": 247,
+      "title": "Một chiếc giếng tế lễ (Mời đọc tại Qidian Trung Văn)"
+    },
+    {
+      "num": 248,
+      "title": "Xuống âm (Mong mọi người đặt mua ủng hộ)"
+    },
+    {
+      "num": 249,
+      "title": "Đánh cược với Âm Sai (Xin phiếu đề cử)"
+    },
+    {
+      "num": 250,
+      "title": "Ngươi có biết tội không? (Mong mọi người ủng hộ bản chính chủ nhé)"
+    },
+    {
+      "num": 251,
+      "title": "Lão già chăn dê (Mong mọi người ủng hộ đăng ký)"
+    },
+    {
+      "num": 252,
+      "title": "Chiêu binh mãi mã (Cầu đăng ký)"
+    },
+    {
+      "num": 253,
+      "title": "Cuộc chạm trán bất ngờ (Tiếp tục cầu đặt mua)"
+    },
+    {
+      "num": 254,
+      "title": "Lệnh Chiêu Hiền Và Tay Đao Khách (Cầu Đặt Mua)"
+    },
+    {
+      "num": 255,
+      "title": "Điều tra nhà họ Phùng (Cầu đặt mua)"
+    },
+    {
+      "num": 256,
+      "title": "Bức thư thứ tám mươi tư (Chương dài, cầu phiếu đề cử)"
+    },
+    {
+      "num": 257,
+      "title": "Du Ninh Huyện, Đào Bà Bà (Đại chương, cầu đăng ký!)"
+    },
+    {
+      "num": 258,
+      "title": "Đêm khuya đến gặp Đại Ấn (Mong mọi người ủng hộ bản chính thức)"
+    },
+    {
+      "num": 259,
+      "title": "Xuống Địa Khư (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 260,
+      "title": "Lại gõ chuông (Mong mọi người ủng hộ bản chính thức)"
+    },
+    {
+      "num": 261,
+      "title": "Sự thật ẩn giấu trong ngôi làng trên núi (Xin phiếu đề cử)"
+    },
+    {
+      "num": 262,
+      "title": "Ra tay, bắt quan (Mong mọi người tiếp tục ủng hộ, đặt mua!)"
+    },
+    {
+      "num": 263,
+      "title": "Vũ Thị Đổ Môn (Xin phiếu đề cử nha)"
+    },
+    {
+      "num": 264,
+      "title": "Tinh Tú lại xuất hiện (Cầu đăng ký)"
+    },
+    {
+      "num": 265,
+      "title": "Trừ hại cho dân (Đại chương, cầu đặt mua)"
+    },
+    {
+      "num": 266,
+      "title": "Điều binh khiển tướng (Cầu đặt mua)"
+    },
+    {
+      "num": 267,
+      "title": "Quyết chiến hết sức (Mời ủng hộ đọc bản chính thức trên Qidian)"
+    },
+    {
+      "num": 268,
+      "title": "Đại tà thuật (Mời đến Qidian ủng hộ bản đọc chính thức)"
+    },
+    {
+      "num": 269,
+      "title": "Bốn phương dậy sóng (Mong mọi người đặt mua ủng hộ nhé!)"
+    },
+    {
+      "num": 270,
+      "title": "Manh mối bí mật dần lộ diện (Cầu phiếu đề cử!)"
+    },
+    {
+      "num": 271,
+      "title": "Kẻ bắt cóc vào thành"
+    },
+    {
+      "num": 272,
+      "title": "Phá tan sào huyệt (Cầu đăng ký)"
+    },
+    {
+      "num": 273,
+      "title": "Bí mật về lễ tế Hình Thiên (Mong mọi người ủng hộ bản chính trên Qidian nhé)"
+    },
+    {
+      "num": 274,
+      "title": "Kẻ ăn mày ngờ nghệch (Cầu đặt mua)"
+    },
+    {
+      "num": 275,
+      "title": "Kẻ ngốc khác nơi hoang dã (Xin ủng hộ bản chính tại Qidian)"
+    },
+    {
+      "num": 276,
+      "title": "Miếu Vô Phục Thương (Xin mọi người ủng hộ đặt mua)"
+    },
+    {
+      "num": 277,
+      "title": "Tiên nhà họ Hoàng (Chương lớn, cầu đặt mua!)"
+    },
+    {
+      "num": 278,
+      "title": "Trùng trùng nghi vấn (Mong các đại lão ủng hộ đặt mua!)"
+    },
+    {
+      "num": 279,
+      "title": "Đêm dò xét thôn quê (Đặt mua trên Qidian nhé)"
+    },
+    {
+      "num": 280,
+      "title": "Bên thứ ba (Cầu đăng ký)"
+    },
+    {
+      "num": 281,
+      "title": "Nhìn hết nửa đời gió tuyết (Xin chút nguyệt phiếu nhé)"
+    },
+    {
+      "num": 282,
+      "title": "Dọn dẹp môn hộ (Cầu đăng ký, bản siêu dài)"
+    },
+    {
+      "num": 283,
+      "title": "Gọi người khắp nơi (Mời đến Qidian đăng ký ủng hộ nhé)"
+    },
+    {
+      "num": 284,
+      "title": "Bốn phương tìm viện binh (Mời mọi người ủng hộ bằng cách đăng ký trên Qidian)"
+    },
+    {
+      "num": 285,
+      "title": "Đêm nghe tiếng sấm, thần kiếm xuất thế (Chương lớn, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 286,
+      "title": "Phá kén bước vào Ngũ phẩm (Đại chương, cầu đặt mua)"
+    },
+    {
+      "num": 287,
+      "title": "Đại nhân, xin chịu tội! (Ai có phiếu tháng thì nhớ bỏ phiếu giúp nhé!)"
+    },
+    {
+      "num": 288,
+      "title": "Đại tướng quân Hoàng Vô Dục"
+    },
+    {
+      "num": 289,
+      "title": "Tất Nguyệt Ô ngã xuống (Mong mọi người đăng ký ủng hộ!)"
+    },
+    {
+      "num": 290,
+      "title": "Tuyết đầu mùa ở phủ thành (Cầu đăng ký)"
+    },
+    {
+      "num": 291,
+      "title": "Thất gia, ngài gặp nguy hiểm rồi đấy (Các bé yêu nhớ đặt mua trên Qidian nhé)"
+    },
+    {
+      "num": 292,
+      "title": "Nổi danh khắp phủ Bình Dương (Các bé cưng nhớ đăng ký ủng hộ nhé)"
+    },
+    {
+      "num": 293,
+      "title": "Câu chuyện của đao phủ (Đến Khởi Điểm ủng hộ Đạn Xác nhé)"
+    },
+    {
+      "num": 294,
+      "title": "Đạo Chủng xuất thế (Cầu đặt mua!)"
+    },
+    {
+      "num": 295,
+      "title": "Phật Tổ, xin nhận lấy (Mời ủng hộ bằng cách đăng ký trên Qidian)"
+    },
+    {
+      "num": 296,
+      "title": "Uy lực của tiền mua mạng (Cầu xin đăng ký ủng hộ, các đạo hữu thân mến)"
+    },
+    {
+      "num": 297,
+      "title": "Ba câu hỏi (Cảm ơn sự ủng hộ của độc giả!)"
+    },
+    {
+      "num": 298,
+      "title": "Tình nguyện làm nội gián (Cầu xin đăng ký ủng hộ)"
+    },
+    {
+      "num": 299,
+      "title": "Chuyện nhỏ khi tuần tra trong thành (Cảm ơn mọi người đã ủng hộ)"
+    },
+    {
+      "num": 300,
+      "title": "Dạy mèo (Mong mọi người ủng hộ đặt mua)"
+    },
+    {
+      "num": 301,
+      "title": "Hoàng đế Thái Thú (Mong mọi người ủng hộ trên Qidian)"
+    },
+    {
+      "num": 302,
+      "title": "Tuần tra bảy huyện, Vương Thiết Úy (Anh em Thiết Tử nhớ đăng ký theo dõi nhé)"
+    },
+    {
+      "num": 303,
+      "title": "Kéo bè kết phái (Mời đọc tại Khởi Điểm)"
+    },
+    {
+      "num": 304,
+      "title": "Chuyện nhỏ chẳng đáng nhắc tới (Cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 305,
+      "title": "Truy tìm bộ xương của kẻ chết cóng (Cầu xin mọi người đăng ký)"
+    },
+    {
+      "num": 306,
+      "title": "Đường đêm giữa trời tuyết, chớ ngoảnh đầu lại (Mời đăng ký đọc bản chính thức)"
+    },
+    {
+      "num": 307,
+      "title": "Ngã rẽ dọa chết người (Đạn Xác đang chờ bạn ở điểm xuất phát)"
+    },
+    {
+      "num": 308,
+      "title": "Đêm trò chuyện bên đống lửa (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 309,
+      "title": "Kiếm khí xé gió lạnh nơi hang lò, Thiết úy phô uy diệt quỷ (Cầu phiếu)"
+    },
+    {
+      "num": 310,
+      "title": "Quỷ Nô Trành (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 311,
+      "title": "Vụ án lớn ở Thính Thiên Giám (Cầu đặt mua!)"
+    },
+    {
+      "num": 312,
+      "title": "Phong tỏa toàn huyện, lần tìm manh mối (Mong mọi người đăng ký ủng hộ!)"
+    },
+    {
+      "num": 313,
+      "title": "Đội đón dâu dưới gầm giường (Cầu đăng ký, cầu đăng ký, cầu đăng ký)"
+    },
+    {
+      "num": 314,
+      "title": "Động thiên trên giường (Mời ủng hộ bản gốc trên Qidian)"
+    },
+    {
+      "num": 315,
+      "title": "Long sàng và phong chính (Mời đến Khởi Điểm ủng hộ Đạn Xác)"
+    },
+    {
+      "num": 316,
+      "title": "Cái mê muội này quả thực không bình thường (Cầu đăng ký)"
+    },
+    {
+      "num": 317,
+      "title": "Ba tên khốn tài ba (Bản đăng chính thức trên Khởi Điểm)"
+    },
+    {
+      "num": 318,
+      "title": "Đưa vào tổng đà (Cầu đặt mua, moah moah)"
+    },
+    {
+      "num": 319,
+      "title": "Cương thi giết người (Mời đến Khởi Điểm nhé)"
+    },
+    {
+      "num": 320,
+      "title": "Tiến về Hình Thiên Tế (Cầu đăng ký)"
+    },
+    {
+      "num": 321,
+      "title": "Trang trại Liên Tuyến từng biến mất (Bắt đầu là bản chính thức nhé)"
+    },
+    {
+      "num": 322,
+      "title": "Chúng ta bị lộ rồi sao? (Cầu đăng ký)"
+    },
+    {
+      "num": 323,
+      "title": "Cô dâu tìm đến lúc nửa đêm (Cầu xin đặt mua tiếp)"
+    },
+    {
+      "num": 324,
+      "title": "Các ngươi cùng lên đi (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 325,
+      "title": "Thôn làng ăn thịt người (Cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 326,
+      "title": "Ba ván cược (Cầu đặt mua)"
+    },
+    {
+      "num": 327,
+      "title": "Đại cục đã định (Xin một phiếu đề cử nào!)"
+    },
+    {
+      "num": 328,
+      "title": "Thế giới nằm ngoài cõi đời (Cầu đăng ký)"
+    },
+    {
+      "num": 329,
+      "title": "Càn Đạt Bà Ngự Kiếm (Cầu đăng ký đọc tiếp)"
+    },
+    {
+      "num": 330,
+      "title": "Miếu Ngũ Tiên Sinh (Nhớ bỏ phiếu đề cử nhé)"
+    },
+    {
+      "num": 331,
+      "title": "Ta đều phải quản (Mong mọi người đăng ký ủng hộ)"
+    },
+    {
+      "num": 332,
+      "title": "Cuộc tổng tấn công bất ngờ (Mong mọi người đăng ký ủng hộ nhé!)"
+    },
+    {
+      "num": 333,
+      "title": "Ta muốn đánh mười tên (Nhớ bỏ phiếu đề cử nhé, mọi người thân mến)"
+    },
+    {
+      "num": 334,
+      "title": "Điều chuyển đến quận thành (Xin mọi người đăng ký ủng hộ)"
+    },
+    {
+      "num": 335,
+      "title": "Đệ nhất sát lực trong Bát Bộ, A Tu La! (Ủng hộ bản chính tại Khởi Điểm nhé)"
+    },
+    {
+      "num": 336,
+      "title": "Nó xuất hiện rồi (Chúc các bảo bối buổi trưa vui vẻ)"
+    },
+    {
+      "num": 337,
+      "title": "Nó đến rồi (Đại gia phải nhớ đăng ký đọc nhé!)"
+    },
+    {
+      "num": 338,
+      "title": "Đại ca, mời hút thuốc (Cầu đặt mua)"
+    },
+    {
+      "num": 339,
+      "title": "Đạo Tràng Núi Tuyết (Mời mọi người ủng hộ Đạn Xác trên Qidian)"
+    },
+    {
+      "num": 340,
+      "title": "Vào thành (Mong mọi người đăng ký ủng hộ!)"
+    },
+    {
+      "num": 341,
+      "title": "Địa bàn mới (Mời đến Khởi Điểm ủng hộ Đạn Xác nhé)"
+    },
+    {
+      "num": 342,
+      "title": "Người đầu tiên phải chịu trách nhiệm (Cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 343,
+      "title": "Hồng Nương Tử Trong Giếng (Xin phiếu đề cử nhé!)"
+    },
+    {
+      "num": 344,
+      "title": "Ăn là trên hết (Mong mọi người đăng ký ủng hộ)"
+    },
+    {
+      "num": 345,
+      "title": "Chuyện lạ trong nhà đại thiện nhân (Mong mọi người ủng hộ)"
+    },
+    {
+      "num": 346,
+      "title": "Đào sâu ba thước (Xin mọi người đặt mua chương!)"
+    },
+    {
+      "num": 347,
+      "title": "Hài cốt dưới lòng đất (Xin mọi người ủng hộ!)"
+    },
+    {
+      "num": 348,
+      "title": "Sương mù (Mời đăng ký bản chính thức)"
+    },
+    {
+      "num": 349,
+      "title": "Nhị gia nhà Từ gia mất tích (Ủng hộ bản chính thức tại Qidian!)"
+    },
+    {
+      "num": 350,
+      "title": "Yêu quỷ trú trong cây và Hoàng Ngạ Quỷ"
+    },
+    {
+      "num": 351,
+      "title": "Cơ duyên của thư sinh (Xin đặt mua, các bé yêu!)"
+    },
+    {
+      "num": 352,
+      "title": "Mật thư của Hầu Môn (Xin phiếu đề cử!)"
+    },
+    {
+      "num": 353,
+      "title": "Ăn mày đẹp trai nhất lịch sử (Mời đến Khởi Điểm ủng hộ bản chính thức)"
+    },
+    {
+      "num": 354,
+      "title": "Chuyện nghe được ở ổ ăn mày (Đầu tháng cầu đăng ký!)"
+    },
+    {
+      "num": 355,
+      "title": "Hoàng Tuyền Giám lộ diện (Mời mọi người ủng hộ tại Qidian nhé)"
+    },
+    {
+      "num": 356,
+      "title": "Mất cả người lẫn lương thực trong kho (Cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 357,
+      "title": "Lớp huấn luyện của Thính Thiên Giám khai giảng (Mời đọc tại Qidian)"
+    },
+    {
+      "num": 358,
+      "title": "Tin tức ở thôn Sơn Táo X2 (Cầu đặt mua!)"
+    },
+    {
+      "num": 359,
+      "title": "Sự thật về kho lương (Khởi Điểm Trung Văn Võng, bản chính thức)"
+    },
+    {
+      "num": 360,
+      "title": "Cao thủ đối đầu (Cầu đặt mua, cầu đặt mua!)"
+    },
+    {
+      "num": 361,
+      "title": "Đại Quỷ Dị Ở Trạm Dịch Quận Thành (Đạn Xác Đang Chờ Bạn Ở Điểm Xuất Phát)"
+    },
+    {
+      "num": 362,
+      "title": "Căn nhà tàn úa, con người già nua (Mời đăng ký ủng hộ)"
+    },
+    {
+      "num": 363,
+      "title": "Hai mươi năm trước đã bước vào cảnh giới Cửu phẩm (đăng trên Qidian chính bản nhé)"
+    },
+    {
+      "num": 364,
+      "title": "Đưa cao thủ lên đường (Cầu xin một cái ôm hôn)"
+    },
+    {
+      "num": 365,
+      "title": "Thượng Thi và Hạ Thi Trùng (Cầu đặt mua, chương trước cầu sai rồi)"
+    },
+    {
+      "num": 366,
+      "title": "Người chết rơi lệ (Xin mọi người tặng phiếu đề cử!)"
+    },
+    {
+      "num": 367,
+      "title": "Đại yêu xuất thế (Cầu đăng ký!)"
+    },
+    {
+      "num": 368,
+      "title": "Một màn sương mù (Cầu phiếu đề cử nào)"
+    },
+    {
+      "num": 369,
+      "title": "Lại bàn chuyện Hầu Môn (Cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 370,
+      "title": "Tin dữ về cái chết của Đô công tử (Ủng hộ bản chính thức tại Qidian)"
+    },
+    {
+      "num": 371,
+      "title": "Gấp gấp như luật lệnh (Mời đến Khởi Điểm đọc)"
+    },
+    {
+      "num": 372,
+      "title": "Nửa tháng, Quỷ Môn mở (Cầu đặt mua!)"
+    },
+    {
+      "num": 373,
+      "title": "Những điều mắt thấy tai nghe (Mời lên Qidian ủng hộ bản chính)"
+    },
+    {
+      "num": 374,
+      "title": "Khẩn Na La (Cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 375,
+      "title": "Bức tranh Thiên Ma (Chương lớn 6.4K chữ, cầu phiếu đề cử)"
+    },
+    {
+      "num": 376,
+      "title": "Cửu Lục đúng là đứa ngoan (cày cuốc xin đặt mua)"
+    },
+    {
+      "num": 377,
+      "title": "Vợ chồng trẻ trong phủ tướng quân (Chỉ có trên Khởi Điểm Trung Văn mới là bản chính thức)"
+    },
+    {
+      "num": 378,
+      "title": "Khiến ngươi tâm phục khẩu phục (Mọi người nhớ đăng ký ủng hộ nhé)"
+    },
+    {
+      "num": 379,
+      "title": "Con đường âm năm ấy (Mời sang Khởi Điểm ủng hộ nhé)"
+    },
+    {
+      "num": 380,
+      "title": "Hương Liên Tâm Mẫu Tử (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 381,
+      "title": "Nhà ngươi sắp bị đào tung mồ mả rồi (Cầu đăng ký ủng hộ)"
+    },
+    {
+      "num": 382,
+      "title": "Phi vụ cuối cùng (Các bé yêu ơi, xin phiếu đề cử nào!)"
+    },
+    {
+      "num": 383,
+      "title": "Một ngọn đèn giữa núi (Các bé yêu, nhớ đăng ký theo dõi nhé)"
+    },
+    {
+      "num": 384,
+      "title": "Bạc đầu vẫn như mới (Mong mọi người ủng hộ nhé)"
+    },
+    {
+      "num": 385,
+      "title": "Vặt lông quỷ (Nhớ đăng ký ủng hộ nhé, bé yêu)"
+    },
+    {
+      "num": 386,
+      "title": "Ồ ồ ồ, một con sâu nhỏ (xin phiếu đề cử nào)"
+    },
+    {
+      "num": 387,
+      "title": "Con dấu lớn khác thường (Ai có phiếu thì bỏ một phiếu nhé)"
+    },
+    {
+      "num": 388,
+      "title": "Ngự kiếm xuống giếng (Mong mọi người đăng ký ủng hộ)"
+    },
+    {
+      "num": 389,
+      "title": "Lối vào Âm Lộ bị đánh cắp (Đừng quên mối nhục này!)"
+    },
+    {
+      "num": 390,
+      "title": "Mau quay về! Mau quay về! Mau quay về! (Xin phiếu đề cử nhé, các tình yêu!)"
+    },
+    {
+      "num": 391,
+      "title": "Lão tử đánh chính là tinh nhuệ (Mọi người nhớ đăng ký ủng hộ nhé, các bảo bối!)"
+    },
+    {
+      "num": 392,
+      "title": "Anh Hồn Thiên Địa"
+    },
+    {
+      "num": 393,
+      "title": "Đại Hoành Nguyện (Ai có thể đăng ký thì nhớ đăng ký nhé)"
+    },
+    {
+      "num": 394,
+      "title": "Khép lại màn kịch (Mong mọi người ủng hộ đăng ký đọc tại Qidian)"
+    },
+    {
+      "num": 395,
+      "title": "Những ngày được ăn thịt, uống rượu (Mời quý khách đến Qidian ủng hộ bằng một lượt đăng ký nhé)"
+    },
+    {
+      "num": 396,
+      "title": "Bắt sạch cả lũ (Mời đến Khởi Điểm đọc truyện)"
+    },
+    {
+      "num": 397,
+      "title": "Dùng đại dược để tu luyện (Ủng hộ khởi điểm, cảm ơn các bạn!)"
+    },
+    {
+      "num": 398,
+      "title": "Đón Tết náo nhiệt (Chúc mọi người năm mới sớm)"
+    },
+    {
+      "num": 399,
+      "title": "Kiếm thứ ba trong Bát Bộ (Yêu mọi người nhiều lắm)"
+    },
+    {
+      "num": 400,
+      "title": "Trận chiến bất ngờ trong đêm (Xin mọi người tặng phiếu đề cử nhé!)"
+    },
+    {
+      "num": 401,
+      "title": "Thế đạo sắp loạn (Mong mọi người đăng ký ủng hộ nhé, yêu yêu)"
+    },
+    {
+      "num": 402,
+      "title": "Từ Gia Quy Lai (Mong mọi người ủng hộ đặt mua nhé!)"
+    },
+    {
+      "num": 403,
+      "title": "Ma Ha Mạn Châu Sa Hoa (Vỏ đạn yêu mọi người nhiều lắm)"
+    },
+    {
+      "num": 404,
+      "title": "Đây là một cuộc giao dịch (Mong mọi người đăng ký ủng hộ nhé, các tình yêu)"
+    },
+    {
+      "num": 405,
+      "title": "Ủy thác của phái Kim Sơn (Cảm ơn mọi người đã ủng hộ!)"
+    },
+    {
+      "num": 406,
+      "title": "Thôn đá trong thung lũng (Mong mọi người ủng hộ Đạn Xác nhé)"
+    },
+    {
+      "num": 407,
+      "title": "Trang bị đầy đủ (Vỏ đạn lúc này đang vô cùng hoảng loạn)"
+    },
+    {
+      "num": 408,
+      "title": "Ngũ Quỷ Vận Tài (Cầu phiếu cỡ đại ly)"
+    },
+    {
+      "num": 409,
+      "title": "Lễ Thượng Nguyên (Chúc mọi người Trung Thu vui vẻ, vạn sự như ý)"
+    },
+    {
+      "num": 410,
+      "title": "Chúc mọi người Trung thu vui vẻ trước nhé！"
+    },
+    {
+      "num": 411,
+      "title": "Hòa thượng tuấn tú và tiểu hòa thượng (Cầu đăng ký)"
+    },
+    {
+      "num": 412,
+      "title": "Ta, ngươi, ta xử chắc rồi (Mời đến Qidian ủng hộ bản chính)"
+    },
+    {
+      "num": 413,
+      "title": "Giúp vui (Chúc mọi người nghỉ lễ vui vẻ, nhớ giữ gìn sức khỏe)"
+    },
+    {
+      "num": 414,
+      "title": "Dưới trướng có thêm một mãnh tướng (Mọi người, Trung thu vui vẻ!)"
+    },
+    {
+      "num": 415,
+      "title": "Thông báo một sự kiện, mong mọi người nhiệt tình tham gia để cùng nhau vui vẻ trong dịp lễ này!"
+    },
+    {
+      "num": 416,
+      "title": "Chuyện cũ mới đây (Chúc mọi người Trung thu vui vẻ nhé!)"
+    },
+    {
+      "num": 417,
+      "title": "Liên tiếp xảy ra (Chúc mừng sinh nhật mẹ Tổ quốc!)"
+    },
+    {
+      "num": 418,
+      "title": "Ngày lễ đã đến, mời các độc giả xem qua thông báo này"
+    },
+    {
+      "num": 419,
+      "title": "Lấy sạch tất cả (Ngày thứ hai của Quốc khánh, nhớ mọi người)"
+    },
+    {
+      "num": 420,
+      "title": "Lần theo manh mối, tóm được cá lớn (Mọi người nhớ lên 'Khởi Điểm' ủng hộ Đạn Xác)"
+    },
+    {
+      "num": 421,
+      "title": "Tin tức quan trọng (Ngày thứ ba của Quốc khánh, nhớ mọi người)"
+    },
+    {
+      "num": 422,
+      "title": "Đêm nay là đêm nào (Khởi Điểm Trung Văn, đọc bản chính thức)"
+    },
+    {
+      "num": 423,
+      "title": "Gặp được người thương (Ngày thứ tư của Quốc khánh, nhớ mọi người)"
+    },
+    {
+      "num": 424,
+      "title": "Có người đứng sau (Khởi Điểm Trung Văn Võng, đọc bản chính chủ!)"
+    },
+    {
+      "num": 425,
+      "title": "Món đồ giấu đáy hòm, Hồ nữ xuất giá (Vỏ đạn bị sốt, tốc độ sửa bản thảo rất chậm)"
+    },
+    {
+      "num": 426,
+      "title": "Thần thám Vương Thất Lân (Chương siêu dài, xin lấy làm lời tạ lỗi)"
+    },
+    {
+      "num": 427,
+      "title": "Quần ẩu (Vỏ Đạn đang sốt, nhớ mọi người)"
+    },
+    {
+      "num": 428,
+      "title": "Phương sĩ chết không nhắm mắt (Khởi Điểm Trung Văn Võng mới là bản chính duy nhất)"
+    },
+    {
+      "num": 429,
+      "title": "Ngũ Tệ Tam Khuyết, Thiên Nhãn Khai (Ngày cuối cùng của kỳ nghỉ Quốc khánh, nhớ mọi người)"
+    },
+    {
+      "num": 430,
+      "title": "Thế tử Hoàn Vương (Hãy nhớ đọc trên Khởi Điểm)"
+    },
+    {
+      "num": 431,
+      "title": "Bắt Huyền Miêu ký tên điểm chỉ (Ngày nghỉ thứ tám, nhớ mọi người)"
+    },
+    {
+      "num": 432,
+      "title": "Đồng úy và tổ chiến đấu (Khởi Điểm mới là bản chính thức!)"
+    },
+    {
+      "num": 433,
+      "title": "Sâu trong đại viện (Ngày đầu khai công, nhớ mọi người quá)"
+    },
+    {
+      "num": 434,
+      "title": "Kẻ luyện thân bằng lửa (Cảm ơn mọi người đã ủng hộ)"
+    },
+    {
+      "num": 435,
+      "title": "Ma họa tái hiện: Bản đồ khỉ vượn hoang quanh mộ hoang (Mọi người có phiếu đề cử không?)"
+    },
+    {
+      "num": 436,
+      "title": "Mùa xuân ở phủ Thượng Nguyên (Khởi Điểm, Khởi Điểm, Khởi Điểm)"
+    },
+    {
+      "num": 437,
+      "title": "Chốn dịu dàng vốn là nấm mồ chôn chân anh hùng (Nhớ đăng ký ủng hộ truyện nhé!)"
+    },
+    {
+      "num": 438,
+      "title": "Thế tử gặp tập kích (Mọi người nhớ giữ gìn sức khỏe nhé)"
+    },
+    {
+      "num": 439,
+      "title": "Loan lìa phượng cách (Mọi người chú ý giữ gìn sức khỏe)"
+    },
+    {
+      "num": 440,
+      "title": "Gọi hồn, gọi phách (Khởi điểm, bản chính thức!)"
+    },
+    {
+      "num": 441,
+      "title": "Cầu được ước thấy, chết cũng xứng đáng (Yêu mọi người!)"
+    },
+    {
+      "num": 442,
+      "title": "Hoàng Hoàng Trường An (Cầu phiếu đề cử nhé)"
+    },
+    {
+      "num": 443,
+      "title": "Kinh đô Trường An (Trời trở lạnh rồi, mọi người nhớ bỏ phiếu nhé)"
+    },
+    {
+      "num": 444,
+      "title": "Một vụ án nghiêm trọng bắt nguồn từ mùi chân thối (Chương trước có nói nhầm, mọi người nhớ giữ ấm nhé)"
+    },
+    {
+      "num": 445,
+      "title": "Cuộc ám sát bất ngờ (Xin phiếu đề cử nào!)"
+    },
+    {
+      "num": 446,
+      "title": "Thiên Thính Tự (Khởi đầu, bản chính thức! Vỏ đạn, yêu mọi người!)"
+    },
+    {
+      "num": 447,
+      "title": "Thì ra là ngươi (Phiền mọi người bỏ phiếu đề cử)"
+    },
+    {
+      "num": 448,
+      "title": "Thiên Công"
+    },
+    {
+      "num": 449,
+      "title": "Bát Môn Kiếm (Yêu mọi người nhiều lắm)"
+    },
+    {
+      "num": 450,
+      "title": "Đường Môn Trinh Vương (Chúc mọi người cuối tuần vui vẻ)"
+    },
+    {
+      "num": 451,
+      "title": "Trăm sông đổ về biển, nữ anh hùng tóc vàng xuất hiện"
+    },
+    {
+      "num": 452,
+      "title": "Ngựa không ăn cỏ đêm thì chẳng thể béo (Mọi người nhớ đăng ký đọc truyện trên Qidian nhé!)"
+    },
+    {
+      "num": 453,
+      "title": "Chiếc Thuyền Hoa Xanh Lục Thảm Hại (Xin Phiếu Đề Cử!)"
+    },
+    {
+      "num": 454,
+      "title": "Thế giới kỳ quái (Mong mọi người ủng hộ)"
+    },
+    {
+      "num": 455,
+      "title": "Thoát khỏi chốn chết (Xin một phiếu đề cử nhé)"
+    },
+    {
+      "num": 456,
+      "title": "Nội Bát Giám xuất hiện (Xin thêm một phiếu đề cử nữa nhé)"
+    },
+    {
+      "num": 457,
+      "title": "Bắt đầu từ Hổ Hành Bang (Xin phiếu, xin phiếu)"
+    },
+    {
+      "num": 458,
+      "title": "Khỉ nước (Chương này có gì để nói không?)"
+    },
+    {
+      "num": 459,
+      "title": "Chuyện trên đường sông (Xin phiếu đề cử nhé!)"
+    },
+    {
+      "num": 460,
+      "title": "Đêm đi thuyền trên sông Vị Hà (Xin thêm phiếu đề cử nhé!)"
+    },
+    {
+      "num": 461,
+      "title": "Từ Gia Khai Đấu Liễu (Mọi người có phiếu đề cử thì nhớ bỏ phiếu nhé)"
+    },
+    {
+      "num": 462,
+      "title": "Trận chiến đẫm máu trên sông lớn (Yêu mọi người)"
+    },
+    {
+      "num": 463,
+      "title": "Con thuyền đưa người sang bến Quên"
+    },
+    {
+      "num": 464,
+      "title": "Bang Bài, Đường Môn, Vương Gia"
+    },
+    {
+      "num": 465,
+      "title": "Bát Môn Kiếm Xuất (Chúc mọi người cuối tuần vui vẻ)"
+    },
+    {
+      "num": 466,
+      "title": "Yêu cầu bắt giữ"
+    },
+    {
+      "num": 467,
+      "title": "Triều đình náo loạn (Thứ Hai, cầu phiếu đề cử)"
+    },
+    {
+      "num": 468,
+      "title": "Bóng rắn khổng lồ (Mọi người có phiếu đề cử thì nhớ bỏ phiếu nhé!)"
+    },
+    {
+      "num": 469,
+      "title": "Động Thiên Kim (Các đại lão có thể bỏ phiếu đề cử giúp ta không?)"
+    },
+    {
+      "num": 470,
+      "title": "Xà Vương Đội Vương Miện (Cảm ơn mọi người đã ủng hộ)"
+    },
+    {
+      "num": 471,
+      "title": "Đó là một con rồng"
+    },
+    {
+      "num": 472,
+      "title": "Bữa tiệc của đám con ông cháu cha (Xin phiếu đề cử nhé)"
+    },
+    {
+      "num": 473,
+      "title": "Đạo chủ hôn mê"
+    },
+    {
+      "num": 474,
+      "title": "Chính là tại hạ"
+    },
+    {
+      "num": 475,
+      "title": "Thắng áp đảo"
+    },
+    {
+      "num": 476,
+      "title": "Thiên Lộc khuyến học"
+    },
+    {
+      "num": 477,
+      "title": "Ảo Giới Của Yêu Quái (Mời mọi người ghé Qidian ủng hộ tác giả)"
+    },
+    {
+      "num": 478,
+      "title": "Người đời có cái thú riêng của người đời (Khởi Điểm Trung Văn Võng, bản chính thức!)"
+    },
+    {
+      "num": 479,
+      "title": "Ta sẽ còn quay lại! (Cầu đặt mua!)"
+    },
+    {
+      "num": 480,
+      "title": "Đứa nào cũng đừng hòng chạy thoát (Hôm nay sẽ phát phần thưởng hoạt động tháng trước trong nhóm nhé)"
+    },
+    {
+      "num": 481,
+      "title": "Vào cung yết kiến (Các đại ca có thể bỏ phiếu đề cử cho ta không)"
+    },
+    {
+      "num": 482,
+      "title": "Quan Phong Vệ, Vệ Thủ (Khởi Điểm! Khởi Điểm!)"
+    },
+    {
+      "num": 483,
+      "title": "Đồng hành với vua như đồng hành với hổ (Cầu phiếu đề cử nào nào nào)"
+    },
+    {
+      "num": 484,
+      "title": "Lên thuyền mai mối (Cầu phiếu đề cử, gâu gâu gâu)"
+    },
+    {
+      "num": 485,
+      "title": "Bỗng nghe trên biển có tiên sơn"
+    },
+    {
+      "num": 486,
+      "title": "Bí ẩn trong đoàn thuyền"
+    },
+    {
+      "num": 487,
+      "title": "Yêu quái khổng lồ kết từ xác chết (Xin chút phiếu đề cử nhé)"
+    },
+    {
+      "num": 488,
+      "title": "Mạng lưới sông ngòi (Trời trở lạnh rồi, nhớ giữ ấm nhé)"
+    },
+    {
+      "num": 489,
+      "title": "Bãi cát đầy nhiệt tình (Cầu đặt mua chương nhé)"
+    },
+    {
+      "num": 490,
+      "title": "Thuyền máu (Xin thêm lượt đăng ký đọc)"
+    },
+    {
+      "num": 491,
+      "title": "Hoài Khánh Phủ (╥╯^╰╥)"
+    },
+    {
+      "num": 492,
+      "title": "Kẻ hại ta chính là người của Ty Thính Thiên (Cầu phiếu?)"
+    },
+    {
+      "num": 493,
+      "title": "Lan Nhược Tự, hai thư sinh (Tặng mọi người một ly lớn để thể hiện tình yêu thương)"
+    },
+    {
+      "num": 494,
+      "title": "Người đẹp ẩn trong thân cây (Cốc lớn cốc vừa đều là tình yêu dành cho mọi người)"
+    },
+    {
+      "num": 495,
+      "title": "Nghỉ đêm ở ngôi miếu hoang (Tuần mới, mong mọi người tiếp tục ủng hộ bằng phiếu đề cử nhé!)"
+    },
+    {
+      "num": 496,
+      "title": "Đại chiến mở màn (Phiếu đề cử của mọi người đâu rồi, để Đạn Xác xem nào)"
+    },
+    {
+      "num": 497,
+      "title": "Nhà Từ Thiện (Tuần mới rồi, lại xin mọi người một lượt phiếu đề cử nhé!)"
+    },
+    {
+      "num": 498,
+      "title": "Trách nhiệm của Quan Phong Vệ (Nâng mông tìm vé ing)"
+    },
+    {
+      "num": 499,
+      "title": "Rắn đẹp mê hoặc (Song Thập Nhất, vui vẻ nhé?)"
+    },
+    {
+      "num": 500,
+      "title": "Làm việc gì cũng phải phân biệt đúng sai, không nhằm vào cá nhân (Ngày Độc thân 11/11, Đạn Xác luôn ở bên các bạn)"
+    },
+    {
+      "num": 501,
+      "title": "Đã đến kỳ hạn hai tháng (Moa moa, các đạo hữu!)"
+    },
+    {
+      "num": 502,
+      "title": "Dòng sông trôi tận cuối trời (Ngày nào cũng gửi cả nhà một trái tim)"
+    },
+    {
+      "num": 503,
+      "title": "Yêu Ma Hung Mạnh"
+    },
+    {
+      "num": 504,
+      "title": "Phen này bội thu (chúc mọi người cuối tuần vui vẻ trước nhé)"
+    },
+    {
+      "num": 505,
+      "title": "Pháp bảo thần kỳ (Cầu đặt mua)"
+    },
+    {
+      "num": 506,
+      "title": "Tộc tiên ký (Mong mọi người đăng ký đọc bản chính chủ)"
+    },
+    {
+      "num": 507,
+      "title": "Bí mật lớn (Xin tiếp tục ủng hộ nhé)"
+    },
+    {
+      "num": 508,
+      "title": "Đổi thú cưỡi, thu thêm một fan cuồng (Khởi Điểm, bản chính chủ)"
+    },
+    {
+      "num": 509,
+      "title": "Chuyện lạ đồn đại khắp phủ Chân Định (Đầu tuần mới, xin mọi người phiếu đề cử nhé, cúi đầu cầu xin!)"
+    },
+    {
+      "num": 510,
+      "title": "Ăn chực uống ké (Cao Cao xin phép giới thiệu một cuốn sách mới: Tân Thư)"
+    },
+    {
+      "num": 511,
+      "title": "Một đội áp tiêu (Ai còn phiếu đề cử thì nhớ bỏ phiếu nhé!)"
+    },
+    {
+      "num": 512,
+      "title": "Nửa đêm bắc cầu qua sông (Lật kèo xin phiếu đề cử nào!)"
+    },
+    {
+      "num": 513,
+      "title": "Thủy linh Hà Bá, trực tiếp chọn người (Mong mọi người ủng hộ một chút)"
+    },
+    {
+      "num": 514,
+      "title": "Người đất dưới đáy sông (Nháy mắt đưa tình, cầu phiếu đề cử)"
+    },
+    {
+      "num": 515,
+      "title": "Tá Hồn Trang (Trời trở lạnh rồi, mọi người nhớ mặc ấm nhé)"
+    },
+    {
+      "num": 516,
+      "title": "Lôi Gia, danh môn vọng tộc"
+    },
+    {
+      "num": 517,
+      "title": "Kỳ nhân dị thú (Sắp đến cuối tuần rồi, mọi người cố lên nào!)"
+    },
+    {
+      "num": 518,
+      "title": "Có sơ hở (Qidian, bản chính thức nhé)"
+    },
+    {
+      "num": 519,
+      "title": "Đánh rắn động cỏ (Chúc mọi người cuối tuần vui vẻ)"
+    },
+    {
+      "num": 520,
+      "title": "Vụ án đơn giản đến thế mà"
+    },
+    {
+      "num": 521,
+      "title": "Đến đi không dấu vết (Trời lạnh, nhớ giữ ấm)"
+    },
+    {
+      "num": 522,
+      "title": "Cốc cốc, cốc cốc (Cô nàng sợ lạnh ôm vỏ đạn)"
+    },
+    {
+      "num": 523,
+      "title": "Điều động chủ lực, giăng lưới bắt gọn (Thứ Hai xin phiếu đề cử nhé!)"
+    },
+    {
+      "num": 524,
+      "title": "Hai người đánh úp (Ảnh món ngon đổi phiếu đề cử)"
+    },
+    {
+      "num": 525,
+      "title": "Ta ăn chắc các ngươi rồi (Lại xin một lượt phiếu đề cử)"
+    },
+    {
+      "num": 526,
+      "title": "Mãn Xuân Viên (Moa moa, đổi phiếu đề cử)"
+    },
+    {
+      "num": 527,
+      "title": "Kiếp hoa đào (Xin chút phiếu đề cử nhé)"
+    },
+    {
+      "num": 528,
+      "title": "Truy dấu theo đường dây nóng"
+    },
+    {
+      "num": 529,
+      "title": "Cá không ăn được (Khởi điểm, cầu đăng ký)"
+    },
+    {
+      "num": 530,
+      "title": "Danh tiếng quả không hư truyền (Cảm ơn minh chủ Chuyên Nghiệp Tu Ma Giả đã ủng hộ)"
+    },
+    {
+      "num": 531,
+      "title": "Từ Gia Thụ Sát"
+    },
+    {
+      "num": 532,
+      "title": "Đối mặt với cuồng phong đi!"
+    },
+    {
+      "num": 535,
+      "title": "Điền Kỵ đua ngựa (Cuối tuần rồi, mọi người cứ thoải mái nghỉ ngơi)"
+    },
+    {
+      "num": 536,
+      "title": "Trừ hại cho dân"
+    },
+    {
+      "num": 537,
+      "title": "Rượu nếp nhà nông (Chúc mọi người cuối tuần vui vẻ nhé)"
+    },
+    {
+      "num": 538,
+      "title": "Thôn Mộ Hoang"
+    },
+    {
+      "num": 539,
+      "title": "Thuyền đến rồi (Thứ Hai thường lệ, cầu xin phiếu đề cử)"
+    },
+    {
+      "num": 540,
+      "title": "Đại pháp bảo (Tiếp tục xin phiếu đề cử nhé, moah moah)"
+    },
+    {
+      "num": 541,
+      "title": "Tin tức về Thành Hoàng (Ngày đầu tháng, cầu phiếu đề cử)"
+    },
+    {
+      "num": 542,
+      "title": "Bát Môn Cửu Tinh Phản Ngâm Quỷ Trận (Lại xin phiếu đề cử nhé, yêu mọi người)"
+    },
+    {
+      "num": 543,
+      "title": "Bay vào trong thuyền (Hình như lại có một đợt rét nữa, vỏ đạn dang rộng vòng tay chào đón mọi người)"
+    },
+    {
+      "num": 544,
+      "title": "Đăng Bảo Sơn Thần Dân (Vòng tay ấm áp đổi lấy phiếu đề cử)"
+    },
+    {
+      "num": 545,
+      "title": "Rửa sạch oan khuất"
+    },
+    {
+      "num": 546,
+      "title": "Quỷ Dẫn Người (Yêu mọi người, moah moah)"
+    },
+    {
+      "num": 547,
+      "title": "Tìm được lối vào rồi"
+    },
+    {
+      "num": 548,
+      "title": "Cánh Cửa Đồng Xanh"
+    },
+    {
+      "num": 549,
+      "title": "Đệ Thất Phẩm, Hóa Nguyên (Chúc mọi người cuối tuần vui vẻ)"
+    },
+    {
+      "num": 550,
+      "title": "Viện binh kéo đến từng đợt (Cỡ vừa, cầu đăng ký)"
+    },
+    {
+      "num": 551,
+      "title": "Không một ai thoát được"
+    },
+    {
+      "num": 552,
+      "title": "Chạy mau, chạy mau！"
+    },
+    {
+      "num": 553,
+      "title": "Đất lún, thành Hoàng sụp đổ (Thứ Hai, cầu phiếu đề cử nhé)"
+    },
+    {
+      "num": 554,
+      "title": "Đội ngũ ngày càng đông (Xin một vé đề cử nhé!)"
+    },
+    {
+      "num": 555,
+      "title": "Nương tử dẫn con đến thăm (Quyển mới, mong mọi người ủng hộ phiếu đề cử!)"
+    },
+    {
+      "num": 556,
+      "title": "Người Đông Doanh"
+    },
+    {
+      "num": 557,
+      "title": "Dựng trại giữa núi sâu (Ly trà nhỏ, xin một phiếu đề cử nhé)"
+    },
+    {
+      "num": 558,
+      "title": "Đội quân hành quân trong đêm"
+    },
+    {
+      "num": 559,
+      "title": "Người quân tử có ba niềm vui (Mong mọi người ủng hộ bản chính nhé)"
+    },
+    {
+      "num": 560,
+      "title": "Trên Thuyền Đạo Pháp Có Thêm Người Lái Đò"
+    },
+    {
+      "num": 561,
+      "title": "Quỷ Tìm Của, Đồng Tử Vàng Bạc Và Ngân Chướng"
+    },
+    {
+      "num": 562,
+      "title": "Cái đầu đáng giá một nghìn kim châu"
+    },
+    {
+      "num": 563,
+      "title": "Tiếng gõ đá trong núi quan tài"
+    },
+    {
+      "num": 564,
+      "title": "Trại Ba Mũi Đuôi Bọ Cạp (Trời trở lạnh, mọi người tạm ngừng giảm cân nhé)"
+    },
+    {
+      "num": 565,
+      "title": "Song Đầu Xà Quỷ Dị (Hàn Triều Sắp Kéo Đến)"
+    },
+    {
+      "num": 566,
+      "title": "Kinh Rắn La Hán"
+    },
+    {
+      "num": 567,
+      "title": "Giết sạch không chừa một tên (Xin một phiếu đề cử hạng trung nào!)"
+    },
+    {
+      "num": 568,
+      "title": "Đại Hắc Động (Lại xin phiếu đề cử, mọi người tiện tay bỏ phiếu nhé!)"
+    },
+    {
+      "num": 569,
+      "title": "Thập Y (Xin thêm một đợt phiếu đề cử nữa nhé)"
+    },
+    {
+      "num": 570,
+      "title": "Pháo đài giữa núi (Bí quyết trường thọ, đổi phiếu đề cử nào!)"
+    },
+    {
+      "num": 571,
+      "title": "Trong trại trại Ngật Lão"
+    },
+    {
+      "num": 572,
+      "title": "Khóa Ngàn Âm"
+    },
+    {
+      "num": 573,
+      "title": "Quán rượu Hoàn Đao"
+    },
+    {
+      "num": 574,
+      "title": "Mỗi người trổ tài"
+    },
+    {
+      "num": 575,
+      "title": "Ngày mùng Hai tháng Năm, sứ đoàn bị diệt (Lại béo rồi, khóc mất thôi)"
+    },
+    {
+      "num": 576,
+      "title": "Trận chiến bắt đầu"
+    },
+    {
+      "num": 577,
+      "title": "Bí mật về Ngũ Chiếu"
+    },
+    {
+      "num": 578,
+      "title": "Tận dụng phế vật"
+    },
+    {
+      "num": 579,
+      "title": "Gia nhập Bái Thánh Hỏa Giáo (Chúc mọi người cuối tuần vui vẻ)"
+    },
+    {
+      "num": 580,
+      "title": "Lục Bộ Thiên Long"
+    },
+    {
+      "num": 581,
+      "title": "Tiếng kèn Xô-na giữa đêm khuya (Thứ Hai, cầu phiếu đề cử)"
+    },
+    {
+      "num": 582,
+      "title": "Xuyên qua rừng rậm, đặt chân đến một nơi xa lạ (Xin thêm phiếu đề cử nhé)"
+    },
+    {
+      "num": 583,
+      "title": "Vùng đất quỷ dị nhất (Xin mọi người bỏ phiếu đề cử, cảm ơn nhé)"
+    },
+    {
+      "num": 584,
+      "title": "Chấp niệm, Trệ niệm (Vỏ đạn yêu mọi người)"
+    },
+    {
+      "num": 585,
+      "title": "Kẻ mê diễn (Các vị, thơm má một cái nhé, hôm nay là Đông Chí)"
+    },
+    {
+      "num": 586,
+      "title": "Đêm diễn thẩm vấn ma quỷ (Đông chí đã qua, Tết cũng sắp đến)"
+    },
+    {
+      "num": 587,
+      "title": "Thần Thú Xích Nhu"
+    },
+    {
+      "num": 588,
+      "title": "Tân nương ma tìm đến cửa"
+    },
+    {
+      "num": 589,
+      "title": "Bộ đầu mục đã chết"
+    },
+    {
+      "num": 590,
+      "title": "Điều phải đến, cuối cùng cũng sẽ đến"
+    },
+    {
+      "num": 591,
+      "title": "Phá tan chấp niệm"
+    },
+    {
+      "num": 592,
+      "title": "Một câu chuyện khác"
+    },
+    {
+      "num": 593,
+      "title": "Ác quỷ? Bản quan muốn thử sức với nó! (Xin phiếu giữa tháng nhé)"
+    },
+    {
+      "num": 594,
+      "title": "Cá chép hóa rồng"
+    },
+    {
+      "num": 595,
+      "title": "Phủ đệ nguy nga (Tuần mới rồi, xin mọi người một phiếu đề cử nhé!)"
+    },
+    {
+      "num": 596,
+      "title": "Yến tiệc lần đầu gặp mặt"
+    },
+    {
+      "num": 597,
+      "title": "Huyết mạch Chu Yếm (Tuyết rơi rồi)"
+    },
+    {
+      "num": 598,
+      "title": "Đêm đột nhập Vương phủ"
+    },
+    {
+      "num": 599,
+      "title": "Có gan thì cứ đến tìm ta"
+    },
+    {
+      "num": 600,
+      "title": "Màn biến thân của lớp da rắn mỹ nhân (Đạn Xác yêu mọi người)"
+    },
+    {
+      "num": 601,
+      "title": "Hắn đã chết rồi (Xin một lượt đề cử nhé!)"
+    },
+    {
+      "num": 602,
+      "title": "Hồng Liên Vô Sinh Lão Mẫu"
+    },
+    {
+      "num": 603,
+      "title": "Chặn đường đòi tiền tang (2021, chúng ta đến rồi)"
+    },
+    {
+      "num": 604,
+      "title": "Lão xác trong quan tài (Chúc mọi người năm mới vui vẻ)"
+    },
+    {
+      "num": 605,
+      "title": "Chạy trốn vào khe núi (Chúc mọi người năm mới vui vẻ, lì xì cỡ vừa thôi nhé)"
+    },
+    {
+      "num": 606,
+      "title": "Đào Hoa Nguyên (Chúc mọi người năm mới vạn sự hanh thông!)"
+    },
+    {
+      "num": 607,
+      "title": "Cả Nhà Đầy Giấy Vàng Mã"
+    },
+    {
+      "num": 608,
+      "title": "Hồng Liên Vô Sinh Lão Mẫu"
+    },
+    {
+      "num": 609,
+      "title": "Phá trận (Tuần mới, mong nhận được phiếu đề cử mới)"
+    },
+    {
+      "num": 610,
+      "title": "Tổng lực xuất kích (Mời các đạo hữu bỏ phiếu)"
+    },
+    {
+      "num": 611,
+      "title": "Liên Sơn Động (Xin thêm phiếu đề cử nào!)"
+    },
+    {
+      "num": 612,
+      "title": "Người chồng trở về (Trời trở lạnh rồi, nhớ giữ ấm nhé)"
+    },
+    {
+      "num": 613,
+      "title": "Ta muốn ăn cỗ lớn (Trời đặc biệt lạnh, chúng ta ôm nhau sưởi ấm)"
+    },
+    {
+      "num": 614,
+      "title": "Thủ đoạn của Vương đại nhân"
+    },
+    {
+      "num": 615,
+      "title": "Lời thề độc (Trời lạnh, tặng một ly nhỏ sưởi ấm)"
+    },
+    {
+      "num": 616,
+      "title": "Thiên Đăng Ngàn Mắt (Lại thêm một chương nhỏ, mong mọi người rộng lòng tặng phiếu ủng hộ)"
+    },
+    {
+      "num": 617,
+      "title": "Đại chiến: Toàn tuyến khai chiến (Lạnh quá)"
+    },
+    {
+      "num": 618,
+      "title": "Câu Cá Ở Cửu Lê Động"
+    },
+    {
+      "num": 619,
+      "title": "Đồng minh thân thiết"
+    },
+    {
+      "num": 620,
+      "title": "Chiến lược của Vương đại nhân"
+    },
+    {
+      "num": 621,
+      "title": "Đại thế đã thành"
+    },
+    {
+      "num": 622,
+      "title": "Ngươi không ổn!"
+    },
+    {
+      "num": 623,
+      "title": "Vương gia đi đâu rồi (Các đại lão, xin phiếu đề cử nào!)"
+    },
+    {
+      "num": 624,
+      "title": "Bên trong còn có uẩn khúc (Xin chút phiếu đề cử nhé!)"
+    },
+    {
+      "num": 625,
+      "title": "Ra khỏi thành (Xin thêm một đợt phiếu đề cử nữa nhé, các bảo bối!)"
+    },
+    {
+      "num": 626,
+      "title": "Huyện Bán Thiết (Cảm ơn mọi người đã ủng hộ, chúc mọi người cả đời bình an!)"
+    },
+    {
+      "num": 627,
+      "title": "Ta sẽ giúp ngươi điều tra"
+    },
+    {
+      "num": 628,
+      "title": "Đồng minh mới"
+    },
+    {
+      "num": 629,
+      "title": "Đứng tựa mạn thuyền ngắm thuyền trôi"
+    },
+    {
+      "num": 630,
+      "title": "Dạ Chiến Trên Đại Giang"
+    },
+    {
+      "num": 631,
+      "title": "Viện binh đã tới"
+    },
+    {
+      "num": 632,
+      "title": "Đại Hán Chiến Vương"
+    },
+    {
+      "num": 633,
+      "title": "Thuốc Trường Sinh Bất Tử"
+    },
+    {
+      "num": 634,
+      "title": "Bốn đại hung thú xuất hiện"
+    },
+    {
+      "num": 635,
+      "title": "Hạn thần giáng thế"
+    },
+    {
+      "num": 636,
+      "title": "Đồng lòng, khí thế hừng hực, quyết chiến với nó"
+    },
+    {
+      "num": 637,
+      "title": "Hôm nay cập nhật sớm hơn một chút, nói rõ một chuyện với mọi người"
+    },
+    {
+      "num": 638,
+      "title": "Cùng nhau đi tìm bảo vật (Thứ Hai xin phiếu đề cử nhé)"
+    },
+    {
+      "num": 639,
+      "title": "Món quà (Mọi người nhớ bỏ phiếu đề cử nhé, xin cảm ơn!)"
+    },
+    {
+      "num": 640,
+      "title": "Mười Vạn Đại Sơn"
+    },
+    {
+      "num": 641,
+      "title": "Ngôi làng đã chết (Những người mẹ giàu tình thương trên đời đều vô cùng vĩ đại)"
+    },
+    {
+      "num": 642,
+      "title": "Trừ tà và tránh tà"
+    },
+    {
+      "num": 643,
+      "title": "Một Kiếm Nhập Thần"
+    },
+    {
+      "num": 644,
+      "title": "Để ta tiễn các ngươi một đoạn"
+    },
+    {
+      "num": 645,
+      "title": "Súc Sinh Đạo"
+    },
+    {
+      "num": 646,
+      "title": "Thuật Thủy Nguyệt"
+    },
+    {
+      "num": 647,
+      "title": "Hai vị tiểu hữu, sao không qua đây ngồi chơi một lát?"
+    },
+    {
+      "num": 648,
+      "title": "Ẩn Sĩ Cao Nhân Lý Đại tiên sinh"
+    },
+    {
+      "num": 649,
+      "title": "Nghỉ đêm trong kho lương"
+    },
+    {
+      "num": 650,
+      "title": "Chồn vàng treo cổ"
+    },
+    {
+      "num": 651,
+      "title": "Dẫn quỷ vào tròng"
+    },
+    {
+      "num": 652,
+      "title": "Chuyện lạ trong sơn thôn (Xin chút phiếu đề cử nhé)"
+    },
+    {
+      "num": 653,
+      "title": "Một cái đuôi"
+    },
+    {
+      "num": 654,
+      "title": "Mộ Âm Dương"
+    },
+    {
+      "num": 655,
+      "title": "Khắp núi rực ánh pháo hoa"
+    },
+    {
+      "num": 656,
+      "title": "Xương trắng vái trăng"
+    },
+    {
+      "num": 657,
+      "title": "Dưới chân núi"
+    },
+    {
+      "num": 658,
+      "title": "Cây chổi lửa quét sạch bọ xác khắp thiên hạ"
+    },
+    {
+      "num": 659,
+      "title": "Chuỗi thức ăn dưới lòng đất"
+    },
+    {
+      "num": 660,
+      "title": "Tiếng hát tuồng sau rừng bia mộ"
+    },
+    {
+      "num": 661,
+      "title": "Tầng hầm"
+    },
+    {
+      "num": 662,
+      "title": "Đại Trận Nghìn Quan Tài Vây Hãm Quỷ Nhi"
+    },
+    {
+      "num": 663,
+      "title": "Đi theo nó"
+    },
+    {
+      "num": 664,
+      "title": "Lại thêm một đội người"
+    },
+    {
+      "num": 665,
+      "title": "Trường Sinh Bất Tử Dược"
+    },
+    {
+      "num": 666,
+      "title": "Đường Môn im hơi lặng tiếng (Xin chút vé tháng và vé đề cử nhé, cảm ơn mọi người)"
+    },
+    {
+      "num": 667,
+      "title": "Quan tài và bài vị (Cầu nguyệt phiếu, cầu phiếu đề cử, cảm ơn mọi người)"
+    },
+    {
+      "num": 668,
+      "title": "Tiểu Long Tiểu Phượng"
+    },
+    {
+      "num": 669,
+      "title": "Địa đạo mới"
+    },
+    {
+      "num": 670,
+      "title": "Tấm Thiệp Diêm Vương (Hôm nay đăng một chương)"
+    },
+    {
+      "num": 671,
+      "title": "Mê cung dưới lòng đất"
+    },
+    {
+      "num": 672,
+      "title": "Địa cung giống hệt nhau"
+    },
+    {
+      "num": 673,
+      "title": "Hai chén rượu độc"
+    },
+    {
+      "num": 674,
+      "title": "Lại một Đường Minh nữa"
+    },
+    {
+      "num": 675,
+      "title": "Con đường thành tiên, cây cầu lên trời"
+    },
+    {
+      "num": 676,
+      "title": "Vệ binh Thiết Trụ"
+    },
+    {
+      "num": 677,
+      "title": "Băng tượng trấn giữ cung điện"
+    },
+    {
+      "num": 678,
+      "title": "Cuối cùng cũng lộ ra tà trận"
+    },
+    {
+      "num": 679,
+      "title": "Trường Hữu tái xuất (Xin một đợt phiếu đề cử nhé)"
+    },
+    {
+      "num": 680,
+      "title": "Bộ xương sống (Xin thêm một đợt phiếu đề cử nữa nhé)"
+    },
+    {
+      "num": 681,
+      "title": "Cung Trường Sinh Tổ"
+    },
+    {
+      "num": 682,
+      "title": "Ngay trước mắt"
+    },
+    {
+      "num": 683,
+      "title": "Mở quan tài khổng lồ, xác khổng lồ xuất hiện"
+    },
+    {
+      "num": 684,
+      "title": "Một con rồng"
+    },
+    {
+      "num": 685,
+      "title": "Long tỉnh (Giao thừa rồi, chúc các huynh đệ tỷ muội đón năm mới vui vẻ!)"
+    },
+    {
+      "num": 686,
+      "title": "Đồ Long (Mùng Một Tết, chúc mọi người năm mới thêm lần nữa!)"
+    },
+    {
+      "num": 687,
+      "title": "Đầm Xác Chết, Ao Tụ Âm"
+    },
+    {
+      "num": 688,
+      "title": "Ngươi không phải người"
+    },
+    {
+      "num": 689,
+      "title": "Một ngày thời gian"
+    },
+    {
+      "num": 690,
+      "title": "Về nhà ăn Tết"
+    },
+    {
+      "num": 691,
+      "title": "Thế cục phương Bắc"
+    },
+    {
+      "num": 692,
+      "title": "Gặp phải rắc rối rồi"
+    },
+    {
+      "num": 693,
+      "title": "Mỗi năm một lần"
+    },
+    {
+      "num": 694,
+      "title": "Thế hổ đói săn mồi"
+    },
+    {
+      "num": 695,
+      "title": "Thôn Cổ, Giếng Xưa"
+    },
+    {
+      "num": 696,
+      "title": "Cá lớn dưới đáy giếng"
+    },
+    {
+      "num": 697,
+      "title": "Giấc mơ thường trái ngược với sự thật (Hồi 1)"
+    },
+    {
+      "num": 698,
+      "title": "Xuất Chinh Ngoài Ải"
+    },
+    {
+      "num": 699,
+      "title": "Bão Cát Dữ Dội"
+    },
+    {
+      "num": 700,
+      "title": "Nhận việc"
+    },
+    {
+      "num": 701,
+      "title": "Ức hiếp đàn ông, cưỡng đoạt phụ nữ (Canh một)"
+    },
+    {
+      "num": 702,
+      "title": "Thay trời hành đạo (Canh hai, xin chút phiếu đề cử nhé)"
+    },
+    {
+      "num": 703,
+      "title": "Chuyện lạ nơi núi hoang (Chúc mừng Tết Nguyên Tiêu)"
+    },
+    {
+      "num": 704,
+      "title": "Kẻ ngốc, oan hồn (Chúc mọi người Tết Nguyên Tiêu đoàn viên, hạnh phúc)"
+    },
+    {
+      "num": 705,
+      "title": "Kẻ đào ngũ bị giết"
+    },
+    {
+      "num": 706,
+      "title": "Hạ Sa Trấn"
+    },
+    {
+      "num": 707,
+      "title": "Xử lý hắn"
+    },
+    {
+      "num": 708,
+      "title": "Tạm thời thay mặt trấn giữ thành trì (Chúc mọi người buổi tối vui vẻ)"
+    },
+    {
+      "num": 709,
+      "title": "Thượng Cửu Lục"
+    },
+    {
+      "num": 710,
+      "title": "Tin Tức Như Sét Đánh Ngang Tai"
+    },
+    {
+      "num": 711,
+      "title": "Mèo đổi thái tử"
+    },
+    {
+      "num": 712,
+      "title": "Thế tử vào thành"
+    },
+    {
+      "num": 713,
+      "title": "Phu nhân tướng quân"
+    },
+    {
+      "num": 714,
+      "title": "Chủ động ra tay"
+    },
+    {
+      "num": 715,
+      "title": "Điều tra toàn diện"
+    },
+    {
+      "num": 716,
+      "title": "Ve sầu thay xác (Canh hai, yếu ớt xin một tấm vé đề cử)"
+    },
+    {
+      "num": 717,
+      "title": "Bất ngờ lớn đến mức kinh ngạc"
+    },
+    {
+      "num": 718,
+      "title": "Kiếm, tất cả xuất động"
+    },
+    {
+      "num": 719,
+      "title": "Kẻ tù binh ngoài dự tính"
+    },
+    {
+      "num": 720,
+      "title": "Trói người"
+    },
+    {
+      "num": 721,
+      "title": "Chuyện cũ năm xưa"
+    },
+    {
+      "num": 722,
+      "title": "Trong Thái Bình Quan chẳng hề thái bình"
+    },
+    {
+      "num": 723,
+      "title": "Hoàng Tuyền Giám giăng lưới bắt người"
+    },
+    {
+      "num": 724,
+      "title": "Loạn chiến trong ngõ nhỏ"
+    },
+    {
+      "num": 725,
+      "title": "Sấm sét vang trời"
+    },
+    {
+      "num": 726,
+      "title": "Sư phụ!"
+    },
+    {
+      "num": 727,
+      "title": "Tuyệt chiêu chí mạng của Thái tử Cửu Như"
+    },
+    {
+      "num": 728,
+      "title": "Động thiên hải ngoại"
+    },
+    {
+      "num": 729,
+      "title": "Lá rụng về cội, khó lòng xa quê"
+    },
+    {
+      "num": 730,
+      "title": "Nếu có Rồng"
+    },
+    {
+      "num": 731,
+      "title": "Cá Vảy Vàng Tung Mình Giữa Trời Quang"
+    },
+    {
+      "num": 732,
+      "title": "Một mình tiến vào Nam Hải, mang theo sấm xuân"
+    },
+    {
+      "num": 733,
+      "title": "Thần tiên mười dặm, đảo mê giữa biển"
+    },
+    {
+      "num": 734,
+      "title": "Rồng qua sông lên bờ"
+    },
+    {
+      "num": 735,
+      "title": "Tung Hoành Hết Cỡ"
+    },
+    {
+      "num": 736,
+      "title": "Nồi cháo thập cẩm"
+    },
+    {
+      "num": 737,
+      "title": "Kẽ hở đột phá"
+    },
+    {
+      "num": 738,
+      "title": "Người tìm báu vật"
+    },
+    {
+      "num": 739,
+      "title": "Giết không tha"
+    },
+    {
+      "num": 740,
+      "title": "Thiên Hải Minh"
+    },
+    {
+      "num": 741,
+      "title": "Tin tức về Đường Môn và giặc Oa"
+    },
+    {
+      "num": 742,
+      "title": "Kinh thiên hữu thủy, chú quy khư"
+    },
+    {
+      "num": 743,
+      "title": "Trên biển, trăng sáng giữa trời"
+    },
+    {
+      "num": 744,
+      "title": "Sáu cõi rối loạn"
+    },
+    {
+      "num": 745,
+      "title": "Phạm lỗi thì phải ăn đòn"
+    },
+    {
+      "num": 746,
+      "title": "Ảo ảnh biển khơi trên Đài Đăng Thiên"
+    },
+    {
+      "num": 747,
+      "title": "Ngươi Vậy Mà Không Biết"
+    },
+    {
+      "num": 748,
+      "title": "Tiến về biển sao bao la"
+    },
+    {
+      "num": 749,
+      "title": "Cơ duyên của Thiên Cơ"
+    },
+    {
+      "num": 750,
+      "title": "Biển cả xa lạ"
+    },
+    {
+      "num": 751,
+      "title": "Phá Toái Hư Không"
+    },
+    {
+      "num": 752,
+      "title": "Nơi lòng an yên chính là quê hương"
+    },
+    {
+      "num": 753,
+      "title": "Chuyện xưa nay, tiếng hát chài vang lúc canh ba"
+    },
+    {
+      "num": 754,
+      "title": "Nguyện mỗi người chúng ta, nguyện đất nước chúng ta, đều là ngày mai"
+    },
+    {
+      "num": 755,
+      "title": "Tin vui! Sách mới 《Đạo trưởng, thời đại thay đổi rồi》 đã ra mắt, mong mọi người ủng hộ!"
+    },
+    {
+      "num": 756,
+      "title": "Thông báo truyện mới: 《Tôi Có Một Mái Nhà Ở 743》"
+    }
+  ],
+  "slug": "yeu_ma_di_dau",
+  "title": "Yêu Ma Đi Đâu",
+  "author": "Miếu Đường Chi Thượng",
+  "synopsis": "Vương Thất Lân nhậm chức ở trạm dịch Thính Thiên Giám nơi thôn quê, giữa thời yêu ma quỷ quái hoành hành. Cùng gã đồng liêu Từ Đại, lão đạo sĩ Tạ Cáp Mô và con mèo Bát Miêu, hắn vừa trừ yêu phá án, vừa dựa vào cơ duyên mà từng bước mạnh lên, dấn sâu vào những bí mật của triều đình và giang hồ. Giọng truyện hào sảng, hài hước, nhiều chiến đấu.",
+  "coverColor": "#2f4a3c"
+}
