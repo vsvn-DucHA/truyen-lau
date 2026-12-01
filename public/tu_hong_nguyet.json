@@ -1,0 +1,3694 @@
+{
+  "totalChapters": 921,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Mở đầu"
+    },
+    {
+      "num": 2,
+      "title": "Về nhà"
+    },
+    {
+      "num": 3,
+      "title": "Quán cà phê góc phố"
+    },
+    {
+      "num": 4,
+      "title": "Cà phê của anh vẫn chưa uống xong"
+    },
+    {
+      "num": 5,
+      "title": "Quái vật tinh thần cấp một"
+    },
+    {
+      "num": 6,
+      "title": "Nguồn ô nhiễm đặc biệt cấp D — 036"
+    },
+    {
+      "num": 7,
+      "title": "Người biến dị tinh thần"
+    },
+    {
+      "num": 8,
+      "title": "Tôi và gia đình tôi"
+    },
+    {
+      "num": 9,
+      "title": "Trường tiểu học Trường tiểu học Trăng Đỏ"
+    },
+    {
+      "num": 10,
+      "title": "Tổ hành động đặc biệt — Nhân viên ngoài biên chế"
+    },
+    {
+      "num": 11,
+      "title": "Có rất nhiều đồ chơi"
+    },
+    {
+      "num": 12,
+      "title": "Một nhà"
+    },
+    {
+      "num": 13,
+      "title": "Công việc vẫn là quan trọng nhất"
+    },
+    {
+      "num": 14,
+      "title": "Tinh thần làm việc tích cực"
+    },
+    {
+      "num": 15,
+      "title": "Tôi rất nghiêm túc"
+    },
+    {
+      "num": 16,
+      "title": "Cứ làm ăn như thường"
+    },
+    {
+      "num": 17,
+      "title": "Chuyện lạ"
+    },
+    {
+      "num": 18,
+      "title": "Mối thù không hồi kết"
+    },
+    {
+      "num": 19,
+      "title": "Nguồn ô nhiễm đặc biệt cấp D — 041"
+    },
+    {
+      "num": 20,
+      "title": "Điều tra ô nhiễm tinh thần"
+    },
+    {
+      "num": 21,
+      "title": "Trọng tâm công việc"
+    },
+    {
+      "num": 22,
+      "title": "Công việc dưới nước"
+    },
+    {
+      "num": 23,
+      "title": "Dưới ánh trăng đỏ"
+    },
+    {
+      "num": 24,
+      "title": "Tay lớn nắm tay nhỏ"
+    },
+    {
+      "num": 25,
+      "title": "Cây ăn quả hình người"
+    },
+    {
+      "num": 26,
+      "title": "Quái vật tinh thần cấp siêu hạng"
+    },
+    {
+      "num": 27,
+      "title": "Bản thể nguồn ô nhiễm"
+    },
+    {
+      "num": 28,
+      "title": "Vậy tôi là ai?"
+    },
+    {
+      "num": 29,
+      "title": "Chuỗi logic và điểm mấu chốt"
+    },
+    {
+      "num": 30,
+      "title": "Cách xử lý của anh rất bạo lực"
+    },
+    {
+      "num": 31,
+      "title": "Ước tính mức độ tinh thần"
+    },
+    {
+      "num": 32,
+      "title": "Nguy cơ mất kiểm soát"
+    },
+    {
+      "num": 33,
+      "title": "Trách nhiệm của chúng ta"
+    },
+    {
+      "num": 34,
+      "title": "Thông báo tình hình"
+    },
+    {
+      "num": 35,
+      "title": "Báo cáo phân tích số 041"
+    },
+    {
+      "num": 36,
+      "title": "Thầy giáo Tiểu Lộc"
+    },
+    {
+      "num": 37,
+      "title": "Cuộc sống tốt đẹp nhất"
+    },
+    {
+      "num": 38,
+      "title": "Bữa tối yên bình"
+    },
+    {
+      "num": 39,
+      "title": "Kiểm tra trước khi nhận việc"
+    },
+    {
+      "num": 40,
+      "title": "Dẫn dắt và nâng cao"
+    },
+    {
+      "num": 41,
+      "title": "Xét về lý thuyết"
+    },
+    {
+      "num": 42,
+      "title": "Nhiều hạng mục kiểm tra"
+    },
+    {
+      "num": 43,
+      "title": "Quá đỗi bình thường"
+    },
+    {
+      "num": 44,
+      "title": "Quái vật của Thanh Cảng"
+    },
+    {
+      "num": 45,
+      "title": "Rốt cuộc là màu gì"
+    },
+    {
+      "num": 46,
+      "title": "Đôi lời về cuốn sách Trăng Đỏ!"
+    },
+    {
+      "num": 47,
+      "title": "Nguồn ô nhiễm đặc biệt cấp C — 039"
+    },
+    {
+      "num": 48,
+      "title": "Cỗ máy làm việc"
+    },
+    {
+      "num": 49,
+      "title": "Đếm ngược ba mươi giây"
+    },
+    {
+      "num": 50,
+      "title": "Thế mới gọi là chuyên nghiệp!"
+    },
+    {
+      "num": 51,
+      "title": "Nguồn ô nhiễm thứ cấp"
+    },
+    {
+      "num": 52,
+      "title": "Đứa trẻ ngoan biết nghe lời"
+    },
+    {
+      "num": 53,
+      "title": "Tổn thương tinh thần"
+    },
+    {
+      "num": 54,
+      "title": "Chặt đứt chuỗi logic"
+    },
+    {
+      "num": 55,
+      "title": "Báo cáo công việc"
+    },
+    {
+      "num": 56,
+      "title": "Tuyệt chiêu chống mất kiểm soát (phiên bản thằn lằn)"
+    },
+    {
+      "num": 57,
+      "title": "Viện Nghiên Cứu Nguyệt Thực"
+    },
+    {
+      "num": 58,
+      "title": "Cuộc sống đáng để biết ơn"
+    },
+    {
+      "num": 59,
+      "title": "Người nhà có thật sự tồn tại không?"
+    },
+    {
+      "num": 60,
+      "title": "Hoa hồng đỏ"
+    },
+    {
+      "num": 61,
+      "title": "Người đàn ông uống Coca-Cola"
+    },
+    {
+      "num": 62,
+      "title": "Kỵ sĩ không đầu"
+    },
+    {
+      "num": 63,
+      "title": "Những kẻ có năng lực bên ngoài thành phố"
+    },
+    {
+      "num": 64,
+      "title": "Người bị cải tạo tinh thần"
+    },
+    {
+      "num": 65,
+      "title": "Điều tra sâu rộng"
+    },
+    {
+      "num": 66,
+      "title": "Nguồn ô nhiễm đặc biệt — 072"
+    },
+    {
+      "num": 67,
+      "title": "Khu dân cư chìm trong nỗi sợ hãi (Phần 1)"
+    },
+    {
+      "num": 68,
+      "title": "Tôi quen rồi (Hai)"
+    },
+    {
+      "num": 69,
+      "title": "Nỗi sợ hãi (Ba chương trong ngày)"
+    },
+    {
+      "num": 70,
+      "title": "Người lính đơn độc bí ẩn"
+    },
+    {
+      "num": 71,
+      "title": "Nhận ủy thác riêng (Sách mới cầu phiếu)"
+    },
+    {
+      "num": 72,
+      "title": "Quy định của trụ sở"
+    },
+    {
+      "num": 73,
+      "title": "Người bị ô nhiễm nghiêm trọng (Sách mới cầu phiếu)"
+    },
+    {
+      "num": 74,
+      "title": "Mỉm cười nhìn nhau (Phần 1)"
+    },
+    {
+      "num": 75,
+      "title": "Đầu người mọc trên xúc tu (Canh hai)"
+    },
+    {
+      "num": 76,
+      "title": "Mấu chốt quan trọng (Thêm chương vì vé tháng vượt mốc một nghìn)"
+    },
+    {
+      "num": 77,
+      "title": "Ô nhiễm và bị ô nhiễm"
+    },
+    {
+      "num": 78,
+      "title": "Nhất định phải làm đúng theo hợp đồng"
+    },
+    {
+      "num": 79,
+      "title": "Không cần phải làm ầm ĩ đến mức này"
+    },
+    {
+      "num": 80,
+      "title": "Có rất nhiều món đồ chơi"
+    },
+    {
+      "num": 81,
+      "title": "Phải phân định rõ trách nhiệm"
+    },
+    {
+      "num": 82,
+      "title": "Quy trình làm việc không có vấn đề gì đâu"
+    },
+    {
+      "num": 83,
+      "title": "Bức tranh ấy, đẹp quá"
+    },
+    {
+      "num": 84,
+      "title": "Ý chí bị bóp méo"
+    },
+    {
+      "num": 85,
+      "title": "Vật phẩm ký sinh tinh thần (Phần 1)"
+    },
+    {
+      "num": 86,
+      "title": "Yêu tôi thì phải ở bên nhau (Chương hai)"
+    },
+    {
+      "num": 87,
+      "title": "Sự cố ô nhiễm tinh thần bất ngờ (Thêm chương mừng vé tháng vượt mốc 2.000)"
+    },
+    {
+      "num": 88,
+      "title": "Vũ khí chuyên dùng để tàn sát"
+    },
+    {
+      "num": 89,
+      "title": "Cảm giác an toàn"
+    },
+    {
+      "num": 90,
+      "title": "Cả thành phố náo loạn"
+    },
+    {
+      "num": 91,
+      "title": "Báo động cấp một"
+    },
+    {
+      "num": 92,
+      "title": "Chính thức bắt đầu công việc"
+    },
+    {
+      "num": 93,
+      "title": "Sự kiện hoa hồng đỏ"
+    },
+    {
+      "num": 94,
+      "title": "Cách đơn giản nhất (Xin phiếu đề cử cho truyện mới)"
+    },
+    {
+      "num": 95,
+      "title": "Giai đoạn thứ ba (Sách mới cầu phiếu)"
+    },
+    {
+      "num": 96,
+      "title": "Chỉ có thể cứu người (Mong mọi người ủng hộ sách mới)"
+    },
+    {
+      "num": 97,
+      "title": "Cô gái lơ lửng trên không (Mong mọi người ủng hộ sách mới)"
+    },
+    {
+      "num": 98,
+      "title": "Ông chú nghiện rượu"
+    },
+    {
+      "num": 99,
+      "title": "Bức tường khóc của vạn người"
+    },
+    {
+      "num": 100,
+      "title": "Lặng lẽ nhìn (Phần 1)"
+    },
+    {
+      "num": 101,
+      "title": "Điều tra sâu hơn (phần 2)"
+    },
+    {
+      "num": 102,
+      "title": "Hòa nhập với bọn họ (Thêm chương theo yêu cầu của Béo Thích Ăn Lẩu)"
+    },
+    {
+      "num": 103,
+      "title": "Cậu bé đang khóc"
+    },
+    {
+      "num": 104,
+      "title": "Máy dò ô nhiễm tinh thần biết đi"
+    },
+    {
+      "num": 105,
+      "title": "Quả bom ô nhiễm tinh thần"
+    },
+    {
+      "num": 106,
+      "title": "Quái vật khâu vá mặt người"
+    },
+    {
+      "num": 107,
+      "title": "Các người rút lui (Sách mới, mong mọi người ủng hộ!)"
+    },
+    {
+      "num": 108,
+      "title": "Đồng ý! Đồng ý! Đồng ý！"
+    },
+    {
+      "num": 109,
+      "title": "Tặng em một món đồ chơi khổng lồ (Xin mọi người ủng hộ sách mới)"
+    },
+    {
+      "num": 110,
+      "title": "Năng lực của em gái"
+    },
+    {
+      "num": 111,
+      "title": "Quái vật méo mó (1)"
+    },
+    {
+      "num": 112,
+      "title": "Không được nhìn trộm (Canh hai)"
+    },
+    {
+      "num": 113,
+      "title": "Cái ôm của em gái (Thêm chương mừng đạt 3.000 vé tháng)"
+    },
+    {
+      "num": 114,
+      "title": "Cực kỳ đơn giản"
+    },
+    {
+      "num": 115,
+      "title": "Ai sẽ chịu trách nhiệm (Ủng hộ truyện mới nhé!)"
+    },
+    {
+      "num": 116,
+      "title": "Hắn rất căng thẳng"
+    },
+    {
+      "num": 117,
+      "title": "Vì sự an toàn của anh"
+    },
+    {
+      "num": 118,
+      "title": "Cuộc họp gia đình (Phần 1)"
+    },
+    {
+      "num": 119,
+      "title": "Cuộc bàn bạc thân thiện (Canh hai)"
+    },
+    {
+      "num": 120,
+      "title": "Phòng thí nghiệm bỏ trốn (Thêm chương khi vé tháng vượt 4.000)"
+    },
+    {
+      "num": 121,
+      "title": "Chuyện năm xưa"
+    },
+    {
+      "num": 122,
+      "title": "Đơn xin công tác (Sách mới mong được ủng hộ)"
+    },
+    {
+      "num": 123,
+      "title": "Không thể giải thích (Sách mới mong mọi người ủng hộ!)"
+    },
+    {
+      "num": 124,
+      "title": "Kẻ đáng lẽ phải bất thường như ta, hết lần này đến lần khác lại bình thường đến lạ"
+    },
+    {
+      "num": 125,
+      "title": "Cấp độ bảo mật (Chương 1)"
+    },
+    {
+      "num": 126,
+      "title": "Cố gắng đừng làm hại anh ta (Chương 2)"
+    },
+    {
+      "num": 127,
+      "title": "Ra khỏi thành! Ra khỏi thành! Ra khỏi thành! (Thưởng thêm chương vì vé tháng vượt mốc năm nghìn)"
+    },
+    {
+      "num": 128,
+      "title": "Nhìn thấy tận mắt (Sách mới mong mọi người ủng hộ)"
+    },
+    {
+      "num": 129,
+      "title": "Tìm thấy rồi nhé"
+    },
+    {
+      "num": 130,
+      "title": "Thị trấn Hắc Thủy"
+    },
+    {
+      "num": 131,
+      "title": "Lô-gic của huyền học"
+    },
+    {
+      "num": 132,
+      "title": "Chợ lao động"
+    },
+    {
+      "num": 133,
+      "title": "Không cần lên kế hoạch"
+    },
+    {
+      "num": 134,
+      "title": "Người sở hữu năng lực hệ con rối (Phần 1)"
+    },
+    {
+      "num": 135,
+      "title": "Vẫn chưa kết thúc đâu (phần 2)"
+    },
+    {
+      "num": 136,
+      "title": "Không chạy thoát được đâu (Thêm chương vì vé tháng vượt mốc 6.000)"
+    },
+    {
+      "num": 137,
+      "title": "Lời cảm nghĩ khi lên kệ"
+    },
+    {
+      "num": 138,
+      "title": "Năng lực của mẹ (Cầu đặt mua đầu tiên)"
+    },
+    {
+      "num": 139,
+      "title": "Cậu không bình thường (phần 2)"
+    },
+    {
+      "num": 140,
+      "title": "Khẩu súng thứ ba (Canh ba)"
+    },
+    {
+      "num": 141,
+      "title": "Mọi người nói chuyện phải trái (Chương thêm)"
+    },
+    {
+      "num": 142,
+      "title": "Tôi mong cô tự mình khai ra (Năm chương liên tiếp, cầu phiếu đề cử và đặt mua)"
+    },
+    {
+      "num": 143,
+      "title": "Hắn hiện giờ rất bình thường (Bù chương vì vé tháng hôm qua vượt mốc 7.000)"
+    },
+    {
+      "num": 144,
+      "title": "Tôi chỉ có năng lực hơi kỳ lạ (thêm chương vì vé tháng vượt nghìn)"
+    },
+    {
+      "num": 145,
+      "title": "Hồng Nguyệt cuối cùng cũng lọt bảng xếp hạng rồi..."
+    },
+    {
+      "num": 146,
+      "title": "Cuối đường cao tốc số 85 (Canh một)"
+    },
+    {
+      "num": 147,
+      "title": "Thị trấn Vui Vẻ (phần 2)"
+    },
+    {
+      "num": 148,
+      "title": "Năng lực cấp độ vô giải (Thêm chương khi vé tháng vượt mốc 2.000)"
+    },
+    {
+      "num": 149,
+      "title": "Sẽ rất nguy hiểm (Thêm chương mừng vé tháng vượt mốc 3.000)"
+    },
+    {
+      "num": 150,
+      "title": "Báo cáo thành tích"
+    },
+    {
+      "num": 151,
+      "title": "Những cư dân mỉm cười (Phần 1)"
+    },
+    {
+      "num": 152,
+      "title": "Đã thành đồ chơi rồi (Canh hai)"
+    },
+    {
+      "num": 153,
+      "title": "Tìm anh lâu lắm rồi (Chương thêm vì phiếu tháng vượt mốc 4.000)"
+    },
+    {
+      "num": 154,
+      "title": "Ngươi cùng lắm cũng chỉ là một kẻ điên (Sách mới cầu đề cử)"
+    },
+    {
+      "num": 155,
+      "title": "Kẻ báo thù ngày càng đông"
+    },
+    {
+      "num": 156,
+      "title": "Đây là một lời nguyền (Thưởng thêm khi vé tháng vượt mốc 5.000)"
+    },
+    {
+      "num": 157,
+      "title": "Món quà không nên nhận"
+    },
+    {
+      "num": 158,
+      "title": "Đã đến lúc để hắn ra ngoài hít thở chút không khí rồi (Sách mới, xin phiếu đề cử nào mọi người ơi!)"
+    },
+    {
+      "num": 159,
+      "title": "Nhóc con, đừng sợ (Chương 1)"
+    },
+    {
+      "num": 160,
+      "title": "Bóng đen (Hai)"
+    },
+    {
+      "num": 161,
+      "title": "Quái vật và con quái vật thực sự (ba)"
+    },
+    {
+      "num": 162,
+      "title": "Mật danh “Đơn Binh” (Chương 1)"
+    },
+    {
+      "num": 163,
+      "title": "Người một nhà, và Nữ Vương (Hai)"
+    },
+    {
+      "num": 164,
+      "title": "Cách xử lý của mẹ (Canh ba)"
+    },
+    {
+      "num": 165,
+      "title": "Dù sao cũng là người nhà (Cảm ơn đại lão Thu Ca đã trở thành minh chủ)"
+    },
+    {
+      "num": 166,
+      "title": "Đội chi viện xuất hiện"
+    },
+    {
+      "num": 167,
+      "title": "Tuyệt chiêu giải tỏa áp lực (phiên bản Lục Tân)"
+    },
+    {
+      "num": 168,
+      "title": "Bí mật của Đơn Binh (Phần 1)"
+    },
+    {
+      "num": 169,
+      "title": "Lời hẹn của gia đình (Phần 2)"
+    },
+    {
+      "num": 170,
+      "title": "Cảm ơn đại gia mmbnb Thuyền Noah đã thưởng Bạch Ngân Minh!"
+    },
+    {
+      "num": 171,
+      "title": "Người đàn ông mang súng đi làm đã trở lại (chương ba)"
+    },
+    {
+      "num": 172,
+      "title": "Báo cáo nhiệm vụ (bốn chương cập nhật trong ngày)"
+    },
+    {
+      "num": 173,
+      "title": "Cơ chế thu hút nhân tài đặc biệt (Năm lượt cập nhật)"
+    },
+    {
+      "num": 174,
+      "title": "Giai đoạn thứ hai (Sáu chương liên tiếp)"
+    },
+    {
+      "num": 175,
+      "title": "Đã xong sáu chương, nói thật là ngay cả tôi cũng chưa thấy đã lắm…"
+    },
+    {
+      "num": 176,
+      "title": "Thí nghiệm cấm kỵ"
+    },
+    {
+      "num": 177,
+      "title": "Nhiệm vụ «Bắt ma»"
+    },
+    {
+      "num": 178,
+      "title": "Từ chối tôi, hậu quả nghiêm trọng lắm đấy"
+    },
+    {
+      "num": 179,
+      "title": "Xung quanh toàn là ma"
+    },
+    {
+      "num": 180,
+      "title": "Một bóng ma (Phần 1)"
+    },
+    {
+      "num": 181,
+      "title": "Sao giờ mới tới? (Phần hai, xin phiếu, xin phiếu, xin phiếu)"
+    },
+    {
+      "num": 182,
+      "title": "Cô phạm pháp rồi (Đăng chương thứ ba, xin phiếu, xin phiếu, xin phiếu)"
+    },
+    {
+      "num": 183,
+      "title": "Bị bao vây rồi (Canh bốn)"
+    },
+    {
+      "num": 184,
+      "title": "Thắng trước khi giao chiến (Năm chương cầu phiếu!)"
+    },
+    {
+      "num": 185,
+      "title": "Bị dồn vào đường cùng"
+    },
+    {
+      "num": 186,
+      "title": "Kẻ như ngươi chắc chắn không phải thần"
+    },
+    {
+      "num": 187,
+      "title": "Mức độ hoàn thành hạng B"
+    },
+    {
+      "num": 188,
+      "title": "Lời mời của kẻ nghiện rượu (Năm mới xin phiếu đề cử!)"
+    },
+    {
+      "num": 189,
+      "title": "Ông lớn Tửu Quỷ"
+    },
+    {
+      "num": 190,
+      "title": "Đúng là, nhiệt tình thật đấy"
+    },
+    {
+      "num": 191,
+      "title": "Tổ chức bí ẩn (Chương 1)"
+    },
+    {
+      "num": 192,
+      "title": "Hai con quái vật (Hai)"
+    },
+    {
+      "num": 193,
+      "title": "Tòa nhà điên loạn (Canh ba)"
+    },
+    {
+      "num": 194,
+      "title": "Quái vật dưới lớp da người (1)"
+    },
+    {
+      "num": 195,
+      "title": "Đương nhiên là người tốt (Chương 2)"
+    },
+    {
+      "num": 196,
+      "title": "Như vậy cũng được sao? (Cập nhật mười nghìn chữ, cầu phiếu đề cử)"
+    },
+    {
+      "num": 197,
+      "title": "Thưa anh, anh có gu thật đấy!"
+    },
+    {
+      "num": 198,
+      "title": "Gia đình tốt đẹp biết bao"
+    },
+    {
+      "num": 199,
+      "title": "Ca Ngợi Quê Hương"
+    },
+    {
+      "num": 200,
+      "title": "Gia đình hiếu khách"
+    },
+    {
+      "num": 201,
+      "title": "Giao tiếp rất quan trọng"
+    },
+    {
+      "num": 202,
+      "title": "Đánh giá nhiệm vụ A+"
+    },
+    {
+      "num": 203,
+      "title": "Bí mật của lính đơn độc (Phần 1)"
+    },
+    {
+      "num": 204,
+      "title": "“Người nhà” của hắn (Phần 2)"
+    },
+    {
+      "num": 205,
+      "title": "Cách giải quyết tốt nhất (Ba chương cầu phiếu)"
+    },
+    {
+      "num": 206,
+      "title": "Cảm ơn các minh chủ xuất hiện trong tuần này, tiện thể tính sổ luôn"
+    },
+    {
+      "num": 207,
+      "title": "Dẫn dắt thành công"
+    },
+    {
+      "num": 208,
+      "title": "Chàng trai trẻ có tương lai rộng mở"
+    },
+    {
+      "num": 209,
+      "title": "Tôi tên là Lục Tân"
+    },
+    {
+      "num": 210,
+      "title": "Lai lịch đáng sợ"
+    },
+    {
+      "num": 211,
+      "title": "Cơn ác mộng ăn thịt người (Thêm chương, cầu vé tháng!)"
+    },
+    {
+      "num": 212,
+      "title": "Dị năng thuộc loại ảnh hưởng"
+    },
+    {
+      "num": 213,
+      "title": "Người có năng lực hệ tạo mộng"
+    },
+    {
+      "num": 214,
+      "title": "Màn biểu diễn không đạo cụ (1)"
+    },
+    {
+      "num": 215,
+      "title": "Tư tưởng đúng là bẩn thỉu (Phần 2)"
+    },
+    {
+      "num": 216,
+      "title": "Ép buộc vào mộng (Canh ba)"
+    },
+    {
+      "num": 217,
+      "title": "Phòng thí nghiệm trắng toát (Bùng nổ chương mới, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 218,
+      "title": "Cảm ơn mười vị minh chủ và đại lão Đồng Đường hôm qua."
+    },
+    {
+      "num": 219,
+      "title": "Nửa vấn đề còn lại"
+    },
+    {
+      "num": 220,
+      "title": "Tìm ra nó, bắt giữ nó"
+    },
+    {
+      "num": 221,
+      "title": "Cuối cùng cũng đến ngày ngẩng mặt lên được rồi"
+    },
+    {
+      "num": 222,
+      "title": "Nhớ đường trở về"
+    },
+    {
+      "num": 223,
+      "title": "Lối vào chủ thành (Phần 1)"
+    },
+    {
+      "num": 224,
+      "title": "Là cô ta? (Hai)"
+    },
+    {
+      "num": 225,
+      "title": "Còn chưa bắt đầu đã kết thúc (thêm chương, cầu vé tháng)"
+    },
+    {
+      "num": 226,
+      "title": "Nàng từ trên trời rơi xuống (Đầu tháng xin vé tháng)"
+    },
+    {
+      "num": 227,
+      "title": "Báo động cấp một (Đầu tháng, xin mọi người phiếu tháng!)"
+    },
+    {
+      "num": 228,
+      "title": "Khá là bất thường (Thêm chương, cầu vé tháng)"
+    },
+    {
+      "num": 229,
+      "title": "Búp bê của Thanh Cảng (Đầu tháng cầu phiếu tháng!)"
+    },
+    {
+      "num": 230,
+      "title": "Ba câu hỏi (Sách mới cầu phiếu đề cử)"
+    },
+    {
+      "num": 231,
+      "title": "Kế hoạch huấn luyện búp bê"
+    },
+    {
+      "num": 232,
+      "title": "Vũ khí hạt nhân của Thanh Cảng"
+    },
+    {
+      "num": 233,
+      "title": "Nhiệm vụ hai tuyến (Chương 1)"
+    },
+    {
+      "num": 234,
+      "title": "Kết quả thẩm vấn (Canh hai)"
+    },
+    {
+      "num": 235,
+      "title": "Vụ việc ước nguyện bí ẩn (Thư mời thúc giục cập nhật chương từ nhóm thúc chương)"
+    },
+    {
+      "num": 236,
+      "title": "Đội hành động đơn độc xuất phát (Phần 1)"
+    },
+    {
+      "num": 237,
+      "title": "Khóa học giải tỏa và điều hòa áp lực (Chương hai)"
+    },
+    {
+      "num": 238,
+      "title": "Tiến vào vùng đất ma (Ba chương liên tiếp, cầu xin phiếu đề cử)"
+    },
+    {
+      "num": 239,
+      "title": "Chuyên gia từ Hải Thượng Quốc (Xin phiếu đề cử)"
+    },
+    {
+      "num": 240,
+      "title": "Công việc không giống nhau"
+    },
+    {
+      "num": 241,
+      "title": "Tin hay không tin tôi (Phần 1)"
+    },
+    {
+      "num": 242,
+      "title": "Ứng viên của thần (Chương 2)"
+    },
+    {
+      "num": 243,
+      "title": "Đáp án của Hải Thượng Quốc (Chương ba, xin nguyệt phiếu)"
+    },
+    {
+      "num": 244,
+      "title": "Bắt lấy bọn chúng (Chương 1)"
+    },
+    {
+      "num": 245,
+      "title": "Hắn không muốn sống (Chương hai, xin phiếu đề cử!)"
+    },
+    {
+      "num": 246,
+      "title": "Quái vật trùm mũ đỏ (Ba chương liên tiếp, xin phiếu đề cử!)"
+    },
+    {
+      "num": 247,
+      "title": "Quái vật trong tiềm thức (Phần 1)"
+    },
+    {
+      "num": 248,
+      "title": "Bắt đầu nhiệm vụ dọn dẹp (Canh hai)"
+    },
+    {
+      "num": 249,
+      "title": "Búp Bê tiến công (Ba chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 250,
+      "title": "Kế hoạch phòng thủ khẩn cấp phi thông thường (Cầu vé tháng chương thứ tư)"
+    },
+    {
+      "num": 251,
+      "title": "Tiến hành giai đoạn hai (Phần 1)"
+    },
+    {
+      "num": 252,
+      "title": "Vật phẩm then chốt (Canh hai)"
+    },
+    {
+      "num": 253,
+      "title": "Nhiệm vụ thanh trừ cấp S (Xin phiếu tháng)"
+    },
+    {
+      "num": 254,
+      "title": "Em gái ra tay (Chương 1)"
+    },
+    {
+      "num": 255,
+      "title": "Chiếc kéo của mẹ (chương thứ hai)"
+    },
+    {
+      "num": 256,
+      "title": "Mật danh \"Bạo Quân\" (Hai chương gộp một, xin vé tháng)"
+    },
+    {
+      "num": 257,
+      "title": "Phối hợp với đội trưởng Đơn Binh (Phần 1)"
+    },
+    {
+      "num": 258,
+      "title": "Chúng ta có hai người cấp S (phần 2)"
+    },
+    {
+      "num": 259,
+      "title": "Rất vui được gặp anh (Canh ba)"
+    },
+    {
+      "num": 260,
+      "title": "Cảm ơn vì đã giúp đỡ (Bốn)"
+    },
+    {
+      "num": 261,
+      "title": "Phía sau cánh cửa thứ nhất (Canh năm)"
+    },
+    {
+      "num": 262,
+      "title": "Màn phô diễn đầy phô trương (Sáu chương liên tiếp)"
+    },
+    {
+      "num": 263,
+      "title": "Đều là việc tôi nên làm"
+    },
+    {
+      "num": 264,
+      "title": "Nghi thức làm người"
+    },
+    {
+      "num": 265,
+      "title": "Cảm ơn Bạch Ngân Minh và những người đã góp sức, đồng thời giải đáp một số thắc mắc của độc giả"
+    },
+    {
+      "num": 266,
+      "title": "Sự ô nhiễm của người bình thường"
+    },
+    {
+      "num": 267,
+      "title": "Món quà"
+    },
+    {
+      "num": 268,
+      "title": "Tài liệu số 003"
+    },
+    {
+      "num": 269,
+      "title": "Viện trưởng cô nhi viện"
+    },
+    {
+      "num": 270,
+      "title": "Kế hoạch Thiên Đường (4.000 chữ)"
+    },
+    {
+      "num": 271,
+      "title": "Hắn là người tốt sao?"
+    },
+    {
+      "num": 272,
+      "title": "Xin nghỉ phép về thăm nhà (Phần 1)"
+    },
+    {
+      "num": 273,
+      "title": "Một chuyện lớn (hai)"
+    },
+    {
+      "num": 274,
+      "title": "Ngươi tuyệt đối đừng đi (Ba càng)"
+    },
+    {
+      "num": 275,
+      "title": "Đừng thấy ta chỉ là một con cừu (Bốn nghìn chữ)"
+    },
+    {
+      "num": 276,
+      "title": "Đứa trẻ kỳ quái"
+    },
+    {
+      "num": 277,
+      "title": "Hắn không khỏi được đâu (Chương 1)"
+    },
+    {
+      "num": 278,
+      "title": "Nàng lại đói rồi (Chương hai)"
+    },
+    {
+      "num": 279,
+      "title": "Xin đừng làm hại tôi (Chương ba)"
+    },
+    {
+      "num": 280,
+      "title": "Điệu nhảy dưới trăng đỏ (Chúc mừng sinh nhật Noah's Ark)"
+    },
+    {
+      "num": 281,
+      "title": "Cuộc tranh giành của hai người phụ nữ (Chương này viết hoàn toàn để xin phiếu đề cử)"
+    },
+    {
+      "num": 282,
+      "title": "Ma che mắt"
+    },
+    {
+      "num": 283,
+      "title": "Người đàn ông còn đáng sợ hơn ma"
+    },
+    {
+      "num": 284,
+      "title": "Lời cảm ơn khi đạt mốc Bách Minh"
+    },
+    {
+      "num": 285,
+      "title": "Người bị treo trên cây (Chương đặc biệt cảm ơn vì đã đạt mốc Bách Minh)"
+    },
+    {
+      "num": 286,
+      "title": "Trông nó hưởng thụ ghê nhỉ"
+    },
+    {
+      "num": 287,
+      "title": "Nguồn ô nhiễm treo người trên cây"
+    },
+    {
+      "num": 288,
+      "title": "Chỉ có cái đầu là của mình (bốn nghìn chữ)"
+    },
+    {
+      "num": 289,
+      "title": "Mục đích đáng sợ (bốn nghìn chữ)"
+    },
+    {
+      "num": 290,
+      "title": "Cái đầu và thân thể căm ghét lẫn nhau"
+    },
+    {
+      "num": 291,
+      "title": "Hàn Băng biết nhiều thật đấy (bốn nghìn chữ)"
+    },
+    {
+      "num": 292,
+      "title": "Âm thầm quan sát (Phần 1)"
+    },
+    {
+      "num": 293,
+      "title": "Thị trấn Bạch Tháp (Phần 2)"
+    },
+    {
+      "num": 294,
+      "title": "Một tên điên đáng giá một trăm đồng (Ba chương liên tiếp)"
+    },
+    {
+      "num": 295,
+      "title": "Quan sát ở cự ly gần"
+    },
+    {
+      "num": 296,
+      "title": "Tiếng cười của lũ điên"
+    },
+    {
+      "num": 297,
+      "title": "Mẹ nổi cáu (Ba chương cầu vé tháng)"
+    },
+    {
+      "num": 298,
+      "title": "Quyết định của người dẫn đoàn (Canh một)"
+    },
+    {
+      "num": 299,
+      "title": "Chết rồi vẫn phải yêu (canh hai)"
+    },
+    {
+      "num": 300,
+      "title": "Bộ não kéo đàn (Ba canh giờ)"
+    },
+    {
+      "num": 301,
+      "title": "Cô ta quả nhiên đã bị ô nhiễm"
+    },
+    {
+      "num": 302,
+      "title": "Rốt cuộc ai mới là quái vật?"
+    },
+    {
+      "num": 303,
+      "title": "Vật thí nghiệm số 3 – Bộ não của thần (Chương ba)"
+    },
+    {
+      "num": 304,
+      "title": "Tiếng bước chân tao nhã (Bốn chương)"
+    },
+    {
+      "num": 305,
+      "title": "Rốt cuộc là lỗ hay lời?"
+    },
+    {
+      "num": 306,
+      "title": "Xác nhận kết quả điều tra"
+    },
+    {
+      "num": 307,
+      "title": "Kế hoạch nuôi dưỡng cơ thể thần linh (Chương 1)"
+    },
+    {
+      "num": 308,
+      "title": "Thông báo khẩn cấp (Canh hai)"
+    },
+    {
+      "num": 309,
+      "title": "Nhóm Địa Ngục (Thêm chương, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 310,
+      "title": "Việc quan trọng nhất"
+    },
+    {
+      "num": 311,
+      "title": "Tôi đến để tố cáo"
+    },
+    {
+      "num": 312,
+      "title": "Chính tôi tố cáo anh đấy (thêm chương, cầu vé tháng a a a)"
+    },
+    {
+      "num": 313,
+      "title": "Biến mất một cách kỳ lạ (Phần 1)"
+    },
+    {
+      "num": 314,
+      "title": "Vụ mất tích kỳ lạ (Chương 2)"
+    },
+    {
+      "num": 315,
+      "title": "Giá mà mẹ ở đây thì tốt biết mấy (Thêm chương, cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 316,
+      "title": "Bị người khác lãng quên sẽ biến mất (Đầu tháng cầu phiếu!)"
+    },
+    {
+      "num": 317,
+      "title": "Hóa ra ngươi ở đây (Ha ha, không ngờ lại thêm một chương nữa)"
+    },
+    {
+      "num": 318,
+      "title": "Báo cáo thành tích tháng 3 và đôi lời cảm nghĩ"
+    },
+    {
+      "num": 319,
+      "title": "Đôi mắt to đáng yêu (Hôm nay đã là chương thứ ba rồi)"
+    },
+    {
+      "num": 320,
+      "title": "Con quái vật biến mất (Bốn chương liên tiếp, xin mọi người tặng phiếu nhé...)"
+    },
+    {
+      "num": 321,
+      "title": "Kẻ có khả năng đọc suy nghĩ?"
+    },
+    {
+      "num": 322,
+      "title": "Nhìn xem bọn chúng chơi vui biết bao (đầu tháng cầu phiếu!)"
+    },
+    {
+      "num": 323,
+      "title": "Đứa trẻ"
+    },
+    {
+      "num": 324,
+      "title": "Lời khuyên đầy thiện chí (Đầu tháng rồi, xin mọi người phiếu đề cử nhé)"
+    },
+    {
+      "num": 325,
+      "title": "Nhân chứng lập công chuộc tội (1)"
+    },
+    {
+      "num": 326,
+      "title": "Mục đích của Triệu Hội (Canh hai)"
+    },
+    {
+      "num": 327,
+      "title": "Đã tố cáo cũng chẳng ích gì (Ba canh)「Thì ra là vậy…」"
+    },
+    {
+      "num": 328,
+      "title": "Hoàn thành nhiệm vụ ủy thác"
+    },
+    {
+      "num": 329,
+      "title": "Vui thật đấy"
+    },
+    {
+      "num": 330,
+      "title": "Tôi rất dữ đấy!"
+    },
+    {
+      "num": 331,
+      "title": "Lời mời của Bàn Đen"
+    },
+    {
+      "num": 332,
+      "title": "Tiếp tục công việc của mình"
+    },
+    {
+      "num": 333,
+      "title": "Đội trưởng Trần tuyệt vời nhất"
+    },
+    {
+      "num": 334,
+      "title": "Mật danh 1021 — Quái vật máu thịt"
+    },
+    {
+      "num": 335,
+      "title": "Cuối cùng cũng tìm được anh ấy rồi!"
+    },
+    {
+      "num": 336,
+      "title": "Thần sẽ ngày càng tiến gần đến sự hoàn hảo (bốn nghìn chữ)"
+    },
+    {
+      "num": 337,
+      "title": "Tôi chỉ đi thăm người thân thôi (bốn nghìn chữ)"
+    },
+    {
+      "num": 338,
+      "title": "Mười phút nữa xuất phát"
+    },
+    {
+      "num": 339,
+      "title": "Mật danh “Sinh Mệnh” (Làm tròn thành năm nghìn chữ lớn)"
+    },
+    {
+      "num": 340,
+      "title": "Quái vật nhỏ ngoan ngoãn"
+    },
+    {
+      "num": 341,
+      "title": "Hợp tác vui vẻ (Bốn nghìn chữ)"
+    },
+    {
+      "num": 342,
+      "title": "Thu thập tin tức (Một)"
+    },
+    {
+      "num": 343,
+      "title": "Con phố đô thị phồn hoa (Canh hai)"
+    },
+    {
+      "num": 344,
+      "title": "Băng ghi hình hồi ức (Ba chương liên tiếp)"
+    },
+    {
+      "num": 345,
+      "title": "Đội nhỏ ở Trung Tâm Thành (1)"
+    },
+    {
+      "num": 346,
+      "title": "Ô nhiễm ngược (phần 2)"
+    },
+    {
+      "num": 347,
+      "title": "Thành phố đầy quái vật (Ba chương hôm nay)"
+    },
+    {
+      "num": 348,
+      "title": "Con hẻm đầy mắt và đứa bé (phần 4)"
+    },
+    {
+      "num": 349,
+      "title": "Thằn lằn bò kín cả sân (Bùng nổ chương mới vì số lượt đặt mua trung bình vượt 30.000!)"
+    },
+    {
+      "num": 350,
+      "title": "Đã vượt mốc 30.000 lượt đặt mua trung bình rồi, á á á!"
+    },
+    {
+      "num": 351,
+      "title": "Cô bé váy trắng dưới trăng đỏ (kỳ 1)"
+    },
+    {
+      "num": 352,
+      "title": "Suy nghĩ của người điên (Phần 2)"
+    },
+    {
+      "num": 353,
+      "title": "Cuộc truy sát kinh hoàng như ác mộng (Ba chương liên tiếp)"
+    },
+    {
+      "num": 354,
+      "title": "Khối Rubik mười hai tầng"
+    },
+    {
+      "num": 355,
+      "title": "Anh ơi, tìm thấy cô ấy rồi"
+    },
+    {
+      "num": 356,
+      "title": "Không thể giết người nữa (Canh ba)"
+    },
+    {
+      "num": 357,
+      "title": "Cỗ máy giết người (Canh bốn)"
+    },
+    {
+      "num": 358,
+      "title": "Kẻ không có năng lực (Bùng nổ chương mới, làm tròn cũng gần hai vạn chữ)"
+    },
+    {
+      "num": 359,
+      "title": "Quái vật khổng lồ (4000 chữ)"
+    },
+    {
+      "num": 360,
+      "title": "Cuối cùng cũng tìm thấy anh ta rồi"
+    },
+    {
+      "num": 361,
+      "title": "Chúng ta là những kẻ đánh cắp lửa"
+    },
+    {
+      "num": 362,
+      "title": "Uống rượu không tốt cho sức khỏe, bỏ đi thôi!"
+    },
+    {
+      "num": 363,
+      "title": "Sự ra đời của thần (Chương 1)"
+    },
+    {
+      "num": 364,
+      "title": "Thành phố quái vật (Phần 2)"
+    },
+    {
+      "num": 365,
+      "title": "Cứu mạng với, đội trưởng (ba chương liên tiếp)"
+    },
+    {
+      "num": 366,
+      "title": "Ngươi muốn đầu hàng sao? (Canh một)"
+    },
+    {
+      "num": 367,
+      "title": "Cả nhà cùng ra trận (Canh hai)"
+    },
+    {
+      "num": 368,
+      "title": "Đơn đấu chính là cả nhà cùng đánh một người (Ba canh giờ)"
+    },
+    {
+      "num": 369,
+      "title": "Phòng Hành chính và Viện Nghiên cứu"
+    },
+    {
+      "num": 370,
+      "title": "Gã đàn ông truy đuổi thần linh ấy"
+    },
+    {
+      "num": 371,
+      "title": "Ô nhiễm thực sự (kỳ 1)"
+    },
+    {
+      "num": 372,
+      "title": "Quái vật máu thịt cấp độ mười vạn (Hai)"
+    },
+    {
+      "num": 373,
+      "title": "Quái vật khổng lồ (Canh ba)"
+    },
+    {
+      "num": 374,
+      "title": "Ngươi không phải thần (1) Cảm giác đè nén vô tận lan tràn khắp nơi."
+    },
+    {
+      "num": 375,
+      "title": "Sự ô nhiễm đáng sợ nhất (Phần 2)"
+    },
+    {
+      "num": 376,
+      "title": "Lục Tân dưới ánh trăng đỏ (Thêm chương, xin vé tháng nào!)"
+    },
+    {
+      "num": 377,
+      "title": "Khúc ru ngủ ấm áp"
+    },
+    {
+      "num": 378,
+      "title": "Kế hoạch thu hồi vật thí nghiệm"
+    },
+    {
+      "num": 379,
+      "title": "Phó đội trưởng tiểu đội Đơn Binh (Chương 1)"
+    },
+    {
+      "num": 380,
+      "title": "Người phụ nữ có phong thái của người lãnh đạo (Hai)"
+    },
+    {
+      "num": 381,
+      "title": "Viện Nghiên Cứu Nguyệt Thực (Ba chương liên tiếp, cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 382,
+      "title": "Kẻ mang trong mình sức mạnh của thần linh"
+    },
+    {
+      "num": 383,
+      "title": "Thuyết bảy bậc thang"
+    },
+    {
+      "num": 384,
+      "title": "Lời đề nghị hợp tác của Viện nghiên cứu"
+    },
+    {
+      "num": 385,
+      "title": "Nơi này chính là vực sâu (4000 chữ)"
+    },
+    {
+      "num": 386,
+      "title": "Ánh mắt dõi theo từ vực sâu"
+    },
+    {
+      "num": 387,
+      "title": "Dọn dẹp khu cấm cấp S"
+    },
+    {
+      "num": 388,
+      "title": "Tâm hồn đẹp mới là vẻ đẹp thật sự"
+    },
+    {
+      "num": 389,
+      "title": "Kế hoạch thu hồi vật thí nghiệm hoàn tất (Vé tháng nhân đôi, xin vé tháng!)"
+    },
+    {
+      "num": 390,
+      "title": "Triệu hồi kẻ ẩn mình (Phần 1)"
+    },
+    {
+      "num": 391,
+      "title": "Tổ chức tình báo tốt nhất (đăng thêm phần hai)"
+    },
+    {
+      "num": 392,
+      "title": "Người tốt không bao giờ chết hết (Hôm nay đăng mười nghìn chữ, cầu phiếu!)"
+    },
+    {
+      "num": 393,
+      "title": "Hai triệu để mở đường"
+    },
+    {
+      "num": 394,
+      "title": "Tôi là người mới, không hiểu quy củ"
+    },
+    {
+      "num": 395,
+      "title": "Cuộc họp gia đình lần thứ ba (Phần 1) (Đầu tháng cầu phiếu)"
+    },
+    {
+      "num": 396,
+      "title": "Những người có năng lực ở Thanh Cảng (Phần 2)"
+    },
+    {
+      "num": 397,
+      "title": "Lựa chọn dành cho nữ vương (Ba chương liên tiếp)"
+    },
+    {
+      "num": 398,
+      "title": "Chọn thành viên đội (Chương 1)"
+    },
+    {
+      "num": 399,
+      "title": "Búp bê và gia đình (Phần 2)"
+    },
+    {
+      "num": 400,
+      "title": "Giấc ngủ trưa lười biếng (Chương thứ ba trong ngày)"
+    },
+    {
+      "num": 401,
+      "title": "Người chết vẫn làm việc bình thường"
+    },
+    {
+      "num": 402,
+      "title": "Thị trấn mỉm cười"
+    },
+    {
+      "num": 403,
+      "title": "Ngài Đơn Binh đến rồi (Canh ba)"
+    },
+    {
+      "num": 404,
+      "title": "Hy vọng của họ (bốn nghìn chữ)"
+    },
+    {
+      "num": 405,
+      "title": "Việc duy nhất có thể làm (bốn nghìn chữ)"
+    },
+    {
+      "num": 406,
+      "title": "Nỗi hận"
+    },
+    {
+      "num": 407,
+      "title": "Trách nhiệm của chính mình"
+    },
+    {
+      "num": 408,
+      "title": "Vì vậy, chỉ có thể để tôi làm (Năm nghìn chữ)"
+    },
+    {
+      "num": 409,
+      "title": "Ai nói tôi chỉ có một mình (năm nghìn chữ)"
+    },
+    {
+      "num": 410,
+      "title": "Chỉ thị nhiệm vụ mới nhất (bốn nghìn chữ)"
+    },
+    {
+      "num": 411,
+      "title": "Cho Thanh Cảng một lời cảnh cáo"
+    },
+    {
+      "num": 412,
+      "title": "Rừng xác chết"
+    },
+    {
+      "num": 413,
+      "title": "Để hắn đi qua"
+    },
+    {
+      "num": 414,
+      "title": "Sự thật về vùng trường lực"
+    },
+    {
+      "num": 415,
+      "title": "Khúc ca tiễn đưa"
+    },
+    {
+      "num": 416,
+      "title": "Đóa Hoa Tử Thần (Năm nghìn chữ)"
+    },
+    {
+      "num": 417,
+      "title": "Con đường dẫn đến cái chết"
+    },
+    {
+      "num": 418,
+      "title": "Cơ hội tốt để học hỏi (Năm nghìn chữ)"
+    },
+    {
+      "num": 419,
+      "title": "Người truyền giáo"
+    },
+    {
+      "num": 420,
+      "title": "Hòn đảo cô độc giữa bóng tối"
+    },
+    {
+      "num": 421,
+      "title": "Đây cũng được xem là bài tập về nhà nhỉ?"
+    },
+    {
+      "num": 422,
+      "title": "Thanh Cảng xuất kích (Năm nghìn chữ)"
+    },
+    {
+      "num": 423,
+      "title": "Mùi vị làm người"
+    },
+    {
+      "num": 424,
+      "title": "Cách cuối cùng (bốn nghìn chữ)"
+    },
+    {
+      "num": 425,
+      "title": "Nữ thần từ trên trời giáng xuống: “Ơ?”"
+    },
+    {
+      "num": 426,
+      "title": "Cảm ơn nhé"
+    },
+    {
+      "num": 427,
+      "title": "Ngươi không sao, thật tốt quá rồi"
+    },
+    {
+      "num": 428,
+      "title": "Thật sự không phải tôi làm (bốn nghìn chữ)「Tại sao lại nói tôi không sao?」"
+    },
+    {
+      "num": 429,
+      "title": "Đội hành động đơn độc của Thanh Cảng"
+    },
+    {
+      "num": 430,
+      "title": "Ở đó có kho báu (phần 1)"
+    },
+    {
+      "num": 431,
+      "title": "Tất Cả Đều Phát Điên (Hai)"
+    },
+    {
+      "num": 432,
+      "title": "Ý tưởng của Lục Tân (Cảm ơn mustlin đã trở thành Bạch Ngân Đại Minh)"
+    },
+    {
+      "num": 433,
+      "title": "Tôi sẽ bảo vệ cô"
+    },
+    {
+      "num": 434,
+      "title": "Để cả thế giới nhìn thấy dáng vẻ thật sự của em"
+    },
+    {
+      "num": 435,
+      "title": "Cô nàng điên đáng yêu"
+    },
+    {
+      "num": 436,
+      "title": "Những người mắc kẹt giữa hai khe hở (4500 chữ nhé)"
+    },
+    {
+      "num": 437,
+      "title": "Sa ngã thật sự rất dễ chịu (chương 1)"
+    },
+    {
+      "num": 438,
+      "title": "Đúng là một thử thách lớn (Canh hai)"
+    },
+    {
+      "num": 439,
+      "title": "Đây chính là kế hoạch của chúng ta (Ba chương trong ngày)"
+    },
+    {
+      "num": 440,
+      "title": "Năng lực mang tên “Ước nguyện” (Năm nghìn chữ)"
+    },
+    {
+      "num": 441,
+      "title": "Ha ha, không ngờ chứ gì!"
+    },
+    {
+      "num": 442,
+      "title": "Ý đồ của đứa trẻ nghịch ngợm (Tiếp tục cảm ơn mustlin đã trở thành...)"
+    },
+    {
+      "num": 443,
+      "title": "Một chiếc hộp đầy tim"
+    },
+    {
+      "num": 444,
+      "title": "Quyết định của Trần Tinh"
+    },
+    {
+      "num": 445,
+      "title": "Bảo Tàng Tai Ách (Năm nghìn chữ)"
+    },
+    {
+      "num": 446,
+      "title": "Cuộc đời tươi đẹp trong chiếc lọ (4000 chữ)"
+    },
+    {
+      "num": 447,
+      "title": "Người nhắm mắt giữa vùng hoang dã"
+    },
+    {
+      "num": 448,
+      "title": "Lời cầu cứu của nữ vương"
+    },
+    {
+      "num": 449,
+      "title": "Vũ khí hạt nhân của Thanh Cảng xuất trận (4.500 chữ)"
+    },
+    {
+      "num": 450,
+      "title": "Cô bé hung dữ"
+    },
+    {
+      "num": 451,
+      "title": "Con búp bê nổi điên"
+    },
+    {
+      "num": 452,
+      "title": "Cho thế giới này một nụ cười"
+    },
+    {
+      "num": 453,
+      "title": "Khiến cả thế giới bắt đầu căm ghét"
+    },
+    {
+      "num": 454,
+      "title": "Hai con quái vật"
+    },
+    {
+      "num": 455,
+      "title": "Quyền năng tinh thần (Phần 1)"
+    },
+    {
+      "num": 456,
+      "title": "Sự phản phệ ập đến (Canh hai)"
+    },
+    {
+      "num": 457,
+      "title": "Mục đích của Giáo Hội Khoa Học (bốn nghìn chữ)"
+    },
+    {
+      "num": 458,
+      "title": "Chúng tôi ở ngay bên ngoài, xin cứ yên tâm (bốn chương liên tiếp)"
+    },
+    {
+      "num": 459,
+      "title": "Cảm giác hạnh phúc (Canh một)"
+    },
+    {
+      "num": 460,
+      "title": "Địa ngục đỏ sẫm (Hai chương gộp)"
+    },
+    {
+      "num": 461,
+      "title": "Có thể dùng hỏa lực bao trùm thì cứ dùng hỏa lực bao trùm (Ba chương liên tiếp)"
+    },
+    {
+      "num": 462,
+      "title": "Lãnh Chúa Tinh Thần (Chương đầu)"
+    },
+    {
+      "num": 463,
+      "title": "Chủ động chui vào trong chai (Canh hai)"
+    },
+    {
+      "num": 464,
+      "title": "Năng lực sao chép đặc tính tinh thần (Canh ba)"
+    },
+    {
+      "num": 465,
+      "title": "Thật và giả (Phần 1)"
+    },
+    {
+      "num": 466,
+      "title": "Có thể trao cho những người bất hạnh điều gì (Chương 2)"
+    },
+    {
+      "num": 467,
+      "title": "Người từng bị thần ô nhiễm (Chương ba trong ngày)"
+    },
+    {
+      "num": 468,
+      "title": "Lãnh Chúa Tinh Thần"
+    },
+    {
+      "num": 469,
+      "title": "Không ai có thể ra lệnh trước mặt tôi"
+    },
+    {
+      "num": 470,
+      "title": "Đáp án của bọn họ (Phần 2)"
+    },
+    {
+      "num": 471,
+      "title": "Nữ hoàng thân thiện"
+    },
+    {
+      "num": 472,
+      "title": "Làm thế nào mới có thể ở bên nhau"
+    },
+    {
+      "num": 473,
+      "title": "Sự sa ngã của Lục Tân"
+    },
+    {
+      "num": 474,
+      "title": "Nhân viên xuất sắc nhất (Cảm ơn mọi người, Hồng Nguyệt đoạt giải rồi)"
+    },
+    {
+      "num": 475,
+      "title": "Người bị quỷ ám"
+    },
+    {
+      "num": 476,
+      "title": "Người mà anh nói chính là hắn?"
+    },
+    {
+      "num": 477,
+      "title": "Con sâu trong mắt"
+    },
+    {
+      "num": 478,
+      "title": "Bình tĩnh giải quyết vấn đề"
+    },
+    {
+      "num": 479,
+      "title": "Những lời than thở của Hàn Băng"
+    },
+    {
+      "num": 480,
+      "title": "Đúng là chẳng chuyên nghiệp chút nào (bốn nghìn chữ)"
+    },
+    {
+      "num": 481,
+      "title": "Mối nguy hiểm không rõ nguồn gốc"
+    },
+    {
+      "num": 482,
+      "title": "Cô gái bị hành hạ đến kiệt quệ"
+    },
+    {
+      "num": 483,
+      "title": "Các người phải bảo vệ tôi đấy nhé (Chương 1)"
+    },
+    {
+      "num": 484,
+      "title": "Càng khóc thảm, em gái càng thích (Canh hai)「Cạch cạch cạch……」"
+    },
+    {
+      "num": 485,
+      "title": "Giống cái ác niệm (Ba chương liên tiếp)"
+    },
+    {
+      "num": 486,
+      "title": "Sự cố ô nhiễm do sâu mắt số 169"
+    },
+    {
+      "num": 487,
+      "title": "Một chiếc đồng hồ giá hai trăm nghìn!!!"
+    },
+    {
+      "num": 488,
+      "title": "Vị khách không ngờ tới"
+    },
+    {
+      "num": 489,
+      "title": "Bộ Thanh Tra Đặc Biệt chúng tôi không nhận quà"
+    },
+    {
+      "num": 490,
+      "title": "Lục Tân dùng xe điện nhỏ chở Hàn Băng"
+    },
+    {
+      "num": 491,
+      "title": "Thích cuộc sống như thế này"
+    },
+    {
+      "num": 492,
+      "title": "Chỉ là một biện pháp phòng ngừa"
+    },
+    {
+      "num": 493,
+      "title": "Cấp độ bảo mật cao nhất"
+    },
+    {
+      "num": 494,
+      "title": "Kế hoạch Thiên Quốc (bốn nghìn chữ)"
+    },
+    {
+      "num": 495,
+      "title": "Lãnh chúa tinh thần cốt lõi"
+    },
+    {
+      "num": 496,
+      "title": "Thái độ của Lục Tân (Phần 1)"
+    },
+    {
+      "num": 497,
+      "title": "Con bé học hư rồi (Chương 2)"
+    },
+    {
+      "num": 498,
+      "title": "Cuộc sống của chúng ta (Chương ba, cầu phiếu nào!)"
+    },
+    {
+      "num": 499,
+      "title": "Sẽ luôn có một nơi để trở về"
+    },
+    {
+      "num": 500,
+      "title": "Những vật thí nghiệm đầu tiên — Hải Thượng Quốc"
+    },
+    {
+      "num": 501,
+      "title": "Một nghìn chín trăm sáu mươi hai vạn sáu nghìn một trăm bảy mươi sáu đồng"
+    },
+    {
+      "num": 502,
+      "title": "Lời nguyền của nhân ngư"
+    },
+    {
+      "num": 503,
+      "title": "Đất nước mục ruỗng (Cập nhật lần một)"
+    },
+    {
+      "num": 504,
+      "title": "Tiếng hát nơi đáy biển (Chương hai)"
+    },
+    {
+      "num": 505,
+      "title": "Nàng Ốc của Vương Quốc Biển (Ba chương cầu phiếu nhé)"
+    },
+    {
+      "num": 506,
+      "title": "Thí nghiệm giai đoạn một của kế hoạch Thiên Quốc"
+    },
+    {
+      "num": 507,
+      "title": "Chống lên một chiếc ô"
+    },
+    {
+      "num": 508,
+      "title": "Thử nghiệm giai đoạn hai"
+    },
+    {
+      "num": 509,
+      "title": "Thanh Cảng rộng lớn, nhân tài ẩn mình khắp chốn"
+    },
+    {
+      "num": 510,
+      "title": "Cuộc chiến của Búp Bê"
+    },
+    {
+      "num": 511,
+      "title": "May mà đã chuẩn bị sẵn bảo vệ"
+    },
+    {
+      "num": 512,
+      "title": "Không thể không nghe lời anh trai (Càng 1)"
+    },
+    {
+      "num": 513,
+      "title": "Đàn cá kinh hoàng (Canh hai)"
+    },
+    {
+      "num": 514,
+      "title": "Công chúa nhỏ của Thanh Cảng (Chương ba)"
+    },
+    {
+      "num": 515,
+      "title": "Thái độ mới là chuyện lớn"
+    },
+    {
+      "num": 516,
+      "title": "Chuyên gia đàm phán Thằn Lằn (Bốn nghìn chữ)"
+    },
+    {
+      "num": 517,
+      "title": "Trang hoàng cô nhi viện (Chương 1)"
+    },
+    {
+      "num": 518,
+      "title": "Ta đến đón nàng (Chương 2)"
+    },
+    {
+      "num": 519,
+      "title": "Thật ra, tôi đều nhớ hết (Canh ba)"
+    },
+    {
+      "num": 520,
+      "title": "Có lẽ tôi đã gặp chút vấn đề"
+    },
+    {
+      "num": 521,
+      "title": "Là lỗi của ai"
+    },
+    {
+      "num": 522,
+      "title": "Cách tốt nhất để chữa khỏi chính mình"
+    },
+    {
+      "num": 523,
+      "title": "Thành phố bị đánh cắp giấc ngủ"
+    },
+    {
+      "num": 524,
+      "title": "Người nắm quyền định đoạt hướng đi của thế giới"
+    },
+    {
+      "num": 525,
+      "title": "Nữ vương thân thiện"
+    },
+    {
+      "num": 526,
+      "title": "Thành lập tiểu đội đơn binh (Chương 1)"
+    },
+    {
+      "num": 527,
+      "title": "Lá chắn và thanh kiếm của Thanh Cảng (phần 2)"
+    },
+    {
+      "num": 528,
+      "title": "Cách giữ mạng của Hàn Băng (Ba chương liên tiếp)"
+    },
+    {
+      "num": 529,
+      "title": "Khách sạn không ngủ (Phần 1)"
+    },
+    {
+      "num": 530,
+      "title": "Cuộc họp kỳ quái (Phần 2)"
+    },
+    {
+      "num": 531,
+      "title": "Ánh mắt của người rơm (thêm chương thứ ba)"
+    },
+    {
+      "num": 532,
+      "title": "Cơn run rẩy không rõ nguyên nhân (Phần 1)"
+    },
+    {
+      "num": 533,
+      "title": "Linh hồn của thành phố (Canh hai)"
+    },
+    {
+      "num": 534,
+      "title": "Thiên đường ô nhiễm tinh thần (Ba chương trong ngày)"
+    },
+    {
+      "num": 535,
+      "title": "Đại ca nhà tôi lợi hại lắm đấy (Chương một)"
+    },
+    {
+      "num": 536,
+      "title": "Han Băng thâm hiểm (Hai)"
+    },
+    {
+      "num": 537,
+      "title": "Cha con nhận nhau, cảm động lòng người (Đầu tháng xin phiếu)"
+    },
+    {
+      "num": 538,
+      "title": "Sổ ghi nợ của Quần gia"
+    },
+    {
+      "num": 539,
+      "title": "Tiếng nhai nhóp nhép trong bóng tối"
+    },
+    {
+      "num": 540,
+      "title": "Những người đầu tiên bị ô nhiễm"
+    },
+    {
+      "num": 541,
+      "title": "Tòa nhà ma Thiên Hòa"
+    },
+    {
+      "num": 542,
+      "title": "Tòa nhà ma ăn thịt người (Ba chương cầu phiếu)"
+    },
+    {
+      "num": 543,
+      "title": "Căn cứ quân sự Thiên Hòa"
+    },
+    {
+      "num": 544,
+      "title": "Hành động đột nhập bài bản"
+    },
+    {
+      "num": 545,
+      "title": "Cuối cùng cũng tóm được các ngươi rồi"
+    },
+    {
+      "num": 546,
+      "title": "Nhiệm vụ đột nhập hoàn thành xuất sắc"
+    },
+    {
+      "num": 547,
+      "title": "Mấu chốt gây ô nhiễm ở thành Hắc Chiểu (bốn nghìn chữ)"
+    },
+    {
+      "num": 548,
+      "title": "Chuỗi logic ô nhiễm"
+    },
+    {
+      "num": 549,
+      "title": "Đầm lầy Quỷ Hỏa (bốn nghìn chữ)"
+    },
+    {
+      "num": 550,
+      "title": "Để bọn chúng xem, Hắc Chiểu Thành rốt cuộc ai mới là người quyết định"
+    },
+    {
+      "num": 551,
+      "title": "Đây mới gọi là gây chuyện (bốn nghìn chữ)"
+    },
+    {
+      "num": 552,
+      "title": "Sự điên loạn của cả một thành phố"
+    },
+    {
+      "num": 553,
+      "title": "Giơ tay lên"
+    },
+    {
+      "num": 554,
+      "title": "Ngươi muốn nhìn thấy bản chất của ta? (Bốn nghìn chữ)"
+    },
+    {
+      "num": 555,
+      "title": "Vị quân vương trong vực sâu 「Vút...」"
+    },
+    {
+      "num": 556,
+      "title": "Kẻ đứng sau màn"
+    },
+    {
+      "num": 557,
+      "title": "Em gái đáng yêu nhất"
+    },
+    {
+      "num": 558,
+      "title": "Tính khí của hắn rất tệ (Bốn nghìn chữ, xin phiếu đề cử nào)"
+    },
+    {
+      "num": 559,
+      "title": "Kẻ lén vượt ngục từ vực sâu"
+    },
+    {
+      "num": 560,
+      "title": "Đây phải gọi là “hành hình” (bốn nghìn chữ)"
+    },
+    {
+      "num": 561,
+      "title": "Tìm ra nó, thẩm vấn nó"
+    },
+    {
+      "num": 562,
+      "title": "Ngươi quả thật không có cơ hội sám hối"
+    },
+    {
+      "num": 563,
+      "title": "Tôi không phải Lãnh Chúa Tinh Thần (bốn nghìn chữ)"
+    },
+    {
+      "num": 564,
+      "title": "Đây mới chính là quyền năng"
+    },
+    {
+      "num": 565,
+      "title": "「Ngài」 đã trở lại"
+    },
+    {
+      "num": 566,
+      "title": "Ngoan nào, đừng trốn"
+    },
+    {
+      "num": 567,
+      "title": "Thông báo ra mắt thẻ nhân vật!! Nữ vương đại nhân khiến họa sĩ khóc thét sắp xuất hiện rồi!"
+    },
+    {
+      "num": 568,
+      "title": "Ngươi không được phép sỉ nhục ta"
+    },
+    {
+      "num": 569,
+      "title": "Ngươi chẳng hiểu gì về sức mạnh thần tính (bốn nghìn chữ)"
+    },
+    {
+      "num": 570,
+      "title": "Thần tính thuần túy (Phần 1)"
+    },
+    {
+      "num": 571,
+      "title": "Thật ra ta hiểu, chỉ là ta không quan tâm (phần 2)"
+    },
+    {
+      "num": 572,
+      "title": "Đài hành hình (Ba chương liên tiếp)"
+    },
+    {
+      "num": 573,
+      "title": "Kẻ mật báo (Canh một)"
+    },
+    {
+      "num": 574,
+      "title": "Ngươi chính là quái vật (Hai chương gộp một)"
+    },
+    {
+      "num": 575,
+      "title": "Cuộc hành hình dành cho cả thế giới"
+    },
+    {
+      "num": 576,
+      "title": "Bảng điểm của viện trưởng"
+    },
+    {
+      "num": 577,
+      "title": "Tại sao lại là tôi?"
+    },
+    {
+      "num": 578,
+      "title": "Thần tính có thể tính toán được"
+    },
+    {
+      "num": 579,
+      "title": "Lục Tân cực kỳ hăng hái (Một)"
+    },
+    {
+      "num": 580,
+      "title": "Nhổ tận gốc cỏ đen ở thành phố Hắc Chiểu (Hai chương gộp một)"
+    },
+    {
+      "num": 581,
+      "title": "Chuyện vẫn làm lớn rồi (bốn nghìn chữ)"
+    },
+    {
+      "num": 582,
+      "title": "Giết chết thành phố này"
+    },
+    {
+      "num": 583,
+      "title": "Muốn đấu với tôi một trận? (Canh một)"
+    },
+    {
+      "num": 584,
+      "title": "Người khác không biết, chẳng lẽ chính chúng ta còn không biết sao? (2)"
+    },
+    {
+      "num": 585,
+      "title": "Tà thần giáng lâm rồi (bốn nghìn năm trăm chữ)"
+    },
+    {
+      "num": 586,
+      "title": "Đại Ma Vương Kinh Hoàng Giáng Lâm"
+    },
+    {
+      "num": 587,
+      "title": "Tấm lòng rộng lượng của Thằn Lằn"
+    },
+    {
+      "num": 588,
+      "title": "Ước mơ của đàn ông sẽ không bao giờ tan biến"
+    },
+    {
+      "num": 589,
+      "title": "Hạ Trùng thăng chức"
+    },
+    {
+      "num": 590,
+      "title": "Đội quân số âm không"
+    },
+    {
+      "num": 591,
+      "title": "Dựng nên một địa ngục"
+    },
+    {
+      "num": 592,
+      "title": "Kẻ vung tiền như nước của Hạ Trùng (Ba chương cầu phiếu)"
+    },
+    {
+      "num": 593,
+      "title": "Mật danh “Sứ giả địa ngục”"
+    },
+    {
+      "num": 594,
+      "title": "Công ty Khai thác Hỏa Chủng"
+    },
+    {
+      "num": 595,
+      "title": "Nơi chặn đường"
+    },
+    {
+      "num": 596,
+      "title": "Xin hỏi, mọi người có lửa không?"
+    },
+    {
+      "num": 597,
+      "title": "Nói chuyện phải trái không tốt sao? (4.500 chữ)"
+    },
+    {
+      "num": 598,
+      "title": "Mặt nạ sáu mắt"
+    },
+    {
+      "num": 599,
+      "title": "Đứa trẻ nhựa vui vẻ (bốn nghìn chữ)"
+    },
+    {
+      "num": 600,
+      "title": "Vật ký sinh, tôi cũng có (bốn nghìn chữ)"
+    },
+    {
+      "num": 601,
+      "title": "Món quà của Kẻ Giấu Gậy"
+    },
+    {
+      "num": 602,
+      "title": "Sứ giả địa ngục"
+    },
+    {
+      "num": 603,
+      "title": "Vị thần đi xin lửa (Ba chương liên tiếp, xin mọi người phiếu đề cử!)"
+    },
+    {
+      "num": 604,
+      "title": "Người có quyền định đoạt sống chết của người khác, chỉ có thẩm phán"
+    },
+    {
+      "num": 605,
+      "title": "Cách gặp được thần"
+    },
+    {
+      "num": 606,
+      "title": "Thu nhập ngoài dự kiến (bốn nghìn chữ)"
+    },
+    {
+      "num": 607,
+      "title": "Mỗi người lái một chiếc xe về Thanh Cảng (Xin vé, xin vé!)"
+    },
+    {
+      "num": 608,
+      "title": "Tiếng chuông điện thoại trong căn nhà bỏ hoang"
+    },
+    {
+      "num": 609,
+      "title": "Con búp bê kinh hoàng"
+    },
+    {
+      "num": 610,
+      "title": "Người gặp người yêu, Lục chủ quản"
+    },
+    {
+      "num": 611,
+      "title": "Danh sách vật liệu sửa nhà đắt đỏ"
+    },
+    {
+      "num": 612,
+      "title": "Vật ký sinh bậc không"
+    },
+    {
+      "num": 613,
+      "title": ""
+    },
+    {
+      "num": 614,
+      "title": "Tiếng khóc bí ẩn giữa đêm"
+    },
+    {
+      "num": 615,
+      "title": "Vụ án bí ẩn ở Thanh Cảng – Đội điều tra (4000 chữ)"
+    },
+    {
+      "num": 616,
+      "title": "Bí ẩn hoa khôi vẫn độc thân (1)"
+    },
+    {
+      "num": 617,
+      "title": "Người đau lòng không chỉ có một người (đăng thêm chương)"
+    },
+    {
+      "num": 618,
+      "title": "Chuyện tình yêu cũ rích (Ba chương liên tiếp)"
+    },
+    {
+      "num": 619,
+      "title": "Đây chính là sức mạnh của cơ quan nhà nước (bốn)"
+    },
+    {
+      "num": 620,
+      "title": "Ta rất giỏi thẩm vấn"
+    },
+    {
+      "num": 621,
+      "title": "Miếng giấy ghi lời yêu"
+    },
+    {
+      "num": 622,
+      "title": "Chuyện dọn dẹp ô nhiễm đặc biệt, cứ để tôi lo"
+    },
+    {
+      "num": 623,
+      "title": "Ông già hai đầu"
+    },
+    {
+      "num": 624,
+      "title": "Người nắm giữ quyền năng tinh thần của Thanh Cảng — Búp Bê"
+    },
+    {
+      "num": 625,
+      "title": "Cái giá của Tào Diệp"
+    },
+    {
+      "num": 626,
+      "title": "Ký Ức Trống Rỗng"
+    },
+    {
+      "num": 627,
+      "title": "Muôn người dõi theo, cái ôm của cô bé"
+    },
+    {
+      "num": 628,
+      "title": "Bí mật nhỏ giữa tôi và cô bé"
+    },
+    {
+      "num": 629,
+      "title": "Năm món đồ ký sinh"
+    },
+    {
+      "num": 630,
+      "title": "Công chúa nhỏ vừa biết rung động (bốn nghìn chữ)"
+    },
+    {
+      "num": 631,
+      "title": "Bí mật của tòa nhà cũ"
+    },
+    {
+      "num": 632,
+      "title": "Tòa Nhà Cũ Sạch Sẽ"
+    },
+    {
+      "num": 633,
+      "title": "Buổi gặp mặt trực tiếp của Câu lạc bộ Trăng Đỏ"
+    },
+    {
+      "num": 634,
+      "title": "Những người dân quê nhiệt tình"
+    },
+    {
+      "num": 635,
+      "title": "Người biết giữ quy củ (Bốn nghìn chữ)"
+    },
+    {
+      "num": 636,
+      "title": "Luật lệ không chừa cho người ta đường sống"
+    },
+    {
+      "num": 637,
+      "title": "Đây là sự tôn trọng của tôi đối với quy tắc"
+    },
+    {
+      "num": 638,
+      "title": "Quân đoàn đơn độc"
+    },
+    {
+      "num": 639,
+      "title": "Mạng nhện người (4.500 chữ)"
+    },
+    {
+      "num": 640,
+      "title": "Bạn cùng nhóm Dracula"
+    },
+    {
+      "num": 641,
+      "title": "Năm triệu kiếm dễ nhất"
+    },
+    {
+      "num": 642,
+      "title": "Người đáng tin cậy nhất trong câu lạc bộ (Một)"
+    },
+    {
+      "num": 643,
+      "title": "Những kẻ điên trong thành phố Hỏa Chủng (Hai)"
+    },
+    {
+      "num": 644,
+      "title": "Đây là ác mộng à? (Ba lượt cập nhật)"
+    },
+    {
+      "num": 645,
+      "title": "Bàn tay trắng bệch (Bốn lượt cập nhật)"
+    },
+    {
+      "num": 646,
+      "title": "Mèo Đêm"
+    },
+    {
+      "num": 647,
+      "title": "Nhà thiết kế địa ngục"
+    },
+    {
+      "num": 648,
+      "title": "Tiếng khóc dưới gầm cầu"
+    },
+    {
+      "num": 649,
+      "title": "Thành phố vắng tanh"
+    },
+    {
+      "num": 650,
+      "title": "Đoàn quân áo đen tay trong tay (Phần 1)"
+    },
+    {
+      "num": 651,
+      "title": "Thể tinh thần miễn nhiễm với ô nhiễm (Hai)"
+    },
+    {
+      "num": 652,
+      "title": "Hạ Trùng ở Trung Tâm Thành (Ba chương cập nhật)"
+    },
+    {
+      "num": 653,
+      "title": "Lính đánh thuê mạnh nhất Liên Minh"
+    },
+    {
+      "num": 654,
+      "title": "Nhiệm vụ đột nhập sở trường nhất"
+    },
+    {
+      "num": 655,
+      "title": "Vì Một Tỷ"
+    },
+    {
+      "num": 656,
+      "title": "Vì nền văn minh và trật tự của thế giới"
+    },
+    {
+      "num": 657,
+      "title": "Nó hiện giờ rất thân thiện"
+    },
+    {
+      "num": 658,
+      "title": "Cuộc gọi của mẹ"
+    },
+    {
+      "num": 659,
+      "title": "Giao dịch với thần"
+    },
+    {
+      "num": 660,
+      "title": "Cách thức khai thác của Công ty Hỏa Chủng"
+    },
+    {
+      "num": 661,
+      "title": "Ngươi đã phạm vào luật mà ta công nhận (Một chương thêm)"
+    },
+    {
+      "num": 662,
+      "title": "Cái bẫy trong chiếc hộp đen (Canh hai)"
+    },
+    {
+      "num": 663,
+      "title": "Một tang lễ dành cho người còn sống (Chương ba)"
+    },
+    {
+      "num": 664,
+      "title": "Nghi thức nguyền rủa cái chết"
+    },
+    {
+      "num": 665,
+      "title": "Quái vật bên trong cây máy móc (4000 chữ)"
+    },
+    {
+      "num": 666,
+      "title": "Số Hai Của Cô Nhi Viện"
+    },
+    {
+      "num": 667,
+      "title": "Thế Giới Ác Mộng Của Thần"
+    },
+    {
+      "num": 668,
+      "title": "Không gian tuyệt vọng"
+    },
+    {
+      "num": 669,
+      "title": "Vị thần bước đi giữa thành phố"
+    },
+    {
+      "num": 670,
+      "title": "Cách duy nhất để rời khỏi đây (Ba chương liên tiếp)"
+    },
+    {
+      "num": 671,
+      "title": "Phép gột rửa của Cơn Ác Mộng Của Thần"
+    },
+    {
+      "num": 672,
+      "title": "Những thành viên câu lạc bộ trong cơn ác mộng"
+    },
+    {
+      "num": 673,
+      "title": "Cuộc hội ngộ nồng nhiệt của những người bạn trong nhóm"
+    },
+    {
+      "num": 674,
+      "title": "Lời hứa của Lục Tân"
+    },
+    {
+      "num": 675,
+      "title": "Đến giờ tụ họp rồi (Canh ba)"
+    },
+    {
+      "num": 676,
+      "title": "Lễ hiến tế cuối cùng"
+    },
+    {
+      "num": 677,
+      "title": "Thành Phố Hỏa Chủng Điên Loạn (Bốn nghìn chữ)"
+    },
+    {
+      "num": 678,
+      "title": "Đội quân đơn độc xuất trận (Phần 1)"
+    },
+    {
+      "num": 679,
+      "title": "Đối Đầu Với Ô Nhiễm (Hai)"
+    },
+    {
+      "num": 680,
+      "title": "Sứ giả chính nghĩa dần đi chệch hướng (Canh ba)"
+    },
+    {
+      "num": 681,
+      "title": "Tiếng thì thầm – Xác sống và Kẻ điên (Chương 1)"
+    },
+    {
+      "num": 682,
+      "title": "Vương quốc tưởng tượng được chắp vá (Hồi 2)"
+    },
+    {
+      "num": 683,
+      "title": "Mạng nhện hình người (Canh ba)"
+    },
+    {
+      "num": 684,
+      "title": "Ma Vương Khủng Khiếp Giáng Lâm"
+    },
+    {
+      "num": 685,
+      "title": "Phôi Thai Địa Ngục"
+    },
+    {
+      "num": 686,
+      "title": "Lõi tinh thần"
+    },
+    {
+      "num": 687,
+      "title": "Cuộc tụ hội của những kẻ điên"
+    },
+    {
+      "num": 688,
+      "title": "Quân đoàn mạnh nhất (Bốn nghìn người)"
+    },
+    {
+      "num": 689,
+      "title": "Thực lực của Câu lạc bộ Trăng Đỏ"
+    },
+    {
+      "num": 690,
+      "title": "Đây là một cuộc chiến (Canh ba)"
+    },
+    {
+      "num": 691,
+      "title": "Lục Tân, người thích làm việc tốt (1)"
+    },
+    {
+      "num": 692,
+      "title": "Đánh cắp thần tính (Chương hai)"
+    },
+    {
+      "num": 693,
+      "title": "Kế hoạch cuối cùng (Ba chương liên tiếp)"
+    },
+    {
+      "num": 694,
+      "title": "Người Giấu Trượng"
+    },
+    {
+      "num": 695,
+      "title": "Địa ngục giáng xuống, trăm quỷ dạ hành"
+    },
+    {
+      "num": 696,
+      "title": "Bậc Thang Thứ Năm"
+    },
+    {
+      "num": 697,
+      "title": "Không thể để hắn cứ thế rời đi"
+    },
+    {
+      "num": 698,
+      "title": "Hiến tế cho ngươi, ta muốn gặp ngươi"
+    },
+    {
+      "num": 699,
+      "title": "Người thật thà thì không biết đánh nhau sao?"
+    },
+    {
+      "num": 700,
+      "title": "Thành phố bị thần ruồng bỏ"
+    },
+    {
+      "num": 701,
+      "title": "Sai lầm của Thành Phố Hỏa Chủng"
+    },
+    {
+      "num": 702,
+      "title": "Buổi tụ họp của Câu lạc bộ Trăng Đỏ chính thức bắt đầu"
+    },
+    {
+      "num": 703,
+      "title": "Các người chỉ là quái vật"
+    },
+    {
+      "num": 704,
+      "title": "Danh hiệu mạnh nhất của Câu lạc bộ Trăng Đỏ"
+    },
+    {
+      "num": 705,
+      "title": "Kẻ không thể bị ghi lại"
+    },
+    {
+      "num": 706,
+      "title": "Món quà dành cho cô bé"
+    },
+    {
+      "num": 707,
+      "title": "Tình trạng tinh thần của tôi đã khá hơn nhiều rồi"
+    },
+    {
+      "num": 708,
+      "title": "Buổi họp mặt bạn học"
+    },
+    {
+      "num": 709,
+      "title": "Công việc của Số Tám"
+    },
+    {
+      "num": 710,
+      "title": "Đao phủ lúc nửa đêm"
+    },
+    {
+      "num": 711,
+      "title": "Xóa sạch mọi tội ác"
+    },
+    {
+      "num": 712,
+      "title": "Lời thú nhận của Lục Tân"
+    },
+    {
+      "num": 713,
+      "title": "Bữa ăn khuya của hai người"
+    },
+    {
+      "num": 714,
+      "title": "Buổi sum họp ăn mừng của gia đình"
+    },
+    {
+      "num": 715,
+      "title": "Thanh Cảng kiếp trước đã cứu cả vũ trụ"
+    },
+    {
+      "num": 716,
+      "title": "Khám sức khỏe là chuyện lớn"
+    },
+    {
+      "num": 717,
+      "title": "Báo cáo kiểm tra sức khỏe cá nhân"
+    },
+    {
+      "num": 718,
+      "title": "Sức mạnh tinh thần thuộc loại đánh cắp"
+    },
+    {
+      "num": 719,
+      "title": "Cấp độ của một người lính đơn độc"
+    },
+    {
+      "num": 720,
+      "title": "Đứa trẻ mang mật danh Bạo Quân"
+    },
+    {
+      "num": 721,
+      "title": "Con mắt trên trời, đúng theo nghĩa đen"
+    },
+    {
+      "num": 722,
+      "title": "Khóa huấn luyện năng lực cấp cao"
+    },
+    {
+      "num": 723,
+      "title": "Bài học về việc chỉ cần một quả tên lửa là cả Thanh Cảng sẽ bị xóa sổ"
+    },
+    {
+      "num": 724,
+      "title": "Giới hạn của người sở hữu năng lực (Một)"
+    },
+    {
+      "num": 725,
+      "title": "Kẻ ở đỉnh cao cuối cùng cũng chỉ là con mồi (Hai)"
+    },
+    {
+      "num": 726,
+      "title": "Bí mật của bài học này (Canh ba)"
+    },
+    {
+      "num": 727,
+      "title": "Sức mạnh tinh thần từ trên trời giáng xuống"
+    },
+    {
+      "num": 728,
+      "title": "Cùng mẹ ra ngoài"
+    },
+    {
+      "num": 729,
+      "title": "Đây chính là cốt lõi tinh thần"
+    },
+    {
+      "num": 730,
+      "title": "Điều đáng để kiên trì nhất"
+    },
+    {
+      "num": 731,
+      "title": "Lớp học của mẹ"
+    },
+    {
+      "num": 732,
+      "title": "Sự kiện ô nhiễm cấp S trên toàn thế giới"
+    },
+    {
+      "num": 733,
+      "title": "Đếm ngược trong mắt"
+    },
+    {
+      "num": 734,
+      "title": "Sức mạnh của sự phán xét"
+    },
+    {
+      "num": 735,
+      "title": "Hồ sơ án mạng của Tòa Án Nửa Đêm"
+    },
+    {
+      "num": 736,
+      "title": "Người thi hành án bên ngoài bức tường cao"
+    },
+    {
+      "num": 737,
+      "title": "Tiếng cười vọng qua năm tháng"
+    },
+    {
+      "num": 738,
+      "title": "Người đứng ra buộc tội của cô nhi viện"
+    },
+    {
+      "num": 739,
+      "title": "Một màn diễn vụng về"
+    },
+    {
+      "num": 740,
+      "title": "Thử Thách Sức Mạnh giáng xuống"
+    },
+    {
+      "num": 741,
+      "title": "Đây là một cuộc xâm nhập điển hình"
+    },
+    {
+      "num": 742,
+      "title": "Ta không muốn hủy diệt thế giới này (bốn nghìn chữ)"
+    },
+    {
+      "num": 743,
+      "title": "Thế giới này vốn chẳng hoàn hảo"
+    },
+    {
+      "num": 744,
+      "title": "Ai có thể phán xét được ta?"
+    },
+    {
+      "num": 745,
+      "title": "Cuộc xâm nhập của cuộc thẩm phán"
+    },
+    {
+      "num": 746,
+      "title": "Thử thách sức mạnh thực sự"
+    },
+    {
+      "num": 747,
+      "title": "Quái vật trong tòa nhà cũ – Lục Tân (Chương dài hai phần gộp làm một)"
+    },
+    {
+      "num": 748,
+      "title": "Bọn chúng chỉ đang xâm lấn mà thôi (bốn nghìn chữ)"
+    },
+    {
+      "num": 749,
+      "title": "Dị biến của Búp Bê"
+    },
+    {
+      "num": 750,
+      "title": "Món quà làm chấn động Thanh Cảng"
+    },
+    {
+      "num": 751,
+      "title": "Sức mạnh của Quốc Vương Ảo Tưởng"
+    },
+    {
+      "num": 752,
+      "title": "Từ chối ô nhiễm"
+    },
+    {
+      "num": 753,
+      "title": "Người Cầm Kiếm, là thứ gì chứ?"
+    },
+    {
+      "num": 754,
+      "title": "Lục Tân mang ác niệm"
+    },
+    {
+      "num": 755,
+      "title": "Lục Tân yếu đuối nhất"
+    },
+    {
+      "num": 756,
+      "title": "Viên đạn tưởng tượng (Hồi 1)"
+    },
+    {
+      "num": 757,
+      "title": "Tiền riêng bố giấu quỹ (Canh hai)"
+    },
+    {
+      "num": 758,
+      "title": "Bắn một phát lên trời (Canh ba)"
+    },
+    {
+      "num": 759,
+      "title": "Sức nặng của vương miện (Canh bốn)"
+    },
+    {
+      "num": 760,
+      "title": "Lớn lên dưới ánh mắt của thần"
+    },
+    {
+      "num": 761,
+      "title": "Nhóm nghiên cứu đời đầu"
+    },
+    {
+      "num": 762,
+      "title": "Phiên tòa lúc nửa đêm tĩnh lặng"
+    },
+    {
+      "num": 763,
+      "title": "Bí mật ban đầu và kế hoạch cuối cùng"
+    },
+    {
+      "num": 764,
+      "title": "Đội phó đáng tin cậy nhất lịch sử"
+    },
+    {
+      "num": 765,
+      "title": "Tìm lại ký ức của ba năm ấy"
+    },
+    {
+      "num": 766,
+      "title": "Thành phố trong ảo tưởng (Chương 1)"
+    },
+    {
+      "num": 767,
+      "title": "Lõi tinh thần của Lục Tân (Phần 2)"
+    },
+    {
+      "num": 768,
+      "title": "Trợ lý thứ hai của viện trưởng già (Chương thứ ba)"
+    },
+    {
+      "num": 769,
+      "title": "Bạo chúa thuở nhỏ (Bốn nghìn chữ)"
+    },
+    {
+      "num": 770,
+      "title": "Không gian riêng của Lục Tân và Búp Bê"
+    },
+    {
+      "num": 771,
+      "title": "Cố vấn Lục tiểu thư"
+    },
+    {
+      "num": 772,
+      "title": "Những người có năng lực của Thanh Cảng"
+    },
+    {
+      "num": 773,
+      "title": "Nụ hôn của mẹ"
+    },
+    {
+      "num": 774,
+      "title": "Nữ giáo sư khách mời họ Lục"
+    },
+    {
+      "num": 775,
+      "title": "Thử thách của Thanh Cảng"
+    },
+    {
+      "num": 776,
+      "title": "Bảo vệ — Đại ma vương kinh hoàng"
+    },
+    {
+      "num": 777,
+      "title": "Vương quốc vực sâu (1)"
+    },
+    {
+      "num": 778,
+      "title": "Dạo bước giữa vực thẳm (Canh hai)"
+    },
+    {
+      "num": 779,
+      "title": "Thứ nằm sâu nhất bên trong (Canh ba)"
+    },
+    {
+      "num": 780,
+      "title": "Tầng đáy sâu nhất của vực thẳm"
+    },
+    {
+      "num": 781,
+      "title": "Thứ cuối cùng đã ra đời"
+    },
+    {
+      "num": 782,
+      "title": "Văn phòng quân Bích"
+    },
+    {
+      "num": 783,
+      "title": "Kế hoạch điều tra trụ sở cũ của Viện Nghiên Cứu"
+    },
+    {
+      "num": 784,
+      "title": "Quyền năng của cha (Chương ba)"
+    },
+    {
+      "num": 785,
+      "title": "Quyền năng của Tù Nhân Bóng Đêm"
+    },
+    {
+      "num": 786,
+      "title": "Kẻ ẩn nấp trong vực sâu"
+    },
+    {
+      "num": 787,
+      "title": "Thị trấn ven biển lạnh lẽo, âm u"
+    },
+    {
+      "num": 788,
+      "title": "Tối Chung —— Kẻ Trộm Lửa"
+    },
+    {
+      "num": 789,
+      "title": "Chân lý không sợ bạo lực (Một)"
+    },
+    {
+      "num": 790,
+      "title": "Bản chất của Kẻ Trộm Lửa (Canh hai)"
+    },
+    {
+      "num": 791,
+      "title": "Đôi mắt thấu suốt của mẹ (Ba)"
+    },
+    {
+      "num": 792,
+      "title": "Cái giá phải trả khi nhìn thẳng vào thần (Chương thứ tư)"
+    },
+    {
+      "num": 793,
+      "title": "Quyền năng của tù nhân bóng đêm"
+    },
+    {
+      "num": 794,
+      "title": "Khoảnh khắc nỗi sợ trở về"
+    },
+    {
+      "num": 795,
+      "title": "Người cha ngông cuồng (thêm hai chương)"
+    },
+    {
+      "num": 796,
+      "title": "Người cha rời đi, người mẹ tạm nghỉ"
+    },
+    {
+      "num": 797,
+      "title": "Hai trăm triệu vẫn phải lấy"
+    },
+    {
+      "num": 798,
+      "title": "Tôi cần có một mái nhà"
+    },
+    {
+      "num": 799,
+      "title": "Ngươi có muốn làm sứ giả của ta không? (Bốn nghìn chữ)"
+    },
+    {
+      "num": 800,
+      "title": "Đôi chân thế này, không đánh gãy thì phí quá"
+    },
+    {
+      "num": 801,
+      "title": "Rạp xiếc trong núi sâu (Hai chương gộp một)"
+    },
+    {
+      "num": 802,
+      "title": "Món tiền lớn mười đồng"
+    },
+    {
+      "num": 803,
+      "title": "Chúng vẫn luôn lủng lẳng trên đầu chúng ta"
+    },
+    {
+      "num": 804,
+      "title": "Bước đi giữa những điều quỷ dị, cô còn vui vẻ hơn cả chúng (Thêm hai chương)"
+    },
+    {
+      "num": 805,
+      "title": "Khu rừng sống này"
+    },
+    {
+      "num": 806,
+      "title": "Cô gái vẽ tranh trong thế giới cổ tích"
+    },
+    {
+      "num": 807,
+      "title": "Người làm việc mới là người cao quý nhất (Ba chương liên tiếp)"
+    },
+    {
+      "num": 808,
+      "title": "Hắn bắt cô dâu đi mất rồi"
+    },
+    {
+      "num": 809,
+      "title": "Cuối cùng anh cũng trở về rồi (4.500 chữ)"
+    },
+    {
+      "num": 810,
+      "title": "Nơi lưu giữ những bí mật thuở ban đầu (Chương một)"
+    },
+    {
+      "num": 811,
+      "title": "Khởi động nhiệm vụ điều tra (phần 2)"
+    },
+    {
+      "num": 812,
+      "title": "Nghiên cứu sự sống chiều không gian cao — Lục Thiên Minh (Ba lượt cập nhật)"
+    },
+    {
+      "num": 813,
+      "title": "Lời nguyền của nền văn minh trước (bốn chương liên tiếp)"
+    },
+    {
+      "num": 814,
+      "title": "Tiếng gọi từ quá khứ"
+    },
+    {
+      "num": 815,
+      "title": "Điệu múa trong ngục giam"
+    },
+    {
+      "num": 816,
+      "title": "Đây chính là Ổ cứng Khai Sinh Thế Giới (1)"
+    },
+    {
+      "num": 817,
+      "title": "Ý thức duy nhất (Hai)"
+    },
+    {
+      "num": 818,
+      "title": "Mục tiêu của một nhà nghiên cứu thế hệ đầu tiên (Chương 3)"
+    },
+    {
+      "num": 819,
+      "title": "Sức mạnh ảo tưởng tối thượng (Bốn – Năm chương cập nhật)"
+    },
+    {
+      "num": 820,
+      "title": "Cây bút là của người ta, em gái là của mình"
+    },
+    {
+      "num": 821,
+      "title": "Kế hoạch B của đoàn điều tra"
+    },
+    {
+      "num": 822,
+      "title": "Niềm kiêu hãnh khi làm người (Thuyền Noahthêm hai chương nữa)"
+    },
+    {
+      "num": 823,
+      "title": "Ta chính là quái vật, ta chính là bạo quân (Bốn lượt cập nhật)"
+    },
+    {
+      "num": 824,
+      "title": "Cảm giác muốn hủy diệt tất cả (Canh một)"
+    },
+    {
+      "num": 825,
+      "title": "Sức mạnh của những hạt màu đen (Hai chương gộp một)"
+    },
+    {
+      "num": 826,
+      "title": "Đây là một chương riêng! Một chương rất quan trọng!!"
+    },
+    {
+      "num": 827,
+      "title": "Cơn ác mộng của anh"
+    },
+    {
+      "num": 828,
+      "title": "Chiếc kéo của mẹ"
+    },
+    {
+      "num": 829,
+      "title": "Làm gì có gia đình nào ấm áp đến thế (Thêm chương, cầu xin phiếu đề cử)"
+    },
+    {
+      "num": 830,
+      "title": "Mười ba thực thể tối thượng — Giun vực sâu"
+    },
+    {
+      "num": 831,
+      "title": "Viện Nghiên Cứu Nguyệt Thực (Hai)"
+    },
+    {
+      "num": 832,
+      "title": "Quyền kiểm soát toàn bộ Vực Sâu (Ba canh)"
+    },
+    {
+      "num": 833,
+      "title": "Kế hoạch của Vương Cảnh Vân (7.400 chữ)"
+    },
+    {
+      "num": 834,
+      "title": "Lựa chọn của người nhìn thấu số mệnh"
+    },
+    {
+      "num": 835,
+      "title": "Kế hoạch đậm chất con người nhất"
+    },
+    {
+      "num": 836,
+      "title": "Điên cuồng, nhưng cũng thật đơn thuần"
+    },
+    {
+      "num": 837,
+      "title": "Số phận của mẹ (bốn nghìn chữ)"
+    },
+    {
+      "num": 838,
+      "title": "Con át chủ bài lớn nhất đã bị phế bỏ"
+    },
+    {
+      "num": 839,
+      "title": "Sự biến mất của Người Dò Mệnh (bốn nghìn chữ)"
+    },
+    {
+      "num": 840,
+      "title": "Ta chính là thần! (4500 chữ)"
+    },
+    {
+      "num": 841,
+      "title": "Màn trình diễn cuối cùng (Năm nghìn năm trăm chữ)"
+    },
+    {
+      "num": 842,
+      "title": "Chuyện nhà không cần người ngoài xen vào (bốn nghìn chữ)"
+    },
+    {
+      "num": 843,
+      "title": "Ba quả bóng bay màu đỏ (Năm nghìn năm trăm chữ)"
+    },
+    {
+      "num": 844,
+      "title": "Nhất định sẽ trở về, Quý Mệnh Nữ Sĩ"
+    },
+    {
+      "num": 845,
+      "title": "Nỗi chán ghét bắt nguồn từ thuở ban đầu"
+    },
+    {
+      "num": 846,
+      "title": "Bữa tối của một người"
+    },
+    {
+      "num": 847,
+      "title": "Sân khấu lớn nhất (bốn nghìn chữ)"
+    },
+    {
+      "num": 848,
+      "title": "Quy trình kiểm tra sức khỏe thông thường"
+    },
+    {
+      "num": 849,
+      "title": "Thủ pháp ảo thuật"
+    },
+    {
+      "num": 850,
+      "title": "Ta nhiều nhất cũng chỉ mạnh hơn Chung Cực một chút xíu"
+    },
+    {
+      "num": 851,
+      "title": "Chủ nợ lớn nhất của Viện Nghiên Cứu"
+    },
+    {
+      "num": 852,
+      "title": "Những ngày sống chung với búp bê"
+    },
+    {
+      "num": 853,
+      "title": "Cô em gái trong két sắt và Tiểu Thập Cửu"
+    },
+    {
+      "num": 854,
+      "title": "Viện trẻ mồ côi số 14"
+    },
+    {
+      "num": 855,
+      "title": "Thông tin mẹ để lại"
+    },
+    {
+      "num": 856,
+      "title": "Hắn vẫn luôn dõi theo chúng ta"
+    },
+    {
+      "num": 857,
+      "title": "Dự án lớn trị giá mười tỷ"
+    },
+    {
+      "num": 858,
+      "title": "Đứa trẻ vẫn còn sống"
+    },
+    {
+      "num": 859,
+      "title": "Đây là đạn của anh à?"
+    },
+    {
+      "num": 860,
+      "title": "Người đàn ông đáng giá mười tỷ (5500 chữ)"
+    },
+    {
+      "num": 861,
+      "title": "Tâm trạng khi gặp bạn học cũ (bốn nghìn năm trăm chữ)"
+    },
+    {
+      "num": 862,
+      "title": "Số Ba đã mặc quần áo"
+    },
+    {
+      "num": 863,
+      "title": "Một gia đình ấm áp (Canh ba)"
+    },
+    {
+      "num": 864,
+      "title": "Kẻ cuồng bạo lực số 5 (Một)"
+    },
+    {
+      "num": 865,
+      "title": "Người phụ nữ gầy gò trên lưng người đàn ông (Hai)"
+    },
+    {
+      "num": 866,
+      "title": "Trong cô nhi viện, không có kẻ ngốc (bốn nghìn chữ)"
+    },
+    {
+      "num": 867,
+      "title": "Không ai hiểu rõ hắn hơn chúng ta (làm tròn rồi cộng thêm...)"
+    },
+    {
+      "num": 868,
+      "title": "Điểm yếu của bạo chúa (Bốn nghìn chữ)"
+    },
+    {
+      "num": 869,
+      "title": "Kế hoạch “thông minh” nhất (Chương dài gồm hai phần)"
+    },
+    {
+      "num": 870,
+      "title": "Những đứa trẻ trong cô nhi viện (Chương lớn gồm hai phần)"
+    },
+    {
+      "num": 871,
+      "title": "Một mặt khác của Khởi Nguyên (vẫn là hai chương gộp làm một)"
+    },
+    {
+      "num": 872,
+      "title": "Ba bí mật của viện trưởng (Sáu nghìn chữ)"
+    },
+    {
+      "num": 873,
+      "title": "Kẻ phản bội Thanh Cảng (bốn nghìn chữ)"
+    },
+    {
+      "num": 874,
+      "title": "Nếu có kẻ chống cự, lập tức bắn chết"
+    },
+    {
+      "num": 875,
+      "title": "Kế hoạch của nhà nghiên cứu thiên tài"
+    },
+    {
+      "num": 876,
+      "title": "Nguồn ô nhiễm cấp văn minh (bốn nghìn chữ)"
+    },
+    {
+      "num": 877,
+      "title": "Kiến đẩy khúc gỗ"
+    },
+    {
+      "num": 878,
+      "title": "Lời tâm tình khi bước vào giai đoạn cuối"
+    },
+    {
+      "num": 879,
+      "title": "Việc quan trọng nhất"
+    },
+    {
+      "num": 880,
+      "title": "Đối mặt với ban sơ, gột rửa tinh thần"
+    },
+    {
+      "num": 881,
+      "title": "Đây chính là thử thách của thần (bốn nghìn năm trăm chữ)"
+    },
+    {
+      "num": 882,
+      "title": "Sức mạnh tinh thần +2"
+    },
+    {
+      "num": 883,
+      "title": "Giáng lâm lần thứ hai"
+    },
+    {
+      "num": 884,
+      "title": "Sự kiện ô nhiễm cấp diệt thế (thêm chương, cầu phiếu)"
+    },
+    {
+      "num": 885,
+      "title": "Thái độ của Thanh Cảng (Bốn nghìn chữ)"
+    },
+    {
+      "num": 886,
+      "title": "Giai đoạn hai của Kế hoạch Thiên Đường và đội dọn dẹp ô nhiễm mạnh nhất lịch sử"
+    },
+    {
+      "num": 887,
+      "title": "Tập hợp đội, mười hai thành viên đầu tiên (Năm nghìn chữ)"
+    },
+    {
+      "num": 888,
+      "title": "Đòn tấn công từ xa (Sáu nghìn chữ)"
+    },
+    {
+      "num": 889,
+      "title": "Trận đầu tiên của đội Bạo Quân (sáu nghìn chữ)"
+    },
+    {
+      "num": 890,
+      "title": "Nữ Thần Ánh Sáng Và Kỵ Sĩ (Năm Nghìn Chữ)"
+    },
+    {
+      "num": 891,
+      "title": "Giấy xin nghỉ..."
+    },
+    {
+      "num": 892,
+      "title": "Thanh Cảng nghênh chiến (Sáu nghìn năm trăm chữ)"
+    },
+    {
+      "num": 893,
+      "title": "Đây chính là chỗ dựa của Thanh Cảng (bảy nghìn chữ)"
+    },
+    {
+      "num": 894,
+      "title": "Quân Vương Bóng Đêm Trở Về (6500 chữ)"
+    },
+    {
+      "num": 895,
+      "title": "Thế nào mới là ánh sáng? (Bảy nghìn chữ)"
+    },
+    {
+      "num": 896,
+      "title": "Tối Thượng — Bảo Vệ (Năm nghìn chữ)"
+    },
+    {
+      "num": 897,
+      "title": "Bạo Quân Đến Rồi (Năm Nghìn Năm Trăm Chữ)"
+    },
+    {
+      "num": 898,
+      "title": "Ai nấy đều vui vẻ (Sáu nghìn chữ)"
+    },
+    {
+      "num": 899,
+      "title": "Đứa trẻ phẫn nộ sẽ chẳng bao giờ lớn lên (Sáu nghìn chữ)"
+    },
+    {
+      "num": 900,
+      "title": "Nguồn gốc của Mười Ba Chung Cực (6000 chữ)"
+    },
+    {
+      "num": 901,
+      "title": "Người đưa tang cho nền văn minh"
+    },
+    {
+      "num": 902,
+      "title": "Kẻ điên lớn nhất (Sáu nghìn chữ)"
+    },
+    {
+      "num": 903,
+      "title": "Lời mời của viện trưởng (Sáu nghìn chữ)"
+    },
+    {
+      "num": 904,
+      "title": "Lần đầu tiên cãi nhau (Sáu nghìn chữ)"
+    },
+    {
+      "num": 905,
+      "title": "Sự chuẩn bị của thầy trò (Năm nghìn chữ)"
+    },
+    {
+      "num": 906,
+      "title": "Thành Phố Sinh Mệnh (Bảy nghìn chữ VS hôm nay đăng chương bùng nổ, cầu phiếu!)"
+    },
+    {
+      "num": 907,
+      "title": "Mục đích của viện trưởng già (bảy nghìn chữ)"
+    },
+    {
+      "num": 908,
+      "title": "Vật hiến tế đầu tiên (Năm nghìn chữ, chương thứ ba trong ngày)"
+    },
+    {
+      "num": 909,
+      "title": "Bảy vị chứng kiến cảnh tượng cuối cùng (Canh thứ tư)"
+    },
+    {
+      "num": 910,
+      "title": "Cuộc gặp gỡ của hai thời đại (bảy nghìn năm trăm chữ)"
+    },
+    {
+      "num": 911,
+      "title": "Cách ngăn nghi thức hiến tế (Bảy nghìn chữ)"
+    },
+    {
+      "num": 912,
+      "title": "Trở thành thần, rồi từ chối ngươi (sáu nghìn chữ)"
+    },
+    {
+      "num": 913,
+      "title": "Một thời đại mới rồi sẽ đến (Đại kết cục)"
+    },
+    {
+      "num": 914,
+      "title": "Lời cuối sách"
+    },
+    {
+      "num": 915,
+      "title": "Hậu ký — Gửi những người cuối cùng rồi cũng sẽ tìm được hạnh phúc"
+    },
+    {
+      "num": 916,
+      "title": "Kỳ đua phiếu tháng đã bắt đầu rồi, cùng bỏ phiếu cho Hồng Nguyệt nào!"
+    },
+    {
+      "num": 917,
+      "title": "Anh em ơi, sách mới 《Tinh Hồng Giáng Lâm》 đã đạt 200.000 chữ rồi!"
+    },
+    {
+      "num": 918,
+      "title": "Truyện tranh đã lên sóng Tencent Động Mạn rồi!"
+    },
+    {
+      "num": 919,
+      "title": "Ngoại truyện sắp ra mắt: [Viện trưởng già và Chú Hề Đăng Quang]"
+    },
+    {
+      "num": 920,
+      "title": "Ngoại truyện: Viện trưởng già và Chú hề"
+    },
+    {
+      "num": 921,
+      "title": "Sách mới 《Thần Bí Tận Đầu》 đã ra mắt, mong mọi người ủng hộ!"
+    }
+  ],
+  "slug": "tu_hong_nguyet",
+  "title": "Từ Hồng Nguyệt Bắt Đầu",
+  "author": "Hắc Sơn Lão Quỷ",
+  "synopsis": "Sau khi vầng trăng đỏ xuất hiện, điên loạn lan khắp thế gian và con người sống co cụm trong những thành phố sau tường cao. Lục Tân, một chàng trai hiền lành sống cùng \"gia đình\" chỉ mình anh nhìn thấy, trở thành người xử lý các vụ ô nhiễm tinh thần cho Thanh Cảng, rồi từng bước lần ra sự thật về trăng đỏ và quá khứ của chính mình. Giọng văn quỷ dị, ấm áp và có phần hài hước.",
+  "coverColor": "#5a1f24"
+}
