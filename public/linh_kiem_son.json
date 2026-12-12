@@ -1,0 +1,3406 @@
+{
+  "totalChapters": 849,
+  "chapters": [
+    {
+      "num": 1,
+      "title": ""
+    },
+    {
+      "num": 2,
+      "title": "Đặc sản quê nhà"
+    },
+    {
+      "num": 3,
+      "title": "Linh căn của ta to như củ cải!"
+    },
+    {
+      "num": 4,
+      "title": "Củ Cải Của Bà Chủ Quán"
+    },
+    {
+      "num": 5,
+      "title": "Sư đệ lật ngược thế cờ"
+    },
+    {
+      "num": 6,
+      "title": "Tiểu Hải tự dâng đến tận cửa"
+    },
+    {
+      "num": 7,
+      "title": "Đệ tử kiểu này ta không cần!"
+    },
+    {
+      "num": 8,
+      "title": "Sư đệ, huynh là người thế nào, đệ còn không hiểu sao?"
+    },
+    {
+      "num": 9,
+      "title": "Đệ tử ưu tú phát triển toàn diện cả đức, trí lẫn thể"
+    },
+    {
+      "num": 10,
+      "title": "Tin hay không thì tùy, ông đây đi tố cáo ngươi đấy?"
+    },
+    {
+      "num": 11,
+      "title": "Có làm hỏng cũng chẳng tiếc đâu"
+    },
+    {
+      "num": 12,
+      "title": "Tu la tràng giữa bà nội nuôi và bà nội nuôi số hai"
+    },
+    {
+      "num": 13,
+      "title": "Cách giải quyết hoàn hảo tranh chấp gia đình"
+    },
+    {
+      "num": 14,
+      "title": "Thiếu niên có chí, nhẫn nhịn gánh nặng ngực"
+    },
+    {
+      "num": 15,
+      "title": "Ông bố ngu ngốc có con gái bỏ nhà theo trai"
+    },
+    {
+      "num": 16,
+      "title": "Một đợt tên lửa của cao thủ cày thuê"
+    },
+    {
+      "num": 17,
+      "title": "Tầm quan trọng của giáo dục bắt buộc"
+    },
+    {
+      "num": 18,
+      "title": "Chiến thắng của hội tích trữ!"
+    },
+    {
+      "num": 19,
+      "title": "Tiểu Hải dũng cảm, mau đi tạo nên kỳ tích!"
+    },
+    {
+      "num": 20,
+      "title": "Đông người thì sức mạnh lớn"
+    },
+    {
+      "num": 21,
+      "title": "Ái chà, đệt!"
+    },
+    {
+      "num": 22,
+      "title": "Cái gì!? Hai mươi năm tiền lương tương lai của ta bay sạch rồi!?"
+    },
+    {
+      "num": 23,
+      "title": "Thu thêm ba năm đấu"
+    },
+    {
+      "num": 24,
+      "title": "Để ta cho ngươi biết thế nào là tiên đạo vô thường"
+    },
+    {
+      "num": 25,
+      "title": "Đừng coi thường đồ sưu tầm chứ!"
+    },
+    {
+      "num": 26,
+      "title": "Ngươi cố tình đúng không! Ta muốn bãi miễn ngươi!"
+    },
+    {
+      "num": 27,
+      "title": "Sảng khoái lòng người!"
+    },
+    {
+      "num": 28,
+      "title": "Sư phụ của ta không thể nào là đồ ngốc được!"
+    },
+    {
+      "num": 29,
+      "title": ""
+    },
+    {
+      "num": 30,
+      "title": "Tu vi phải cao, tố chất càng phải cao!"
+    },
+    {
+      "num": 31,
+      "title": "Cô Hoa, chúng em yêu cô!"
+    },
+    {
+      "num": 32,
+      "title": "Sư phụ, xin nhận của đồ nhi một lạy!"
+    },
+    {
+      "num": 33,
+      "title": "Có mỹ nhân tuyệt sắc ngay bên cạnh mà không biết tận dụng, cứ thích tự hành xác mình!"
+    },
+    {
+      "num": 34,
+      "title": "Sư phụ ta là XXX"
+    },
+    {
+      "num": 35,
+      "title": "Vô Tướng Kiếm Cốt Bắt Kịp Thời Đại"
+    },
+    {
+      "num": 36,
+      "title": "Ba nghìn linh thạch!?"
+    },
+    {
+      "num": 37,
+      "title": "Một bước lên mây xanh"
+    },
+    {
+      "num": 38,
+      "title": "Văn Nhân và hội bạn nhỏ đều kinh ngạc đến ngây người!"
+    },
+    {
+      "num": 39,
+      "title": "Xem ta đại chiến với ngươi một trăm hiệp!"
+    },
+    {
+      "num": 40,
+      "title": "Để xem ta đại chiến với ngươi thêm một trăm hiệp nữa!"
+    },
+    {
+      "num": 41,
+      "title": "Mẹ kiếp, sư huynh, huynh mua hack ở đâu thế?"
+    },
+    {
+      "num": 42,
+      "title": "Ha ha ha ha, bọn họ tin thật rồi!"
+    },
+    {
+      "num": 43,
+      "title": "Người mới"
+    },
+    {
+      "num": 44,
+      "title": "Cách sử dụng Văn Bảo đúng nhất"
+    },
+    {
+      "num": 45,
+      "title": "Nội Soi"
+    },
+    {
+      "num": 46,
+      "title": "Cửa khó vào, mặt khó coi, việc khó làm"
+    },
+    {
+      "num": 47,
+      "title": "Xin ôm đùi lớn!"
+    },
+    {
+      "num": 48,
+      "title": "Pháp bảo dọn sạch bãi chiến trường"
+    },
+    {
+      "num": 49,
+      "title": "Vương Lục sashimi"
+    },
+    {
+      "num": 50,
+      "title": "Các sư huynh sư muội đúng là tuổi trẻ tài cao"
+    },
+    {
+      "num": 51,
+      "title": "Không làm chuyện khuất tất, chẳng sợ hạnh phúc gõ cửa"
+    },
+    {
+      "num": 52,
+      "title": "Sư đệ đúng là người sảng khoái"
+    },
+    {
+      "num": 53,
+      "title": "Làm thế nào mới thuyết phục được người khác làm việc cho mình?"
+    },
+    {
+      "num": 54,
+      "title": "Hoàng Cốt"
+    },
+    {
+      "num": 55,
+      "title": "Bàn về chuyện bá vương cưỡng ép lên cung"
+    },
+    {
+      "num": 56,
+      "title": "Bàn về chuyện bá vương cưỡng ép lên cung (2)"
+    },
+    {
+      "num": 57,
+      "title": "Lên núi"
+    },
+    {
+      "num": 58,
+      "title": "Nghe nói ngươi mình đồng da sắt?"
+    },
+    {
+      "num": 59,
+      "title": "Ta nói này, chị chủ, cái ngoại quải của chị mua ở đâu thế?"
+    },
+    {
+      "num": 60,
+      "title": "Chiếc chuông trong vòng xoáy"
+    },
+    {
+      "num": 61,
+      "title": "Chuông Xoáy Nước đúng là yếu xìu, được chưa"
+    },
+    {
+      "num": 62,
+      "title": "Chú da đen thần kỳ"
+    },
+    {
+      "num": 63,
+      "title": "Ta tinh thông thuật xem tướng."
+    },
+    {
+      "num": 64,
+      "title": "Mời uống trà"
+    },
+    {
+      "num": 65,
+      "title": "Sư phụ đại nhân giấu kỹ thật đấy"
+    },
+    {
+      "num": 66,
+      "title": "Vô Tướng nghèo ba đời, Không Linh hủy cả đời"
+    },
+    {
+      "num": 67,
+      "title": "Ta tin nàng"
+    },
+    {
+      "num": 68,
+      "title": "Kim Đan đấu Nguyên Anh"
+    },
+    {
+      "num": 69,
+      "title": "Vẫn là Kim Đan đấu Nguyên Anh"
+    },
+    {
+      "num": 70,
+      "title": "Kẻ thắng ăn tất"
+    },
+    {
+      "num": 71,
+      "title": "Chuyện kỳ ngộ của Chí Cưỡi Lừa"
+    },
+    {
+      "num": 72,
+      "title": "Thiếu niên dũng cảm, mau đi tạo nên kỳ tích"
+    },
+    {
+      "num": 73,
+      "title": "Ta đi đây!"
+    },
+    {
+      "num": 74,
+      "title": "Sư phụ tại thượng, xin nhận của đồ nhi một lạy!"
+    },
+    {
+      "num": 75,
+      "title": "Cô nương, quý danh là gì?"
+    },
+    {
+      "num": 76,
+      "title": "Đại gia ơi, kết bạn với chúng tôi nhé!"
+    },
+    {
+      "num": 77,
+      "title": "Kiếm linh Lương Thu"
+    },
+    {
+      "num": 78,
+      "title": "Làng quê đổi thay"
+    },
+    {
+      "num": 79,
+      "title": "Xin chào, có muốn tìm hiểu sản phẩm của Thất Tinh Môn không?"
+    },
+    {
+      "num": 80,
+      "title": "Cả đời đen tối vì ngước nhìn trời sao"
+    },
+    {
+      "num": 81,
+      "title": "Ngu hết thuốc chữa"
+    },
+    {
+      "num": 82,
+      "title": "Không tự tìm đường chết thì sẽ chẳng chết"
+    },
+    {
+      "num": 83,
+      "title": "Kẻ đáng giết"
+    },
+    {
+      "num": 84,
+      "title": "Vương Lục nhà ta đâu dễ thất tình đến thế!"
+    },
+    {
+      "num": 85,
+      "title": "Tên mập nhà ta không thể nào giỏi cà khịa đến thế"
+    },
+    {
+      "num": 86,
+      "title": "Lần theo manh mối, bắt tận ổ"
+    },
+    {
+      "num": 87,
+      "title": "Vương Lục vừa đến huyện Vũ Hầu, Văn Bảo lần đầu nếm trải chuyện nam nữ"
+    },
+    {
+      "num": 88,
+      "title": "Tiểu Linh Nhi nhà ta đâu có đáng yêu đến thế"
+    },
+    {
+      "num": 89,
+      "title": "Ngươi chết chắc rồi! Trên trời dưới đất, không ai cứu nổi ngươi!"
+    },
+    {
+      "num": 90,
+      "title": "Lũ biến thái các ngươi, tất cả đều phải chết!"
+    },
+    {
+      "num": 91,
+      "title": "Đám biến thái các ngươi, chết hết đi!"
+    },
+    {
+      "num": 92,
+      "title": "Vương Lục đưa ra một quyết định khó khăn"
+    },
+    {
+      "num": 93,
+      "title": "Đây là một thời khắc lịch sử đáng ghi nhớ!"
+    },
+    {
+      "num": 94,
+      "title": "Buổi biểu diễn thăm hỏi của các đồng chí đoàn văn công Cục Thuế Ngu"
+    },
+    {
+      "num": 95,
+      "title": "Lại bay lên trời rồi!!!"
+    },
+    {
+      "num": 96,
+      "title": "Thế giới của học bá, ngươi không hiểu nổi đâu"
+    },
+    {
+      "num": 97,
+      "title": "Nhiệt liệt chào mừng lãnh đạo Ban Giải tỏa mặt bằng Cục Thuế IQ ghé thăm"
+    },
+    {
+      "num": 98,
+      "title": "Đàn pháp đâu phải xây một ngày là xong"
+    },
+    {
+      "num": 99,
+      "title": "Đàn Tế Hỗn Độn Trăm Vạn"
+    },
+    {
+      "num": 100,
+      "title": "Trăm Vạn Người Tiên Phong"
+    },
+    {
+      "num": 101,
+      "title": "Phải phát huy tối đa lợi thế nhân công giá rẻ"
+    },
+    {
+      "num": 102,
+      "title": "Một tên Trúc Cơ tép riu, đến thăm làng họ Vương..."
+    },
+    {
+      "num": 103,
+      "title": "Thánh nữ giấu mặt ra tay"
+    },
+    {
+      "num": 104,
+      "title": "Chống quấy rối chuyên nghiệp ngay từ đầu"
+    },
+    {
+      "num": 105,
+      "title": "Biết ta có tội hay không, chỉ có sử sách mới phán xét được"
+    },
+    {
+      "num": 106,
+      "title": "Ta không phải loại người như ngươi nghĩ đâu"
+    },
+    {
+      "num": 107,
+      "title": "Đường đường chính chính đơn đấu với ngươi"
+    },
+    {
+      "num": 108,
+      "title": "Chúc mừng ngươi đã bò đến trước mặt ta"
+    },
+    {
+      "num": 109,
+      "title": "Chiêu cũ ấy, với ta thì chẳng có..."
+    },
+    {
+      "num": 110,
+      "title": "Quỳ xuống trước mặt đại gia đi!"
+    },
+    {
+      "num": 111,
+      "title": "Cho ngươi một ngày, cứ từ từ mà nghĩ"
+    },
+    {
+      "num": 112,
+      "title": "Văn Bảo Loại Ngoại Giao"
+    },
+    {
+      "num": 113,
+      "title": "X Nhị Đại Đáng Chết!"
+    },
+    {
+      "num": 114,
+      "title": "Hôm nay ta sẽ cướp người trong tay ngươi!"
+    },
+    {
+      "num": 115,
+      "title": "Quả nhiên, kiểu người thức tỉnh nhân cách mới là kiểu chết yểu nhất..."
+    },
+    {
+      "num": 116,
+      "title": "Tránh ra, để người chuyên nghiệp ra tay!"
+    },
+    {
+      "num": 117,
+      "title": "Nếu trò lừa bị người ta nhìn thấu thì phải làm sao?"
+    },
+    {
+      "num": 118,
+      "title": "Nghe nói đệ định đi mách lẻo à?"
+    },
+    {
+      "num": 119,
+      "title": "Lời đã nói ra có còn tính không?"
+    },
+    {
+      "num": 120,
+      "title": "Tên béo chết tiệt, vui quá hóa buồn"
+    },
+    {
+      "num": 121,
+      "title": "Đệ tử cả gan xin sư bá ban cho một kiếm"
+    },
+    {
+      "num": 122,
+      "title": "Kiếm Hỏi Lòng"
+    },
+    {
+      "num": 123,
+      "title": "Hỏi lòng không thẹn"
+    },
+    {
+      "num": 124,
+      "title": "Đường đường chính chính"
+    },
+    {
+      "num": 125,
+      "title": "Thành viên của Vạn Tiên Minh được tạo ra như thế nào"
+    },
+    {
+      "num": 126,
+      "title": "Môn đồ của Trí Giáo"
+    },
+    {
+      "num": 127,
+      "title": "Quy định thước đo sức mạnh"
+    },
+    {
+      "num": 128,
+      "title": "Một lá thư viết bằng máu"
+    },
+    {
+      "num": 129,
+      "title": "Bàn về cách xử lý đúng đắn mối quan hệ giữa tiên và phàm"
+    },
+    {
+      "num": 130,
+      "title": "Vì sao phải phục vụ nhân dân?"
+    },
+    {
+      "num": 131,
+      "title": "Ta muốn luyện Kiếm Tâm Thông Minh!"
+    },
+    {
+      "num": 132,
+      "title": "Ta muốn luyện Vô Tướng Kiếm Khí!"
+    },
+    {
+      "num": 133,
+      "title": "Cưng à, mau chui vào bát ta nào!"
+    },
+    {
+      "num": 134,
+      "title": "Món ngon số một thiên hạ"
+    },
+    {
+      "num": 135,
+      "title": "Phản ứng năng lượng phía trước, mạnh mẽ vô cùng"
+    },
+    {
+      "num": 136,
+      "title": "Tiên Thiên Vô Tướng Kiếm Khí"
+    },
+    {
+      "num": 137,
+      "title": "Tình thầy trò sâu nặng"
+    },
+    {
+      "num": 138,
+      "title": "Thư nhà quý hơn vàng"
+    },
+    {
+      "num": 139,
+      "title": "Tạp Lạp Là Cót Cẩu"
+    },
+    {
+      "num": 140,
+      "title": "Bổn Cẩu Tranh Đoạt Chiến"
+    },
+    {
+      "num": 141,
+      "title": "Em Là Áng Mây Đẹp Nhất Nơi Chân Trời"
+    },
+    {
+      "num": 142,
+      "title": "Bạn gái của tôi là bộ xương khô"
+    },
+    {
+      "num": 143,
+      "title": "Ta là người mê bé gái thật lòng!"
+    },
+    {
+      "num": 144,
+      "title": "Tiểu đầu bếp của Phiêu Diểu Phong"
+    },
+    {
+      "num": 145,
+      "title": "Người đàn ông sống bằng nhan sắc"
+    },
+    {
+      "num": 146,
+      "title": "Giấu mình, chẳng màng danh tiếng"
+    },
+    {
+      "num": 147,
+      "title": "Ta dựa vào, tiên bảo của môn phái sắp tiêu đời rồi!"
+    },
+    {
+      "num": 148,
+      "title": "Ta biết ngay hắn chẳng đời nào chịu ngoan ngoãn làm theo!"
+    },
+    {
+      "num": 149,
+      "title": "Cái chết của Chi Tử"
+    },
+    {
+      "num": 150,
+      "title": "Nói lớn, làm lớn, tranh luận lớn"
+    },
+    {
+      "num": 151,
+      "title": "Đệ nhất đệ tử trong môn phái"
+    },
+    {
+      "num": 152,
+      "title": "Cách sử dụng tên mập đúng đắn"
+    },
+    {
+      "num": 153,
+      "title": "Thứ nàng cần là Não Bạch Kim"
+    },
+    {
+      "num": 154,
+      "title": "Một trận quyết đấu quang minh chính đại!"
+    },
+    {
+      "num": 155,
+      "title": "Vĩnh viễn đừng bao giờ tin phụ nữ"
+    },
+    {
+      "num": 156,
+      "title": "Đáng yêu chính là sức mạnh!"
+    },
+    {
+      "num": 157,
+      "title": "Ta tên là Ai Mộc Đề"
+    },
+    {
+      "num": 158,
+      "title": "Chiến binh nguyên vị mãi mãi"
+    },
+    {
+      "num": 159,
+      "title": "Đã chẳng còn gì đáng sợ nữa"
+    },
+    {
+      "num": 160,
+      "title": "Nó là người bạn tốt nhất của ta!"
+    },
+    {
+      "num": 161,
+      "title": "Ồ, ngươi muốn làm bạn với ta à?"
+    },
+    {
+      "num": 162,
+      "title": "Tiếc là chuyện này không có đòn bẩy"
+    },
+    {
+      "num": 163,
+      "title": "Bởi vậy mới nói, toán học không thể bị đuổi khỏi Linh Kiếm Sơn"
+    },
+    {
+      "num": 164,
+      "title": "Quân tử yêu tiền, lấy tiền phải có đạo (1)"
+    },
+    {
+      "num": 165,
+      "title": "Ngươi có bằng lòng… dù giàu sang hay nghèo khó"
+    },
+    {
+      "num": 166,
+      "title": "Lam sau xanh (Trò sau giỏi hơn thầy)"
+    },
+    {
+      "num": 167,
+      "title": "Một ngày bốn lần"
+    },
+    {
+      "num": 168,
+      "title": "Dù rất xin lỗi, nhưng ta vẫn phải nói"
+    },
+    {
+      "num": 169,
+      "title": "Vương Lục đã vượt quá giới hạn con người!"
+    },
+    {
+      "num": 170,
+      "title": "Đợi đến khi tiết tháo của ngươi cao tới thắt lưng..."
+    },
+    {
+      "num": 171,
+      "title": "Hai người bạn thân nhất của ta"
+    },
+    {
+      "num": 172,
+      "title": "Thế nên mới nói, những chuyện khổ ải chốn hồng trần toàn là lừa người!"
+    },
+    {
+      "num": 173,
+      "title": "Người thân của Lưu Ly Tiên ở Vân Châu!"
+    },
+    {
+      "num": 174,
+      "title": "Thành phố ăn chay"
+    },
+    {
+      "num": 175,
+      "title": "Đạo hữu xin dừng bước, vật này có duyên với Ngự Thú Tông của chúng ta"
+    },
+    {
+      "num": 176,
+      "title": "Lưu Ly Tiên ra tay tàn nhẫn với người nhà!"
+    },
+    {
+      "num": 177,
+      "title": "Ghi chép truy chó"
+    },
+    {
+      "num": 178,
+      "title": "Lưu Ly Tiên trẻ nhỏ dễ dạy"
+    },
+    {
+      "num": 179,
+      "title": "Kẻ tấu hài do khỉ mời đến"
+    },
+    {
+      "num": 180,
+      "title": "Cái chân to của hắn bị người ta đánh gãy rồi"
+    },
+    {
+      "num": 181,
+      "title": "Có lòng hiếu thảo đáng khen"
+    },
+    {
+      "num": 182,
+      "title": "Ở bên Lưu Ly Tiên, phải biết rút kinh nghiệm"
+    },
+    {
+      "num": 183,
+      "title": "Nàng lấy ra một cây to tướng!"
+    },
+    {
+      "num": 184,
+      "title": "Moonpie"
+    },
+    {
+      "num": 185,
+      "title": "Chiến dịch mùa hè"
+    },
+    {
+      "num": 186,
+      "title": "Thế hệ các ngươi đúng là sung sướng"
+    },
+    {
+      "num": 187,
+      "title": "Trong mắt ta chỉ có ngươi"
+    },
+    {
+      "num": 188,
+      "title": "Mèo chưa bao giờ là tôi trung"
+    },
+    {
+      "num": 189,
+      "title": "Hòa bình và phát triển chưa bao giờ là chủ đề chính của ta"
+    },
+    {
+      "num": 190,
+      "title": "Máu thịt phàm trần"
+    },
+    {
+      "num": 191,
+      "title": "Lưu Ly Tiên lái xe không bằng lái"
+    },
+    {
+      "num": 192,
+      "title": "Nhà giàu dạy ngươi lái phi thuyền"
+    },
+    {
+      "num": 193,
+      "title": "Nuôi mèo có lợi cho sức khỏe thể chất lẫn tinh thần"
+    },
+    {
+      "num": 194,
+      "title": "Kẻ cuồng hành hạ mèo"
+    },
+    {
+      "num": 195,
+      "title": "Ta có thể làm bất cứ chuyện gì cho ngươi!"
+    },
+    {
+      "num": 196,
+      "title": "Lưu Ly Tiên dùng thứ cứng rắn của nàng... đâm xuyên mèo nữ"
+    },
+    {
+      "num": 197,
+      "title": "Người thành thật chẳng đáng được thưởng sao!?"
+    },
+    {
+      "num": 198,
+      "title": "Trong núi không biết năm tháng, đông tàn chẳng hay năm mới"
+    },
+    {
+      "num": 199,
+      "title": "Vì sao?"
+    },
+    {
+      "num": 200,
+      "title": "Chúng ta cần nhân tài giỏi ngoại ngữ"
+    },
+    {
+      "num": 201,
+      "title": "Hắn đã đánh giá sai quan hệ giữa chúng ta!"
+    },
+    {
+      "num": 202,
+      "title": "Dùng thực lực tuyệt đối nghiền nát tất cả! Điểm!"
+    },
+    {
+      "num": 203,
+      "title": "Câu chuyện vịt con xấu xí"
+    },
+    {
+      "num": 204,
+      "title": "Sức mạnh tuyệt đối"
+    },
+    {
+      "num": 205,
+      "title": "Phía trước lại xuất hiện phản ứng năng lượng cao..."
+    },
+    {
+      "num": 206,
+      "title": "Ăn miếng trả miếng, trả lại gấp đôi..."
+    },
+    {
+      "num": 207,
+      "title": "Ăn miếng trả miếng, trả lại gấp đôi..."
+    },
+    {
+      "num": 208,
+      "title": "Lưu Ly Tiên sẽ mãi sống trong tim ta..."
+    },
+    {
+      "num": 209,
+      "title": "Xích Hầu trúng giải độc đắc rồi!"
+    },
+    {
+      "num": 210,
+      "title": "Hồi trẻ hắn không biết..."
+    },
+    {
+      "num": 211,
+      "title": "Chỉ bằng ngươi mà cũng xứng làm gái còn trinh..."
+    },
+    {
+      "num": 212,
+      "title": "Ngang nhiên cướp người!?"
+    },
+    {
+      "num": 213,
+      "title": "Dù bị nàng cướp mất quái, nhưng..."
+    },
+    {
+      "num": 214,
+      "title": "Tài sản của Vô Tướng Phong là bất khả xâm phạm..."
+    },
+    {
+      "num": 215,
+      "title": "Song tu!?"
+    },
+    {
+      "num": 216,
+      "title": "Tên trọc chết tiệt, dám đấu với bần đạo..."
+    },
+    {
+      "num": 217,
+      "title": "Nghe nói ngươi mua được một chiếc khá..."
+    },
+    {
+      "num": 218,
+      "title": "Không phụ lòng gửi gắm"
+    },
+    {
+      "num": 219,
+      "title": "Những năm tháng Vương Lục làm thanh niên văn nghệ"
+    },
+    {
+      "num": 220,
+      "title": "Vương Lục xem hư danh chẳng khác gì đất bụi"
+    },
+    {
+      "num": 221,
+      "title": "Cuộc sống thường ngày mà Vương Lục yêu thích bỗng bị..."
+    },
+    {
+      "num": 222,
+      "title": "Ta không giỏi ăn nói lắm"
+    },
+    {
+      "num": 223,
+      "title": "Vương Lục đặt ra chí lớn"
+    },
+    {
+      "num": 224,
+      "title": "Ta mới là số một chứ, được chưa!"
+    },
+    {
+      "num": 225,
+      "title": "Thất ý sẽ khiến con người mạnh mẽ hơn"
+    },
+    {
+      "num": 226,
+      "title": "Ta và Thái Tổ Đức Thắng từng là đồng nghiệp"
+    },
+    {
+      "num": 227,
+      "title": "Đây không phải chương trình Hẹn Hò Thành Thật"
+    },
+    {
+      "num": 228,
+      "title": "Ban ngày ban mặt, đòi cái em gái ngươi ship đồ ăn à"
+    },
+    {
+      "num": 229,
+      "title": "Ta muốn lên Gala Xuân!"
+    },
+    {
+      "num": 230,
+      "title": "Đại sư tỷ đâm xuyên mạnh mẽ"
+    },
+    {
+      "num": 231,
+      "title": "Người bảo vệ tiến công"
+    },
+    {
+      "num": 232,
+      "title": "Bíp~ Thi thể này mất nết quá, trước tiên..."
+    },
+    {
+      "num": 233,
+      "title": "Tri Thư Đạt Lý Lưu Ly Tiên"
+    },
+    {
+      "num": 234,
+      "title": "Bát Đức Tiên Thánh"
+    },
+    {
+      "num": 235,
+      "title": "Trăm điều thiện, chữ hiếu đứng đầu"
+    },
+    {
+      "num": 236,
+      "title": "Đây là báo hiếu hay hại cha?"
+    },
+    {
+      "num": 237,
+      "title": "Lưu Ly Tiên khéo léo giải bài toán khó"
+    },
+    {
+      "num": 238,
+      "title": "Ta nuôi không nổi ngươi nữa rồi..."
+    },
+    {
+      "num": 239,
+      "title": "Tuy rằng rất xin lỗi, nhưng ta..."
+    },
+    {
+      "num": 240,
+      "title": "Ánh mắt dê xồm khiến người ta..."
+    },
+    {
+      "num": 241,
+      "title": "Xin lỗi, ta đã có người mình thích rồi..."
+    },
+    {
+      "num": 242,
+      "title": "Ta thích nhìn nàng cầu mà không được hơn"
+    },
+    {
+      "num": 243,
+      "title": "Cách phá giải đúng đắn thử thách Bát Đức..."
+    },
+    {
+      "num": 244,
+      "title": "Đây chính là thứ ngươi gọi là đúng đắn..."
+    },
+    {
+      "num": 245,
+      "title": "Ta đã nói không ai vượt ải được, thì chính là..."
+    },
+    {
+      "num": 246,
+      "title": "Đằng sau người tài còn có người chống lưng!"
+    },
+    {
+      "num": 247,
+      "title": "Manh mối rõ rành rành, các ngươi chưa từng nghi ngờ sao?"
+    },
+    {
+      "num": 248,
+      "title": "Ai đang thì thầm bên tai, nói rằng~"
+    },
+    {
+      "num": 249,
+      "title": "Tuyệt kỹ vô song, độ xấu hổ vượt ngưỡng"
+    },
+    {
+      "num": 250,
+      "title": "Dũng cảm chiến đấu với bệnh tật"
+    },
+    {
+      "num": 251,
+      "title": "Ngay cả bố ta cũng chưa từng..."
+    },
+    {
+      "num": 252,
+      "title": "Cao thủ đánh cờ"
+    },
+    {
+      "num": 253,
+      "title": "Luyện hay không luyện?"
+    },
+    {
+      "num": 254,
+      "title": "Lòng ta vốn hướng về trăng sáng"
+    },
+    {
+      "num": 255,
+      "title": "Tốc độ và cuồng nộ"
+    },
+    {
+      "num": 256,
+      "title": "Khuôn mẫu nhân vật chính đích thực?"
+    },
+    {
+      "num": 257,
+      "title": "Chào mừng đến thế giới của ta"
+    },
+    {
+      "num": 258,
+      "title": "Ngươi tưởng chỉ mình ngươi có hack à?"
+    },
+    {
+      "num": 259,
+      "title": "Tiếc là sau lưng không có mắt"
+    },
+    {
+      "num": 260,
+      "title": "Tiền bối Kiếm Ma, ta muốn bàn với ngài..."
+    },
+    {
+      "num": 261,
+      "title": "Ta đâu có chiến đấu một mình!"
+    },
+    {
+      "num": 262,
+      "title": "Lòng rộng mới chứa được điều lớn lao"
+    },
+    {
+      "num": 263,
+      "title": "Có dung nạp mới trở nên rộng lớn II"
+    },
+    {
+      "num": 264,
+      "title": "Chung Thắng Minh bước xuống thần đàn"
+    },
+    {
+      "num": 265,
+      "title": "Ta thèm muốn thân thể non tơ này của ngươi..."
+    },
+    {
+      "num": 266,
+      "title": "Ăn tuyệt chiêu Thiên Địa Phân Ly của ta đây!"
+    },
+    {
+      "num": 267,
+      "title": "Ta có nhà cao cửa rộng, ruộng tốt muôn khoảnh..."
+    },
+    {
+      "num": 268,
+      "title": "Phó bản ngẫu nhiên vô hạn"
+    },
+    {
+      "num": 269,
+      "title": "Hình như người quen cũ tìm đến"
+    },
+    {
+      "num": 270,
+      "title": "Sư phụ mạnh mẽ đâm xuyên..."
+    },
+    {
+      "num": 271,
+      "title": "Ngươi đã từng nghe nói về Tiên Nữ Tinh Thần...?"
+    },
+    {
+      "num": 272,
+      "title": "Có lòng phá trinh, nhưng trinh chẳng chịu mở"
+    },
+    {
+      "num": 273,
+      "title": "Ủy ban chuyên trách"
+    },
+    {
+      "num": 274,
+      "title": "Pháo đài Mặt Trời Không Bao Giờ Lặn"
+    },
+    {
+      "num": 275,
+      "title": "Đóng cửa thả lão Bát"
+    },
+    {
+      "num": 276,
+      "title": "Một người chính trực, cao thượng, thoát tục, không vướng thú vui tầm thường..."
+    },
+    {
+      "num": 277,
+      "title": "Đến người mình yêu thương còn không bảo vệ nổi thì tính là..."
+    },
+    {
+      "num": 278,
+      "title": "Ta đã có thể nhìn thấy kết cục rồi"
+    },
+    {
+      "num": 279,
+      "title": "Ngày Thánh... mười một tháng mười một hằng năm"
+    },
+    {
+      "num": 280,
+      "title": "Lăng Ba Vi Bộ, dầu cạn đèn tắt"
+    },
+    {
+      "num": 281,
+      "title": "A Á, nàng có cần trọng sắc khinh..."
+    },
+    {
+      "num": 282,
+      "title": "Ăn cơm trước hay là..."
+    },
+    {
+      "num": 283,
+      "title": "A... kẻ thù khắp nơi, khiến trời giận người oán"
+    },
+    {
+      "num": 284,
+      "title": "Cẩn thận sau lưng ngươi"
+    },
+    {
+      "num": 285,
+      "title": "Vì nàng mà chiến, nữ vương của ta"
+    },
+    {
+      "num": 286,
+      "title": "Hãy tin vào Thánh Quang đi"
+    },
+    {
+      "num": 287,
+      "title": "Ta muốn trở thành Hoàng Kim Vương..."
+    },
+    {
+      "num": 288,
+      "title": "Nuôi ta, cho ta ăn, khiến ta vui..."
+    },
+    {
+      "num": 289,
+      "title": "Vị vua kỵ sĩ hết lòng phục vụ nhân dân"
+    },
+    {
+      "num": 290,
+      "title": "Ta cho rằng đằng sau chuyện này nhất định có..."
+    },
+    {
+      "num": 291,
+      "title": "Khoan đã, nàng có hậu duệ ư!?"
+    },
+    {
+      "num": 292,
+      "title": "999 đóa hoa hồng tượng..."
+    },
+    {
+      "num": 293,
+      "title": "Bình quân mỗi người 333"
+    },
+    {
+      "num": 294,
+      "title": "Mù mắt chó rồi"
+    },
+    {
+      "num": 295,
+      "title": "Cô bạn thân ngày xưa"
+    },
+    {
+      "num": 296,
+      "title": "Niềm kiêu hãnh của người Brithonia..."
+    },
+    {
+      "num": 297,
+      "title": "Vương Lộ Lộ mang dòng máu cao quý"
+    },
+    {
+      "num": 298,
+      "title": "Chúng ta là người một nhà mà!"
+    },
+    {
+      "num": 299,
+      "title": "Không giao tiếp, lạnh lùng,..."
+    },
+    {
+      "num": 300,
+      "title": "Mọi chuyện đang dần thay đổi"
+    },
+    {
+      "num": 301,
+      "title": "Ngươi không thể nào là Kỵ Sĩ Vương"
+    },
+    {
+      "num": 302,
+      "title": "Chuyên gia xử lý vấn đề hôn nhân"
+    },
+    {
+      "num": 303,
+      "title": "Chuyển ham muốn sang người bên cạnh..."
+    },
+    {
+      "num": 304,
+      "title": "Hoài bão lớn lao"
+    },
+    {
+      "num": 305,
+      "title": "Sức mạnh của tin đồn"
+    },
+    {
+      "num": 306,
+      "title": "Không có cách nào để trưởng thành"
+    },
+    {
+      "num": 307,
+      "title": "Đói đến mức phát điên!"
+    },
+    {
+      "num": 308,
+      "title": "Chướng mắt không thể nhìn nổi!"
+    },
+    {
+      "num": 309,
+      "title": "Anh chàng giao nước giải cứu thế giới"
+    },
+    {
+      "num": 310,
+      "title": "Không sợ bị người ta đùa giỡn"
+    },
+    {
+      "num": 311,
+      "title": "Hoa Máu Nở Trên Đầu Người"
+    },
+    {
+      "num": 312,
+      "title": "Xiên que loli"
+    },
+    {
+      "num": 313,
+      "title": "Thứ được gieo vào cơ thể hai mẹ con..."
+    },
+    {
+      "num": 314,
+      "title": "Miệng lưỡi nở hoa"
+    },
+    {
+      "num": 315,
+      "title": "Hoa Lưu Ly Nở Rộ"
+    },
+    {
+      "num": 316,
+      "title": "Ta lừa ngươi đấy~"
+    },
+    {
+      "num": 317,
+      "title": "Ta Từng Là Một Kỵ Sĩ..."
+    },
+    {
+      "num": 318,
+      "title": "Thân Phận Thật Sự Của Thiếu Nữ"
+    },
+    {
+      "num": 319,
+      "title": "Đã chẳng còn dễ dỗ bằng một cây kẹo mút..."
+    },
+    {
+      "num": 320,
+      "title": "Khả năng ăn nói của A Á"
+    },
+    {
+      "num": 321,
+      "title": "Phi Đầu Man"
+    },
+    {
+      "num": 322,
+      "title": "Nhà vua thích nhất là tiếp đón khách theo đoàn..."
+    },
+    {
+      "num": 323,
+      "title": "Sức mạnh của việc trả giá cao"
+    },
+    {
+      "num": 324,
+      "title": "Ta thích ngươi"
+    },
+    {
+      "num": 325,
+      "title": "Ta yêu cầu được cạnh tranh công khai cho chức quản lý!"
+    },
+    {
+      "num": 326,
+      "title": "Tìm đồ"
+    },
+    {
+      "num": 327,
+      "title": "Kỹ nghệ làm hàng nhái đích thực!"
+    },
+    {
+      "num": 328,
+      "title": "Tước bỏ tư cách con người"
+    },
+    {
+      "num": 329,
+      "title": "Ta không nói chuyện với kẻ ngốc"
+    },
+    {
+      "num": 330,
+      "title": "Ngươi và A Á là cùng một loại người"
+    },
+    {
+      "num": 331,
+      "title": "Thôn Thiên Thực Địa"
+    },
+    {
+      "num": 332,
+      "title": "Để Ta Cho Ngươi Mở Mang Tầm Mắt Về Cách Lấy..."
+    },
+    {
+      "num": 333,
+      "title": "Ta có bí kíp giành chiến thắng đặc biệt..."
+    },
+    {
+      "num": 334,
+      "title": "Ta Chính Là Giáo Hoàng"
+    },
+    {
+      "num": 335,
+      "title": "Xin lỗi, ta giẫm đau ngươi rồi à?"
+    },
+    {
+      "num": 336,
+      "title": "Chuyện này đâu có giống những gì đã bàn..."
+    },
+    {
+      "num": 337,
+      "title": "Lưu Ly Tiên tìm được hai bức tranh vàng..."
+    },
+    {
+      "num": 338,
+      "title": "Đạo chiến xa cứu rỗi thế giới"
+    },
+    {
+      "num": 339,
+      "title": "Chiến xa hạng nặng hiệu Vĩnh Cửu"
+    },
+    {
+      "num": 340,
+      "title": "Ta có kỹ thuật lái xe đặc biệt..."
+    },
+    {
+      "num": 341,
+      "title": "Dũng cảm nhận bàn giao"
+    },
+    {
+      "num": 342,
+      "title": "Mỗi tháng đều đặn lấy máu một lần à?"
+    },
+    {
+      "num": 343,
+      "title": "Cuồng ma chặt ngón tay"
+    },
+    {
+      "num": 344,
+      "title": "Bỏ trốn"
+    },
+    {
+      "num": 345,
+      "title": "Sự cần thiết của giáo dục sức khỏe sinh lý..."
+    },
+    {
+      "num": 346,
+      "title": "Dùng Lưu Ly Tiên thế nào cho đúng cách?"
+    },
+    {
+      "num": 347,
+      "title": "Cây gậy ngắn thần kỳ!"
+    },
+    {
+      "num": 348,
+      "title": "Tình yêu của ta, sẽ khóa chặt nàng, ..."
+    },
+    {
+      "num": 349,
+      "title": "Lái xe an toàn"
+    },
+    {
+      "num": 350,
+      "title": "Đó đều là những thứ rất tốt, rất tốt..."
+    },
+    {
+      "num": 351,
+      "title": "Chàng trai, ta rất coi trọng ngươi..."
+    },
+    {
+      "num": 352,
+      "title": "Sau khi ngươi đi, nhìn thấy nó là ta lại nhớ đến..."
+    },
+    {
+      "num": 353,
+      "title": "Ta có bí quyết tìm kiếm chân..."
+    },
+    {
+      "num": 354,
+      "title": "Có bao nhiêu, ta ăn bấy nhiêu!"
+    },
+    {
+      "num": 355,
+      "title": "Đúng là đơn giản thô bạo, chẳng khác gì đám dân quê!"
+    },
+    {
+      "num": 356,
+      "title": "Hết hạn sở hữu, thu hồi theo quy định"
+    },
+    {
+      "num": 357,
+      "title": "Ta cảm thấy mình đã đánh mất một thứ vô cùng quan trọng..."
+    },
+    {
+      "num": 358,
+      "title": "Hợp đồng lao động hết hạn, là..."
+    },
+    {
+      "num": 359,
+      "title": "Kỵ Sĩ Vương Không Thể Ngừng Uống Thuốc"
+    },
+    {
+      "num": 360,
+      "title": "Thuốc Của Ta Có Vị Thế Nào?"
+    },
+    {
+      "num": 361,
+      "title": "Linh đan diệu dược chữa lành lòng người..."
+    },
+    {
+      "num": 362,
+      "title": "Từng trải biển khơi, nước thường chẳng còn đáng kể"
+    },
+    {
+      "num": 363,
+      "title": "Thệ Ước Thắng Lợi Chi Kiếm"
+    },
+    {
+      "num": 364,
+      "title": "Khẩn cấp"
+    },
+    {
+      "num": 365,
+      "title": "Lãnh đạo có bài phát biểu quan trọng"
+    },
+    {
+      "num": 366,
+      "title": "Có tiền mới là chân lý"
+    },
+    {
+      "num": 367,
+      "title": "Tránh ra, để người chuyên nghiệp làm!"
+    },
+    {
+      "num": 368,
+      "title": "Ngươi tưởng ta cũng ngốc như Lưu Ly à?"
+    },
+    {
+      "num": 369,
+      "title": "Lý do để trở nên mạnh hơn"
+    },
+    {
+      "num": 370,
+      "title": "Cây thước dạy dỗ của sư phụ lợi hại lắm đấy..."
+    },
+    {
+      "num": 371,
+      "title": "Vì Kim Đan, ta quyết tâm không lùi bước"
+    },
+    {
+      "num": 372,
+      "title": "Khí phách bá vương năm nào"
+    },
+    {
+      "num": 373,
+      "title": "Những trò này ta chơi chán từ lâu rồi"
+    },
+    {
+      "num": 374,
+      "title": "Bốn vị Kim Cương"
+    },
+    {
+      "num": 375,
+      "title": "Trò chơi dây thừng"
+    },
+    {
+      "num": 376,
+      "title": "Vì thế hệ sau, xin hãy giúp ta..."
+    },
+    {
+      "num": 377,
+      "title": "Phụ nữ gánh nửa bầu trời, hai người..."
+    },
+    {
+      "num": 378,
+      "title": "Sinh sôi nảy nở mới chỉ là bắt đầu"
+    },
+    {
+      "num": 379,
+      "title": "Hoa mai nở lần thứ hai"
+    },
+    {
+      "num": 380,
+      "title": "Nỗi khổ khó nói"
+    },
+    {
+      "num": 381,
+      "title": "Ta có hai kế, thượng sách và hạ sách"
+    },
+    {
+      "num": 382,
+      "title": "Chân tướng câu chuyện đã chẳng còn..."
+    },
+    {
+      "num": 383,
+      "title": "Đại chiến xúc tu quái"
+    },
+    {
+      "num": 384,
+      "title": "Ải này nhấn mạnh chiến đấu..."
+    },
+    {
+      "num": 385,
+      "title": "Thời khắc then chốt, ta có người ngoài hành tinh..."
+    },
+    {
+      "num": 386,
+      "title": "Chương này sẽ không nói cho bạn biết quyển..."
+    },
+    {
+      "num": 387,
+      "title": "Ngươi đoán xem, cách giải quyết hoàn hảo là gì..."
+    },
+    {
+      "num": 388,
+      "title": "Cảm giác hồi hộp khi đi trên dây thép"
+    },
+    {
+      "num": 389,
+      "title": "Ta có cây gậy thải độc dưỡng nhan"
+    },
+    {
+      "num": 390,
+      "title": "Ta là người cứu mạng"
+    },
+    {
+      "num": 391,
+      "title": "Không ngờ tới chứ gì?"
+    },
+    {
+      "num": 392,
+      "title": "Hẹn gặp lại sau mấy nghìn năm nhé"
+    },
+    {
+      "num": 393,
+      "title": "Ta ghét nhất loại đào hố mà không lấp!"
+    },
+    {
+      "num": 394,
+      "title": "Mặc quần áo vào là ta chẳng nhận ra nữa!"
+    },
+    {
+      "num": 395,
+      "title": "Ngũ Hành Ngọc Điệp"
+    },
+    {
+      "num": 396,
+      "title": "Không Tiền, Không Người, Không Trí Tuệ"
+    },
+    {
+      "num": 397,
+      "title": "Chỉ số thông minh trung bình bị giáng một đòn chí mạng"
+    },
+    {
+      "num": 398,
+      "title": "Đồ xui xẻo nhà ngươi!"
+    },
+    {
+      "num": 399,
+      "title": "Ngươi xem ta có phải rất đẹp trai không?「Kim Ngọc Thành ？！」"
+    },
+    {
+      "num": 400,
+      "title": "Cái này chắc chắn là mua chuộc rồi!"
+    },
+    {
+      "num": 401,
+      "title": "Quý nhân thường hay quên chuyện cũ"
+    },
+    {
+      "num": 402,
+      "title": "Giam cầm"
+    },
+    {
+      "num": 403,
+      "title": "Gia đình yên ấm, trước hết phải giữ uy chồng"
+    },
+    {
+      "num": 404,
+      "title": "Dân học ban xã hội"
+    },
+    {
+      "num": 405,
+      "title": "Giác ngộ cao thượng biết bao"
+    },
+    {
+      "num": 406,
+      "title": "Ta đã không còn đói khát nữa"
+    },
+    {
+      "num": 407,
+      "title": "Làm những gì mình có thể"
+    },
+    {
+      "num": 408,
+      "title": "Chúng ta chỉ đang nghiên cứu học thuật"
+    },
+    {
+      "num": 409,
+      "title": "Thân thể trần trụi ngâm mình trong hồ tắm"
+    },
+    {
+      "num": 410,
+      "title": "Nhà buôn bán sỉ người sống"
+    },
+    {
+      "num": 411,
+      "title": "Ai chỉnh hình ảnh này thành 3D được không?"
+    },
+    {
+      "num": 412,
+      "title": ""
+    },
+    {
+      "num": 413,
+      "title": "Vợ ta, nhờ ngươi chăm sóc"
+    },
+    {
+      "num": 414,
+      "title": "Đắc tội với Hạng Lương rồi mà còn muốn chạy?"
+    },
+    {
+      "num": 415,
+      "title": "Một mình chém trăm người"
+    },
+    {
+      "num": 416,
+      "title": "Câu cá, bắt người phạm luật"
+    },
+    {
+      "num": 417,
+      "title": "Kết minh"
+    },
+    {
+      "num": 418,
+      "title": "Sau vườn nhà ngươi cháy rồi à!?"
+    },
+    {
+      "num": 419,
+      "title": "Chỉ mong lòng mình được thanh thản"
+    },
+    {
+      "num": 420,
+      "title": "Trách nhiệm của một người đàn ông"
+    },
+    {
+      "num": 421,
+      "title": "Bàn tay đứng sau màn"
+    },
+    {
+      "num": 422,
+      "title": "Đại Hiệp Hốt Vỏ"
+    },
+    {
+      "num": 423,
+      "title": "Khởi đầu trận chiến cuối cùng"
+    },
+    {
+      "num": 424,
+      "title": "Ta đã nắm chắc phần thắng"
+    },
+    {
+      "num": 425,
+      "title": "Xem ta tung một cú quyết định càn khôn!"
+    },
+    {
+      "num": 426,
+      "title": "Ta đã chẳng cần giữ thể diện nữa rồi!"
+    },
+    {
+      "num": 427,
+      "title": "Ta không phải chó của Vương Vũ đâu nhé！"
+    },
+    {
+      "num": 428,
+      "title": "Lá bài tẩy cuối cùng"
+    },
+    {
+      "num": 429,
+      "title": "Ngày Tận Thế"
+    },
+    {
+      "num": 430,
+      "title": "Sau khi lột bỏ lớp ngụy trang"
+    },
+    {
+      "num": 431,
+      "title": "Lớp học nhỏ dạy người cách làm người của thầy Vương Lục"
+    },
+    {
+      "num": 432,
+      "title": "Thành lập mặt trận thống nhất?"
+    },
+    {
+      "num": 433,
+      "title": "Một phen nổi giận rồi lại rén!!"
+    },
+    {
+      "num": 434,
+      "title": "Kiếm chỉ Nguyên Anh? 「Đúng là cảm giác như đã trải qua cả một kiếp người vậy。」"
+    },
+    {
+      "num": 435,
+      "title": "Đến mang thai một đứa đi!"
+    },
+    {
+      "num": 436,
+      "title": "Cứ mang thai thì cứ mang thai"
+    },
+    {
+      "num": 437,
+      "title": "Đúng là mở hàng đỏ thật!"
+    },
+    {
+      "num": 438,
+      "title": "Không phải thư tình thì ta không nhận"
+    },
+    {
+      "num": 439,
+      "title": "A Dạ"
+    },
+    {
+      "num": 440,
+      "title": "Đến người mình yêu mà còn không bảo vệ được thì làm đầu bếp cái nỗi gì!"
+    },
+    {
+      "num": 441,
+      "title": "Gợn sóng ba nghìn sáu trăm năm"
+    },
+    {
+      "num": 442,
+      "title": "Cơn thịnh nộ của giới trí thức"
+    },
+    {
+      "num": 443,
+      "title": "Côn Lôn Tiên Sơn hiếu khách nhiệt tình, thịnh tình khó từ chối"
+    },
+    {
+      "num": 444,
+      "title": "Thủ tịch Linh Kiếm Phái? Nằm xuống cho ta!"
+    },
+    {
+      "num": 445,
+      "title": "Tâm trạng không tốt nên muốn tự tìm đường chết"
+    },
+    {
+      "num": 446,
+      "title": "Ta đường đường chính chính, chẳng có gì phải giấu giếm!"
+    },
+    {
+      "num": 447,
+      "title": "Thiếu nữ sấm sét"
+    },
+    {
+      "num": 448,
+      "title": "Dùng tình yêu cảm hóa ngươi"
+    },
+    {
+      "num": 449,
+      "title": "Gặp người quen nơi đất khách"
+    },
+    {
+      "num": 450,
+      "title": "Đệ tử Vạn Pháp chí khí cao, bản lĩnh giỏi"
+    },
+    {
+      "num": 451,
+      "title": "Ta và Vạn Pháp Tiên Môn thật sự có duyên với nhau"
+    },
+    {
+      "num": 452,
+      "title": "Kẻ bảo vệ môi trường xanh Trảm Tử Dạ"
+    },
+    {
+      "num": 453,
+      "title": "Suốt dọc đường, đúng là đủ trò hay ho"
+    },
+    {
+      "num": 454,
+      "title": "Ta nghĩ thứ này chắc là dầu mỏ"
+    },
+    {
+      "num": 455,
+      "title": "Vào kênh"
+    },
+    {
+      "num": 456,
+      "title": "Ta và nàng trong sạch!"
+    },
+    {
+      "num": 457,
+      "title": "Yên tâm, ta sẽ phát huy thiết lập này đến mức tối đa"
+    },
+    {
+      "num": 458,
+      "title": "Chân tướng đã ngày càng gần kề!"
+    },
+    {
+      "num": 459,
+      "title": "Nói cho cùng vẫn phải cởi"
+    },
+    {
+      "num": 460,
+      "title": "Hai kẻ đã định sẵn phải cô độc cả đời"
+    },
+    {
+      "num": 461,
+      "title": "Bảo ngươi là đồ bỏ đi quả thật chẳng oan chút nào!"
+    },
+    {
+      "num": 462,
+      "title": "Đừng quên ta"
+    },
+    {
+      "num": 463,
+      "title": "Hết đường cùng lại thấy lối ra"
+    },
+    {
+      "num": 464,
+      "title": "Một nhánh khác của lịch sử?"
+    },
+    {
+      "num": 465,
+      "title": "Không còn cách nào khác, đành phải làm thẻ xanh thôi!"
+    },
+    {
+      "num": 466,
+      "title": "Không tự tìm đường chết thì sẽ không chết, ta chỉ là không hiểu nổi thôi"
+    },
+    {
+      "num": 467,
+      "title": "Cắm mắt"
+    },
+    {
+      "num": 468,
+      "title": "Sinh mệnh nằm ở vận động."
+    },
+    {
+      "num": 469,
+      "title": "Sao lại là các ngươi nữa rồi!?"
+    },
+    {
+      "num": 470,
+      "title": "Sự thật về thế giới"
+    },
+    {
+      "num": 471,
+      "title": "Người làm việc lớn không câu nệ tiểu tiết"
+    },
+    {
+      "num": 472,
+      "title": "Lạc lối trên đường đời"
+    },
+    {
+      "num": 473,
+      "title": "Về nhà"
+    },
+    {
+      "num": 474,
+      "title": ""
+    },
+    {
+      "num": 475,
+      "title": "Bắt đầu từ hôm nay, nghiêm cấm"
+    },
+    {
+      "num": 476,
+      "title": "Thế giới của ta"
+    },
+    {
+      "num": 477,
+      "title": "Xuyên không, đậu xanh rau má?!"
+    },
+    {
+      "num": 478,
+      "title": "Cuộc gặp gỡ này đến hơi nhanh"
+    },
+    {
+      "num": 479,
+      "title": "Vui vẻ nhận chức Tiên Tam Bách Ngũ Thập Tam Đại"
+    },
+    {
+      "num": 480,
+      "title": "Tốc độ phát triển tình cảm của hai người này hơi nhanh rồi đấy"
+    },
+    {
+      "num": 481,
+      "title": "Biết được sự thật, tôi kinh ngạc đến rớt cả cằm"
+    },
+    {
+      "num": 482,
+      "title": "Ta coi như đã khai hết cả quần lót rồi"
+    },
+    {
+      "num": 483,
+      "title": "Bá Đạo Thủ Tịch Yêu Phải Ta"
+    },
+    {
+      "num": 484,
+      "title": "Để con nghiệt súc kia mở mang tầm mắt về khí phách của người Linh Kiếm!"
+    },
+    {
+      "num": 485,
+      "title": "Xuất thân khiến người ta vừa ngưỡng mộ vừa ghen ghét..."
+    },
+    {
+      "num": 486,
+      "title": "Nam nữ kết hợp, đầu óc ngập nước"
+    },
+    {
+      "num": 487,
+      "title": "Trước khi đánh giáp lá cà, nhất định phải chuẩn bị biện pháp an toàn"
+    },
+    {
+      "num": 488,
+      "title": "Như thế này mà còn nhịn được thì còn chuyện gì không nhịn được nữa!"
+    },
+    {
+      "num": 489,
+      "title": "Xưởng sản xuất mỹ thiếu nữ"
+    },
+    {
+      "num": 490,
+      "title": "Đau trứng"
+    },
+    {
+      "num": 491,
+      "title": "Đây chính là tình yêu đích thực!"
+    },
+    {
+      "num": 492,
+      "title": "Thư nhà đáng giá ngàn vàng"
+    },
+    {
+      "num": 493,
+      "title": "Đám Ma tộc này đúng là quá đê tiện vô sỉ!"
+    },
+    {
+      "num": 494,
+      "title": "Bá Vương cưỡng ép giương cung"
+    },
+    {
+      "num": 495,
+      "title": "Ta nghi bọn họ đã biến thành nô lệ của Ma tộc rồi"
+    },
+    {
+      "num": 496,
+      "title": "Tất cả đều là lỗi của ngươi!!"
+    },
+    {
+      "num": 497,
+      "title": "Thật ra chỉ muốn mở mang tầm mắt, xem thử bản lĩnh của vị y sư nhổ độc"
+    },
+    {
+      "num": 498,
+      "title": "Dân tộc khiến người ta phải hô vang hai chữ bất khả chiến bại"
+    },
+    {
+      "num": 499,
+      "title": "Chuyện trong hang động"
+    },
+    {
+      "num": 500,
+      "title": "Vương Lục Đã Vượt Qua Thần Linh"
+    },
+    {
+      "num": 501,
+      "title": "Muốn gieo giống khắp thiên hạ á? Đừng mơ!"
+    },
+    {
+      "num": 502,
+      "title": "Chương 23: Không ngờ lại có kẻ nhận ra chúng ta!?"
+    },
+    {
+      "num": 503,
+      "title": "Vẻ đẹp không phân biệt giới tính, gợi cảm chẳng phân biệt chủng tộc"
+    },
+    {
+      "num": 504,
+      "title": "Đây mới gọi là đánh cả viện dưỡng lão!"
+    },
+    {
+      "num": 505,
+      "title": "Whosyourdaddy"
+    },
+    {
+      "num": 506,
+      "title": "Cuối cùng cũng giải được câu đố rồi!"
+    },
+    {
+      "num": 507,
+      "title": "Một chương tràn đầy năng lượng tích cực"
+    },
+    {
+      "num": 508,
+      "title": "Một chương đầy ắp ẩn ý, cài cắm vô số tình tiết báo trước"
+    },
+    {
+      "num": 509,
+      "title": "Tên khốn này rõ ràng là tội phạm chiến tranh cấp A!"
+    },
+    {
+      "num": 510,
+      "title": "Chân tướng cứ thế lại một lần nữa bị vạch trần"
+    },
+    {
+      "num": 511,
+      "title": "Tình kiếm đúng là thứ không dành cho người tu luyện..."
+    },
+    {
+      "num": 512,
+      "title": "Chia rẽ được một đôi thì cứ chia rẽ một đôi"
+    },
+    {
+      "num": 513,
+      "title": "Thêm một chương truyền năng lượng tích cực nữa nào!"
+    },
+    {
+      "num": 514,
+      "title": "Năng lượng tích cực"
+    },
+    {
+      "num": 515,
+      "title": "Năng lượng tích cực (Hạ)"
+    },
+    {
+      "num": 516,
+      "title": "Tự tìm đường chết"
+    },
+    {
+      "num": 517,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 518,
+      "title": "Câu cá: Hình ảnh trên chiếc đĩa tròn đỏ rực một màu máu."
+    },
+    {
+      "num": 519,
+      "title": "Hãy yên nghỉ"
+    },
+    {
+      "num": 520,
+      "title": "Bạn có tin nhắn mới, vui lòng kiểm tra"
+    },
+    {
+      "num": 521,
+      "title": "Nội Lo Trước, Giặc Ngoài Sau"
+    },
+    {
+      "num": 522,
+      "title": "Chúc Mọi Người Trung Thu Vui Vẻ"
+    },
+    {
+      "num": 523,
+      "title": ""
+    },
+    {
+      "num": 524,
+      "title": "Bổ sung trận pháp!"
+    },
+    {
+      "num": 525,
+      "title": "Đầu bếp nhí Trung Hoa"
+    },
+    {
+      "num": 526,
+      "title": "Loạn cả luân thường đạo lý"
+    },
+    {
+      "num": 527,
+      "title": "Còn hai năm nữa"
+    },
+    {
+      "num": 528,
+      "title": "Còn một năm nữa"
+    },
+    {
+      "num": 529,
+      "title": "Xem mắt"
+    },
+    {
+      "num": 530,
+      "title": "Hoa sen vươn khỏi mặt nước"
+    },
+    {
+      "num": 531,
+      "title": "Mới thứ Tư thôi mà, phiền chết đi được"
+    },
+    {
+      "num": 532,
+      "title": "Chỉ thiếu một chút"
+    },
+    {
+      "num": 533,
+      "title": "Kẻ động lòng xuân chẳng đáng tin"
+    },
+    {
+      "num": 534,
+      "title": "Đại Linh Kiếm Phái của ta muôn đời bất diệt!"
+    },
+    {
+      "num": 535,
+      "title": "Những thứ được truyền lại qua bao thế hệ"
+    },
+    {
+      "num": 536,
+      "title": "Chương này dài thật đấy..."
+    },
+    {
+      "num": 537,
+      "title": "Khó! Khó! Khó!"
+    },
+    {
+      "num": 538,
+      "title": "Khó, khó, khó, khó"
+    },
+    {
+      "num": 539,
+      "title": "Cây muốn lặng mà gió chẳng ngừng"
+    },
+    {
+      "num": 540,
+      "title": "Sao lại là ngươi!?"
+    },
+    {
+      "num": 541,
+      "title": "Cây cải này đã có chủ!"
+    },
+    {
+      "num": 542,
+      "title": "Cho ta một cơ hội!"
+    },
+    {
+      "num": 543,
+      "title": "Hoa đẹp quả thật đã có chủ"
+    },
+    {
+      "num": 544,
+      "title": "Lần này thật sự nhìn thấy sao báo tử rồi"
+    },
+    {
+      "num": 545,
+      "title": "Lại có thứ gì đó sụp đổ rồi"
+    },
+    {
+      "num": 546,
+      "title": "Thế giới ai cũng thích"
+    },
+    {
+      "num": 547,
+      "title": "Cốt truyện chính, cốt truyện phụ và tình tiết ẩn"
+    },
+    {
+      "num": 548,
+      "title": "Nguồn gốc của niềm vui"
+    },
+    {
+      "num": 549,
+      "title": "Học Linh Tê thì có gì hay?"
+    },
+    {
+      "num": 550,
+      "title": "Tuyệt đối không có đoạn lịch sử đen tối đó!"
+    },
+    {
+      "num": 551,
+      "title": "Nội dung chương này hoàn toàn hư cấu, nếu có trùng hợp xin đừng tố cáo"
+    },
+    {
+      "num": 552,
+      "title": "Trên đời chẳng có bữa trưa nào miễn phí"
+    },
+    {
+      "num": 553,
+      "title": "Đề tài lập tức thay đổi!"
+    },
+    {
+      "num": 554,
+      "title": "Những thay đổi trong hậu cung Nguyệt Đô"
+    },
+    {
+      "num": 555,
+      "title": ""
+    },
+    {
+      "num": 556,
+      "title": "Thắng bằng trí khôn"
+    },
+    {
+      "num": 557,
+      "title": "Sương mù cuối cùng cũng tan, thật đáng mừng, thật đáng mừng"
+    },
+    {
+      "num": 558,
+      "title": "Ta thật sự nghi ngờ đây có phải lại là một lần xuyên không nữa không"
+    },
+    {
+      "num": 559,
+      "title": "Câu chuyện đoàn tụ cảm động thấu tận tâm can: Tỷ tỷ Vũ?"
+    },
+    {
+      "num": 560,
+      "title": "Phải giải thích thế nào với nàng về ý nghĩa của từ khó sinh đây?"
+    },
+    {
+      "num": 561,
+      "title": "Sức hút thật sự của nhân cách nằm ở chỗ phải đích thân ra tay thực hiện"
+    },
+    {
+      "num": 562,
+      "title": "Cốt truyện đột nhiên xoay chuyển thế này à?"
+    },
+    {
+      "num": 563,
+      "title": "Ta thấy chế độ phân cấp này nhất định phải được áp dụng"
+    },
+    {
+      "num": 564,
+      "title": "Thu phục"
+    },
+    {
+      "num": 565,
+      "title": "Xem ra chỉ còn cách đoạn tuyệt quan hệ thầy trò"
+    },
+    {
+      "num": 566,
+      "title": "Đã ra tay thì phải hạ gục trong một đợt, tuyệt đối không được chùn bước!"
+    },
+    {
+      "num": 567,
+      "title": "Thế là cứ quyết định như vậy"
+    },
+    {
+      "num": 568,
+      "title": "Vương Lục Đã Đưa Ra Lựa Chọn Đúng Đắn"
+    },
+    {
+      "num": 569,
+      "title": "Mối Tình Trăm Năm"
+    },
+    {
+      "num": 570,
+      "title": "Chuyện về tương lai"
+    },
+    {
+      "num": 571,
+      "title": "Xin lỗi, lại muộn rồi"
+    },
+    {
+      "num": 572,
+      "title": "Chém gió đạt cấp tối đa"
+    },
+    {
+      "num": 573,
+      "title": "Một bước lên thiên đường, một bước xuống địa ngục"
+    },
+    {
+      "num": 574,
+      "title": "Ta thích"
+    },
+    {
+      "num": 575,
+      "title": "Bên dưới"
+    },
+    {
+      "num": 576,
+      "title": "Bao năm vất vả nuôi nấng!"
+    },
+    {
+      "num": 577,
+      "title": "Người đàn ông tốt nhất thế gian"
+    },
+    {
+      "num": 578,
+      "title": "Độ khó của thử thách này hình như hơi cao"
+    },
+    {
+      "num": 579,
+      "title": "Ta cứ lật đấy!"
+    },
+    {
+      "num": 580,
+      "title": "Vì yêu ta mà nàng liều mạng đến thế sao"
+    },
+    {
+      "num": 581,
+      "title": "Tên này không chịu nổi khi người ta nói lời thật lòng"
+    },
+    {
+      "num": 582,
+      "title": "Ta cảm thấy hình như mình chết chắc rồi"
+    },
+    {
+      "num": 583,
+      "title": "Hoãn thi hành án tử"
+    },
+    {
+      "num": 584,
+      "title": "Nghệ thuật lãnh đạo"
+    },
+    {
+      "num": 585,
+      "title": "Hồng nhan chóng tàn"
+    },
+    {
+      "num": 586,
+      "title": "Hỏi trời xanh"
+    },
+    {
+      "num": 587,
+      "title": "Ngón Tay Vàng"
+    },
+    {
+      "num": 588,
+      "title": ""
+    },
+    {
+      "num": 589,
+      "title": "Thẳng thắn nói thật rồi chuồn"
+    },
+    {
+      "num": 590,
+      "title": "Phương án"
+    },
+    {
+      "num": 591,
+      "title": "Chúc mừng phát tài"
+    },
+    {
+      "num": 592,
+      "title": "Trận chiến trị giá mười triệu linh thạch"
+    },
+    {
+      "num": 593,
+      "title": "Hoan nghênh mọi người gửi bài cho Bản tin Linh Kiếm~"
+    },
+    {
+      "num": 594,
+      "title": "Đây mới gọi là chiến thuật biển đề thực thụ"
+    },
+    {
+      "num": 595,
+      "title": "Đứng thẳng lưng mà kiếm tiền"
+    },
+    {
+      "num": 596,
+      "title": "Người phụ nữ coi cả trăm triệu linh thạch là tiền tiêu vặt, đúng là không thể cưới về nhà!"
+    },
+    {
+      "num": 597,
+      "title": "Ngươi đừng có đến gây thêm chuyện nữa được không?!"
+    },
+    {
+      "num": 598,
+      "title": "Đại sư tỷ và thuật ngôn linh"
+    },
+    {
+      "num": 599,
+      "title": "Mỹ học kiểu của ta"
+    },
+    {
+      "num": 600,
+      "title": "Cuộc sống bận trăm công nghìn việc"
+    },
+    {
+      "num": 601,
+      "title": "Món ăn chan chứa tình yêu, ăn vào thật khoan khoái!"
+    },
+    {
+      "num": 602,
+      "title": "Ngươi là người tuyệt vời nhất"
+    },
+    {
+      "num": 603,
+      "title": "Chúc mọi người mua sắm Black Friday vui vẻ!"
+    },
+    {
+      "num": 604,
+      "title": "Xin lỗi, trận này ta nhất định phải thắng"
+    },
+    {
+      "num": 605,
+      "title": "Rất tiếc, hai chúng ta không thể nào thành đôi được!"
+    },
+    {
+      "num": 606,
+      "title": "Ngươi có xứng đáng với ta không hả!!?"
+    },
+    {
+      "num": 607,
+      "title": "Chuyện lớn cả đời"
+    },
+    {
+      "num": 608,
+      "title": "Biển đáng thương"
+    },
+    {
+      "num": 609,
+      "title": "Ta tò mò lắm đấy!"
+    },
+    {
+      "num": 610,
+      "title": "Nằm không cũng thắng"
+    },
+    {
+      "num": 611,
+      "title": "Không chịu nhận mình già sao?"
+    },
+    {
+      "num": 612,
+      "title": "Khán giả đồng loạt cảm thấy khó chịu"
+    },
+    {
+      "num": 613,
+      "title": "Nắm chuẩn điểm khiến người ta sướng"
+    },
+    {
+      "num": 614,
+      "title": "Câu chuyện nhiệm vụ khó tin"
+    },
+    {
+      "num": 615,
+      "title": "Hôm nay cập nhật sớm thật đấy, cứ như chuyện không có thật vậy"
+    },
+    {
+      "num": 616,
+      "title": "Quần Tiên Thành"
+    },
+    {
+      "num": 617,
+      "title": "Khi lật ngược thế cờ, thứ quan trọng là sức bền"
+    },
+    {
+      "num": 618,
+      "title": "Đánh liền hai trận"
+    },
+    {
+      "num": 619,
+      "title": "Khi cơn đau dữ dội ập đến, cổ tay của Bạch Trạch đã không còn thuộc về hắn nữa."
+    },
+    {
+      "num": 620,
+      "title": "Thời gian đã đi đâu mất rồi?"
+    },
+    {
+      "num": 621,
+      "title": "Phải mười năm nữa mới chính thức khai cuộc"
+    },
+    {
+      "num": 622,
+      "title": "Ta và hắn trong sạch!"
+    },
+    {
+      "num": 623,
+      "title": "Đại lễ khai mạc"
+    },
+    {
+      "num": 624,
+      "title": "Làm chuyện mà không biết nhìn địa điểm thì chỉ có nước chết!"
+    },
+    {
+      "num": 625,
+      "title": "Mọi việc đều không thuận"
+    },
+    {
+      "num": 626,
+      "title": "Vương Lục"
+    },
+    {
+      "num": 627,
+      "title": "Giọng ca siêu đẳng"
+    },
+    {
+      "num": 628,
+      "title": "Nghệ thuật phải luôn bắt kịp thời đại"
+    },
+    {
+      "num": 629,
+      "title": "Những điều người viết truyện cần biết"
+    },
+    {
+      "num": 630,
+      "title": "Người phụ nữ tốt"
+    },
+    {
+      "num": 631,
+      "title": "Các ngươi đều cần bị điện giật!"
+    },
+    {
+      "num": 632,
+      "title": "Đại tấu hài tập thể"
+    },
+    {
+      "num": 633,
+      "title": "Ngươi còn dám không cười!?"
+    },
+    {
+      "num": 634,
+      "title": "Đây mẹ nó thật sự vẫn là tấu hài sao…"
+    },
+    {
+      "num": 635,
+      "title": "Trong phim và ngoài đời"
+    },
+    {
+      "num": 636,
+      "title": "Không ngờ thật sự có người dám nhờ ta giải quyết vấn đề"
+    },
+    {
+      "num": 637,
+      "title": "Người Âm Dương!"
+    },
+    {
+      "num": 638,
+      "title": "Không nhận quà thì không vui!"
+    },
+    {
+      "num": 639,
+      "title": "Ta thích nhất kiểu thiếu niên còn non nớt thế này!"
+    },
+    {
+      "num": 640,
+      "title": "Ngươi tưởng ta là kiểu thiếu nữ yêu đương ngây thơ à?"
+    },
+    {
+      "num": 641,
+      "title": "Tình yêu phải bền lâu đến bạc đầu"
+    },
+    {
+      "num": 642,
+      "title": "Độc thân đón năm mới mà viết cảnh thế này…"
+    },
+    {
+      "num": 643,
+      "title": "Che kín từ đầu đến cuối!"
+    },
+    {
+      "num": 644,
+      "title": "Cặp thầy trò này hết thuốc chữa rồi"
+    },
+    {
+      "num": 645,
+      "title": ""
+    },
+    {
+      "num": 646,
+      "title": "Đè bẹp bằng sức mạnh tuyệt đối"
+    },
+    {
+      "num": 647,
+      "title": ""
+    },
+    {
+      "num": 648,
+      "title": "Đừng coi Vương Lục không ra gì với tư cách người đứng đầu"
+    },
+    {
+      "num": 649,
+      "title": "Chiến trường kiểu khác"
+    },
+    {
+      "num": 650,
+      "title": "Cuộc thi đã bước vào lĩnh vực siêu hình"
+    },
+    {
+      "num": 651,
+      "title": "Vương Lục, ngươi đúng là một tên khốn kiếp!"
+    },
+    {
+      "num": 652,
+      "title": "Chịu thiệt vì thiếu chữ nghĩa"
+    },
+    {
+      "num": 653,
+      "title": "Thật đúng là có lỗi với đôi cánh của mình (đôi cánh)"
+    },
+    {
+      "num": 654,
+      "title": "Ngươi có xứng với tấm chân tình của Lưu Ly Tiên không!?"
+    },
+    {
+      "num": 655,
+      "title": "Mở rộng vị giác của ngươi!"
+    },
+    {
+      "num": 656,
+      "title": "Ta có đại tướng A Á, đủ sức chém nát vị giác của ngươi!"
+    },
+    {
+      "num": 657,
+      "title": "Hóa ra không chỉ biết ăn……"
+    },
+    {
+      "num": 658,
+      "title": "Ta nhìn thấy điềm báo của tình yêu bách hợp"
+    },
+    {
+      "num": 659,
+      "title": "Sinh Sinh Tạo Hóa"
+    },
+    {
+      "num": 660,
+      "title": "Nghĩ Mãi Không Ra"
+    },
+    {
+      "num": 661,
+      "title": "Vẫn Chưa Nghĩ Ra Được Tên Chương"
+    },
+    {
+      "num": 662,
+      "title": "Ánh Bình Minh Xa Lạ"
+    },
+    {
+      "num": 663,
+      "title": "Bạn thân chí cốt của Thất Nương"
+    },
+    {
+      "num": 664,
+      "title": "Các nàng đều là đôi cánh của ngươi sao?"
+    },
+    {
+      "num": 665,
+      "title": "Nữ nhân"
+    },
+    {
+      "num": 666,
+      "title": "Say rượu"
+    },
+    {
+      "num": 667,
+      "title": "Quảng cáo lộ liễu thế này mới gọi là quảng cáo chứ!"
+    },
+    {
+      "num": 668,
+      "title": "Màn chính sắp sửa bắt đầu"
+    },
+    {
+      "num": 669,
+      "title": "Ngày kia ra ngoài họp, xin nghỉ trước"
+    },
+    {
+      "num": 670,
+      "title": "Ngày mai ra ngoài họp, xin nghỉ trước một ngày"
+    },
+    {
+      "num": 671,
+      "title": "Họp hành cũng chẳng ngăn được ta"
+    },
+    {
+      "num": 672,
+      "title": "Bí ý tưởng thành công ngăn cản ta, nay bù chương"
+    },
+    {
+      "num": 673,
+      "title": "Thử nếm sức mạnh của bách hợp đi!"
+    },
+    {
+      "num": 674,
+      "title": "Đằng sau người phụ nữ thành đạt là một người đàn ông âm thầm cống hiến"
+    },
+    {
+      "num": 675,
+      "title": "Thật ra suýt nữa đã thành một xác hai mạng"
+    },
+    {
+      "num": 676,
+      "title": "Liều mạng"
+    },
+    {
+      "num": 677,
+      "title": "Đừng nghi ngờ sức ăn của nàng"
+    },
+    {
+      "num": 678,
+      "title": "Hân hoan chào đón thứ Sáu"
+    },
+    {
+      "num": 679,
+      "title": "Mấy ngày nay phong độ tệ quá, chương bù nhất định sẽ có!"
+    },
+    {
+      "num": 680,
+      "title": "Tạp kỹ"
+    },
+    {
+      "num": 681,
+      "title": "Tưởng niệm ngày quốc nạn của Dota 2"
+    },
+    {
+      "num": 682,
+      "title": "Lão tướng giải nghệ"
+    },
+    {
+      "num": 683,
+      "title": "Trong ngực bỗng dưng có thêm một món đạo cụ!?"
+    },
+    {
+      "num": 684,
+      "title": "Sóng ngầm cuồn cuộn"
+    },
+    {
+      "num": 685,
+      "title": "Chúc mọi người ngày lễ vui vẻ"
+    },
+    {
+      "num": 686,
+      "title": ""
+    },
+    {
+      "num": 687,
+      "title": "Nhìn người kiểu này sao?"
+    },
+    {
+      "num": 688,
+      "title": "Tiểu Hòa Thượng Không Chịu Yên Phận"
+    },
+    {
+      "num": 689,
+      "title": "Những kẻ cho rằng ta sẽ nhắm vào hắn thật sự quá ngây thơ."
+    },
+    {
+      "num": 690,
+      "title": "Canh"
+    },
+    {
+      "num": 691,
+      "title": "Chương này chỉ là đoạn viết thêm cho vui"
+    },
+    {
+      "num": 692,
+      "title": "Chuyện thường ngày của những hiệp sĩ tăng ca"
+    },
+    {
+      "num": 693,
+      "title": "Nói thẳng vào vấn đề"
+    },
+    {
+      "num": 694,
+      "title": "Coi như bù thêm một chương..."
+    },
+    {
+      "num": 695,
+      "title": "Chuyện năm xưa"
+    },
+    {
+      "num": 696,
+      "title": "Ta không muốn khỏe mạnh mãi mãi"
+    },
+    {
+      "num": 697,
+      "title": "Thương vong ngoài dự liệu"
+    },
+    {
+      "num": 698,
+      "title": "Cứ có cảm giác Tết thật ra vẫn chưa kết thúc…"
+    },
+    {
+      "num": 699,
+      "title": "Quần long vô thủ"
+    },
+    {
+      "num": 700,
+      "title": "Vậy mà có người từ chối ta"
+    },
+    {
+      "num": 701,
+      "title": "Bán nghệ chứ không bán thân"
+    },
+    {
+      "num": 702,
+      "title": "Cứ như thể đã có người tính toán sẵn mọi chuyện"
+    },
+    {
+      "num": 703,
+      "title": "Bây giờ bán đứng đồng đội vẫn còn kịp đấy!"
+    },
+    {
+      "num": 704,
+      "title": "Nữ nhân này đã có tám phần rơi vào tầm khống chế của ta"
+    },
+    {
+      "num": 705,
+      "title": "Lượt đăng hôm qua, lượt hôm nay đang chạy cho kịp"
+    },
+    {
+      "num": 706,
+      "title": "Bù chương..."
+    },
+    {
+      "num": 707,
+      "title": "Diễn biến sự việc một lần nữa vượt ngoài dự liệu"
+    },
+    {
+      "num": 708,
+      "title": "Xin Hà Đồ hy sinh thân mình"
+    },
+    {
+      "num": 709,
+      "title": "Hà Đồ, sao ông lại thật thà đến thế?"
+    },
+    {
+      "num": 710,
+      "title": "Nàng muốn chơi trò ba người à?"
+    },
+    {
+      "num": 711,
+      "title": "Giữa phụ nữ với nhau chẳng có tình bạn"
+    },
+    {
+      "num": 712,
+      "title": "Cưỡi ngựa ngắm hoa liễu"
+    },
+    {
+      "num": 713,
+      "title": "Đế Vương"
+    },
+    {
+      "num": 714,
+      "title": "Sắp đến thứ Hai rồi…"
+    },
+    {
+      "num": 715,
+      "title": "Mong đến cuối tuần……"
+    },
+    {
+      "num": 716,
+      "title": "Mở rộng tầm mắt"
+    },
+    {
+      "num": 717,
+      "title": "Viết chương gọi cuối tuần vào ngày thứ Tư"
+    },
+    {
+      "num": 718,
+      "title": "Viết thiên truyện gọi cuối tuần vào ngày thứ Năm"
+    },
+    {
+      "num": 719,
+      "title": "Viết thiên truyện ăn mừng cuối tuần vào ngày thứ Sáu"
+    },
+    {
+      "num": 720,
+      "title": "Viết thiên truyện mong chờ cuối tuần vào ngày cuối tuần"
+    },
+    {
+      "num": 721,
+      "title": "Cầu trời ban cho ta những ngày cuối tuần dài bất tận"
+    },
+    {
+      "num": 722,
+      "title": "Thứ Hai viết nên khúc ai ca cho ngày cuối tuần"
+    },
+    {
+      "num": 723,
+      "title": "Viết khúc ca tiễn biệt thứ Hai vào ngày thứ Ba"
+    },
+    {
+      "num": 724,
+      "title": "Viết nên chương truyện ngóng trông đến mỏi mắt vào ngày thứ Tư"
+    },
+    {
+      "num": 725,
+      "title": "Viết nên khúc ca mừng vui trong ngày bình minh"
+    },
+    {
+      "num": 726,
+      "title": "Ha ha ha ha, cuối tuần đến rồi!"
+    },
+    {
+      "num": 727,
+      "title": "Mèo và chuột"
+    },
+    {
+      "num": 728,
+      "title": "Còn ai nhớ lần trước người này xuất hiện không?"
+    },
+    {
+      "num": 729,
+      "title": "Quan hệ giữa người với người rối như tơ vò!"
+    },
+    {
+      "num": 730,
+      "title": "Chúc mừng ngày Cá tháng Tư!"
+    },
+    {
+      "num": 731,
+      "title": "Thay mặt đạo đức Cửu Châu trừng phạt ngươi!"
+    },
+    {
+      "num": 732,
+      "title": "Cuộc đi săn của đại tù trưởng"
+    },
+    {
+      "num": 733,
+      "title": "Mù mắt ta rồi, mắt mắt mắt mắt mắt…"
+    },
+    {
+      "num": 734,
+      "title": "Đừng tin hắn"
+    },
+    {
+      "num": 735,
+      "title": "Vì đại nghĩa diệt người thân"
+    },
+    {
+      "num": 736,
+      "title": "Sư phụ, người đúng là người sư phụ tốt nhất của con!"
+    },
+    {
+      "num": 737,
+      "title": "Thắng mà chẳng vẻ vang"
+    },
+    {
+      "num": 738,
+      "title": "Đồ ngu thì phải chết!"
+    },
+    {
+      "num": 739,
+      "title": "Quý phái đúng là lắm nhân tài dị sĩ"
+    },
+    {
+      "num": 740,
+      "title": "Cả nhà đoàn tụ đông đủ"
+    },
+    {
+      "num": 741,
+      "title": "Kiếm Và Người Đẹp"
+    },
+    {
+      "num": 742,
+      "title": "Em Gái Xinh Xắn Đối Tốt Với Người Da Đen Thì Có Gì Sai?"
+    },
+    {
+      "num": 743,
+      "title": "Thu phục tiểu chính thái thành công!"
+    },
+    {
+      "num": 744,
+      "title": "Hòa thượng muốn nghịch thiên"
+    },
+    {
+      "num": 745,
+      "title": "Để ta nhắc lại một lần nữa…"
+    },
+    {
+      "num": 746,
+      "title": "Bình chọn cho cuộc thi tìm kiếm PV nào~"
+    },
+    {
+      "num": 747,
+      "title": "Xin lỗi nhé, ta cứ thích tự tìm đường chết đấy!"
+    },
+    {
+      "num": 748,
+      "title": "Kết thúc mà thêm dòng “Hết phim” thì sướng biết mấy"
+    },
+    {
+      "num": 749,
+      "title": "Dắt khỉ đi dạo"
+    },
+    {
+      "num": 750,
+      "title": "Hắn trở về rồi"
+    },
+    {
+      "num": 751,
+      "title": "Vương Lục sắp sửa đứng sừng sững giữa đất trời"
+    },
+    {
+      "num": 752,
+      "title": "Mơ hồ cảm thấy mình vừa bị chiếm hời"
+    },
+    {
+      "num": 753,
+      "title": "Lớn lên rồi, ta lại trở thành ngươi?"
+    },
+    {
+      "num": 754,
+      "title": "Bởi vì ngươi đủ ngốc"
+    },
+    {
+      "num": 755,
+      "title": "Biến thân thành Đắc Bình siêu cấp"
+    },
+    {
+      "num": 756,
+      "title": "Nàng góa phụ xinh đẹp"
+    },
+    {
+      "num": 757,
+      "title": "Không nhìn điều thất lễ"
+    },
+    {
+      "num": 758,
+      "title": "Thật sự tưởng rằng sẽ đẩy ngã được à?"
+    },
+    {
+      "num": 759,
+      "title": "Thắng rồi?"
+    },
+    {
+      "num": 760,
+      "title": "Đời người nên sống như thế này..."
+    },
+    {
+      "num": 761,
+      "title": "Ba Hoa Bốn Trắng"
+    },
+    {
+      "num": 762,
+      "title": "Ta Say Thật Rồi"
+    },
+    {
+      "num": 763,
+      "title": ""
+    },
+    {
+      "num": 764,
+      "title": "Thịt thì vẫn phải ăn"
+    },
+    {
+      "num": 765,
+      "title": "Đơn đấu đại ma vương"
+    },
+    {
+      "num": 766,
+      "title": ""
+    },
+    {
+      "num": 767,
+      "title": ""
+    },
+    {
+      "num": 768,
+      "title": "\"Con điên dai như đỉa này, ngươi thật sự tưởng ta không giết được ngươi sao!?\""
+    },
+    {
+      "num": 769,
+      "title": "Chính ngươi nói không ngại lấy đông đánh ít"
+    },
+    {
+      "num": 770,
+      "title": "Tình yêu toàn là lừa người!"
+    },
+    {
+      "num": 771,
+      "title": "Chúc mừng ngươi gia nhập đại gia đình Vạn Tiên Minh"
+    },
+    {
+      "num": 772,
+      "title": "Trời yên biển lặng"
+    },
+    {
+      "num": 773,
+      "title": "Rảnh quá hóa rồ"
+    },
+    {
+      "num": 774,
+      "title": "Tài xế lão luyện"
+    },
+    {
+      "num": 775,
+      "title": "Đừng ép ta làm nhà thư pháp"
+    },
+    {
+      "num": 776,
+      "title": "Mười năm mài một thanh kiếm"
+    },
+    {
+      "num": 777,
+      "title": "Vô đề"
+    },
+    {
+      "num": 778,
+      "title": "Hai cái sai thành ra đúng"
+    },
+    {
+      "num": 779,
+      "title": "Đây là định kết thúc truyện rồi sao!?"
+    },
+    {
+      "num": 780,
+      "title": "Núi văn bản, biển hội họp, hại chết người!"
+    },
+    {
+      "num": 781,
+      "title": "Kẻ nào bỏ trốn theo tình yêu đều phải chết"
+    },
+    {
+      "num": 782,
+      "title": "Kiểm tra phòng"
+    },
+    {
+      "num": 783,
+      "title": "Giá trị gia tăng của đất đai"
+    },
+    {
+      "num": 784,
+      "title": "Đau đớn mất đi bạn thân chí cốt"
+    },
+    {
+      "num": 785,
+      "title": "Bảo là cài cắm từ trước, liệu có ai tin không?"
+    },
+    {
+      "num": 786,
+      "title": "Kẻ không hộ khẩu bị bóc trần"
+    },
+    {
+      "num": 787,
+      "title": "Ta đây đường đường chính chính"
+    },
+    {
+      "num": 788,
+      "title": ""
+    },
+    {
+      "num": 789,
+      "title": "Lời tỏ tình của cô nàng si tình"
+    },
+    {
+      "num": 790,
+      "title": "Xin lỗi, vừa phát hiện quyển này có hai chương chín"
+    },
+    {
+      "num": 791,
+      "title": "Bắt gian tại trận"
+    },
+    {
+      "num": 792,
+      "title": "Ta khuyên ngươi đi phẫu thuật đi"
+    },
+    {
+      "num": 793,
+      "title": "Hậu viện bốc cháy"
+    },
+    {
+      "num": 794,
+      "title": "Chia tay"
+    },
+    {
+      "num": 795,
+      "title": "Chết thì cùng chết!"
+    },
+    {
+      "num": 796,
+      "title": ""
+    },
+    {
+      "num": 797,
+      "title": "Bỏ trốn thật sự"
+    },
+    {
+      "num": 798,
+      "title": "Ra tay nghĩa hiệp"
+    },
+    {
+      "num": 799,
+      "title": "Con người ai rồi cũng phải chết"
+    },
+    {
+      "num": 800,
+      "title": "Ta thật sự đã phải trả giá quá đắt"
+    },
+    {
+      "num": 801,
+      "title": "Kẻ nào dám động vào mô hình sưu tầm của ta đều phải chết!"
+    },
+    {
+      "num": 802,
+      "title": "Tuyệt đối không được đồng ý"
+    },
+    {
+      "num": 803,
+      "title": "Con cáo"
+    },
+    {
+      "num": 804,
+      "title": "Một đòn trúng ngay đích"
+    },
+    {
+      "num": 805,
+      "title": "Chỉ hươu bảo ngựa"
+    },
+    {
+      "num": 806,
+      "title": "Một nam hai nữ"
+    },
+    {
+      "num": 807,
+      "title": "agent · Hạ Vũ"
+    },
+    {
+      "num": 808,
+      "title": "Chưa tỉnh ngủ thì đừng có đánh nhau"
+    },
+    {
+      "num": 809,
+      "title": "Trở tay không kịp"
+    },
+    {
+      "num": 810,
+      "title": "Hộp cơm giao tới rồi"
+    },
+    {
+      "num": 811,
+      "title": "Bán sỉ cơm hộp"
+    },
+    {
+      "num": 812,
+      "title": "Luôn có kẻ muốn nôn hộp cơm"
+    },
+    {
+      "num": 813,
+      "title": "Mau ăn ngược hộp cơm lại đi!"
+    },
+    {
+      "num": 814,
+      "title": "Chúc quý khách dùng bữa vui vẻ"
+    },
+    {
+      "num": 815,
+      "title": "Cơm hộp đã giao thì miễn đổi trả"
+    },
+    {
+      "num": 816,
+      "title": "Bạn bè quốc tế"
+    },
+    {
+      "num": 817,
+      "title": "Hoàng Kim"
+    },
+    {
+      "num": 818,
+      "title": "Tự Bạo Cũng Tính Là Truyền Thống Lưỡng Hà?"
+    },
+    {
+      "num": 819,
+      "title": "Sự sa ngã của Vua Vàng"
+    },
+    {
+      "num": 820,
+      "title": "Ta tuyệt đối không tin là nàng ấy!"
+    },
+    {
+      "num": 821,
+      "title": "Tụ tập gây rối"
+    },
+    {
+      "num": 822,
+      "title": "Ngọt đến mức này thì chết quách đi cho rồi!"
+    },
+    {
+      "num": 823,
+      "title": "Tòa Tháp Thông Thiên"
+    },
+    {
+      "num": 824,
+      "title": "Chó Điên Học Thuật"
+    },
+    {
+      "num": 825,
+      "title": "Sắp hết truyện rồi, xin chút vé tháng nhé"
+    },
+    {
+      "num": 826,
+      "title": "Kẻ biến thái chính là con đường tắt dẫn đến thành công"
+    },
+    {
+      "num": 827,
+      "title": "Cuối cùng cũng chơi hỏng rồi"
+    },
+    {
+      "num": 828,
+      "title": "Kẻ phản bội đang ngồi ngay ba hàng ghế đầu!"
+    },
+    {
+      "num": 829,
+      "title": "Xin vé tháng! Thị trường phiên thứ Hai chắc chắn tăng!"
+    },
+    {
+      "num": 830,
+      "title": "Xin vé tháng! Thị trường chứng khoán thứ Ba lại tăng điểm!"
+    },
+    {
+      "num": 831,
+      "title": "Xin phiếu tháng! Chúc cổ phiếu đồng loạt tăng trần!"
+    },
+    {
+      "num": 832,
+      "title": "Không nói nhiều nữa, thị trường chứng khoán nhất định tăng!"
+    },
+    {
+      "num": 833,
+      "title": "Ta đâu có mua cổ phiếu, ta chỉ đang cầu phúc cho mọi người thôi"
+    },
+    {
+      "num": 834,
+      "title": "Quả nhiên là con ruột"
+    },
+    {
+      "num": 835,
+      "title": "Tích sức"
+    },
+    {
+      "num": 836,
+      "title": "Chơi cha"
+    },
+    {
+      "num": 837,
+      "title": "Rồi nàng chết luôn?"
+    },
+    {
+      "num": 838,
+      "title": "Đẹp trai không quá một chương"
+    },
+    {
+      "num": 839,
+      "title": "Ừm, sắp hết truyện rồi đấy"
+    },
+    {
+      "num": 840,
+      "title": "Không chịu uống rượu mời"
+    },
+    {
+      "num": 841,
+      "title": "Ngại quá, ta bỏ xu vào rồi"
+    },
+    {
+      "num": 842,
+      "title": "Ta chính là muốn cày điểm phong cách!"
+    },
+    {
+      "num": 843,
+      "title": "Thời khắc cuối cùng"
+    },
+    {
+      "num": 844,
+      "title": "Ta thích cách này hơn"
+    },
+    {
+      "num": 845,
+      "title": "Không nỡ nói lời từ biệt"
+    },
+    {
+      "num": 846,
+      "title": "Hồi kết"
+    },
+    {
+      "num": 847,
+      "title": "Sau này, những người mở đường cho thế giới mới"
+    },
+    {
+      "num": 848,
+      "title": "Những người sau này"
+    },
+    {
+      "num": 849,
+      "title": "Gặp lại"
+    }
+  ],
+  "slug": "linh_kiem_son",
+  "title": "Từng Có Tòa Linh Kiếm Sơn",
+  "author": "Quốc Vương Bệ Hạ",
+  "synopsis": "Vương Lục mang linh căn hiếm đến Linh Kiếm Phái cầu tiên, nhưng sư phụ chẳng đáng tin, đồng môn thì kỳ quặc. Hắn chuyên lách luật, phá khuôn mẫu, giễu nhại những quy tắc tu tiên quen thuộc, từ chuyện nhận đồ đệ đến đại hội các môn phái và cả bí cảnh Kiếm Trủng. Truyện tiên hiệp hài hước, giọng văn tếu táo, nhiều tình huống bất ngờ xen những mạch chính kịch về Cửu Châu và Ma Giới.",
+  "coverColor": "#6a5a8c"
+}
