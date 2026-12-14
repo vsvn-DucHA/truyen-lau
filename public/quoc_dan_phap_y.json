@@ -1,0 +1,5526 @@
+{
+  "totalChapters": 1379,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Chú mười bảy"
+    },
+    {
+      "num": 2,
+      "title": "Lão Holmes"
+    },
+    {
+      "num": 3,
+      "title": "Mở ba khoang"
+    },
+    {
+      "num": 4,
+      "title": "Di sản của chú mười bảy"
+    },
+    {
+      "num": 5,
+      "title": "Nghi phạm"
+    },
+    {
+      "num": 6,
+      "title": "Giám định dấu vân tay"
+    },
+    {
+      "num": 7,
+      "title": "Sông Đài Hà ôm ấp"
+    },
+    {
+      "num": 8,
+      "title": "So sánh dấu vân tay ngón giữa"
+    },
+    {
+      "num": 9,
+      "title": "Khám nghiệm dấu vết"
+    },
+    {
+      "num": 10,
+      "title": "Bảng xếp hạng chiến lực"
+    },
+    {
+      "num": 11,
+      "title": "Vụ cố ý gây thương tích"
+    },
+    {
+      "num": 12,
+      "title": "Chó Rottweiler"
+    },
+    {
+      "num": 13,
+      "title": "Ăn cỗ"
+    },
+    {
+      "num": 14,
+      "title": "Đừng giơ tay khi chụp ảnh"
+    },
+    {
+      "num": 15,
+      "title": "Đám tang bình lặng"
+    },
+    {
+      "num": 16,
+      "title": "Kiểm tra lại"
+    },
+    {
+      "num": 17,
+      "title": "Cộng điểm"
+    },
+    {
+      "num": 18,
+      "title": "Vụ trộm cắp có tổ chức"
+    },
+    {
+      "num": 19,
+      "title": "Không thể quá nhàn rỗi"
+    },
+    {
+      "num": 20,
+      "title": "Khám nghiệm hiện trường vụ án"
+    },
+    {
+      "num": 21,
+      "title": "Sợi lông này"
+    },
+    {
+      "num": 22,
+      "title": "Di vật của Tiết Minh"
+    },
+    {
+      "num": 23,
+      "title": "Cách chơi đặc biệt"
+    },
+    {
+      "num": 24,
+      "title": "Bắt đầu lại từ đầu"
+    },
+    {
+      "num": 25,
+      "title": "Lau đến phát cuồng"
+    },
+    {
+      "num": 26,
+      "title": "Tiếp tục cố gắng"
+    },
+    {
+      "num": 27,
+      "title": "Vụ án do người xa lạ gây ra"
+    },
+    {
+      "num": 28,
+      "title": "Phóng hỏa"
+    },
+    {
+      "num": 29,
+      "title": "Ghép án"
+    },
+    {
+      "num": 30,
+      "title": "Đội trưởng Ngụy là người đáng để kết giao"
+    },
+    {
+      "num": 31,
+      "title": "Thích phóng hỏa"
+    },
+    {
+      "num": 32,
+      "title": "Đi theo tôi"
+    },
+    {
+      "num": 33,
+      "title": "Bỏ xe"
+    },
+    {
+      "num": 34,
+      "title": "Để tôi gọi điện"
+    },
+    {
+      "num": 35,
+      "title": "Đích thân đi"
+    },
+    {
+      "num": 36,
+      "title": "Hermes phủ bột vàng"
+    },
+    {
+      "num": 37,
+      "title": "Thu thập chứng cứ"
+    },
+    {
+      "num": 38,
+      "title": "Chưa bị bắt"
+    },
+    {
+      "num": 39,
+      "title": "Đông như ong vỡ tổ"
+    },
+    {
+      "num": 40,
+      "title": "Vui ra mặt"
+    },
+    {
+      "num": 41,
+      "title": "Vụ mất tích 326"
+    },
+    {
+      "num": 42,
+      "title": "Có thích hợp không"
+    },
+    {
+      "num": 43,
+      "title": "Người Giang Thôn"
+    },
+    {
+      "num": 44,
+      "title": "Những gã bạn trai cũ"
+    },
+    {
+      "num": 45,
+      "title": "Người này có gì đó không ổn"
+    },
+    {
+      "num": 46,
+      "title": "Ngồi rình,"
+    },
+    {
+      "num": 47,
+      "title": "Thử sai"
+    },
+    {
+      "num": 48,
+      "title": "Cánh cửa kéo bằng gỗ"
+    },
+    {
+      "num": 49,
+      "title": "Giải cứu"
+    },
+    {
+      "num": 50,
+      "title": "Sống sót sau tai kiếp"
+    },
+    {
+      "num": 51,
+      "title": "Ác quỷ giữa nhân gian"
+    },
+    {
+      "num": 52,
+      "title": "Người cõi âm"
+    },
+    {
+      "num": 53,
+      "title": "Có thể phá án"
+    },
+    {
+      "num": 54,
+      "title": "Vật chứng vi lượng"
+    },
+    {
+      "num": 55,
+      "title": "Từ xưa đến nay, Hoa Sơn chỉ có một con đường"
+    },
+    {
+      "num": 56,
+      "title": "Tổng hợp lại, có thể kết luận như sau"
+    },
+    {
+      "num": 57,
+      "title": "Công lao"
+    },
+    {
+      "num": 58,
+      "title": "Đào xác"
+    },
+    {
+      "num": 59,
+      "title": "Họ Uông"
+    },
+    {
+      "num": 60,
+      "title": "Thản Nhiên"
+    },
+    {
+      "num": 61,
+      "title": "Tin vui (Chương 2)"
+    },
+    {
+      "num": 62,
+      "title": "Đã đến rồi thì làm luôn"
+    },
+    {
+      "num": 63,
+      "title": "Những ngày tháng bình yên"
+    },
+    {
+      "num": 64,
+      "title": "Khói lửa nhân gian"
+    },
+    {
+      "num": 65,
+      "title": "Khen thưởng"
+    },
+    {
+      "num": 66,
+      "title": "Xác chết trôi"
+    },
+    {
+      "num": 67,
+      "title": "Không yên tâm"
+    },
+    {
+      "num": 68,
+      "title": "Vết bầm xanh đen"
+    },
+    {
+      "num": 69,
+      "title": "Tìm người"
+    },
+    {
+      "num": 70,
+      "title": "Quả hạch của Scrat"
+    },
+    {
+      "num": 71,
+      "title": "Chi Bằng Trở Về"
+    },
+    {
+      "num": 72,
+      "title": "Vụ cướp tiệm thuốc lá"
+    },
+    {
+      "num": 73,
+      "title": "Chướng ngại vật"
+    },
+    {
+      "num": 74,
+      "title": "Xác định nguồn gốc"
+    },
+    {
+      "num": 75,
+      "title": "Dao găm"
+    },
+    {
+      "num": 76,
+      "title": "Hai tay ôm đầu"
+    },
+    {
+      "num": 77,
+      "title": "Đổi mới cách làm"
+    },
+    {
+      "num": 78,
+      "title": "Phản xạ tia cực tím"
+    },
+    {
+      "num": 79,
+      "title": "Bầu không khí yên bình"
+    },
+    {
+      "num": 80,
+      "title": "Kẻ lì lợm"
+    },
+    {
+      "num": 81,
+      "title": "Trả lại tang vật"
+    },
+    {
+      "num": 82,
+      "title": "Chuyên gia có sở trường đặc biệt về dấu vân tay"
+    },
+    {
+      "num": 83,
+      "title": "Xác định là cùng một người"
+    },
+    {
+      "num": 84,
+      "title": "Đã khiến người ta đau đầu từ lâu"
+    },
+    {
+      "num": 85,
+      "title": "Cốt lõi"
+    },
+    {
+      "num": 86,
+      "title": "Lời tác giả khi truyện lên kệ"
+    },
+    {
+      "num": 87,
+      "title": "Thành quả phá án"
+    },
+    {
+      "num": 88,
+      "title": "Chuyện gì ấy nhỉ"
+    },
+    {
+      "num": 89,
+      "title": "Ngày mai sẽ rõ"
+    },
+    {
+      "num": 90,
+      "title": "Cuốn hồ sơ trắng"
+    },
+    {
+      "num": 91,
+      "title": "Gió nổi lên rồi"
+    },
+    {
+      "num": 92,
+      "title": "Tôi đợi anh"
+    },
+    {
+      "num": 93,
+      "title": "Nhóm trao đổi dấu vân tay tỉnh Sơn Nam"
+    },
+    {
+      "num": 94,
+      "title": "Quả báo"
+    },
+    {
+      "num": 95,
+      "title": "Nổi Da Gà"
+    },
+    {
+      "num": 96,
+      "title": "Kiên trì truy tìm"
+    },
+    {
+      "num": 97,
+      "title": "Bố đi đâu?"
+    },
+    {
+      "num": 98,
+      "title": ""
+    },
+    {
+      "num": 99,
+      "title": "Nơi thích hợp để giết người"
+    },
+    {
+      "num": 100,
+      "title": "Vật bị găm trong vách đá"
+    },
+    {
+      "num": 101,
+      "title": "Vụ án liên quan đến súng"
+    },
+    {
+      "num": 102,
+      "title": "Con đường nhỏ"
+    },
+    {
+      "num": 103,
+      "title": "Tan băng"
+    },
+    {
+      "num": 104,
+      "title": "Dáng người cao gầy"
+    },
+    {
+      "num": 105,
+      "title": "Lại là dân phượt"
+    },
+    {
+      "num": 106,
+      "title": "Hang mộ"
+    },
+    {
+      "num": 107,
+      "title": "Ghép xương người"
+    },
+    {
+      "num": 108,
+      "title": "Phát hiện"
+    },
+    {
+      "num": 109,
+      "title": "Điều tra rà soát"
+    },
+    {
+      "num": 110,
+      "title": "Hormone chết người"
+    },
+    {
+      "num": 111,
+      "title": "Nhân chứng tận mắt"
+    },
+    {
+      "num": 112,
+      "title": "Những tay thợ săn"
+    },
+    {
+      "num": 113,
+      "title": "Cú lắc người chết chóc"
+    },
+    {
+      "num": 114,
+      "title": "Cái bẫy"
+    },
+    {
+      "num": 115,
+      "title": "Đồ yếu nhớt"
+    },
+    {
+      "num": 116,
+      "title": "Coi nhẹ sống chết"
+    },
+    {
+      "num": 117,
+      "title": "Đừng mổ tôi"
+    },
+    {
+      "num": 118,
+      "title": "Mệt mỏi"
+    },
+    {
+      "num": 119,
+      "title": "Làm việc cho tốt"
+    },
+    {
+      "num": 120,
+      "title": "Chiếc hộp"
+    },
+    {
+      "num": 121,
+      "title": "Tình cha như núi"
+    },
+    {
+      "num": 122,
+      "title": "Trùng hợp thế này sao"
+    },
+    {
+      "num": 123,
+      "title": "Ngựa quý"
+    },
+    {
+      "num": 124,
+      "title": "Thiên hạ không trộm cắp"
+    },
+    {
+      "num": 125,
+      "title": "Cùng một thế giới"
+    },
+    {
+      "num": 126,
+      "title": "Giới hạn trên"
+    },
+    {
+      "num": 127,
+      "title": "Tóm gọn cả ổ"
+    },
+    {
+      "num": 128,
+      "title": "Bắt lợn"
+    },
+    {
+      "num": 129,
+      "title": "Những ngày tháng bình yên"
+    },
+    {
+      "num": 130,
+      "title": "Phân tích vết máu"
+    },
+    {
+      "num": 131,
+      "title": "Lên tiếng thay người bị thương"
+    },
+    {
+      "num": 132,
+      "title": "Đi công tác"
+    },
+    {
+      "num": 133,
+      "title": "Thu thập chứng cứ tại hiện trường"
+    },
+    {
+      "num": 134,
+      "title": "Ai cũng ngốc cả"
+    },
+    {
+      "num": 135,
+      "title": "Dựng Lại Hiện Trường"
+    },
+    {
+      "num": 136,
+      "title": "Đẳng cấp cao"
+    },
+    {
+      "num": 137,
+      "title": "Rất hợp lý"
+    },
+    {
+      "num": 138,
+      "title": "Mổ xác"
+    },
+    {
+      "num": 139,
+      "title": "Truy tìm"
+    },
+    {
+      "num": 140,
+      "title": "Khép lại vụ án"
+    },
+    {
+      "num": 141,
+      "title": "Xếp vàng thỏi"
+    },
+    {
+      "num": 142,
+      "title": "Lừa đảo thông thường"
+    },
+    {
+      "num": 143,
+      "title": "Nhập kho"
+    },
+    {
+      "num": 144,
+      "title": "Muốn góp vốn không?"
+    },
+    {
+      "num": 145,
+      "title": "Vụ án tha hồ mà phá"
+    },
+    {
+      "num": 146,
+      "title": "Dấu chân"
+    },
+    {
+      "num": 147,
+      "title": "Kẻ tình nghi nằm ngoài tầm mắt"
+    },
+    {
+      "num": 148,
+      "title": "Giăng một mẻ lưới trời"
+    },
+    {
+      "num": 149,
+      "title": "Chuyên gia dấu chân"
+    },
+    {
+      "num": 150,
+      "title": "Biết điều, hiểu chuyện (Ba chương liên tiếp)"
+    },
+    {
+      "num": 151,
+      "title": "Nguy hiểm"
+    },
+    {
+      "num": 152,
+      "title": "Rơi từ trên cao"
+    },
+    {
+      "num": 153,
+      "title": "Cách thức tử vong"
+    },
+    {
+      "num": 154,
+      "title": "Quét sạch hiện trường"
+    },
+    {
+      "num": 155,
+      "title": "Bóng đèn"
+    },
+    {
+      "num": 156,
+      "title": "Dấu chân"
+    },
+    {
+      "num": 157,
+      "title": "Giày thể thao"
+    },
+    {
+      "num": 158,
+      "title": "KPMG"
+    },
+    {
+      "num": 159,
+      "title": "Hung khí"
+    },
+    {
+      "num": 160,
+      "title": "Ngã rẽ"
+    },
+    {
+      "num": 161,
+      "title": "Người này!"
+    },
+    {
+      "num": 162,
+      "title": "Giở trò với người khác"
+    },
+    {
+      "num": 163,
+      "title": "Báo động"
+    },
+    {
+      "num": 164,
+      "title": "Tổng lực xuất kích"
+    },
+    {
+      "num": 165,
+      "title": "Một bức ảnh phá án"
+    },
+    {
+      "num": 166,
+      "title": "Phương xa"
+    },
+    {
+      "num": 167,
+      "title": "Bình an vô sự, lập công nơi tuyến đầu"
+    },
+    {
+      "num": 168,
+      "title": "Thực chiến"
+    },
+    {
+      "num": 169,
+      "title": "Vụ án thật sự"
+    },
+    {
+      "num": 170,
+      "title": "Xem thử vụ án"
+    },
+    {
+      "num": 171,
+      "title": "Tâm trí bay xa"
+    },
+    {
+      "num": 172,
+      "title": "Quyết đoán, nhanh gọn"
+    },
+    {
+      "num": 173,
+      "title": "Than hóa"
+    },
+    {
+      "num": 174,
+      "title": "Nguyên nhân tử vong"
+    },
+    {
+      "num": 175,
+      "title": "Nhà sập, mái đổ"
+    },
+    {
+      "num": 176,
+      "title": "Gầy yếu"
+    },
+    {
+      "num": 177,
+      "title": "Khép lại vụ án"
+    },
+    {
+      "num": 178,
+      "title": "Lần theo hồ sơ cũ"
+    },
+    {
+      "num": 179,
+      "title": "Những manh mối cơ bản của vụ án"
+    },
+    {
+      "num": 180,
+      "title": "Danh sách nghi phạm"
+    },
+    {
+      "num": 181,
+      "title": "Kết thúc"
+    },
+    {
+      "num": 182,
+      "title": "Phân công hợp tác"
+    },
+    {
+      "num": 183,
+      "title": "Nghề cũ"
+    },
+    {
+      "num": 184,
+      "title": "Chiêu này hay đấy"
+    },
+    {
+      "num": 185,
+      "title": "Muôn vàn cảm xúc"
+    },
+    {
+      "num": 186,
+      "title": "Đau buồn"
+    },
+    {
+      "num": 187,
+      "title": "Nước rút, xác người lộ diện"
+    },
+    {
+      "num": 188,
+      "title": "Gãy xương"
+    },
+    {
+      "num": 189,
+      "title": "Nguồn gốc thi thể"
+    },
+    {
+      "num": 190,
+      "title": "Đánh số"
+    },
+    {
+      "num": 191,
+      "title": "Mã số 1"
+    },
+    {
+      "num": 192,
+      "title": "Hương"
+    },
+    {
+      "num": 193,
+      "title": "Đẹp Và Xấu"
+    },
+    {
+      "num": 194,
+      "title": "Tìm ra quy luật từ những điều tưởng chừng hỗn loạn"
+    },
+    {
+      "num": 195,
+      "title": "Tìm đầu mối"
+    },
+    {
+      "num": 196,
+      "title": "Vẽ bản đồ"
+    },
+    {
+      "num": 197,
+      "title": "Trong vòng bảy bước"
+    },
+    {
+      "num": 198,
+      "title": "Áo giáp"
+    },
+    {
+      "num": 199,
+      "title": "Bất thường"
+    },
+    {
+      "num": 200,
+      "title": "Nhìn lại"
+    },
+    {
+      "num": 201,
+      "title": "Thăm nom"
+    },
+    {
+      "num": 202,
+      "title": "Thấu hiểu"
+    },
+    {
+      "num": 203,
+      "title": "Độ khó vừa đủ"
+    },
+    {
+      "num": 204,
+      "title": "Tiến lên"
+    },
+    {
+      "num": 205,
+      "title": "Có lời đồn nhưng chưa được xác thực"
+    },
+    {
+      "num": 206,
+      "title": "Hướng điều tra"
+    },
+    {
+      "num": 207,
+      "title": "Chia người"
+    },
+    {
+      "num": 208,
+      "title": "Thay đổi"
+    },
+    {
+      "num": 209,
+      "title": "Một mình cân cả thiên hạ"
+    },
+    {
+      "num": 210,
+      "title": "Bản tính"
+    },
+    {
+      "num": 211,
+      "title": "Bắt quả tang"
+    },
+    {
+      "num": 212,
+      "title": "Bán Đồ Ăn Cắp"
+    },
+    {
+      "num": 213,
+      "title": "Đối tượng không xác định"
+    },
+    {
+      "num": 214,
+      "title": "Bảo vệ"
+    },
+    {
+      "num": 215,
+      "title": "Đặc biệt"
+    },
+    {
+      "num": 216,
+      "title": "Khu nhà ở gia đình Kiến Nguyên"
+    },
+    {
+      "num": 217,
+      "title": "Mở khóa"
+    },
+    {
+      "num": 218,
+      "title": "Viên Ngữ Đường"
+    },
+    {
+      "num": 219,
+      "title": "Hang Động Rèm Máu"
+    },
+    {
+      "num": 220,
+      "title": "Bằng chứng ngoại phạm"
+    },
+    {
+      "num": 221,
+      "title": "Hai hướng điều tra"
+    },
+    {
+      "num": 222,
+      "title": "Tuyệt kỹ kết liễu"
+    },
+    {
+      "num": 223,
+      "title": "Đột phá"
+    },
+    {
+      "num": 224,
+      "title": "Tôi biết"
+    },
+    {
+      "num": 225,
+      "title": "Giám định chữ viết"
+    },
+    {
+      "num": 226,
+      "title": "Chép 10 lần"
+    },
+    {
+      "num": 227,
+      "title": "Nhịp độ"
+    },
+    {
+      "num": 228,
+      "title": "Nước đã rút, chân tướng cũng lộ diện"
+    },
+    {
+      "num": 229,
+      "title": "Nhập môn"
+    },
+    {
+      "num": 230,
+      "title": "Duy Vật"
+    },
+    {
+      "num": 231,
+      "title": "Con khỉ"
+    },
+    {
+      "num": 232,
+      "title": "Chiếc lồng trống không"
+    },
+    {
+      "num": 233,
+      "title": "Đôi chân của cô ta"
+    },
+    {
+      "num": 234,
+      "title": "Thả khỉ"
+    },
+    {
+      "num": 235,
+      "title": "Hệ thống camera giám sát"
+    },
+    {
+      "num": 236,
+      "title": "Nói tiếp chuyện hôm qua"
+    },
+    {
+      "num": 237,
+      "title": "Nhắm mắt làm ngơ"
+    },
+    {
+      "num": 238,
+      "title": "Mất liên lạc"
+    },
+    {
+      "num": 239,
+      "title": "Chi viện"
+    },
+    {
+      "num": 240,
+      "title": "Chuyện lớn chuyện nhỏ đều tự tay lo liệu"
+    },
+    {
+      "num": 241,
+      "title": "Chuyển hướng"
+    },
+    {
+      "num": 242,
+      "title": "Rút nước"
+    },
+    {
+      "num": 243,
+      "title": "Đi xuống"
+    },
+    {
+      "num": 244,
+      "title": "Thi thể thứ hai"
+    },
+    {
+      "num": 245,
+      "title": "Phân loại rác"
+    },
+    {
+      "num": 246,
+      "title": "Háo hức muốn thử"
+    },
+    {
+      "num": 247,
+      "title": "Đốt ở nhiệt độ thấp"
+    },
+    {
+      "num": 248,
+      "title": "Một xe đầy người"
+    },
+    {
+      "num": 249,
+      "title": "Hiệu ứng nhiệt"
+    },
+    {
+      "num": 250,
+      "title": "Khoanh vùng"
+    },
+    {
+      "num": 251,
+      "title": "Nguồn thi thể"
+    },
+    {
+      "num": 252,
+      "title": "Lưỡi cưa"
+    },
+    {
+      "num": 253,
+      "title": "Thuyết phục"
+    },
+    {
+      "num": 254,
+      "title": "Nhà của hắn"
+    },
+    {
+      "num": 255,
+      "title": "Điểm phục vụ"
+    },
+    {
+      "num": 256,
+      "title": "Phát hiện"
+    },
+    {
+      "num": 257,
+      "title": "Sức cùng lực kiệt"
+    },
+    {
+      "num": 258,
+      "title": "Nuối tiếc"
+    },
+    {
+      "num": 259,
+      "title": "Một ngày bận rộn"
+    },
+    {
+      "num": 260,
+      "title": "Lạnh lùng vô tình"
+    },
+    {
+      "num": 261,
+      "title": "Nhờ cậy anh"
+    },
+    {
+      "num": 262,
+      "title": "Vui vẻ"
+    },
+    {
+      "num": 263,
+      "title": "Sự khác biệt giữa hai thế giới"
+    },
+    {
+      "num": 264,
+      "title": "Vụ án cực khó"
+    },
+    {
+      "num": 265,
+      "title": "Sự khan hiếm"
+    },
+    {
+      "num": 266,
+      "title": "Lộ ra hàng loạt sơ hở"
+    },
+    {
+      "num": 267,
+      "title": "Không thể nào là thật chứ?"
+    },
+    {
+      "num": 268,
+      "title": "Áo dính máu và hung khí"
+    },
+    {
+      "num": 269,
+      "title": "Làm thêm vài vụ án"
+    },
+    {
+      "num": 270,
+      "title": "Làm cho tốt"
+    },
+    {
+      "num": 271,
+      "title": "Đồ ăn giao tận nơi"
+    },
+    {
+      "num": 272,
+      "title": "Bí mật"
+    },
+    {
+      "num": 273,
+      "title": "Mảnh xương cháy sót lại"
+    },
+    {
+      "num": 274,
+      "title": "Tỷ Lệ Co Rút"
+    },
+    {
+      "num": 275,
+      "title": "Đầu lân"
+    },
+    {
+      "num": 276,
+      "title": "Khu dân cư Cảnh Lĩnh"
+    },
+    {
+      "num": 277,
+      "title": "Đến ngay"
+    },
+    {
+      "num": 278,
+      "title": "Hoàng hôn nhuốm máu"
+    },
+    {
+      "num": 279,
+      "title": "Chấm điểm"
+    },
+    {
+      "num": 280,
+      "title": "Tóm gọn"
+    },
+    {
+      "num": 281,
+      "title": "Tỏa sáng"
+    },
+    {
+      "num": 282,
+      "title": "Đơn thuần"
+    },
+    {
+      "num": 283,
+      "title": "Kiên nhẫn"
+    },
+    {
+      "num": 284,
+      "title": "Đọc hồ sơ"
+    },
+    {
+      "num": 285,
+      "title": "Điểm đến"
+    },
+    {
+      "num": 286,
+      "title": "Điều tra bí mật"
+    },
+    {
+      "num": 287,
+      "title": "Nhảy"
+    },
+    {
+      "num": 288,
+      "title": "Ông chủ lò mổ."
+    },
+    {
+      "num": 289,
+      "title": "Áo Máu"
+    },
+    {
+      "num": 290,
+      "title": "Bắn tung tóe"
+    },
+    {
+      "num": 291,
+      "title": "Camera giám sát ở thôn Giang"
+    },
+    {
+      "num": 292,
+      "title": "Bao Người"
+    },
+    {
+      "num": 293,
+      "title": "Đứng đầu bảng"
+    },
+    {
+      "num": 294,
+      "title": "Vịt"
+    },
+    {
+      "num": 295,
+      "title": "Tung hoa"
+    },
+    {
+      "num": 296,
+      "title": "Vây xem"
+    },
+    {
+      "num": 297,
+      "title": "Lại lên đường"
+    },
+    {
+      "num": 298,
+      "title": "Bắt quả tang tại trận"
+    },
+    {
+      "num": 299,
+      "title": "Những chi tiết nhỏ"
+    },
+    {
+      "num": 300,
+      "title": "Bột mực"
+    },
+    {
+      "num": 301,
+      "title": "Tóc ngắn, có vết sẹo"
+    },
+    {
+      "num": 302,
+      "title": "Thời thế đã đổi"
+    },
+    {
+      "num": 303,
+      "title": "Ăn mừng chiến công"
+    },
+    {
+      "num": 304,
+      "title": "Kẻ chinh phục"
+    },
+    {
+      "num": 305,
+      "title": "Không hề dễ dàng"
+    },
+    {
+      "num": 306,
+      "title": "Nhiệt độ"
+    },
+    {
+      "num": 307,
+      "title": "Phương trình hồi quy"
+    },
+    {
+      "num": 308,
+      "title": ""
+    },
+    {
+      "num": 309,
+      "title": "Níu Giữ Tuổi Thanh Xuân"
+    },
+    {
+      "num": 310,
+      "title": "Tổng kết"
+    },
+    {
+      "num": 311,
+      "title": "Tăng độ khó"
+    },
+    {
+      "num": 312,
+      "title": "Tự phân chia nhiệm vụ"
+    },
+    {
+      "num": 313,
+      "title": "Chi phí thấp nhất"
+    },
+    {
+      "num": 314,
+      "title": "Camera giám sát"
+    },
+    {
+      "num": 315,
+      "title": "Thúc đẩy tiến độ."
+    },
+    {
+      "num": 316,
+      "title": ""
+    },
+    {
+      "num": 317,
+      "title": "Vụ án năm xưa"
+    },
+    {
+      "num": 318,
+      "title": "Chuyện cũ"
+    },
+    {
+      "num": 319,
+      "title": "Mở khóa một kỹ năng"
+    },
+    {
+      "num": 320,
+      "title": "Vẻ đẹp của dấu vân tay"
+    },
+    {
+      "num": 321,
+      "title": "Huy chương"
+    },
+    {
+      "num": 322,
+      "title": "Cha con"
+    },
+    {
+      "num": 323,
+      "title": "Đừng để nguội mất"
+    },
+    {
+      "num": 324,
+      "title": "Trò chơi nhập vai phá án"
+    },
+    {
+      "num": 325,
+      "title": "Ấm áp"
+    },
+    {
+      "num": 326,
+      "title": "Giám định dấu vết công cụ"
+    },
+    {
+      "num": 327,
+      "title": "Kém tài"
+    },
+    {
+      "num": 328,
+      "title": "Tự do"
+    },
+    {
+      "num": 329,
+      "title": ""
+    },
+    {
+      "num": 330,
+      "title": "Tố giác"
+    },
+    {
+      "num": 331,
+      "title": "Dao Hằn"
+    },
+    {
+      "num": 332,
+      "title": "Trương Hạng"
+    },
+    {
+      "num": 333,
+      "title": "Đổi mục tiêu"
+    },
+    {
+      "num": 334,
+      "title": "Cỗ máy thu hoạch hàng loạt cấp địa ngục"
+    },
+    {
+      "num": 335,
+      "title": "Học vấn"
+    },
+    {
+      "num": 336,
+      "title": "Tôi hung dữ lắm đấy"
+    },
+    {
+      "num": 337,
+      "title": "Dọn dẹp"
+    },
+    {
+      "num": 338,
+      "title": "Đội Cảnh sát hình sự huyện"
+    },
+    {
+      "num": 339,
+      "title": "Đội nhỏ"
+    },
+    {
+      "num": 340,
+      "title": "Trộm cừu"
+    },
+    {
+      "num": 341,
+      "title": "Con đường ở thôn Giang"
+    },
+    {
+      "num": 342,
+      "title": "Quá vô lý"
+    },
+    {
+      "num": 343,
+      "title": "Kẻ trộm trong làng"
+    },
+    {
+      "num": 344,
+      "title": "Cố định chứng cứ"
+    },
+    {
+      "num": 345,
+      "title": "Vụ đầu độc"
+    },
+    {
+      "num": 346,
+      "title": "Liều lượng nhỏ"
+    },
+    {
+      "num": 347,
+      "title": "Lên đường"
+    },
+    {
+      "num": 348,
+      "title": "Nhóm chuyên gia"
+    },
+    {
+      "num": 349,
+      "title": "Chỉ huy"
+    },
+    {
+      "num": 350,
+      "title": "Tìm kiếm những vụ án cũ"
+    },
+    {
+      "num": 351,
+      "title": "Dấu vết giống nhau"
+    },
+    {
+      "num": 352,
+      "title": "Đồng ý"
+    },
+    {
+      "num": 353,
+      "title": "Tấn công"
+    },
+    {
+      "num": 354,
+      "title": "Triệt phá đường dây buôn người"
+    },
+    {
+      "num": 355,
+      "title": "Khép lại vụ án"
+    },
+    {
+      "num": 356,
+      "title": "Tuyên truyền"
+    },
+    {
+      "num": 357,
+      "title": "Tiền giả"
+    },
+    {
+      "num": 358,
+      "title": "Người tiêu dùng"
+    },
+    {
+      "num": 359,
+      "title": "Chế độ tự lái"
+    },
+    {
+      "num": 360,
+      "title": "Chủ động xin đi"
+    },
+    {
+      "num": 361,
+      "title": "Chính xác"
+    },
+    {
+      "num": 362,
+      "title": "Vụ thảm sát"
+    },
+    {
+      "num": 363,
+      "title": "Nói chuyện trước đã"
+    },
+    {
+      "num": 364,
+      "title": "Dần dần vượt quá phạm vi"
+    },
+    {
+      "num": 365,
+      "title": "Toàn là sự thật"
+    },
+    {
+      "num": 366,
+      "title": "Chi tiết"
+    },
+    {
+      "num": 367,
+      "title": "Hướng điều tra"
+    },
+    {
+      "num": 368,
+      "title": "Tin anh ấy"
+    },
+    {
+      "num": 369,
+      "title": "Truy đuổi kẻ trốn chạy"
+    },
+    {
+      "num": 370,
+      "title": "Người thứ tư"
+    },
+    {
+      "num": 371,
+      "title": "Khép lại vụ án"
+    },
+    {
+      "num": 372,
+      "title": "Hàng Tết"
+    },
+    {
+      "num": 373,
+      "title": "Khám nghiệm tử thi"
+    },
+    {
+      "num": 374,
+      "title": "Luôn Có Một Cách Phù Hợp Với Hắn"
+    },
+    {
+      "num": 375,
+      "title": "Dấu vết"
+    },
+    {
+      "num": 376,
+      "title": "Bắt người"
+    },
+    {
+      "num": 377,
+      "title": "Cần một môi trường an toàn"
+    },
+    {
+      "num": 378,
+      "title": "Vận chuyển"
+    },
+    {
+      "num": 379,
+      "title": "Cuối cùng, camera giám sát vẫn phải gánh hết mọi chuyện"
+    },
+    {
+      "num": 380,
+      "title": "Chuỗi vận chuyển"
+    },
+    {
+      "num": 381,
+      "title": "Không hề tương xứng"
+    },
+    {
+      "num": 382,
+      "title": "Chú Bảy"
+    },
+    {
+      "num": 383,
+      "title": "Khám nghiệm nhà để xe"
+    },
+    {
+      "num": 384,
+      "title": "Tết Nguyên Đán"
+    },
+    {
+      "num": 385,
+      "title": "Biểu diễn"
+    },
+    {
+      "num": 386,
+      "title": "Bắt đầu vụ án mới"
+    },
+    {
+      "num": 387,
+      "title": "Những thay đổi"
+    },
+    {
+      "num": 388,
+      "title": "Bàn bạc"
+    },
+    {
+      "num": 389,
+      "title": "Anh gọi điện cho ông ấy đi"
+    },
+    {
+      "num": 390,
+      "title": "Không Có Hiện Trường"
+    },
+    {
+      "num": 391,
+      "title": "Bố trí lực lượng"
+    },
+    {
+      "num": 392,
+      "title": "Thói xa xỉ"
+    },
+    {
+      "num": 393,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 394,
+      "title": "Mở túi xác"
+    },
+    {
+      "num": 395,
+      "title": "Tiếp tục tìm kiếm"
+    },
+    {
+      "num": 396,
+      "title": "Nhiều hơn nữa"
+    },
+    {
+      "num": 397,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 398,
+      "title": "Mạnh dạn đặt giả thuyết"
+    },
+    {
+      "num": 399,
+      "title": "Cẩn thận xác minh"
+    },
+    {
+      "num": 400,
+      "title": "Chỉ còn một bước cuối cùng"
+    },
+    {
+      "num": 401,
+      "title": "Quả đá phạt trực tiếp"
+    },
+    {
+      "num": 402,
+      "title": "Bàn Nguyên Thôn"
+    },
+    {
+      "num": 403,
+      "title": "Căng thẳng"
+    },
+    {
+      "num": 404,
+      "title": "Quá lâu rồi"
+    },
+    {
+      "num": 405,
+      "title": "Xin phép đột kích"
+    },
+    {
+      "num": 406,
+      "title": "Úp người vào tường"
+    },
+    {
+      "num": 407,
+      "title": "Lục soát"
+    },
+    {
+      "num": 408,
+      "title": "Người đã khuất, chuyện đã qua"
+    },
+    {
+      "num": 409,
+      "title": "Người sống vẫn cứ tiếp bước"
+    },
+    {
+      "num": 410,
+      "title": "Huyện Miêu Hà"
+    },
+    {
+      "num": 411,
+      "title": "Ước nguyện"
+    },
+    {
+      "num": 412,
+      "title": "Cùng chó phá án"
+    },
+    {
+      "num": 413,
+      "title": "Hoa Quế"
+    },
+    {
+      "num": 414,
+      "title": "Ra tay sấm sét"
+    },
+    {
+      "num": 415,
+      "title": "Phá án"
+    },
+    {
+      "num": 416,
+      "title": "Truy tìm"
+    },
+    {
+      "num": 417,
+      "title": "Sắp sửa sáng tỏ"
+    },
+    {
+      "num": 418,
+      "title": "Một quả bom lớn"
+    },
+    {
+      "num": 419,
+      "title": "Dụng tâm"
+    },
+    {
+      "num": 420,
+      "title": "Đừng quên mục đích ban đầu"
+    },
+    {
+      "num": 421,
+      "title": "Ý chí không đổi"
+    },
+    {
+      "num": 422,
+      "title": "Ai cũng biết"
+    },
+    {
+      "num": 423,
+      "title": "Đáng tin cậy"
+    },
+    {
+      "num": 424,
+      "title": ""
+    },
+    {
+      "num": 425,
+      "title": "Có cả yếu tố may mắn"
+    },
+    {
+      "num": 426,
+      "title": "Quế Hoa"
+    },
+    {
+      "num": 427,
+      "title": "Không dễ dàng chút nào"
+    },
+    {
+      "num": 428,
+      "title": "Đưa bọn họ lên đường"
+    },
+    {
+      "num": 429,
+      "title": "Rút về"
+    },
+    {
+      "num": 430,
+      "title": "Xác chết vô danh 122"
+    },
+    {
+      "num": 431,
+      "title": "Nguyên bản như thật"
+    },
+    {
+      "num": 432,
+      "title": "Cuộc gặp gỡ từ hai phía"
+    },
+    {
+      "num": 433,
+      "title": "Hơi chua một chút"
+    },
+    {
+      "num": 434,
+      "title": "Phần mở đầu"
+    },
+    {
+      "num": 435,
+      "title": "Sớm nghe đạo"
+    },
+    {
+      "num": 436,
+      "title": "Bên lề xã hội"
+    },
+    {
+      "num": 437,
+      "title": "Vòng đầu tiên"
+    },
+    {
+      "num": 438,
+      "title": "Tinh nhuệ xuất chiến"
+    },
+    {
+      "num": 439,
+      "title": "Đã bàn bạc xong"
+    },
+    {
+      "num": 440,
+      "title": "Bình thản"
+    },
+    {
+      "num": 441,
+      "title": "Hoảng hốt"
+    },
+    {
+      "num": 442,
+      "title": "Suy đoán sơ bộ"
+    },
+    {
+      "num": 443,
+      "title": "Trở về đội"
+    },
+    {
+      "num": 444,
+      "title": "Súng bắn đinh"
+    },
+    {
+      "num": 445,
+      "title": "Cây đinh"
+    },
+    {
+      "num": 446,
+      "title": "Song song tiến hành"
+    },
+    {
+      "num": 447,
+      "title": "Thiên la địa võng"
+    },
+    {
+      "num": 448,
+      "title": "Đài truyền hình vệ tinh"
+    },
+    {
+      "num": 449,
+      "title": "Nỗi chua xót"
+    },
+    {
+      "num": 450,
+      "title": "Kết thúc"
+    },
+    {
+      "num": 451,
+      "title": "Lập công"
+    },
+    {
+      "num": 452,
+      "title": "Chỉ có vậy thôi"
+    },
+    {
+      "num": 453,
+      "title": "Truy tìm dấu vết"
+    },
+    {
+      "num": 454,
+      "title": "Mái ấm nhỏ"
+    },
+    {
+      "num": 455,
+      "title": "Ngày hội rước thần"
+    },
+    {
+      "num": 456,
+      "title": "Vụ nổ ở nhà ga"
+    },
+    {
+      "num": 457,
+      "title": "Treo chuông vào cổ mèo"
+    },
+    {
+      "num": 458,
+      "title": "Loại trừ tất cả những khả năng không thể xảy ra"
+    },
+    {
+      "num": 459,
+      "title": ""
+    },
+    {
+      "num": 460,
+      "title": "Nâng cấp"
+    },
+    {
+      "num": 461,
+      "title": "Đã đứng rất lâu"
+    },
+    {
+      "num": 462,
+      "title": "Kẻ hưởng lợi"
+    },
+    {
+      "num": 463,
+      "title": "Kẻ ăn thịt người"
+    },
+    {
+      "num": 464,
+      "title": "Mọi chuyện đều ổn"
+    },
+    {
+      "num": 465,
+      "title": "Ngôi miếu nhỏ"
+    },
+    {
+      "num": 466,
+      "title": "Ném đá dò đường"
+    },
+    {
+      "num": 467,
+      "title": "Nhìn chân đi"
+    },
+    {
+      "num": 468,
+      "title": "Yêu Sinh Hận"
+    },
+    {
+      "num": 469,
+      "title": "Tâm đầu ý hợp"
+    },
+    {
+      "num": 470,
+      "title": ""
+    },
+    {
+      "num": 471,
+      "title": "Lời khen xuất phát từ tận đáy lòng"
+    },
+    {
+      "num": 472,
+      "title": "Truy Tìm Ngọn Nguồn"
+    },
+    {
+      "num": 473,
+      "title": "Đến lúc đó rồi tính"
+    },
+    {
+      "num": 474,
+      "title": "Không nói khoác"
+    },
+    {
+      "num": 475,
+      "title": "Hướng phá án"
+    },
+    {
+      "num": 476,
+      "title": "Ngày cuối cùng"
+    },
+    {
+      "num": 477,
+      "title": "Đã cố gắng hết sức"
+    },
+    {
+      "num": 478,
+      "title": "Đào mộ"
+    },
+    {
+      "num": 479,
+      "title": "Lập án."
+    },
+    {
+      "num": 480,
+      "title": "Ai cũng khó cả"
+    },
+    {
+      "num": 481,
+      "title": "Sơ hở dù chỉ một chút"
+    },
+    {
+      "num": 482,
+      "title": "Số 4"
+    },
+    {
+      "num": 483,
+      "title": "Thân phận và địa chỉ"
+    },
+    {
+      "num": 484,
+      "title": "Mục tiêu"
+    },
+    {
+      "num": 485,
+      "title": "Căn phòng giấu hàng"
+    },
+    {
+      "num": 486,
+      "title": "Tủ quần áo"
+    },
+    {
+      "num": 487,
+      "title": "Chiều tà chẳng hiểu màn đêm sâu đến đâu"
+    },
+    {
+      "num": 488,
+      "title": "Trở về vẫn là thiếu niênx"
+    },
+    {
+      "num": 489,
+      "title": "Mặt trời mọc ở góc đông nam"
+    },
+    {
+      "num": 490,
+      "title": "Những dãy núi xanh trùng điệp"
+    },
+    {
+      "num": 491,
+      "title": "Vật chứng"
+    },
+    {
+      "num": 492,
+      "title": "Khúc nhạc định sẵn số phận"
+    },
+    {
+      "num": 493,
+      "title": "Biển khổ mênh mông"
+    },
+    {
+      "num": 494,
+      "title": "Con đường quay về"
+    },
+    {
+      "num": 495,
+      "title": "Thuốc lá 555"
+    },
+    {
+      "num": 496,
+      "title": "Vững vàng"
+    },
+    {
+      "num": 497,
+      "title": "Thông báo tình hình"
+    },
+    {
+      "num": 498,
+      "title": "Đến nhận danh sách"
+    },
+    {
+      "num": 499,
+      "title": "Mê hoặc"
+    },
+    {
+      "num": 500,
+      "title": "Tôi dẫn đội xung phong"
+    },
+    {
+      "num": 501,
+      "title": "Đột kích"
+    },
+    {
+      "num": 502,
+      "title": "Quét sạch"
+    },
+    {
+      "num": 503,
+      "title": "Dựng lại hiện trường vụ án"
+    },
+    {
+      "num": 504,
+      "title": "Liên lạc"
+    },
+    {
+      "num": 505,
+      "title": "Đào sâu điều tra"
+    },
+    {
+      "num": 506,
+      "title": "Đá Kryptonite"
+    },
+    {
+      "num": 507,
+      "title": "Khởi đầu may mắn"
+    },
+    {
+      "num": 508,
+      "title": "Người đã khuất"
+    },
+    {
+      "num": 509,
+      "title": "Manh mối chỉ về đâu"
+    },
+    {
+      "num": 510,
+      "title": "Dự án mới"
+    },
+    {
+      "num": 511,
+      "title": "Hai phía cùng hướng về nhau"
+    },
+    {
+      "num": 512,
+      "title": "Ba ba trong rọ"
+    },
+    {
+      "num": 513,
+      "title": "Đứng ngoài hàng rào chọc lợn"
+    },
+    {
+      "num": 514,
+      "title": "Đập chén làm hiệu"
+    },
+    {
+      "num": 515,
+      "title": ""
+    },
+    {
+      "num": 516,
+      "title": "Đóng vai kẻ xấu"
+    },
+    {
+      "num": 517,
+      "title": "Suy luận"
+    },
+    {
+      "num": 518,
+      "title": "Bánh bao thịt"
+    },
+    {
+      "num": 519,
+      "title": "Không kén chọn"
+    },
+    {
+      "num": 520,
+      "title": "Đi đường ngầm"
+    },
+    {
+      "num": 521,
+      "title": "Bao vây"
+    },
+    {
+      "num": 522,
+      "title": "Rối ren như chiến trường"
+    },
+    {
+      "num": 523,
+      "title": "Quý ông"
+    },
+    {
+      "num": 524,
+      "title": "Đầu hàng"
+    },
+    {
+      "num": 525,
+      "title": "Truy tìm dấu vết"
+    },
+    {
+      "num": 526,
+      "title": "Những người anh em cũ"
+    },
+    {
+      "num": 527,
+      "title": "Núi lở"
+    },
+    {
+      "num": 528,
+      "title": "Thu lưới"
+    },
+    {
+      "num": 529,
+      "title": "Nghỉ phép lớn"
+    },
+    {
+      "num": 530,
+      "title": "Chỉ có vậy thôi"
+    },
+    {
+      "num": 531,
+      "title": "Kiểm tra lại từ đầu"
+    },
+    {
+      "num": 532,
+      "title": "Cực kỳ giỏi phá án"
+    },
+    {
+      "num": 533,
+      "title": "Đọc hồ sơ vụ án"
+    },
+    {
+      "num": 534,
+      "title": "Lại lập thêm công"
+    },
+    {
+      "num": 535,
+      "title": "Vụ bắt cóc đang xảy ra"
+    },
+    {
+      "num": 536,
+      "title": "Rẽ lối khác"
+    },
+    {
+      "num": 537,
+      "title": "Bản đồ phấn hoa"
+    },
+    {
+      "num": 538,
+      "title": "Chính là nơi này"
+    },
+    {
+      "num": 539,
+      "title": "Con tin"
+    },
+    {
+      "num": 540,
+      "title": "Cái bẫy"
+    },
+    {
+      "num": 541,
+      "title": "Mì treo"
+    },
+    {
+      "num": 542,
+      "title": "Chỉ định"
+    },
+    {
+      "num": 543,
+      "title": "Bắt đầu vụ án mới"
+    },
+    {
+      "num": 544,
+      "title": "Nói ngắn gọn"
+    },
+    {
+      "num": 545,
+      "title": "Hiện trường đầu tiên"
+    },
+    {
+      "num": 546,
+      "title": ""
+    },
+    {
+      "num": 547,
+      "title": "Bảo anh giỏi thì anh sẽ giỏi"
+    },
+    {
+      "num": 548,
+      "title": "Người đàn ông độc thân không có vợ"
+    },
+    {
+      "num": 549,
+      "title": "DNA thực vật"
+    },
+    {
+      "num": 550,
+      "title": "Phối hợp hành động"
+    },
+    {
+      "num": 551,
+      "title": "Ra đây mà xem thần tiên!"
+    },
+    {
+      "num": 552,
+      "title": "Xa quê, khó lòng yên ổn"
+    },
+    {
+      "num": 553,
+      "title": "Phá án theo phong cách đặc nhiệm"
+    },
+    {
+      "num": 554,
+      "title": "Không quản đường xa"
+    },
+    {
+      "num": 555,
+      "title": "Người quen"
+    },
+    {
+      "num": 556,
+      "title": "Phản ứng khi còn sống"
+    },
+    {
+      "num": 557,
+      "title": "Trở về"
+    },
+    {
+      "num": 558,
+      "title": "Phân loại"
+    },
+    {
+      "num": 559,
+      "title": "Tiến triển thần tốc"
+    },
+    {
+      "num": 560,
+      "title": "Hai vụ án cùng khép lại"
+    },
+    {
+      "num": 561,
+      "title": "Mệt rồi"
+    },
+    {
+      "num": 562,
+      "title": "Nghỉ phép năm"
+    },
+    {
+      "num": 563,
+      "title": "Xử lý"
+    },
+    {
+      "num": 564,
+      "title": "Phá vỡ giới hạn"
+    },
+    {
+      "num": 565,
+      "title": "Ngoại vi"
+    },
+    {
+      "num": 566,
+      "title": ""
+    },
+    {
+      "num": 567,
+      "title": "Thời Điểm Tử Vong"
+    },
+    {
+      "num": 568,
+      "title": "Đổi hướng điều tra"
+    },
+    {
+      "num": 569,
+      "title": "Dốc hết mọi thủ đoạn"
+    },
+    {
+      "num": 570,
+      "title": "Thế bế tắc"
+    },
+    {
+      "num": 571,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 572,
+      "title": "Cái móc"
+    },
+    {
+      "num": 573,
+      "title": "Đội Đột Kích xuất quân"
+    },
+    {
+      "num": 574,
+      "title": "Bước ngoặt bất ngờ"
+    },
+    {
+      "num": 575,
+      "title": "Khai nhận"
+    },
+    {
+      "num": 576,
+      "title": "Đừng nói phía trước chẳng có người tri âm"
+    },
+    {
+      "num": 577,
+      "title": "Thăng chức trong âm thầm"
+    },
+    {
+      "num": 578,
+      "title": "Cá trong ao gặp nạn"
+    },
+    {
+      "num": 579,
+      "title": "Đỏ, Vàng, Xanh"
+    },
+    {
+      "num": 580,
+      "title": "Dựa vào dấu chân tìm ra hung thủ"
+    },
+    {
+      "num": 581,
+      "title": "Mở hộp mù"
+    },
+    {
+      "num": 582,
+      "title": "Cảnh sát hình sự cũng có những mánh khóe riêng"
+    },
+    {
+      "num": 583,
+      "title": "Thôn Than Hậu"
+    },
+    {
+      "num": 584,
+      "title": "Viết một bài báo"
+    },
+    {
+      "num": 585,
+      "title": "Đào đất"
+    },
+    {
+      "num": 586,
+      "title": "Nấm Mồ Nhỏ"
+    },
+    {
+      "num": 587,
+      "title": "Kẻ cứng miệng"
+    },
+    {
+      "num": 588,
+      "title": "Ánh mắt"
+    },
+    {
+      "num": 589,
+      "title": "Còn có người khác"
+    },
+    {
+      "num": 590,
+      "title": "Đưa hắn đi chết"
+    },
+    {
+      "num": 591,
+      "title": "Đào sâu điều tra"
+    },
+    {
+      "num": 592,
+      "title": "Xuất sắc"
+    },
+    {
+      "num": 593,
+      "title": "Đè đầu đánh áp đảo"
+    },
+    {
+      "num": 594,
+      "title": "Mở rộng"
+    },
+    {
+      "num": 595,
+      "title": "Đường đua ngựa"
+    },
+    {
+      "num": 596,
+      "title": "Điển hình"
+    },
+    {
+      "num": 597,
+      "title": "Ngươi đã bị bao vây rồi"
+    },
+    {
+      "num": 598,
+      "title": "Đội du lịch nằm vùng"
+    },
+    {
+      "num": 599,
+      "title": "Nắng mưa thất thường"
+    },
+    {
+      "num": 600,
+      "title": "Trở về"
+    },
+    {
+      "num": 601,
+      "title": "Bắt quả tang"
+    },
+    {
+      "num": 602,
+      "title": "Mở nắp"
+    },
+    {
+      "num": 603,
+      "title": "Giáo sư trường Đại học Y khoa"
+    },
+    {
+      "num": 604,
+      "title": "Quay đầu"
+    },
+    {
+      "num": 605,
+      "title": "Dựng lại hiện trường vụ án"
+    },
+    {
+      "num": 606,
+      "title": "Hương thơm"
+    },
+    {
+      "num": 607,
+      "title": "Phân tích vụ án"
+    },
+    {
+      "num": 608,
+      "title": "Dầu ăn tái chế mà thôi"
+    },
+    {
+      "num": 609,
+      "title": "Đi rồi"
+    },
+    {
+      "num": 610,
+      "title": "Phiên bản giới hạn của lão Sài"
+    },
+    {
+      "num": 611,
+      "title": "Dép lê."
+    },
+    {
+      "num": 612,
+      "title": "Đám trộm dầu"
+    },
+    {
+      "num": 613,
+      "title": "Thủ pháp"
+    },
+    {
+      "num": 614,
+      "title": "Đêm trước ngày tai họa ập xuống."
+    },
+    {
+      "num": 615,
+      "title": "Ngày tận thế"
+    },
+    {
+      "num": 616,
+      "title": "Tập trung bắt giữ"
+    },
+    {
+      "num": 617,
+      "title": "Liên lụy."
+    },
+    {
+      "num": 618,
+      "title": "Tiếng súng không đạn"
+    },
+    {
+      "num": 619,
+      "title": "Mối quan hệ"
+    },
+    {
+      "num": 620,
+      "title": "Những người mất tích"
+    },
+    {
+      "num": 621,
+      "title": "Học được cách vận dụng"
+    },
+    {
+      "num": 622,
+      "title": "Cỏ dại"
+    },
+    {
+      "num": 623,
+      "title": "Các nhà thực vật học."
+    },
+    {
+      "num": 624,
+      "title": "Lập công"
+    },
+    {
+      "num": 625,
+      "title": "Nhận định"
+    },
+    {
+      "num": 626,
+      "title": "Trưởng thành"
+    },
+    {
+      "num": 627,
+      "title": "Nuôi chí lớn, hướng tới ngàn dặm"
+    },
+    {
+      "num": 628,
+      "title": "Được nuông chiều, nâng niu như báu vật."
+    },
+    {
+      "num": 629,
+      "title": "Danh tiếng vang xa"
+    },
+    {
+      "num": 630,
+      "title": "Dẹp bỏ thói xấu"
+    },
+    {
+      "num": 631,
+      "title": "Án mạng trong phòng kín"
+    },
+    {
+      "num": 632,
+      "title": "Giai đoạn thu thập chứng cứ (Cầu nguyệt phiếu)."
+    },
+    {
+      "num": 633,
+      "title": "Lặp lại toàn bộ quá trình"
+    },
+    {
+      "num": 634,
+      "title": "Chủ động giúp đỡ."
+    },
+    {
+      "num": 635,
+      "title": "Khí carbon monoxide"
+    },
+    {
+      "num": 636,
+      "title": "Người tiếp theo"
+    },
+    {
+      "num": 637,
+      "title": "Ăn óc"
+    },
+    {
+      "num": 638,
+      "title": "Bổ não"
+    },
+    {
+      "num": 639,
+      "title": "Xác ướp"
+    },
+    {
+      "num": 640,
+      "title": "Dưới lớp da thịt"
+    },
+    {
+      "num": 641,
+      "title": "Sắp có kết quả"
+    },
+    {
+      "num": 642,
+      "title": "Tòa nhà Khoa học và Công nghệ"
+    },
+    {
+      "num": 643,
+      "title": "Vôi"
+    },
+    {
+      "num": 644,
+      "title": "Thợ xây tường"
+    },
+    {
+      "num": 645,
+      "title": "Thu lưới"
+    },
+    {
+      "num": 646,
+      "title": "Dọn dẹp hậu quả"
+    },
+    {
+      "num": 647,
+      "title": "Giải thích đôi lời"
+    },
+    {
+      "num": 648,
+      "title": "Chiếc áo dính máu bị vứt bỏ"
+    },
+    {
+      "num": 649,
+      "title": "Cảm giác quen thuộc"
+    },
+    {
+      "num": 650,
+      "title": "Ô La Ô La (Chương đầu tiên được đăng bù)"
+    },
+    {
+      "num": 651,
+      "title": "Không cần dùng hết sức (Chương 2)"
+    },
+    {
+      "num": 652,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 653,
+      "title": "Khiêu khích?"
+    },
+    {
+      "num": 654,
+      "title": "Người mất tích"
+    },
+    {
+      "num": 655,
+      "title": "Sân thượng"
+    },
+    {
+      "num": 656,
+      "title": "Pháp luật tuy thưa nhưng khó lọt"
+    },
+    {
+      "num": 657,
+      "title": "Cảm ơn anh nhé"
+    },
+    {
+      "num": 658,
+      "title": "Vụ án thứ hai ở Chính Quảng"
+    },
+    {
+      "num": 659,
+      "title": "Tê liệt"
+    },
+    {
+      "num": 660,
+      "title": ""
+    },
+    {
+      "num": 661,
+      "title": "Động cơ"
+    },
+    {
+      "num": 662,
+      "title": "Phong cách"
+    },
+    {
+      "num": 663,
+      "title": "Quá qua loa rồi"
+    },
+    {
+      "num": 664,
+      "title": "Nở rộ"
+    },
+    {
+      "num": 665,
+      "title": ""
+    },
+    {
+      "num": 666,
+      "title": "Thịt đầu heo"
+    },
+    {
+      "num": 667,
+      "title": "Tham quan"
+    },
+    {
+      "num": 668,
+      "title": "Binh hùng tướng mạnh"
+    },
+    {
+      "num": 669,
+      "title": "Trung tâm khám nghiệm tử thi"
+    },
+    {
+      "num": 670,
+      "title": "Con lai"
+    },
+    {
+      "num": 671,
+      "title": "Nạy mở"
+    },
+    {
+      "num": 672,
+      "title": "Chiêu Liễu"
+    },
+    {
+      "num": 673,
+      "title": "Những bộ óc suy luận"
+    },
+    {
+      "num": 674,
+      "title": "Chết trước, chết sau"
+    },
+    {
+      "num": 675,
+      "title": "Tôi bước chân trái trước"
+    },
+    {
+      "num": 676,
+      "title": "Sáu thi thể"
+    },
+    {
+      "num": 677,
+      "title": "Mổ trâu bằng dao mổ gà"
+    },
+    {
+      "num": 678,
+      "title": "Tiến thêm một bước"
+    },
+    {
+      "num": 679,
+      "title": "Khuấy động toàn cục"
+    },
+    {
+      "num": 680,
+      "title": "Bắt giữ"
+    },
+    {
+      "num": 681,
+      "title": "Thẩm vấn"
+    },
+    {
+      "num": 682,
+      "title": "Khí chất"
+    },
+    {
+      "num": 683,
+      "title": "Trở về chốn cũ"
+    },
+    {
+      "num": 684,
+      "title": "Kết thúc vụ án"
+    },
+    {
+      "num": 685,
+      "title": "Xác chết phân hủy dưới mưa"
+    },
+    {
+      "num": 686,
+      "title": "Hướng điều tra"
+    },
+    {
+      "num": 687,
+      "title": "Đột phá"
+    },
+    {
+      "num": 688,
+      "title": "Lời nguyền cấm kỵ"
+    },
+    {
+      "num": 689,
+      "title": "Truy tìm hung thủ, Lưu Thịnh rà soát từng nhà, Tiểu Mục mang vật tư đến tranh công"
+    },
+    {
+      "num": 690,
+      "title": "Hiện trường đầu tiên"
+    },
+    {
+      "num": 691,
+      "title": "Vụ án uống rượu giữa mưa của Liễu Cảnh Huy"
+    },
+    {
+      "num": 692,
+      "title": "Động não"
+    },
+    {
+      "num": 693,
+      "title": "Anh đã giết bao nhiêu người?"
+    },
+    {
+      "num": 694,
+      "title": "Lão Cửu"
+    },
+    {
+      "num": 695,
+      "title": "Sàng lọc"
+    },
+    {
+      "num": 696,
+      "title": "Em họ"
+    },
+    {
+      "num": 697,
+      "title": "Khép lại vụ án"
+    },
+    {
+      "num": 698,
+      "title": "Lời khai"
+    },
+    {
+      "num": 699,
+      "title": "Một vài điểm đáng ngờ"
+    },
+    {
+      "num": 700,
+      "title": "Đứng trên đỉnh cao"
+    },
+    {
+      "num": 701,
+      "title": "Cập nhật tin tức bất cứ lúc nào"
+    },
+    {
+      "num": 702,
+      "title": "Tim đập thình thịch"
+    },
+    {
+      "num": 703,
+      "title": "Chấn động: Giáo sư mật mã học qua đời, một vụ án..."
+    },
+    {
+      "num": 704,
+      "title": "Giải đáp thắc mắc"
+    },
+    {
+      "num": 705,
+      "title": "Trở nên bình thường"
+    },
+    {
+      "num": 706,
+      "title": "Mổ khám tử thi"
+    },
+    {
+      "num": 707,
+      "title": "Tiếng Mưa"
+    },
+    {
+      "num": 708,
+      "title": "Truy bắt hung thủ"
+    },
+    {
+      "num": 709,
+      "title": "Từ không đến có"
+    },
+    {
+      "num": 710,
+      "title": "Thiện"
+    },
+    {
+      "num": 711,
+      "title": "Bạn gái"
+    },
+    {
+      "num": 712,
+      "title": "Hiện trường còn nóng"
+    },
+    {
+      "num": 713,
+      "title": "Tuy không cần thiết, nhưng"
+    },
+    {
+      "num": 714,
+      "title": "Trà mới"
+    },
+    {
+      "num": 715,
+      "title": "Nghệ thuật"
+    },
+    {
+      "num": 716,
+      "title": "Tính thực dụng"
+    },
+    {
+      "num": 717,
+      "title": "Truyền dạy"
+    },
+    {
+      "num": 718,
+      "title": "Nhị sư huynh"
+    },
+    {
+      "num": 719,
+      "title": "Nhìn mặt đoán người"
+    },
+    {
+      "num": 720,
+      "title": "Điểm đáng ngờ"
+    },
+    {
+      "num": 721,
+      "title": "Chiêu mộ nhân tài, Giáo sư Tô đến tiếp sức"
+    },
+    {
+      "num": 722,
+      "title": "Mất tích"
+    },
+    {
+      "num": 723,
+      "title": "Tàng hình"
+    },
+    {
+      "num": 724,
+      "title": "Chuông báo động vang lên"
+    },
+    {
+      "num": 725,
+      "title": "Tìm dấu vết"
+    },
+    {
+      "num": 726,
+      "title": "Chẳng biết con đường phía trước"
+    },
+    {
+      "num": 727,
+      "title": "Hầu hạ ai"
+    },
+    {
+      "num": 728,
+      "title": "Tập hợp lực lượng"
+    },
+    {
+      "num": 729,
+      "title": "Tập hợp nhân lực"
+    },
+    {
+      "num": 730,
+      "title": "Cứ đi tiếp"
+    },
+    {
+      "num": 731,
+      "title": "Đi qua ắt để lại dấu vết"
+    },
+    {
+      "num": 732,
+      "title": "1"
+    },
+    {
+      "num": 733,
+      "title": "Sẽ đến ngay"
+    },
+    {
+      "num": 734,
+      "title": "Lật ngược nhận định"
+    },
+    {
+      "num": 735,
+      "title": "Khóa chặt mục tiêu"
+    },
+    {
+      "num": 736,
+      "title": "Bình tâm"
+    },
+    {
+      "num": 737,
+      "title": "Thanh thiếu niên"
+    },
+    {
+      "num": 738,
+      "title": "Điều tra kỹ trong phạm vi 5 km"
+    },
+    {
+      "num": 739,
+      "title": "Vỏ cây bị bong tróc"
+    },
+    {
+      "num": 740,
+      "title": "Xác suất thấp"
+    },
+    {
+      "num": 741,
+      "title": "Cao hơn hai độ"
+    },
+    {
+      "num": 742,
+      "title": "Thám hiểm"
+    },
+    {
+      "num": 743,
+      "title": "Ngân sách lại tăng"
+    },
+    {
+      "num": 744,
+      "title": "Xì xụp"
+    },
+    {
+      "num": 745,
+      "title": "Rừng xác"
+    },
+    {
+      "num": 746,
+      "title": "Vụ án dưỡng sinh"
+    },
+    {
+      "num": 747,
+      "title": "Sáp thi thể"
+    },
+    {
+      "num": 748,
+      "title": "Đột phá"
+    },
+    {
+      "num": 749,
+      "title": "Chìm ao"
+    },
+    {
+      "num": 750,
+      "title": "Khép lại"
+    },
+    {
+      "num": 751,
+      "title": "Trộm sạch nhà"
+    },
+    {
+      "num": 752,
+      "title": "Lập tổ chuyên án"
+    },
+    {
+      "num": 753,
+      "title": "Bào ngư khô"
+    },
+    {
+      "num": 754,
+      "title": "Buồn vui"
+    },
+    {
+      "num": 755,
+      "title": "Dựng bàn cờ"
+    },
+    {
+      "num": 756,
+      "title": "Hiệu quả tại hiện trường"
+    },
+    {
+      "num": 757,
+      "title": "Sự thật"
+    },
+    {
+      "num": 758,
+      "title": "Giản dị"
+    },
+    {
+      "num": 759,
+      "title": "Nhiều hơn một chút"
+    },
+    {
+      "num": 760,
+      "title": "Ai có sức thì góp sức"
+    },
+    {
+      "num": 761,
+      "title": "Thu thập chứng cứ"
+    },
+    {
+      "num": 762,
+      "title": "Cách của chúng ta"
+    },
+    {
+      "num": 763,
+      "title": "Xông pha tuyến đầu"
+    },
+    {
+      "num": 764,
+      "title": "Đơn giản và phức tạp"
+    },
+    {
+      "num": 765,
+      "title": "Đến bệnh viện"
+    },
+    {
+      "num": 766,
+      "title": "Dấu vết đạn bắn"
+    },
+    {
+      "num": 767,
+      "title": "Đôi bên sòng phẳng"
+    },
+    {
+      "num": 768,
+      "title": "Vòng quan hệ"
+    },
+    {
+      "num": 769,
+      "title": "Thiếu người"
+    },
+    {
+      "num": 770,
+      "title": "Đoàng!"
+    },
+    {
+      "num": 771,
+      "title": "Trận chiến ác liệt"
+    },
+    {
+      "num": 772,
+      "title": "Chiến mã"
+    },
+    {
+      "num": 773,
+      "title": "Trời trong nắng đẹp"
+    },
+    {
+      "num": 774,
+      "title": "Mùa thu hoạch"
+    },
+    {
+      "num": 775,
+      "title": "Nhóm các nhà thực vật học"
+    },
+    {
+      "num": 776,
+      "title": "Nhìn cái hố này của tôi đi"
+    },
+    {
+      "num": 777,
+      "title": "Thành quả lao động"
+    },
+    {
+      "num": 778,
+      "title": "Địa chỉ"
+    },
+    {
+      "num": 779,
+      "title": ""
+    },
+    {
+      "num": 780,
+      "title": "Tổng hợp"
+    },
+    {
+      "num": 781,
+      "title": "Truy tìm manh mối"
+    },
+    {
+      "num": 782,
+      "title": "Biu"
+    },
+    {
+      "num": 783,
+      "title": "Thực chiến"
+    },
+    {
+      "num": 784,
+      "title": "Thuận theo dấu vết"
+    },
+    {
+      "num": 785,
+      "title": "Tin tưởng"
+    },
+    {
+      "num": 786,
+      "title": "Những thám tử tài ba"
+    },
+    {
+      "num": 787,
+      "title": "Có mùi"
+    },
+    {
+      "num": 788,
+      "title": "Sàng lọc"
+    },
+    {
+      "num": 789,
+      "title": "Che giấu"
+    },
+    {
+      "num": 790,
+      "title": "Nghỉ ngơi"
+    },
+    {
+      "num": 791,
+      "title": "Không giống như bịa ra"
+    },
+    {
+      "num": 792,
+      "title": "Khó dễ"
+    },
+    {
+      "num": 793,
+      "title": "Truy bắt kẻ bỏ trốn"
+    },
+    {
+      "num": 794,
+      "title": "Chạy bản đồ"
+    },
+    {
+      "num": 795,
+      "title": "Điểm số 27"
+    },
+    {
+      "num": 796,
+      "title": "Đồng loạt bắt giữ"
+    },
+    {
+      "num": 797,
+      "title": "Chiến dịch truy quét quy mô lớn"
+    },
+    {
+      "num": 798,
+      "title": "Huyện Ninh Đài"
+    },
+    {
+      "num": 799,
+      "title": "Vụ án sắp xảy ra"
+    },
+    {
+      "num": 800,
+      "title": "Cần một đòn sấm sét"
+    },
+    {
+      "num": 801,
+      "title": ""
+    },
+    {
+      "num": 802,
+      "title": "Kỹ thuật không phải vạn năng"
+    },
+    {
+      "num": 803,
+      "title": "Nhận định"
+    },
+    {
+      "num": 804,
+      "title": "Chọn hắn!"
+    },
+    {
+      "num": 805,
+      "title": "Cái chết được phát sóng trực tiếp"
+    },
+    {
+      "num": 806,
+      "title": "Cuộc trao đổi giữa các pháp y"
+    },
+    {
+      "num": 807,
+      "title": "Thuyết phục"
+    },
+    {
+      "num": 808,
+      "title": ""
+    },
+    {
+      "num": 809,
+      "title": "Bất ngờ"
+    },
+    {
+      "num": 810,
+      "title": "Người tốt hơn"
+    },
+    {
+      "num": 811,
+      "title": "Sắp xếp thứ tự"
+    },
+    {
+      "num": 812,
+      "title": "Phác họa hung thủ"
+    },
+    {
+      "num": 813,
+      "title": "Những kẻ giết người"
+    },
+    {
+      "num": 814,
+      "title": "Truy tìm hung khí"
+    },
+    {
+      "num": 815,
+      "title": "Chân cừu"
+    },
+    {
+      "num": 816,
+      "title": "Không câu nệ khuôn phép"
+    },
+    {
+      "num": 817,
+      "title": "Trúng đích"
+    },
+    {
+      "num": 818,
+      "title": "Khám nghiệm hiện trường"
+    },
+    {
+      "num": 819,
+      "title": "Cố gắng hơn nữa"
+    },
+    {
+      "num": 820,
+      "title": "Thịt nướng trên phiến đá"
+    },
+    {
+      "num": 821,
+      "title": "Hung khí gây chết người"
+    },
+    {
+      "num": 822,
+      "title": "Tiếp tục tiến lên"
+    },
+    {
+      "num": 823,
+      "title": "Điểm phân biệt"
+    },
+    {
+      "num": 824,
+      "title": "Học theo cách của người giỏi"
+    },
+    {
+      "num": 825,
+      "title": "Đòn đánh chính xác"
+    },
+    {
+      "num": 826,
+      "title": "Ngày nghỉ"
+    },
+    {
+      "num": 827,
+      "title": "Khám nghiệm âm tính"
+    },
+    {
+      "num": 828,
+      "title": "Ra ngoài hóa rồng"
+    },
+    {
+      "num": 829,
+      "title": ""
+    },
+    {
+      "num": 830,
+      "title": "Phác họa chân dung người chết"
+    },
+    {
+      "num": 831,
+      "title": "Nhìn ảnh phá án"
+    },
+    {
+      "num": 832,
+      "title": "Liên tiếp không ngừng"
+    },
+    {
+      "num": 833,
+      "title": "Tiếp tục"
+    },
+    {
+      "num": 834,
+      "title": "Tiến lên hai bước"
+    },
+    {
+      "num": 835,
+      "title": ""
+    },
+    {
+      "num": 836,
+      "title": "Sau này phá án thì ngồi máy bay riêng"
+    },
+    {
+      "num": 837,
+      "title": "Phen này nổi tiếng chắc rồi!"
+    },
+    {
+      "num": 838,
+      "title": "Phòng thu hình"
+    },
+    {
+      "num": 839,
+      "title": ""
+    },
+    {
+      "num": 840,
+      "title": "Chương trình"
+    },
+    {
+      "num": 841,
+      "title": "Tặng quà thì phải tặng hẳn một tên tội phạm"
+    },
+    {
+      "num": 842,
+      "title": "Làm theo tôi"
+    },
+    {
+      "num": 843,
+      "title": "Chọn vụ lớn nhất"
+    },
+    {
+      "num": 844,
+      "title": "Sàng lọc nghi phạm"
+    },
+    {
+      "num": 845,
+      "title": "Xác định một người"
+    },
+    {
+      "num": 846,
+      "title": "Đáng chết thật"
+    },
+    {
+      "num": 847,
+      "title": "Đánh tan"
+    },
+    {
+      "num": 848,
+      "title": "Về nước"
+    },
+    {
+      "num": 849,
+      "title": "Làm theo cảm giác"
+    },
+    {
+      "num": 850,
+      "title": "Cái xác cứng đầu"
+    },
+    {
+      "num": 851,
+      "title": "Phân tích"
+    },
+    {
+      "num": 852,
+      "title": "Chống phân hủy"
+    },
+    {
+      "num": 853,
+      "title": "Xác định thời điểm tử vong"
+    },
+    {
+      "num": 854,
+      "title": "Điểm mấu chốt"
+    },
+    {
+      "num": 855,
+      "title": "Vòng vây"
+    },
+    {
+      "num": 856,
+      "title": "Bắt người"
+    },
+    {
+      "num": 857,
+      "title": "Khép kín vòng chứng cứ"
+    },
+    {
+      "num": 858,
+      "title": "Espresso Martini"
+    },
+    {
+      "num": 859,
+      "title": "Hắn còn có nghề tay trái"
+    },
+    {
+      "num": 860,
+      "title": "Không thể nói cho xuôi được"
+    },
+    {
+      "num": 861,
+      "title": "Nói cũng có lý"
+    },
+    {
+      "num": 862,
+      "title": "Lưới ma túy"
+    },
+    {
+      "num": 863,
+      "title": "Bắt! Bắt! Bắt!"
+    },
+    {
+      "num": 864,
+      "title": "Có mang súng rồi"
+    },
+    {
+      "num": 865,
+      "title": ""
+    },
+    {
+      "num": 866,
+      "title": "Cận chiến!"
+    },
+    {
+      "num": 867,
+      "title": "Dọn sạch hiện trường"
+    },
+    {
+      "num": 868,
+      "title": "Tùy người mà xử lý"
+    },
+    {
+      "num": 869,
+      "title": "Nước chảy đá mòn"
+    },
+    {
+      "num": 870,
+      "title": "Đường đối đầu"
+    },
+    {
+      "num": 871,
+      "title": "Sự thật thắng mọi lời biện minh"
+    },
+    {
+      "num": 872,
+      "title": "Tầng nòng cốt"
+    },
+    {
+      "num": 873,
+      "title": "Lá phiếu quyết định sống còn"
+    },
+    {
+      "num": 874,
+      "title": "Kho báu"
+    },
+    {
+      "num": 875,
+      "title": "Liễu Chí"
+    },
+    {
+      "num": 876,
+      "title": "Đầm Rồng"
+    },
+    {
+      "num": 877,
+      "title": "Ngày thẩm vấn"
+    },
+    {
+      "num": 878,
+      "title": "Thầy phong thủy"
+    },
+    {
+      "num": 879,
+      "title": ""
+    },
+    {
+      "num": 880,
+      "title": "Cá trong đầm"
+    },
+    {
+      "num": 881,
+      "title": "Tóm gọn cả đường dây"
+    },
+    {
+      "num": 882,
+      "title": "Pháo nổ vang trời"
+    },
+    {
+      "num": 883,
+      "title": "Rửa tiền"
+    },
+    {
+      "num": 884,
+      "title": "Gần hơn"
+    },
+    {
+      "num": 885,
+      "title": "Kết luận"
+    },
+    {
+      "num": 886,
+      "title": "Kẻ lột da"
+    },
+    {
+      "num": 887,
+      "title": "Điều tra thông thường"
+    },
+    {
+      "num": 888,
+      "title": "Tuyệt kỹ phối hợp mạnh nhất"
+    },
+    {
+      "num": 889,
+      "title": "Đường nét"
+    },
+    {
+      "num": 890,
+      "title": "Chú chó tình nghi"
+    },
+    {
+      "num": 891,
+      "title": "Mang về rồi từ từ thẩm vấn"
+    },
+    {
+      "num": 892,
+      "title": "Chú Mười Một"
+    },
+    {
+      "num": 893,
+      "title": "Mô thức đã hình thành"
+    },
+    {
+      "num": 894,
+      "title": "Cô bạn thân"
+    },
+    {
+      "num": 895,
+      "title": "Tâm lý ổn định"
+    },
+    {
+      "num": 896,
+      "title": "Chuyển chỗ"
+    },
+    {
+      "num": 897,
+      "title": "Người dẫn đường"
+    },
+    {
+      "num": 898,
+      "title": "Tranh công"
+    },
+    {
+      "num": 899,
+      "title": "Muốn xem thì cứ xem"
+    },
+    {
+      "num": 900,
+      "title": "Chiếc khăn quàng đỏ bay phấp phới"
+    },
+    {
+      "num": 901,
+      "title": "Trao thưởng"
+    },
+    {
+      "num": 902,
+      "title": "Tiến vào hiện trường"
+    },
+    {
+      "num": 903,
+      "title": "Chủ động"
+    },
+    {
+      "num": 904,
+      "title": "Tôi muốn Từ Thái Ninh"
+    },
+    {
+      "num": 905,
+      "title": "Nơi đóng quân tạm thời"
+    },
+    {
+      "num": 906,
+      "title": "Chúng ta đã làm hết sức mình chưa?"
+    },
+    {
+      "num": 907,
+      "title": "Bình tĩnh tự tin"
+    },
+    {
+      "num": 908,
+      "title": "Tình yêu đích thực"
+    },
+    {
+      "num": 909,
+      "title": "Nghi phạm"
+    },
+    {
+      "num": 910,
+      "title": "Lừa người"
+    },
+    {
+      "num": 911,
+      "title": "Tấm danh thiếp nhỏ"
+    },
+    {
+      "num": 912,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 913,
+      "title": "Bay sang Malaysia"
+    },
+    {
+      "num": 914,
+      "title": "Biến thái plus"
+    },
+    {
+      "num": 915,
+      "title": "Hướng điều tra của manh mối"
+    },
+    {
+      "num": 916,
+      "title": "Tất cả cùng dốc sức"
+    },
+    {
+      "num": 917,
+      "title": "Tạm thời đừng thu dọn"
+    },
+    {
+      "num": 918,
+      "title": ""
+    },
+    {
+      "num": 919,
+      "title": "Hóa rồng nơi đất khách"
+    },
+    {
+      "num": 920,
+      "title": "Sắp xếp lại"
+    },
+    {
+      "num": 921,
+      "title": "Hài cốt"
+    },
+    {
+      "num": 922,
+      "title": "Đối chiếu"
+    },
+    {
+      "num": 923,
+      "title": "Thế thì hợp lý quá rồi"
+    },
+    {
+      "num": 924,
+      "title": "Thế chẳng phải vừa khéo sao?"
+    },
+    {
+      "num": 925,
+      "title": "Chủ động"
+    },
+    {
+      "num": 926,
+      "title": "Trừ Tam Lang"
+    },
+    {
+      "num": 927,
+      "title": "Khách và chủ đều vui vẻ"
+    },
+    {
+      "num": 928,
+      "title": "Tổ công tác Đài Hà"
+    },
+    {
+      "num": 929,
+      "title": "Tiến triển"
+    },
+    {
+      "num": 930,
+      "title": "Đi thăm hỏi"
+    },
+    {
+      "num": 931,
+      "title": "Tiếng chuông vang lên"
+    },
+    {
+      "num": 932,
+      "title": "Ba hướng điều tra"
+    },
+    {
+      "num": 933,
+      "title": "Cô vợ trẻ"
+    },
+    {
+      "num": 934,
+      "title": "Độ khó LV6"
+    },
+    {
+      "num": 935,
+      "title": "Xe của anh xịn đấy"
+    },
+    {
+      "num": 936,
+      "title": "Khu rừng nguyên sinh giữa lòng thành phố"
+    },
+    {
+      "num": 937,
+      "title": "Khó trước, dễ sau"
+    },
+    {
+      "num": 938,
+      "title": "Hai hướng điều tra song song"
+    },
+    {
+      "num": 939,
+      "title": "Cúc cu"
+    },
+    {
+      "num": 940,
+      "title": "Bắt người, niêm phong cửa hàng"
+    },
+    {
+      "num": 941,
+      "title": "Bán người"
+    },
+    {
+      "num": 942,
+      "title": "Khen qua khen lại"
+    },
+    {
+      "num": 943,
+      "title": "Nạo vét ao"
+    },
+    {
+      "num": 944,
+      "title": "Nên tiết kiệm thì tiết kiệm, nên chi thì cứ chi"
+    },
+    {
+      "num": 945,
+      "title": "Tiến thêm một bước"
+    },
+    {
+      "num": 946,
+      "title": "Cung cấp số căn cước"
+    },
+    {
+      "num": 947,
+      "title": "Nghi can có liên quan trực tiếp đến vụ án"
+    },
+    {
+      "num": 948,
+      "title": "Dựng chuyện"
+    },
+    {
+      "num": 949,
+      "title": "Cú ngoặt bất ngờ"
+    },
+    {
+      "num": 950,
+      "title": "Giá như biết trước thì đã chẳng làm vậy"
+    },
+    {
+      "num": 951,
+      "title": "Mất tích"
+    },
+    {
+      "num": 952,
+      "title": "Ngán rồi"
+    },
+    {
+      "num": 953,
+      "title": "Theo dõi"
+    },
+    {
+      "num": 954,
+      "title": "Truy tìm súng"
+    },
+    {
+      "num": 955,
+      "title": "Vết bánh xe"
+    },
+    {
+      "num": 956,
+      "title": "Truy tìm manh mối"
+    },
+    {
+      "num": 957,
+      "title": "Kinh nghiệm thành công"
+    },
+    {
+      "num": 958,
+      "title": "Kỵ Sơn Trại"
+    },
+    {
+      "num": 959,
+      "title": "Cứ nói xem có phải hoạt động tập thể không nào"
+    },
+    {
+      "num": 960,
+      "title": "Tiến bộ"
+    },
+    {
+      "num": 961,
+      "title": "Phân loại rác"
+    },
+    {
+      "num": 962,
+      "title": "Xác định hung thủ"
+    },
+    {
+      "num": 963,
+      "title": "Những người sống sót"
+    },
+    {
+      "num": 964,
+      "title": "Bắt đầu từ thời điểm tử vong"
+    },
+    {
+      "num": 965,
+      "title": "Tổ chức lại"
+    },
+    {
+      "num": 966,
+      "title": "Vì sao"
+    },
+    {
+      "num": 967,
+      "title": "Đây mới gọi là suy luận"
+    },
+    {
+      "num": 968,
+      "title": "Ánh bình minh"
+    },
+    {
+      "num": 969,
+      "title": "Danh sách"
+    },
+    {
+      "num": 970,
+      "title": "Đến tận nơi tìm hiểu"
+    },
+    {
+      "num": 971,
+      "title": "Kẻ hèn nhát"
+    },
+    {
+      "num": 972,
+      "title": "Anh kính em nhường"
+    },
+    {
+      "num": 973,
+      "title": "Khéo léo mà kín đáo"
+    },
+    {
+      "num": 974,
+      "title": "Hiện trường thứ hai"
+    },
+    {
+      "num": 975,
+      "title": ""
+    },
+    {
+      "num": 976,
+      "title": "Ranh giới"
+    },
+    {
+      "num": 977,
+      "title": "Giám định loài ruồi"
+    },
+    {
+      "num": 978,
+      "title": "Đến côn trùng cũng có gì đó bất thường"
+    },
+    {
+      "num": 979,
+      "title": "Dao làm bếp"
+    },
+    {
+      "num": 980,
+      "title": "Chiến tuyến"
+    },
+    {
+      "num": 981,
+      "title": "Liếc mắt nhìn qua"
+    },
+    {
+      "num": 982,
+      "title": ""
+    },
+    {
+      "num": 983,
+      "title": "Sống sót giữa đường cùng"
+    },
+    {
+      "num": 984,
+      "title": "Tháng ngày bình yên"
+    },
+    {
+      "num": 985,
+      "title": "Tin nhắn chim sẻ"
+    },
+    {
+      "num": 986,
+      "title": "Tình thế đôi bờ sông Đài Hà"
+    },
+    {
+      "num": 987,
+      "title": "Hạng lông"
+    },
+    {
+      "num": 988,
+      "title": "Ứng biến trong lúc cấp bách"
+    },
+    {
+      "num": 989,
+      "title": "Lựa chọn sáng suốt"
+    },
+    {
+      "num": 990,
+      "title": "Tiêu rồi"
+    },
+    {
+      "num": 991,
+      "title": "Kể rõ đầu đuôi"
+    },
+    {
+      "num": 992,
+      "title": "Đánh rắn động cỏ"
+    },
+    {
+      "num": 993,
+      "title": "Tiến từng bước Từ Tiến"
+    },
+    {
+      "num": 994,
+      "title": "Người cùng đường"
+    },
+    {
+      "num": 995,
+      "title": "Manh mối"
+    },
+    {
+      "num": 996,
+      "title": "Con đường không có lối về"
+    },
+    {
+      "num": 997,
+      "title": "Tôi muốn ông chủ của anh"
+    },
+    {
+      "num": 998,
+      "title": "Công ty niêm yết"
+    },
+    {
+      "num": 999,
+      "title": "Người đứng ra chủ trì"
+    },
+    {
+      "num": 1000,
+      "title": "Quét sạch"
+    },
+    {
+      "num": 1001,
+      "title": "Một bông tuyết"
+    },
+    {
+      "num": 1002,
+      "title": "Tin xấu đã ra hết"
+    },
+    {
+      "num": 1003,
+      "title": "Khép lại"
+    },
+    {
+      "num": 1004,
+      "title": "Kiềm chế"
+    },
+    {
+      "num": 1005,
+      "title": "Thuận"
+    },
+    {
+      "num": 1006,
+      "title": "Mong ước xa vời"
+    },
+    {
+      "num": 1007,
+      "title": "Bàn về hành động chứ không xét lòng người"
+    },
+    {
+      "num": 1008,
+      "title": "Kẻ móc túi"
+    },
+    {
+      "num": 1009,
+      "title": "Móng vuốt bay"
+    },
+    {
+      "num": 1010,
+      "title": "Kỳ lạ"
+    },
+    {
+      "num": 1011,
+      "title": "Hợp lý hơn"
+    },
+    {
+      "num": 1012,
+      "title": "Ưu thế"
+    },
+    {
+      "num": 1013,
+      "title": "Cày danh sách"
+    },
+    {
+      "num": 1014,
+      "title": "Bước ngoặt"
+    },
+    {
+      "num": 1015,
+      "title": "Bị sát hại"
+    },
+    {
+      "num": 1016,
+      "title": "Câu hỏi thứ hai"
+    },
+    {
+      "num": 1017,
+      "title": "Sư phụ"
+    },
+    {
+      "num": 1018,
+      "title": "Câu hỏi thứ ba"
+    },
+    {
+      "num": 1019,
+      "title": "AF thiếu nước ngọt"
+    },
+    {
+      "num": 1020,
+      "title": "Vừa là tình cờ, vừa có chủ đích"
+    },
+    {
+      "num": 1021,
+      "title": "Cắt giảm nhân sự, cắt trúng mạch máu"
+    },
+    {
+      "num": 1022,
+      "title": "Đúng đúng đúng"
+    },
+    {
+      "num": 1023,
+      "title": "Đãi ngộ đặc biệt"
+    },
+    {
+      "num": 1024,
+      "title": "Chẳng có gì mới mẻ"
+    },
+    {
+      "num": 1025,
+      "title": "Một chút tì vết"
+    },
+    {
+      "num": 1026,
+      "title": "Đêm nay không ai ngủ được"
+    },
+    {
+      "num": 1027,
+      "title": "Đến từng nhà hỏi thăm"
+    },
+    {
+      "num": 1028,
+      "title": "Diễn biến tâm lý"
+    },
+    {
+      "num": 1029,
+      "title": "Đến tận cửa"
+    },
+    {
+      "num": 1030,
+      "title": "Thức trắng đêm"
+    },
+    {
+      "num": 1031,
+      "title": "Hợp tác cùng nhau"
+    },
+    {
+      "num": 1032,
+      "title": "Chuyên án 712"
+    },
+    {
+      "num": 1033,
+      "title": "Manh mối"
+    },
+    {
+      "num": 1034,
+      "title": "trưởng phòng Từ"
+    },
+    {
+      "num": 1035,
+      "title": "Các yếu tố"
+    },
+    {
+      "num": 1036,
+      "title": "Tình cờ gặp mặt"
+    },
+    {
+      "num": 1037,
+      "title": "Thay đổi long trời lở đất"
+    },
+    {
+      "num": 1038,
+      "title": "Thỏ khôn có ba hang"
+    },
+    {
+      "num": 1039,
+      "title": "Chạm mặt họng súng"
+    },
+    {
+      "num": 1040,
+      "title": "Những người từng trải qua giông bão"
+    },
+    {
+      "num": 1041,
+      "title": "Prada"
+    },
+    {
+      "num": 1042,
+      "title": "Cứng đầu ngu ngốc"
+    },
+    {
+      "num": 1043,
+      "title": "Tăng cường độ"
+    },
+    {
+      "num": 1044,
+      "title": "Tăng cường lực lượng"
+    },
+    {
+      "num": 1045,
+      "title": "Tìm lại"
+    },
+    {
+      "num": 1046,
+      "title": "Đột phá kỹ năng đơn lẻ"
+    },
+    {
+      "num": 1047,
+      "title": "Tòa nhà số 9"
+    },
+    {
+      "num": 1048,
+      "title": "Găng tay da"
+    },
+    {
+      "num": 1049,
+      "title": "Ghép nối"
+    },
+    {
+      "num": 1050,
+      "title": "Điều tra"
+    },
+    {
+      "num": 1051,
+      "title": "Phá án trong một ngày"
+    },
+    {
+      "num": 1052,
+      "title": "Chiên giòn"
+    },
+    {
+      "num": 1053,
+      "title": "Năm ngón tay"
+    },
+    {
+      "num": 1054,
+      "title": "Vụ án không đầu"
+    },
+    {
+      "num": 1055,
+      "title": "Ba không"
+    },
+    {
+      "num": 1056,
+      "title": "Ba cái xác"
+    },
+    {
+      "num": 1057,
+      "title": "Thách thức"
+    },
+    {
+      "num": 1058,
+      "title": "Chuyên nghiệp"
+    },
+    {
+      "num": 1059,
+      "title": "Gạo ngon"
+    },
+    {
+      "num": 1060,
+      "title": "Không giống lắm"
+    },
+    {
+      "num": 1061,
+      "title": "Điều tra từng nơi"
+    },
+    {
+      "num": 1062,
+      "title": "So khớp"
+    },
+    {
+      "num": 1063,
+      "title": "Vàng sa khoáng"
+    },
+    {
+      "num": 1064,
+      "title": "Quan sát"
+    },
+    {
+      "num": 1065,
+      "title": "Đỏ mặt tía tai"
+    },
+    {
+      "num": 1066,
+      "title": "Chết tại chỗ"
+    },
+    {
+      "num": 1067,
+      "title": ""
+    },
+    {
+      "num": 1068,
+      "title": "Không có chuyện gì"
+    },
+    {
+      "num": 1069,
+      "title": "Sắp xếp (LV1)"
+    },
+    {
+      "num": 1070,
+      "title": "Hòa nhập"
+    },
+    {
+      "num": 1071,
+      "title": "Đêm mưa qua đi"
+    },
+    {
+      "num": 1072,
+      "title": "Khám nghiệm hiện trường"
+    },
+    {
+      "num": 1073,
+      "title": "Dễ thay đổi"
+    },
+    {
+      "num": 1074,
+      "title": "Khúc quanh"
+    },
+    {
+      "num": 1075,
+      "title": "Căn cứ bí mật"
+    },
+    {
+      "num": 1076,
+      "title": "Có chút giới hạn"
+    },
+    {
+      "num": 1077,
+      "title": "Một tên sát thủ cao tay"
+    },
+    {
+      "num": 1078,
+      "title": "Chất độc màu vàng chết người"
+    },
+    {
+      "num": 1079,
+      "title": "Lưỡi đao dữ trong vũng máu"
+    },
+    {
+      "num": 1080,
+      "title": "Hình sự"
+    },
+    {
+      "num": 1081,
+      "title": "Chuyện đen tối"
+    },
+    {
+      "num": 1082,
+      "title": "Ngộ"
+    },
+    {
+      "num": 1083,
+      "title": "Trống không"
+    },
+    {
+      "num": 1084,
+      "title": "Điều tra trong ngoài"
+    },
+    {
+      "num": 1085,
+      "title": "Hổ tiên phong"
+    },
+    {
+      "num": 1086,
+      "title": "Người nổi tiếng cũng có ngày mất mạng"
+    },
+    {
+      "num": 1087,
+      "title": "Người nổi tiếng cũng có vết hoen tử thi"
+    },
+    {
+      "num": 1088,
+      "title": "Trọng điểm điều tra"
+    },
+    {
+      "num": 1089,
+      "title": "Trò hề"
+    },
+    {
+      "num": 1090,
+      "title": "Làm công cụ"
+    },
+    {
+      "num": 1091,
+      "title": "Đồng phạm"
+    },
+    {
+      "num": 1092,
+      "title": "Niềm tin và thử thách"
+    },
+    {
+      "num": 1093,
+      "title": "Chênh lệch thời gian"
+    },
+    {
+      "num": 1094,
+      "title": ""
+    },
+    {
+      "num": 1095,
+      "title": "Chơi trốn tìm"
+    },
+    {
+      "num": 1096,
+      "title": "Gặp người"
+    },
+    {
+      "num": 1097,
+      "title": "Đột ngột thẩm vấn"
+    },
+    {
+      "num": 1098,
+      "title": "Ông chủ đứng sau"
+    },
+    {
+      "num": 1099,
+      "title": ""
+    },
+    {
+      "num": 1100,
+      "title": "Hào khí"
+    },
+    {
+      "num": 1101,
+      "title": "Bắt một người"
+    },
+    {
+      "num": 1102,
+      "title": "Tôi biết rồi"
+    },
+    {
+      "num": 1103,
+      "title": "Kết cục"
+    },
+    {
+      "num": 1104,
+      "title": "Mì sợi tô lớn"
+    },
+    {
+      "num": 1105,
+      "title": "Hơi thở của rồng khổng lồ"
+    },
+    {
+      "num": 1106,
+      "title": "Tiêu chuẩn hạ mức"
+    },
+    {
+      "num": 1107,
+      "title": "Một buổi chiều mưa lất phất"
+    },
+    {
+      "num": 1108,
+      "title": "Có phải bị nhảy khung hình rồi không?"
+    },
+    {
+      "num": 1109,
+      "title": "Đột nhập bắt người"
+    },
+    {
+      "num": 1110,
+      "title": "Công nghệ mới"
+    },
+    {
+      "num": 1111,
+      "title": "Hiện trường phá án"
+    },
+    {
+      "num": 1112,
+      "title": "Chờ đón bất ngờ"
+    },
+    {
+      "num": 1113,
+      "title": "Vụ án này có mấy điểm khó cần giải quyết"
+    },
+    {
+      "num": 1114,
+      "title": "Tôi chỉ nói ba câu thôi"
+    },
+    {
+      "num": 1115,
+      "title": "Cuộc họp tổng kết"
+    },
+    {
+      "num": 1116,
+      "title": "Thiêu xác bên hồ"
+    },
+    {
+      "num": 1117,
+      "title": "Tổ chức lại ban chuyên án"
+    },
+    {
+      "num": 1118,
+      "title": "Nối các manh mối"
+    },
+    {
+      "num": 1119,
+      "title": "Chồng chất tài liệu"
+    },
+    {
+      "num": 1120,
+      "title": "Khóa mục tiêu"
+    },
+    {
+      "num": 1121,
+      "title": "Truy bắt"
+    },
+    {
+      "num": 1122,
+      "title": "Muốn nhìn xa ngàn dặm, phải lên cao hơn"
+    },
+    {
+      "num": 1123,
+      "title": "Dạy mãi không biết, gặp chuyện mới khôn"
+    },
+    {
+      "num": 1124,
+      "title": "Theo đuổi điều giản dị"
+    },
+    {
+      "num": 1125,
+      "title": "Biết điều"
+    },
+    {
+      "num": 1126,
+      "title": "Chuyển đến đây ở đi"
+    },
+    {
+      "num": 1127,
+      "title": "Xác chết phân hủy còn mới"
+    },
+    {
+      "num": 1128,
+      "title": "Kẻ sai khiến giòi bọ"
+    },
+    {
+      "num": 1129,
+      "title": "Thi thể mềm nhũn"
+    },
+    {
+      "num": 1130,
+      "title": "Bàn về chủng loại"
+    },
+    {
+      "num": 1131,
+      "title": "Hạng mục cần nhiều người tham gia"
+    },
+    {
+      "num": 1132,
+      "title": ""
+    },
+    {
+      "num": 1133,
+      "title": "Chuyến công tác ngược"
+    },
+    {
+      "num": 1134,
+      "title": "Thế hệ đầu tiên giàu lên nhờ làm ăn"
+    },
+    {
+      "num": 1135,
+      "title": "Hàng xa xỉ"
+    },
+    {
+      "num": 1136,
+      "title": "Điều tra đến cùng"
+    },
+    {
+      "num": 1137,
+      "title": "Tất len"
+    },
+    {
+      "num": 1138,
+      "title": "Thành ý"
+    },
+    {
+      "num": 1139,
+      "title": ""
+    },
+    {
+      "num": 1140,
+      "title": "Chỉ là, nhưng mà"
+    },
+    {
+      "num": 1141,
+      "title": "Cỏ ba lá"
+    },
+    {
+      "num": 1142,
+      "title": "Công viên Tống Hạng"
+    },
+    {
+      "num": 1143,
+      "title": "Công việc vất vả"
+    },
+    {
+      "num": 1144,
+      "title": "Nghiêm ngặt"
+    },
+    {
+      "num": 1145,
+      "title": "Một bài toán khó giải"
+    },
+    {
+      "num": 1146,
+      "title": "Có khí chất"
+    },
+    {
+      "num": 1147,
+      "title": "Súng"
+    },
+    {
+      "num": 1148,
+      "title": "Pháo"
+    },
+    {
+      "num": 1149,
+      "title": "Giàu có"
+    },
+    {
+      "num": 1150,
+      "title": "Bắt người theo danh sách"
+    },
+    {
+      "num": 1151,
+      "title": "Muốn người thì có người…"
+    },
+    {
+      "num": 1152,
+      "title": "Vũ trụ Từ Thái Ninh"
+    },
+    {
+      "num": 1153,
+      "title": "Dọn sạch"
+    },
+    {
+      "num": 1154,
+      "title": "Tổng đội?"
+    },
+    {
+      "num": 1155,
+      "title": "Nhận diện và phân tích hình ảnh"
+    },
+    {
+      "num": 1156,
+      "title": "Một vạch đỏ"
+    },
+    {
+      "num": 1157,
+      "title": "Nạo xương trị thương"
+    },
+    {
+      "num": 1158,
+      "title": "Vừa vào đã nhìn thấu mật thất"
+    },
+    {
+      "num": 1159,
+      "title": "Bóng tối"
+    },
+    {
+      "num": 1160,
+      "title": "Đừng quên lý do ban đầu"
+    },
+    {
+      "num": 1161,
+      "title": "Làm gì cũng được"
+    },
+    {
+      "num": 1162,
+      "title": "Tự sát"
+    },
+    {
+      "num": 1163,
+      "title": "Khẩu vị"
+    },
+    {
+      "num": 1164,
+      "title": "Làm quen tay rồi"
+    },
+    {
+      "num": 1165,
+      "title": "Chuyển hướng"
+    },
+    {
+      "num": 1166,
+      "title": "Biện pháp vụng về"
+    },
+    {
+      "num": 1167,
+      "title": "Nửa chặng đường"
+    },
+    {
+      "num": 1168,
+      "title": "Sơ đồ hình cây"
+    },
+    {
+      "num": 1169,
+      "title": "Gã Gầy Quán Bar Đêm"
+    },
+    {
+      "num": 1170,
+      "title": "Lan truyền khắp thành phố"
+    },
+    {
+      "num": 1171,
+      "title": "Đèn đỏ"
+    },
+    {
+      "num": 1172,
+      "title": "Theo dõi"
+    },
+    {
+      "num": 1173,
+      "title": "Xông vào ổ địch"
+    },
+    {
+      "num": 1174,
+      "title": "Hổ dữ"
+    },
+    {
+      "num": 1175,
+      "title": "Đại trùm phân phối"
+    },
+    {
+      "num": 1176,
+      "title": "Khảo sát thực địa"
+    },
+    {
+      "num": 1177,
+      "title": "Vẽ vòng tròn"
+    },
+    {
+      "num": 1178,
+      "title": "Họ không giống nhau"
+    },
+    {
+      "num": 1179,
+      "title": "Định giá sự giàu có"
+    },
+    {
+      "num": 1180,
+      "title": "Quá đà"
+    },
+    {
+      "num": 1181,
+      "title": "Vương Quan Thủy"
+    },
+    {
+      "num": 1182,
+      "title": "Chia nhau hành động"
+    },
+    {
+      "num": 1183,
+      "title": "Bàn giao"
+    },
+    {
+      "num": 1184,
+      "title": "Âm mưu giết người"
+    },
+    {
+      "num": 1185,
+      "title": "Góc nhìn"
+    },
+    {
+      "num": 1186,
+      "title": "Có chứng cứ không?"
+    },
+    {
+      "num": 1187,
+      "title": "Có lý đấy"
+    },
+    {
+      "num": 1188,
+      "title": "Mau chóng xuất phát"
+    },
+    {
+      "num": 1189,
+      "title": "Vút qua như gió"
+    },
+    {
+      "num": 1190,
+      "title": "Mai Dương"
+    },
+    {
+      "num": 1191,
+      "title": "Không tin cảnh sát tìm được mình"
+    },
+    {
+      "num": 1192,
+      "title": "Dị biến"
+    },
+    {
+      "num": 1193,
+      "title": "Tái tổ chức"
+    },
+    {
+      "num": 1194,
+      "title": "Suy nghĩ của Lưu Văn Khải"
+    },
+    {
+      "num": 1195,
+      "title": "Một việc không phiền hai chủ"
+    },
+    {
+      "num": 1196,
+      "title": "Không sai một chút nào"
+    },
+    {
+      "num": 1197,
+      "title": "Đã chờ sẵn"
+    },
+    {
+      "num": 1198,
+      "title": "Bước chân vội vã"
+    },
+    {
+      "num": 1199,
+      "title": "Là hắn"
+    },
+    {
+      "num": 1200,
+      "title": ""
+    },
+    {
+      "num": 1201,
+      "title": "Nhanh lên!"
+    },
+    {
+      "num": 1202,
+      "title": "Trùng hợp thật đấy"
+    },
+    {
+      "num": 1203,
+      "title": "Chỉ được phép thành công"
+    },
+    {
+      "num": 1204,
+      "title": "Chiếc sơ mi trắng của Lưu Văn Khải"
+    },
+    {
+      "num": 1205,
+      "title": "Nói rõ đầu đuôi"
+    },
+    {
+      "num": 1206,
+      "title": "Hãy điều tra người này"
+    },
+    {
+      "num": 1207,
+      "title": "Giám sát"
+    },
+    {
+      "num": 1208,
+      "title": "Bình tĩnh và tự tin"
+    },
+    {
+      "num": 1209,
+      "title": "Bắt giữ và bàn giao"
+    },
+    {
+      "num": 1210,
+      "title": "Trò giỏi hơn thầy"
+    },
+    {
+      "num": 1211,
+      "title": "Nhà máy nhỏ"
+    },
+    {
+      "num": 1212,
+      "title": "Khó và dễ"
+    },
+    {
+      "num": 1213,
+      "title": "Không hề dễ dàng"
+    },
+    {
+      "num": 1214,
+      "title": "Vụ án điển hình của đội điều tra hình ảnh"
+    },
+    {
+      "num": 1215,
+      "title": "Bài tập"
+    },
+    {
+      "num": 1216,
+      "title": "Bài tập thực hành"
+    },
+    {
+      "num": 1217,
+      "title": "Muôn vật sinh sôi"
+    },
+    {
+      "num": 1218,
+      "title": "Lớp học của Giang Viễn"
+    },
+    {
+      "num": 1219,
+      "title": "Vụ trộm siêu thị Ánh Dương"
+    },
+    {
+      "num": 1220,
+      "title": "Họ chỉ thấy chuyện này thú vị"
+    },
+    {
+      "num": 1221,
+      "title": "Tôi không làm chuyện đó"
+    },
+    {
+      "num": 1222,
+      "title": "Giảng dạy"
+    },
+    {
+      "num": 1223,
+      "title": "Sao cũng được"
+    },
+    {
+      "num": 1224,
+      "title": "Bởi vì đã xong"
+    },
+    {
+      "num": 1225,
+      "title": "Trang trại bò"
+    },
+    {
+      "num": 1226,
+      "title": "Người Lập Nguyên"
+    },
+    {
+      "num": 1227,
+      "title": "Tự nhiên đi vào"
+    },
+    {
+      "num": 1228,
+      "title": "Nghi phạm"
+    },
+    {
+      "num": 1229,
+      "title": "Nguồn tin từ đâu mà có"
+    },
+    {
+      "num": 1230,
+      "title": "Ngày hôm qua tái hiện"
+    },
+    {
+      "num": 1231,
+      "title": "Hai vụ án"
+    },
+    {
+      "num": 1232,
+      "title": "Đúng lúc"
+    },
+    {
+      "num": 1233,
+      "title": "Rơi máy bay"
+    },
+    {
+      "num": 1234,
+      "title": "Thiên phú"
+    },
+    {
+      "num": 1235,
+      "title": "Đã nhìn thấy gì"
+    },
+    {
+      "num": 1236,
+      "title": "Kiến hôi"
+    },
+    {
+      "num": 1237,
+      "title": "Bình yên"
+    },
+    {
+      "num": 1238,
+      "title": "Gặp lại"
+    },
+    {
+      "num": 1239,
+      "title": "Mổ khám thi thể Martina"
+    },
+    {
+      "num": 1240,
+      "title": "Suy luận từ căn phòng kín"
+    },
+    {
+      "num": 1241,
+      "title": "Vụ án kích dục nhà họ Liễu"
+    },
+    {
+      "num": 1242,
+      "title": "Bám theo tàu hỏa"
+    },
+    {
+      "num": 1243,
+      "title": "Điểm leo trèo"
+    },
+    {
+      "num": 1244,
+      "title": "Không cần biết động cơ"
+    },
+    {
+      "num": 1245,
+      "title": "Khép lại vụ án"
+    },
+    {
+      "num": 1246,
+      "title": "Tín hiệu biến mất"
+    },
+    {
+      "num": 1247,
+      "title": "Dấu vết"
+    },
+    {
+      "num": 1248,
+      "title": "Ở lại"
+    },
+    {
+      "num": 1249,
+      "title": "Tìm xác"
+    },
+    {
+      "num": 1250,
+      "title": "Bãi rác"
+    },
+    {
+      "num": 1251,
+      "title": "Tôi cũng làm được mà"
+    },
+    {
+      "num": 1252,
+      "title": "Nhân duyên cách xa ngàn dặm"
+    },
+    {
+      "num": 1253,
+      "title": "Mối liên hệ mong manh"
+    },
+    {
+      "num": 1254,
+      "title": "Tuần tra phố phường"
+    },
+    {
+      "num": 1255,
+      "title": "Chủ quầy hàng"
+    },
+    {
+      "num": 1256,
+      "title": "Tin anh"
+    },
+    {
+      "num": 1257,
+      "title": "Đêm mưa"
+    },
+    {
+      "num": 1258,
+      "title": "Rút xương"
+    },
+    {
+      "num": 1259,
+      "title": "Nằm im"
+    },
+    {
+      "num": 1260,
+      "title": "Con người cần có sở thích"
+    },
+    {
+      "num": 1261,
+      "title": "Đơn giản và phổ biến"
+    },
+    {
+      "num": 1262,
+      "title": "Hơi nặng tay"
+    },
+    {
+      "num": 1263,
+      "title": "Dao"
+    },
+    {
+      "num": 1264,
+      "title": "Sóng gió nổi lên"
+    },
+    {
+      "num": 1265,
+      "title": "Dao điện công"
+    },
+    {
+      "num": 1266,
+      "title": "Đột kích"
+    },
+    {
+      "num": 1267,
+      "title": "Phần còn sót lại"
+    },
+    {
+      "num": 1268,
+      "title": "Cơn mưa cuối cùng"
+    },
+    {
+      "num": 1269,
+      "title": "Đêm mưa giết Giang"
+    },
+    {
+      "num": 1270,
+      "title": "Buổi trưa"
+    },
+    {
+      "num": 1271,
+      "title": "Người trẻ bây giờ"
+    },
+    {
+      "num": 1272,
+      "title": "Kiểm tra"
+    },
+    {
+      "num": 1273,
+      "title": "Kẻ khiến người ta đau đầu"
+    },
+    {
+      "num": 1274,
+      "title": "Người biết giữ thể diện"
+    },
+    {
+      "num": 1275,
+      "title": "Thẩm vấn"
+    },
+    {
+      "num": 1276,
+      "title": "Phạm Gia Thôn"
+    },
+    {
+      "num": 1277,
+      "title": "Mức độ kỳ vọng"
+    },
+    {
+      "num": 1278,
+      "title": "Vụ án buôn lậu lớn"
+    },
+    {
+      "num": 1279,
+      "title": "Hầm"
+    },
+    {
+      "num": 1280,
+      "title": "Phương án điều tra"
+    },
+    {
+      "num": 1281,
+      "title": "Tin tình báo"
+    },
+    {
+      "num": 1282,
+      "title": "Nhìn cái gì?"
+    },
+    {
+      "num": 1283,
+      "title": "Anh Sơn"
+    },
+    {
+      "num": 1284,
+      "title": "Cú đấm tay trái"
+    },
+    {
+      "num": 1285,
+      "title": "Chó Béo và Lừa Nhanh"
+    },
+    {
+      "num": 1286,
+      "title": "Khách quý"
+    },
+    {
+      "num": 1287,
+      "title": "Ninh Đài phục vụ trọn gói"
+    },
+    {
+      "num": 1288,
+      "title": "Rải mồi"
+    },
+    {
+      "num": 1289,
+      "title": "Đội đặc nhiệm 69"
+    },
+    {
+      "num": 1290,
+      "title": "Khép lại vụ án"
+    },
+    {
+      "num": 1291,
+      "title": "Cái xác còn tươi"
+    },
+    {
+      "num": 1292,
+      "title": "Vật còn sót lại"
+    },
+    {
+      "num": 1293,
+      "title": "Điểm mâu thuẫn"
+    },
+    {
+      "num": 1294,
+      "title": "Bật hack"
+    },
+    {
+      "num": 1295,
+      "title": "Chính xác đến từng người"
+    },
+    {
+      "num": 1296,
+      "title": "Ủng hộ"
+    },
+    {
+      "num": 1297,
+      "title": "Vụ án giết người hàng loạt ở vườn cao su"
+    },
+    {
+      "num": 1298,
+      "title": "Vườn cao su nhà họ Hà"
+    },
+    {
+      "num": 1299,
+      "title": "Bắt côn trùng"
+    },
+    {
+      "num": 1300,
+      "title": "Áp lực"
+    },
+    {
+      "num": 1301,
+      "title": "Sàng lọc"
+    },
+    {
+      "num": 1302,
+      "title": "Truy tìm"
+    },
+    {
+      "num": 1303,
+      "title": "Trơn như lươn"
+    },
+    {
+      "num": 1304,
+      "title": "Căn chỉnh"
+    },
+    {
+      "num": 1305,
+      "title": "Quý tộc kiểu Trung Quốc"
+    },
+    {
+      "num": 1306,
+      "title": "Trò chơi đẫm máu (1)"
+    },
+    {
+      "num": 1307,
+      "title": "Trò chơi đẫm máu (2)"
+    },
+    {
+      "num": 1308,
+      "title": "Trò chơi đẫm máu (3)"
+    },
+    {
+      "num": 1309,
+      "title": "Trò chơi đẫm máu (4)"
+    },
+    {
+      "num": 1310,
+      "title": "Trò chơi đẫm máu (5)"
+    },
+    {
+      "num": 1311,
+      "title": "Trò chơi đẫm máu (6)"
+    },
+    {
+      "num": 1312,
+      "title": "Trò chơi đẫm máu (7)"
+    },
+    {
+      "num": 1313,
+      "title": "Trò chơi đẫm máu (8)"
+    },
+    {
+      "num": 1314,
+      "title": "Trò chơi đẫm máu (9)"
+    },
+    {
+      "num": 1315,
+      "title": "Xác nhận tử vong"
+    },
+    {
+      "num": 1316,
+      "title": "Khám nghiệm tử thi không xâm lấn"
+    },
+    {
+      "num": 1317,
+      "title": "Có lực mà không có điểm tựa"
+    },
+    {
+      "num": 1318,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 1319,
+      "title": "Hành tung"
+    },
+    {
+      "num": 1320,
+      "title": "Tấn công khắp nơi"
+    },
+    {
+      "num": 1321,
+      "title": "Tiến triển"
+    },
+    {
+      "num": 1322,
+      "title": "Cỗ xe dò vé số"
+    },
+    {
+      "num": 1323,
+      "title": "Bằng chứng ngoại phạm"
+    },
+    {
+      "num": 1324,
+      "title": "Điện thoại"
+    },
+    {
+      "num": 1325,
+      "title": "Bắt sống"
+    },
+    {
+      "num": 1326,
+      "title": "Cứng rắn"
+    },
+    {
+      "num": 1327,
+      "title": "Trận chiến hỗn loạn"
+    },
+    {
+      "num": 1328,
+      "title": "Di chứng"
+    },
+    {
+      "num": 1329,
+      "title": "Hiện giờ anh có vấn đề gì?"
+    },
+    {
+      "num": 1330,
+      "title": "Tỉ mỉ"
+    },
+    {
+      "num": 1331,
+      "title": "Khám nghiệm hiện trường"
+    },
+    {
+      "num": 1332,
+      "title": "Giang Thần là như thế này"
+    },
+    {
+      "num": 1333,
+      "title": "Hơi nóng"
+    },
+    {
+      "num": 1334,
+      "title": "Tan băng"
+    },
+    {
+      "num": 1335,
+      "title": "Thượng nguồn và hạ nguồn"
+    },
+    {
+      "num": 1336,
+      "title": "Cướp của?"
+    },
+    {
+      "num": 1337,
+      "title": "Một ngón tay định đoạt cục diện"
+    },
+    {
+      "num": 1338,
+      "title": "Lợi thế thuộc về chúng ta"
+    },
+    {
+      "num": 1339,
+      "title": "Ngoài dự liệu"
+    },
+    {
+      "num": 1340,
+      "title": "Bí ẩn trong trại giam"
+    },
+    {
+      "num": 1341,
+      "title": "Quy củ"
+    },
+    {
+      "num": 1342,
+      "title": "Phân tích camera giám sát"
+    },
+    {
+      "num": 1343,
+      "title": "Tiền án"
+    },
+    {
+      "num": 1344,
+      "title": "Thoát vị cơ hoành"
+    },
+    {
+      "num": 1345,
+      "title": "Việc gấp"
+    },
+    {
+      "num": 1346,
+      "title": "Nhắm thẳng vào người"
+    },
+    {
+      "num": 1347,
+      "title": "Vụ bắt cóc đòi vàng"
+    },
+    {
+      "num": 1348,
+      "title": "Phân tích bình tĩnh"
+    },
+    {
+      "num": 1349,
+      "title": "Lên đường"
+    },
+    {
+      "num": 1350,
+      "title": "Nứt toác"
+    },
+    {
+      "num": 1351,
+      "title": "Được trời ưu ái"
+    },
+    {
+      "num": 1352,
+      "title": "Cuộc tổng tấn công dấu vân tay ở An Loan"
+    },
+    {
+      "num": 1353,
+      "title": "Tụ lại thì thành một bao thuốc lá"
+    },
+    {
+      "num": 1354,
+      "title": "Tụ lại thành một nhóm"
+    },
+    {
+      "num": 1355,
+      "title": "Công nghệ mới"
+    },
+    {
+      "num": 1356,
+      "title": "Lộn xộn"
+    },
+    {
+      "num": 1357,
+      "title": "Đặc điểm cấp ba"
+    },
+    {
+      "num": 1358,
+      "title": "Xem người thật"
+    },
+    {
+      "num": 1359,
+      "title": "Xẹt xẹt"
+    },
+    {
+      "num": 1360,
+      "title": "Phân biệt giới tính qua dấu vân tay"
+    },
+    {
+      "num": 1361,
+      "title": "Tôi ở luôn chỗ ngài nhé"
+    },
+    {
+      "num": 1362,
+      "title": "Vụ thảm sát cả nhà"
+    },
+    {
+      "num": 1363,
+      "title": "Giao nhau"
+    },
+    {
+      "num": 1364,
+      "title": "Trách nhiệm nặng nề"
+    },
+    {
+      "num": 1365,
+      "title": "Có cảm giác đã từng gặp"
+    },
+    {
+      "num": 1366,
+      "title": "Thời khắc phải giữ bí mật"
+    },
+    {
+      "num": 1367,
+      "title": "Vụ cướp xe"
+    },
+    {
+      "num": 1368,
+      "title": "Khả năng xảy ra"
+    },
+    {
+      "num": 1369,
+      "title": "Giăng lưới"
+    },
+    {
+      "num": 1370,
+      "title": "Một mũi tên xuyên mây"
+    },
+    {
+      "num": 1371,
+      "title": "Vụ án này có rất nhiều triển vọng"
+    },
+    {
+      "num": 1372,
+      "title": "Tương tự"
+    },
+    {
+      "num": 1373,
+      "title": "Muôn chuyện nảy sinh"
+    },
+    {
+      "num": 1374,
+      "title": "Tiến triển"
+    },
+    {
+      "num": 1375,
+      "title": "Tòa nhà điều tra"
+    },
+    {
+      "num": 1376,
+      "title": "Bắt giữ"
+    },
+    {
+      "num": 1377,
+      "title": "Chương cuối"
+    },
+    {
+      "num": 1378,
+      "title": ""
+    },
+    {
+      "num": 1379,
+      "title": ""
+    }
+  ],
+  "slug": "quoc_dan_phap_y",
+  "title": "Quốc Dân Pháp Y",
+  "author": "Chí Điểu Thôn",
+  "synopsis": "Giang Viễn, chàng trai trẻ mới vào nghề ở Cục Công an huyện Ninh Đài, nhờ một hệ thống bí ẩn mà trở thành chuyên gia khám nghiệm hiếm có: từ dấu vân tay, dấu chân, vết cạy khóa đến giải phẫu tử thi và phân tích hiện trường, chuyện gì qua tay anh cũng thành manh mối. Từ những vụ án tồn đọng nhiều năm đến các chuỗi án mạng chấn động, anh cùng những đồng đội và cả những chú chó nghiệp vụ lần lượt phá án, đi từ huyện lên tỉnh, lên Bộ, rồi ra tận nước ngoài. Truyện pháp y – hình sự đô thị, nhịp phá án gọn, logic chặt chẽ, nhiều chi tiết nghiệp vụ.",
+  "coverColor": "#2f4858"
+}
