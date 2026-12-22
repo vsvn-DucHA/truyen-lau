@@ -1,0 +1,3782 @@
+{
+  "totalChapters": 943,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Phân phối thống nhất"
+    },
+    {
+      "num": 2,
+      "title": "Kiểm tra lại (cầu phiếu đề cử)"
+    },
+    {
+      "num": 3,
+      "title": "Chợ (cầu phiếu đề cử)"
+    },
+    {
+      "num": 4,
+      "title": "Tin đồn (cầu phiếu đề cử)"
+    },
+    {
+      "num": 5,
+      "title": "“Quần Tinh” (cầu phiếu đề cử)"
+    },
+    {
+      "num": 6,
+      "title": "Gặp gỡ trong đêm (xin phiếu đề cử)"
+    },
+    {
+      "num": 7,
+      "title": "Giảng đạo"
+    },
+    {
+      "num": 8,
+      "title": "Thánh xan (xin phiếu đề cử)"
+    },
+    {
+      "num": 9,
+      "title": "Vị trí công việc (xin phiếu đề cử)"
+    },
+    {
+      "num": 10,
+      "title": "“Con cưng của trời” (xin phiếu đề cử)"
+    },
+    {
+      "num": 11,
+      "title": "Đãi ngộ"
+    },
+    {
+      "num": 12,
+      "title": "Một ngày trọn vẹn"
+    },
+    {
+      "num": 13,
+      "title": "Cảm giác nghi thức"
+    },
+    {
+      "num": 14,
+      "title": "hoang dã Đầm Đen"
+    },
+    {
+      "num": 15,
+      "title": "Nghỉ đêm"
+    },
+    {
+      "num": 16,
+      "title": "Khúc đệm (xin phiếu đề cử)"
+    },
+    {
+      "num": 17,
+      "title": "Trên đường (thứ Hai xin phiếu đề cử)"
+    },
+    {
+      "num": 18,
+      "title": "Giao dịch không thành (xin phiếu đề cử)"
+    },
+    {
+      "num": 19,
+      "title": "Tiếng súng vang lên (xin phiếu đề cử)"
+    },
+    {
+      "num": 20,
+      "title": "“Đua tốc độ” (xin phiếu đề cử)"
+    },
+    {
+      "num": 21,
+      "title": "Trận chạm súng (xin phiếu đề cử)"
+    },
+    {
+      "num": 22,
+      "title": "Trong vòng mười mét (xin phiếu đề cử)"
+    },
+    {
+      "num": 23,
+      "title": "Cảm xúc xông lên não (xin phiếu đề cử)"
+    },
+    {
+      "num": 24,
+      "title": "Thư (xin phiếu đề cử)"
+    },
+    {
+      "num": 25,
+      "title": "Dọn dẹp chiến trường (xin phiếu đề cử)"
+    },
+    {
+      "num": 26,
+      "title": "“Học bù” (xin phiếu đề cử)"
+    },
+    {
+      "num": 27,
+      "title": "trấn Thủy Vi (xin phiếu đề cử)"
+    },
+    {
+      "num": 28,
+      "title": "Vào trấn (xin phiếu đề cử)"
+    },
+    {
+      "num": 29,
+      "title": "Nhớ lại quá khứ (xin phiếu đề cử)"
+    },
+    {
+      "num": 30,
+      "title": "“Giao dịch” nho nhỏ (thứ Hai xin phiếu đề cử)"
+    },
+    {
+      "num": 31,
+      "title": "Đã từng (thứ Hai xin phiếu đề cử)"
+    },
+    {
+      "num": 32,
+      "title": "Rà soát lại (xin phiếu đề cử)"
+    },
+    {
+      "num": 33,
+      "title": "Điểm đầu tiên (xin phiếu đề cử)"
+    },
+    {
+      "num": 34,
+      "title": "\"Một mảnh ngói\" cũng không còn (xin phiếu đề cử)"
+    },
+    {
+      "num": 35,
+      "title": "Cái chết quái dị (xin phiếu đề cử)"
+    },
+    {
+      "num": 36,
+      "title": "Tăng lữ (cầu phiếu đề cử)"
+    },
+    {
+      "num": 37,
+      "title": "Giấc mộng lớn (cầu phiếu đề cử)"
+    },
+    {
+      "num": 38,
+      "title": "Cái giá (cầu phiếu đề cử)"
+    },
+    {
+      "num": 39,
+      "title": "Vẫy tay chia tay (cầu phiếu đề cử)"
+    },
+    {
+      "num": 40,
+      "title": "Đuổi theo (cầu phiếu đề cử)"
+    },
+    {
+      "num": 41,
+      "title": "Phương án (cầu phiếu đề cử)"
+    },
+    {
+      "num": 42,
+      "title": "“Kẻ lừa đảo” (phiếu đề cử)"
+    },
+    {
+      "num": 43,
+      "title": "Lời mời (cầu phiếu đề cử)"
+    },
+    {
+      "num": 44,
+      "title": "Điểm đến tiếp theo (thứ Hai cầu phiếu đề cử)"
+    },
+    {
+      "num": 45,
+      "title": "Đêm thứ ba (thứ Hai cầu phiếu đề cử)"
+    },
+    {
+      "num": 46,
+      "title": "Không đơn giản (Xin phiếu đề cử)"
+    },
+    {
+      "num": 47,
+      "title": "Gửi mình nơi tự nhiên (Xin phiếu đề cử)"
+    },
+    {
+      "num": 48,
+      "title": "Thứ nhân (Xin phiếu đề cử)"
+    },
+    {
+      "num": 49,
+      "title": "Hiện trường (Xin phiếu đề cử)"
+    },
+    {
+      "num": 50,
+      "title": "Dấu vết mờ nhạt (Xin phiếu đề cử)"
+    },
+    {
+      "num": 51,
+      "title": "Chia đội (xin phiếu đề cử)"
+    },
+    {
+      "num": 52,
+      "title": "Ôm cây đợi thỏ (xin phiếu đề cử)"
+    },
+    {
+      "num": 53,
+      "title": "“Linh Cẩu” (xin phiếu đề cử)"
+    },
+    {
+      "num": 54,
+      "title": "Cái tát (xin phiếu đề cử)"
+    },
+    {
+      "num": 55,
+      "title": "Ngờ vực (xin phiếu đề cử)"
+    },
+    {
+      "num": 56,
+      "title": "Gặp nhau (Xin phiếu đề cử)"
+    },
+    {
+      "num": 57,
+      "title": "Trao đổi tình báo (Xin phiếu đề cử)"
+    },
+    {
+      "num": 58,
+      "title": "Nguyên nhân (Xin phiếu đề cử)"
+    },
+    {
+      "num": 59,
+      "title": "“Người điều tiết” bầu không khí (Thứ hai xin phiếu đề cử)"
+    },
+    {
+      "num": 60,
+      "title": "Trống đánh xuôi kèn thổi ngược (Xin phiếu đề cử)"
+    },
+    {
+      "num": 61,
+      "title": "Vẽ tranh (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 62,
+      "title": "Đường hầm (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 63,
+      "title": "Thành phố (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 64,
+      "title": "Vào đêm (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 65,
+      "title": "Lục soát phòng (Cầu phiếu đề cử)"
+    },
+    {
+      "num": 66,
+      "title": "Rạng sáng (cầu phiếu đề cử)"
+    },
+    {
+      "num": 67,
+      "title": "Thành phố ban đêm (cầu phiếu đề cử)"
+    },
+    {
+      "num": 68,
+      "title": "Kiểm tra (cầu phiếu đề cử)"
+    },
+    {
+      "num": 69,
+      "title": "Giao hỏa (cầu phiếu đề cử)"
+    },
+    {
+      "num": 70,
+      "title": "Tình báo (cầu phiếu đề cử)"
+    },
+    {
+      "num": 71,
+      "title": "Nhắc nhở (cầu phiếu đề cử)"
+    },
+    {
+      "num": 72,
+      "title": "Chán nản (cầu phiếu đề cử)"
+    },
+    {
+      "num": 73,
+      "title": "Kẻ phá vỡ phong cách (thứ hai cầu phiếu đề cử)"
+    },
+    {
+      "num": 74,
+      "title": "Hành lang dưới lòng đất (cầu phiếu đề cử)"
+    },
+    {
+      "num": 75,
+      "title": "Người sắp sinh (cầu phiếu đề cử)"
+    },
+    {
+      "num": 76,
+      "title": "Trao đổi trong “ảo cảnh” (cầu phiếu đề cử)"
+    },
+    {
+      "num": 77,
+      "title": "Thoát ly (cầu phiếu đề cử)"
+    },
+    {
+      "num": 78,
+      "title": "Nguồn gốc ảo giác (cầu phiếu đề cử)"
+    },
+    {
+      "num": 79,
+      "title": "Bạn bè (cầu phiếu đề cử)"
+    },
+    {
+      "num": 80,
+      "title": "Chặn đánh (cầu phiếu đề cử)"
+    },
+    {
+      "num": 81,
+      "title": "Gặp Lại (Cầu Phiếu Đề Cử)"
+    },
+    {
+      "num": 82,
+      "title": "Thích Làm Thầy Người (Cầu Phiếu Đề Cử)"
+    },
+    {
+      "num": 83,
+      "title": "Thành Phố Sáng Lên (Cầu Phiếu Đề Cử)"
+    },
+    {
+      "num": 84,
+      "title": "Hình Bóng Cắt Giấy Của Thế Giới Cũ (Cầu Phiếu Đề Cử)"
+    },
+    {
+      "num": 85,
+      "title": "Sức Chiến Đấu (Cầu Phiếu Đề Cử)"
+    },
+    {
+      "num": 86,
+      "title": "Nhắc Nhở (Thứ Hai Cầu Phiếu Đề Cử)"
+    },
+    {
+      "num": 87,
+      "title": "Đã Từng Có (Thứ Hai Cầu Phiếu Đề Cử)"
+    },
+    {
+      "num": 88,
+      "title": "Khúc Nhạc Kết Thúc"
+    },
+    {
+      "num": 90,
+      "title": "Về Nhà (Cảm Ơn Phi Hôi Hắc Độ Nhất Thưởng Bạch Ngân Minh)"
+    },
+    {
+      "num": 91,
+      "title": "“Bài Kiểm Tra” Nhỏ"
+    },
+    {
+      "num": 93,
+      "title": "Bức Tranh (Canh Một Cầu Đăng Ký, Cầu Phiếu Tháng)"
+    },
+    {
+      "num": 94,
+      "title": "Cuộc Sống Quen Thuộc (Canh Hai Cầu Đăng Ký, Cầu Phiếu Tháng)"
+    },
+    {
+      "num": 95,
+      "title": "Đảo (Canh Ba Cầu Đăng Ký Và Phiếu Tháng)"
+    },
+    {
+      "num": 96,
+      "title": "Tư Vấn (Canh Bốn Cầu Đăng Ký Và Phiếu Tháng)"
+    },
+    {
+      "num": 97,
+      "title": "Phản Ứng Của Mỗi Người (Canh Một Cầu Đăng Ký, Cầu Phiếu Tháng)"
+    },
+    {
+      "num": 98,
+      "title": "Đối Sách Của Thương Kiến Diệu (Canh Hai Cầu Đăng Ký, Cầu Phiếu Tháng)"
+    },
+    {
+      "num": 99,
+      "title": "Gừng Càng Già Càng Cay (Canh Ba Cầu Đăng Ký, Cầu Phiếu Tháng)"
+    },
+    {
+      "num": 100,
+      "title": "Tìm Hiểu Tình Huống (Canh Một Cầu Đăng Ký, Cầu Phiếu Tháng)"
+    },
+    {
+      "num": 101,
+      "title": "Manh Mối Trong Tin Tức Công Khai (Canh Hai Cầu Đăng Ký, Cầu"
+    },
+    {
+      "num": 102,
+      "title": "Giáo Đoàn Trường Dạ (Canh Ba Cầu Đăng Ký, Cầu Phiếu Tháng)"
+    },
+    {
+      "num": 103,
+      "title": "Phần thưởng (xin phiếu tháng)"
+    },
+    {
+      "num": 104,
+      "title": "Bệnh án (xin phiếu tháng)"
+    },
+    {
+      "num": 105,
+      "title": "Huấn luyện đặc biệt (xin phiếu tháng)"
+    },
+    {
+      "num": 106,
+      "title": "Vững bước tiến lên (xin phiếu tháng)"
+    },
+    {
+      "num": 107,
+      "title": "“Nhân loại mới” (xin phiếu tháng)"
+    },
+    {
+      "num": 108,
+      "title": "Kỹ thuật báo cáo (xin phiếu tháng)"
+    },
+    {
+      "num": 109,
+      "title": "Sai chồng sai (chương một xin phiếu tháng)"
+    },
+    {
+      "num": 110,
+      "title": "Đêm không yên tĩnh (chương hai xin phiếu tháng)"
+    },
+    {
+      "num": 111,
+      "title": "Cắt đuôi (chương ba xin phiếu tháng)"
+    },
+    {
+      "num": 112,
+      "title": "Điều khoản hợp tác hữu nghị"
+    },
+    {
+      "num": 113,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 114,
+      "title": "Lại một lần lên đường"
+    },
+    {
+      "num": 115,
+      "title": "Sinh thái Đất Xám"
+    },
+    {
+      "num": 116,
+      "title": "Chế phẩm sinh học"
+    },
+    {
+      "num": 117,
+      "title": "Kỹ xảo đàm phán"
+    },
+    {
+      "num": 118,
+      "title": "Sáng sớm"
+    },
+    {
+      "num": 119,
+      "title": "Đến gần"
+    },
+    {
+      "num": 120,
+      "title": "Doanh trại"
+    },
+    {
+      "num": 121,
+      "title": "Mùi vị"
+    },
+    {
+      "num": 122,
+      "title": "“Khiêu khích”"
+    },
+    {
+      "num": 123,
+      "title": "Mua bán"
+    },
+    {
+      "num": 124,
+      "title": "Người truyền giáo"
+    },
+    {
+      "num": 125,
+      "title": "Lễ Mi-sa"
+    },
+    {
+      "num": 126,
+      "title": "Chốt định"
+    },
+    {
+      "num": 127,
+      "title": "Thành Dã Thảo"
+    },
+    {
+      "num": 128,
+      "title": "Lịch sử"
+    },
+    {
+      "num": 129,
+      "title": "Dì Nam"
+    },
+    {
+      "num": 130,
+      "title": "Thư viện"
+    },
+    {
+      "num": 131,
+      "title": "Tân thủ ra lò"
+    },
+    {
+      "num": 132,
+      "title": "Đáng tiếc"
+    },
+    {
+      "num": 133,
+      "title": "Có thể “tin tưởng”"
+    },
+    {
+      "num": 134,
+      "title": "Gặp người quen nơi đất khách"
+    },
+    {
+      "num": 135,
+      "title": "Xác định hướng đi"
+    },
+    {
+      "num": 136,
+      "title": "Tiếng súng"
+    },
+    {
+      "num": 137,
+      "title": "Cấp cao của công hội"
+    },
+    {
+      "num": 138,
+      "title": "Manh mối bất ngờ"
+    },
+    {
+      "num": 139,
+      "title": "Đầu óc kinh tế"
+    },
+    {
+      "num": 140,
+      "title": "Cẩn thận chứng thực"
+    },
+    {
+      "num": 141,
+      "title": "Vồ hụt"
+    },
+    {
+      "num": 142,
+      "title": "Báo lên"
+    },
+    {
+      "num": 143,
+      "title": "Thợ săn chính thức"
+    },
+    {
+      "num": 144,
+      "title": "Trao đổi thông tin"
+    },
+    {
+      "num": 145,
+      "title": "Mạt nhân"
+    },
+    {
+      "num": 146,
+      "title": "Vưu Kim"
+    },
+    {
+      "num": 147,
+      "title": "Sức hành động"
+    },
+    {
+      "num": 148,
+      "title": "Xóa dấu vết"
+    },
+    {
+      "num": 149,
+      "title": "Bắt đầu từ đây, kết thúc tại đây"
+    },
+    {
+      "num": 150,
+      "title": "Tự làm tự chịu"
+    },
+    {
+      "num": 151,
+      "title": "Đối sách"
+    },
+    {
+      "num": 152,
+      "title": "Hiệu quả chồng đôi"
+    },
+    {
+      "num": 153,
+      "title": "Đồng bạn"
+    },
+    {
+      "num": 154,
+      "title": "Nhân vật nguy hiểm"
+    },
+    {
+      "num": 155,
+      "title": "Hiệu quả ba tầng (cầu phiếu tháng)"
+    },
+    {
+      "num": 156,
+      "title": "Người quen (cầu phiếu tháng bảo đảm)"
+    },
+    {
+      "num": 157,
+      "title": "Tằng Quảng Vượng (cầu phiếu tháng bảo đảm)"
+    },
+    {
+      "num": 158,
+      "title": "Những manh mối giao nhau (cầu phiếu tháng bảo đảm)"
+    },
+    {
+      "num": 159,
+      "title": "Ngoài thành (cầu phiếu tháng bảo đảm)"
+    },
+    {
+      "num": 160,
+      "title": "“Cảm giác nghi thức” (cầu phiếu tháng)"
+    },
+    {
+      "num": 161,
+      "title": "Hợp tác (cầu phiếu tháng)"
+    },
+    {
+      "num": 162,
+      "title": "Tiếp cận"
+    },
+    {
+      "num": 163,
+      "title": "Không theo lẽ thường"
+    },
+    {
+      "num": 164,
+      "title": "Một vòng nối một vòng"
+    },
+    {
+      "num": 165,
+      "title": "Loạn khởi"
+    },
+    {
+      "num": 166,
+      "title": "Tịnh Niệm"
+    },
+    {
+      "num": 167,
+      "title": "Trò mới"
+    },
+    {
+      "num": 168,
+      "title": "Cảnh tượng hỗn loạn"
+    },
+    {
+      "num": 169,
+      "title": "Quay lại phố Bắc"
+    },
+    {
+      "num": 170,
+      "title": "Lần theo manh mối"
+    },
+    {
+      "num": 171,
+      "title": "Quý Tộc Nghị Sự Hội"
+    },
+    {
+      "num": 172,
+      "title": "Đoàng"
+    },
+    {
+      "num": 173,
+      "title": "Chẳng bằng nhảy múa"
+    },
+    {
+      "num": 174,
+      "title": "Dẹp loạn"
+    },
+    {
+      "num": 175,
+      "title": "Thuật ăn nói"
+    },
+    {
+      "num": 176,
+      "title": "Thẩm vấn (Chúc mọi người Tết vui vẻ)"
+    },
+    {
+      "num": 177,
+      "title": "“Kẻ chăn dắt” Buyon (Chúc mọi người Tết vui vẻ)"
+    },
+    {
+      "num": 178,
+      "title": "Hướng đi mới (Chúc mọi người năm Sửu đại cát)"
+    },
+    {
+      "num": 179,
+      "title": "Lời khuyên chân thành"
+    },
+    {
+      "num": 180,
+      "title": "Bước tiếp theo"
+    },
+    {
+      "num": 181,
+      "title": "“Kim chỉ bắc”"
+    },
+    {
+      "num": 182,
+      "title": "Cảnh giác là chỉ thị của thần"
+    },
+    {
+      "num": 183,
+      "title": "Nhiệm vụ"
+    },
+    {
+      "num": 184,
+      "title": "Đồn trị an"
+    },
+    {
+      "num": 185,
+      "title": "Người ủy thác"
+    },
+    {
+      "num": 186,
+      "title": "“Phương Chu dưới lòng đất”"
+    },
+    {
+      "num": 187,
+      "title": "Tinh túy của ẩn nấp"
+    },
+    {
+      "num": 188,
+      "title": "“Kẻ phản diện tối thượng”"
+    },
+    {
+      "num": 189,
+      "title": "Phong tục dân gian"
+    },
+    {
+      "num": 190,
+      "title": "Uy hiếp"
+    },
+    {
+      "num": 191,
+      "title": "Làm việc cầm chừng"
+    },
+    {
+      "num": 192,
+      "title": "Bắt tay"
+    },
+    {
+      "num": 193,
+      "title": "Đi trăm dặm, chín mươi dặm vẫn chỉ là nửa đường"
+    },
+    {
+      "num": 194,
+      "title": "Quái núi"
+    },
+    {
+      "num": 195,
+      "title": "Tự dâng đến cửa"
+    },
+    {
+      "num": 196,
+      "title": "Sau cánh cửa (Chúc mọi người Tết Nguyên Tiêu vui vẻ)"
+    },
+    {
+      "num": 197,
+      "title": "Sức mạnh khổng lồ (Chúc mọi người Tết Nguyên Tiêu vui vẻ)"
+    },
+    {
+      "num": 198,
+      "title": "Kẻ cảnh báo (cuối tháng xin phiếu tháng)"
+    },
+    {
+      "num": 199,
+      "title": "Mời (cuối tháng xin phiếu tháng)"
+    },
+    {
+      "num": 200,
+      "title": "Manh mối (ngày cuối cùng xin phiếu tháng)"
+    },
+    {
+      "num": 201,
+      "title": "Kẻ u ám (ngày cuối cùng xin phiếu tháng)"
+    },
+    {
+      "num": 202,
+      "title": "Bình yên khó có được (xin phiếu tháng đảm bảo)"
+    },
+    {
+      "num": 203,
+      "title": "“Mặt đơ” (xin phiếu tháng đảm bảo)"
+    },
+    {
+      "num": 204,
+      "title": "Chơi chiến thuật (xin phiếu tháng đảm bảo)"
+    },
+    {
+      "num": 205,
+      "title": "Thong dong (xin phiếu tháng đảm bảo)"
+    },
+    {
+      "num": 206,
+      "title": "Sám hối (xin phiếu tháng)"
+    },
+    {
+      "num": 207,
+      "title": "Đêm khuya (xin phiếu tháng)"
+    },
+    {
+      "num": 208,
+      "title": "Bản đồ"
+    },
+    {
+      "num": 209,
+      "title": "“Lính đánh thuê”"
+    },
+    {
+      "num": 210,
+      "title": "Ngạt thở"
+    },
+    {
+      "num": 211,
+      "title": "Nhịp tim"
+    },
+    {
+      "num": 212,
+      "title": "Nhạc nền"
+    },
+    {
+      "num": 213,
+      "title": "Đòn liên hoàn"
+    },
+    {
+      "num": 214,
+      "title": "Ý nghĩa của chiến đấu"
+    },
+    {
+      "num": 215,
+      "title": "“Ác ma”"
+    },
+    {
+      "num": 216,
+      "title": "Những vật phẩm ấy"
+    },
+    {
+      "num": 217,
+      "title": "Bệnh"
+    },
+    {
+      "num": 218,
+      "title": "Trước kiêu ngạo sau cung kính"
+    },
+    {
+      "num": 219,
+      "title": "Một bá chủ ở Hồng Thạch Tập"
+    },
+    {
+      "num": 220,
+      "title": "Mấu chốt là niềm tin"
+    },
+    {
+      "num": 221,
+      "title": "Thí nghiệm"
+    },
+    {
+      "num": 222,
+      "title": "Điều cần chú ý"
+    },
+    {
+      "num": 223,
+      "title": "Lên đảo"
+    },
+    {
+      "num": 224,
+      "title": "Đền thờ"
+    },
+    {
+      "num": 225,
+      "title": "“Thần linh” ngủ say"
+    },
+    {
+      "num": 226,
+      "title": "Lời nhắn"
+    },
+    {
+      "num": 227,
+      "title": "Không đánh mà khuất phục quân địch"
+    },
+    {
+      "num": 228,
+      "title": "Cơ hội"
+    },
+    {
+      "num": 229,
+      "title": "Người"
+    },
+    {
+      "num": 230,
+      "title": "Quyết định của Hàn Vọng Hoạch"
+    },
+    {
+      "num": 231,
+      "title": "Người tàn bạo"
+    },
+    {
+      "num": 232,
+      "title": "Tìm người"
+    },
+    {
+      "num": 233,
+      "title": "Người chết"
+    },
+    {
+      "num": 234,
+      "title": "Bước ngoặt"
+    },
+    {
+      "num": 235,
+      "title": "Phòng tiếp khách"
+    },
+    {
+      "num": 236,
+      "title": "Có thù báo thù"
+    },
+    {
+      "num": 237,
+      "title": "Bản chất của “Hành Lang Tâm Linh”"
+    },
+    {
+      "num": 238,
+      "title": "Thương nhân nào cũng gian"
+    },
+    {
+      "num": 239,
+      "title": "Rời đi"
+    },
+    {
+      "num": 240,
+      "title": "“Bao vây”"
+    },
+    {
+      "num": 241,
+      "title": "“Thiên thần giáng trần”"
+    },
+    {
+      "num": 242,
+      "title": "Giáo Phái Lò Nung"
+    },
+    {
+      "num": 243,
+      "title": "Bạn cùng ăn"
+    },
+    {
+      "num": 244,
+      "title": "Lòng người thú vị"
+    },
+    {
+      "num": 245,
+      "title": "“Hòn đảo” mới"
+    },
+    {
+      "num": 246,
+      "title": "Thành phố máy móc"
+    },
+    {
+      "num": 247,
+      "title": "Genava"
+    },
+    {
+      "num": 248,
+      "title": "Lấy thành ý đối đãi"
+    },
+    {
+      "num": 249,
+      "title": "Tài liệu giải trí"
+    },
+    {
+      "num": 250,
+      "title": "Hành động một mình"
+    },
+    {
+      "num": 251,
+      "title": "“Lựa chọn” gian nan"
+    },
+    {
+      "num": 252,
+      "title": "Vạn vật cân bằng"
+    },
+    {
+      "num": 253,
+      "title": "Lý Triết"
+    },
+    {
+      "num": 254,
+      "title": "“Dị đoan”"
+    },
+    {
+      "num": 255,
+      "title": "Nhà khoa học không giống nhà khoa học"
+    },
+    {
+      "num": 256,
+      "title": "Viện nghiên cứu"
+    },
+    {
+      "num": 257,
+      "title": "Tra hỏi"
+    },
+    {
+      "num": 258,
+      "title": "Thận Long Giáo (cuối tháng xin phiếu tháng)"
+    },
+    {
+      "num": 259,
+      "title": "Ảo (cuối tháng xin phiếu tháng)"
+    },
+    {
+      "num": 260,
+      "title": "Quán bar (cuối tháng xin phiếu tháng gấp đôi)"
+    },
+    {
+      "num": 261,
+      "title": "Đêm (cuối tháng xin phiếu tháng gấp đôi)"
+    },
+    {
+      "num": 262,
+      "title": "Biến cố (ngày cuối cùng xin phiếu tháng)"
+    },
+    {
+      "num": 263,
+      "title": "Giải quyết hỗn loạn (nửa ngày cuối cầu phiếu tháng)"
+    },
+    {
+      "num": 264,
+      "title": "“Thầy cúng lừa đảo” thật sự (cầu phiếu tháng cơ bản)"
+    },
+    {
+      "num": 265,
+      "title": "Hậu quả tiếp theo (đầu tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 266,
+      "title": "Tình báo trong chi tiết (đầu tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 267,
+      "title": "Thay đổi cách nghĩ (đầu tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 268,
+      "title": "Lời nhắc của Chu Nguyệt"
+    },
+    {
+      "num": 269,
+      "title": "Tiến triển quan trọng"
+    },
+    {
+      "num": 270,
+      "title": "“Công sự”"
+    },
+    {
+      "num": 271,
+      "title": "“Lại” đến"
+    },
+    {
+      "num": 272,
+      "title": "Trải nghiệm chí mạng"
+    },
+    {
+      "num": 273,
+      "title": "Thật thật giả giả"
+    },
+    {
+      "num": 274,
+      "title": "Ảo cảnh kỳ lạ"
+    },
+    {
+      "num": 275,
+      "title": "Dữ liệu lớn của thế giới cũ"
+    },
+    {
+      "num": 276,
+      "title": "Một khả năng khác"
+    },
+    {
+      "num": 277,
+      "title": "Ba lần đến Nam Kha Quán"
+    },
+    {
+      "num": 278,
+      "title": "Ở Lại"
+    },
+    {
+      "num": 279,
+      "title": "Lây nhiễm ý thức"
+    },
+    {
+      "num": 280,
+      "title": "Khắp nơi đều là mộng ảo, hà tất phải quá thật lòng?"
+    },
+    {
+      "num": 281,
+      "title": "Người nổi tiếng"
+    },
+    {
+      "num": 282,
+      "title": "“Căn phòng”"
+    },
+    {
+      "num": 283,
+      "title": "“Lời hẹn”"
+    },
+    {
+      "num": 284,
+      "title": "“Não Nguồn”"
+    },
+    {
+      "num": 285,
+      "title": "Con đường phía trước"
+    },
+    {
+      "num": 286,
+      "title": "Thẩm tra"
+    },
+    {
+      "num": 287,
+      "title": "“Dụ dỗ”"
+    },
+    {
+      "num": 288,
+      "title": "“Nguyên tắc”"
+    },
+    {
+      "num": 289,
+      "title": "Đường đêm"
+    },
+    {
+      "num": 290,
+      "title": "Tìm hiểu"
+    },
+    {
+      "num": 291,
+      "title": "Người máy hoang mang"
+    },
+    {
+      "num": 292,
+      "title": "Trở lại lần nữa"
+    },
+    {
+      "num": 293,
+      "title": "Những ngày tháng tốt đẹp"
+    },
+    {
+      "num": 294,
+      "title": "Robot thật thà"
+    },
+    {
+      "num": 295,
+      "title": "Hung danh vang xa"
+    },
+    {
+      "num": 296,
+      "title": "“Kỹ thuật thao túng xã hội”"
+    },
+    {
+      "num": 297,
+      "title": "Kế hoạch"
+    },
+    {
+      "num": 298,
+      "title": "Thái độ khiến người ta khó hiểu"
+    },
+    {
+      "num": 299,
+      "title": "“Kẻ cứu rỗi”"
+    },
+    {
+      "num": 300,
+      "title": "Biết đánh vào lòng người, kẻ chống đối tự tan"
+    },
+    {
+      "num": 301,
+      "title": "Giấy"
+    },
+    {
+      "num": 302,
+      "title": "Kẻ nhát gan"
+    },
+    {
+      "num": 303,
+      "title": "Câu hỏi cuối cùng"
+    },
+    {
+      "num": 304,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 305,
+      "title": "Đêm nay cũng như đêm ấy"
+    },
+    {
+      "num": 306,
+      "title": "Tiến công thần tốc"
+    },
+    {
+      "num": 307,
+      "title": "Thi thể"
+    },
+    {
+      "num": 308,
+      "title": "Lấy đông áp đảo"
+    },
+    {
+      "num": 309,
+      "title": "Sự thật về quá khứ"
+    },
+    {
+      "num": 310,
+      "title": "Tại sao"
+    },
+    {
+      "num": 311,
+      "title": "Đằng sau những sự trùng hợp"
+    },
+    {
+      "num": 312,
+      "title": "Trở về"
+    },
+    {
+      "num": 313,
+      "title": "Quy định mới"
+    },
+    {
+      "num": 314,
+      "title": "Bữa thịnh soạn"
+    },
+    {
+      "num": 315,
+      "title": "Trưởng thành (Xin phiếu tháng)"
+    },
+    {
+      "num": 316,
+      "title": "Đột phá (Xin phiếu tháng bảo đảm)"
+    },
+    {
+      "num": 317,
+      "title": "Nhà nghiên cứu (Xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 318,
+      "title": "Giả thuyết (Trong thời gian nhân đôi, cầu vé tháng)"
+    },
+    {
+      "num": 319,
+      "title": "Thiên tài trò chuyện (Trong thời gian nhân đôi, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 320,
+      "title": "Mười ba lĩnh vực lớn (Trong thời gian nhân đôi, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 321,
+      "title": "Giáo phái Tự Nhiên (Trong thời gian nhân đôi, cầu vé tháng)"
+    },
+    {
+      "num": 322,
+      "title": "Như mộng như ảo (Trong thời gian nhân đôi, cầu vé tháng)"
+    },
+    {
+      "num": 323,
+      "title": "Căn phòng kỳ lạ (Trong thời gian nhân đôi, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 324,
+      "title": "Thăng chức tăng lương (Trong thời gian nhân đôi, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 325,
+      "title": "Thăm dò lần nữa (trong thời gian nhân đôi, cầu phiếu tháng)"
+    },
+    {
+      "num": 326,
+      "title": "Cùng nhau tận hưởng niềm vui (Trong thời gian nhân đôi, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 327,
+      "title": "Thành phố ấy (Trong thời gian nhân đôi, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 328,
+      "title": "Cách mở cửa (Ngày cuối cùng nhân đôi, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 329,
+      "title": "Tháng Tư (Ngày cuối cùng nhân đôi, xin vé tháng)"
+    },
+    {
+      "num": 330,
+      "title": "Gặp nhau giữa đường"
+    },
+    {
+      "num": 331,
+      "title": "“Tình anh em thắm thiết”"
+    },
+    {
+      "num": 332,
+      "title": "Khúm núm lấy lòng"
+    },
+    {
+      "num": 333,
+      "title": "Tin tức bất ngờ"
+    },
+    {
+      "num": 334,
+      "title": "Tiếng chuông sớm"
+    },
+    {
+      "num": 335,
+      "title": "Xếp hàng"
+    },
+    {
+      "num": 336,
+      "title": "Thành phố Khởi Nguyên"
+    },
+    {
+      "num": 337,
+      "title": "Kết bạn"
+    },
+    {
+      "num": 338,
+      "title": "Những việc cần làm"
+    },
+    {
+      "num": 339,
+      "title": "Phong cảnh độc đáo"
+    },
+    {
+      "num": 340,
+      "title": "Nhà tắm"
+    },
+    {
+      "num": 341,
+      "title": "Thẳng thắn với nhau"
+    },
+    {
+      "num": 342,
+      "title": "Giá trị của tình báo"
+    },
+    {
+      "num": 343,
+      "title": "Âm thanh kỳ lạ"
+    },
+    {
+      "num": 344,
+      "title": "Kinh phí hoạt động"
+    },
+    {
+      "num": 345,
+      "title": "Ra giá"
+    },
+    {
+      "num": 346,
+      "title": "Trên đường “gặp”"
+    },
+    {
+      "num": 347,
+      "title": "“Đề nghị”"
+    },
+    {
+      "num": 348,
+      "title": "Đã diễn thì phải diễn cho trót"
+    },
+    {
+      "num": 349,
+      "title": "Nói cười ung dung"
+    },
+    {
+      "num": 350,
+      "title": "Đảng Áo Đen"
+    },
+    {
+      "num": 351,
+      "title": "Hồng trà"
+    },
+    {
+      "num": 352,
+      "title": "Bất đồng"
+    },
+    {
+      "num": 353,
+      "title": "Tiếng nổ lớn"
+    },
+    {
+      "num": 354,
+      "title": "Biên soạn"
+    },
+    {
+      "num": 355,
+      "title": "Lên kế hoạch"
+    },
+    {
+      "num": 356,
+      "title": "Thế hòa bất tận"
+    },
+    {
+      "num": 357,
+      "title": "Địa điểm sang trọng"
+    },
+    {
+      "num": 358,
+      "title": "Tình cờ gặp mặt"
+    },
+    {
+      "num": 359,
+      "title": "Hành động quân sự"
+    },
+    {
+      "num": 360,
+      "title": "Sợi dây"
+    },
+    {
+      "num": 361,
+      "title": "Trên đường đi"
+    },
+    {
+      "num": 362,
+      "title": "Tự xét mình"
+    },
+    {
+      "num": 363,
+      "title": "Khôi phục sự thật"
+    },
+    {
+      "num": 364,
+      "title": "Xỉ than"
+    },
+    {
+      "num": 365,
+      "title": "Trở tay không kịp"
+    },
+    {
+      "num": 366,
+      "title": "Người có ba chuyện gấp"
+    },
+    {
+      "num": 367,
+      "title": "Âm hồn không tan"
+    },
+    {
+      "num": 368,
+      "title": "Nước cờ dự phòng"
+    },
+    {
+      "num": 369,
+      "title": "Theo dấu"
+    },
+    {
+      "num": 370,
+      "title": "Nước cờ nhàn"
+    },
+    {
+      "num": 371,
+      "title": "Phản hồi"
+    },
+    {
+      "num": 372,
+      "title": "Lão K"
+    },
+    {
+      "num": 373,
+      "title": "Cuộc gọi điện thoại"
+    },
+    {
+      "num": 374,
+      "title": "Phát hiện"
+    },
+    {
+      "num": 375,
+      "title": "Công việc mới"
+    },
+    {
+      "num": 376,
+      "title": "Mò kim đáy biển (Đầu tháng cầu vé tháng)"
+    },
+    {
+      "num": 377,
+      "title": "Xuất hiện (Đầu tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 378,
+      "title": "Mọi cuộc gặp gỡ trên thế gian (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 379,
+      "title": "“So chiêu” (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 380,
+      "title": "Lựa chọn (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 381,
+      "title": "Nghi thức (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 382,
+      "title": "Báo cáo"
+    },
+    {
+      "num": 383,
+      "title": "Thương Kiến Diệu ngượng ngùng"
+    },
+    {
+      "num": 384,
+      "title": "Cái giá nhỏ bé"
+    },
+    {
+      "num": 385,
+      "title": "Tranh thủ nửa ngày nhàn nhã"
+    },
+    {
+      "num": 386,
+      "title": "Phố Đen"
+    },
+    {
+      "num": 387,
+      "title": "Bắt gặp tại trận"
+    },
+    {
+      "num": 388,
+      "title": "Elsa"
+    },
+    {
+      "num": 389,
+      "title": "Phòng khám"
+    },
+    {
+      "num": 390,
+      "title": "Gặp lại người quen"
+    },
+    {
+      "num": 391,
+      "title": "Muốn lấy được thứ gì, trước tiên phải cho đi"
+    },
+    {
+      "num": 392,
+      "title": "Điện báo"
+    },
+    {
+      "num": 393,
+      "title": "Cảm giác xa lạ"
+    },
+    {
+      "num": 394,
+      "title": "Đạo và sửa chữa đồ điện"
+    },
+    {
+      "num": 395,
+      "title": "Đài phát thanh"
+    },
+    {
+      "num": 396,
+      "title": "Di tích số 13"
+    },
+    {
+      "num": 397,
+      "title": "Giỏi mượn sức ngoài"
+    },
+    {
+      "num": 398,
+      "title": "Hoàn thành"
+    },
+    {
+      "num": 399,
+      "title": "Diện mạo mới"
+    },
+    {
+      "num": 400,
+      "title": "Mục tiêu"
+    },
+    {
+      "num": 401,
+      "title": "Trò hề?"
+    },
+    {
+      "num": 402,
+      "title": "Cơ chế an toàn"
+    },
+    {
+      "num": 403,
+      "title": "Asos"
+    },
+    {
+      "num": 404,
+      "title": "Dấu vết"
+    },
+    {
+      "num": 405,
+      "title": "Rời Thành"
+    },
+    {
+      "num": 406,
+      "title": "Giao lưu kiểu Thương"
+    },
+    {
+      "num": 407,
+      "title": "Doanh trại tiền phương"
+    },
+    {
+      "num": 408,
+      "title": "Kẻ độc hành"
+    },
+    {
+      "num": 409,
+      "title": "Sự đè nén và buông thả"
+    },
+    {
+      "num": 410,
+      "title": "Khác biệt"
+    },
+    {
+      "num": 411,
+      "title": "Làm tay sai cho hổ"
+    },
+    {
+      "num": 412,
+      "title": "Nguồn thức ăn"
+    },
+    {
+      "num": 413,
+      "title": "Sự ăn ý ngầm"
+    },
+    {
+      "num": 414,
+      "title": "Đêm khuya"
+    },
+    {
+      "num": 415,
+      "title": "Phát hiện kỳ lạ"
+    },
+    {
+      "num": 416,
+      "title": "Tình hình"
+    },
+    {
+      "num": 417,
+      "title": "Lối ra"
+    },
+    {
+      "num": 418,
+      "title": "Đạo nằm trong dòng điện"
+    },
+    {
+      "num": 419,
+      "title": "Cuồng Chạy"
+    },
+    {
+      "num": 420,
+      "title": "Đề xuất"
+    },
+    {
+      "num": 421,
+      "title": "Phản hồi từ công ty"
+    },
+    {
+      "num": 422,
+      "title": "Quy tắc"
+    },
+    {
+      "num": 423,
+      "title": "Những cách khác nhau"
+    },
+    {
+      "num": 424,
+      "title": "Chậm chạp"
+    },
+    {
+      "num": 425,
+      "title": "Liều lĩnh? (Đầu tháng mới, xin phiếu tháng)"
+    },
+    {
+      "num": 426,
+      "title": "Tin tức của Vương Phú Quý (Tháng mới, xin phiếu tháng)"
+    },
+    {
+      "num": 427,
+      "title": "Phong cách đột nhiên thay đổi (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 428,
+      "title": "Gặp gỡ (Đầu tháng xin vé tháng)"
+    },
+    {
+      "num": 429,
+      "title": "Người đó (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 430,
+      "title": "Khuynh hướng"
+    },
+    {
+      "num": 431,
+      "title": "Chuyện sau đó"
+    },
+    {
+      "num": 432,
+      "title": "Suy đoán"
+    },
+    {
+      "num": 433,
+      "title": "Tặng quà"
+    },
+    {
+      "num": 434,
+      "title": "Vài lời vụn vặt"
+    },
+    {
+      "num": 435,
+      "title": "Nghi thức"
+    },
+    {
+      "num": 436,
+      "title": "Hướng đi mới"
+    },
+    {
+      "num": 437,
+      "title": "Thông tin ngụy trang"
+    },
+    {
+      "num": 438,
+      "title": "Ý tưởng mới của Thương Kiến Diệu"
+    },
+    {
+      "num": 439,
+      "title": "Nghệ thuật trình diễn"
+    },
+    {
+      "num": 440,
+      "title": "Thí nghiệm"
+    },
+    {
+      "num": 441,
+      "title": "Thu hoạch ngoài dự kiến"
+    },
+    {
+      "num": 442,
+      "title": "“Phương án” rút lui"
+    },
+    {
+      "num": 443,
+      "title": "Hiểu ra"
+    },
+    {
+      "num": 444,
+      "title": "Biểu diễn"
+    },
+    {
+      "num": 445,
+      "title": "Nguy hiểm ẩn mình trong im lặng"
+    },
+    {
+      "num": 446,
+      "title": "Chuyện ở thị trấn"
+    },
+    {
+      "num": 447,
+      "title": "Treo thưởng"
+    },
+    {
+      "num": 448,
+      "title": "“Con đường kiếm tiền”"
+    },
+    {
+      "num": 449,
+      "title": "Tiến bộ"
+    },
+    {
+      "num": 450,
+      "title": "Manh mối"
+    },
+    {
+      "num": 451,
+      "title": "Ba điểm"
+    },
+    {
+      "num": 452,
+      "title": "Đêm khuya"
+    },
+    {
+      "num": 453,
+      "title": "Trao đổi tin tức"
+    },
+    {
+      "num": 454,
+      "title": "Bước đột phá"
+    },
+    {
+      "num": 455,
+      "title": "Tranh thủ từng giây"
+    },
+    {
+      "num": 456,
+      "title": "Đôi mắt"
+    },
+    {
+      "num": 457,
+      "title": "“Tên cướp hung hãn”"
+    },
+    {
+      "num": 458,
+      "title": "Tình hình xấu đi"
+    },
+    {
+      "num": 459,
+      "title": "Đề nghị"
+    },
+    {
+      "num": 460,
+      "title": "Lấy xe"
+    },
+    {
+      "num": 461,
+      "title": "Trả tiền"
+    },
+    {
+      "num": 462,
+      "title": "Lòng cảnh giác không bao giờ được phép buông lỏng"
+    },
+    {
+      "num": 463,
+      "title": "Hỏi mèo tìm đường"
+    },
+    {
+      "num": 464,
+      "title": "“Tin tưởng”"
+    },
+    {
+      "num": 465,
+      "title": "Mưa lớn"
+    },
+    {
+      "num": 466,
+      "title": "Báo tin lên trên"
+    },
+    {
+      "num": 467,
+      "title": "Chọn lựa"
+    },
+    {
+      "num": 468,
+      "title": "Bọn Thốc Thứu"
+    },
+    {
+      "num": 469,
+      "title": "Thăm dò"
+    },
+    {
+      "num": 470,
+      "title": "Báo cáo"
+    },
+    {
+      "num": 471,
+      "title": "Những manh mối giao nhau"
+    },
+    {
+      "num": 472,
+      "title": "Chia nhóm"
+    },
+    {
+      "num": 473,
+      "title": "Thường xuyên đi bên bờ sông"
+    },
+    {
+      "num": 474,
+      "title": "Nhiệm vụ mới"
+    },
+    {
+      "num": 475,
+      "title": "Trước sau"
+    },
+    {
+      "num": 476,
+      "title": "Điều mà hắn nhớ nhung là"
+    },
+    {
+      "num": 477,
+      "title": "Thiền Na Già"
+    },
+    {
+      "num": 478,
+      "title": "Ý thức pha lê (Xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 479,
+      "title": "Tai nạn xe cộ (Xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 480,
+      "title": "Giác quan thứ sáu (Xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 481,
+      "title": "“Số phận đã an bài” (Xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 482,
+      "title": "Lấy bất biến ứng phó vạn biến (Xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 483,
+      "title": "Thân xác phàm trần"
+    },
+    {
+      "num": 484,
+      "title": "Mượn đọc kinh thư"
+    },
+    {
+      "num": 485,
+      "title": "Cùng cảnh ngộ nơi chân trời góc bể"
+    },
+    {
+      "num": 486,
+      "title": "Nghi thức quy tịch"
+    },
+    {
+      "num": 487,
+      "title": "Ứng thân của Phật"
+    },
+    {
+      "num": 488,
+      "title": "Nửa đêm"
+    },
+    {
+      "num": 489,
+      "title": "Tiếng gõ cửa"
+    },
+    {
+      "num": 490,
+      "title": "Tin đồn"
+    },
+    {
+      "num": 491,
+      "title": "“Hợp ca”"
+    },
+    {
+      "num": 492,
+      "title": "Tầng bảy"
+    },
+    {
+      "num": 493,
+      "title": "Ném"
+    },
+    {
+      "num": 494,
+      "title": "Người bạn cũ"
+    },
+    {
+      "num": 495,
+      "title": "Vết loét độc"
+    },
+    {
+      "num": 496,
+      "title": "Phát thanh"
+    },
+    {
+      "num": 497,
+      "title": "Bị ép buộc"
+    },
+    {
+      "num": 498,
+      "title": "“Không khoa học”"
+    },
+    {
+      "num": 499,
+      "title": "Mộng ảo khắp nơi"
+    },
+    {
+      "num": 500,
+      "title": "Tự làm mình bị thương"
+    },
+    {
+      "num": 501,
+      "title": "Lợi dụng trạng thái bất lợi"
+    },
+    {
+      "num": 502,
+      "title": "Cách thức thay đổi"
+    },
+    {
+      "num": 503,
+      "title": "Đóng băng"
+    },
+    {
+      "num": 504,
+      "title": "Lòng riêng"
+    },
+    {
+      "num": 505,
+      "title": "Rút lui chiến lược"
+    },
+    {
+      "num": 506,
+      "title": "Sự yên ổn tạm thời"
+    },
+    {
+      "num": 507,
+      "title": "Sát khí trong đêm tối"
+    },
+    {
+      "num": 508,
+      "title": "Toán học rất quan trọng"
+    },
+    {
+      "num": 509,
+      "title": "Gặp mặt"
+    },
+    {
+      "num": 510,
+      "title": "Con người thật sự"
+    },
+    {
+      "num": 511,
+      "title": "Sắp đến nơi"
+    },
+    {
+      "num": 512,
+      "title": "Diễn thuyết"
+    },
+    {
+      "num": 513,
+      "title": "Điểm mù"
+    },
+    {
+      "num": 514,
+      "title": "Thái độ"
+    },
+    {
+      "num": 515,
+      "title": "Không thể bỏ hết trứng vào cùng một giỏ"
+    },
+    {
+      "num": 516,
+      "title": "Tia lửa"
+    },
+    {
+      "num": 517,
+      "title": "Biết gì nói nấy"
+    },
+    {
+      "num": 518,
+      "title": "Phòng bệnh hơn chữa bệnh"
+    },
+    {
+      "num": 519,
+      "title": "Bọ ngựa bắt ve sầu"
+    },
+    {
+      "num": 520,
+      "title": "Hỗn loạn"
+    },
+    {
+      "num": 521,
+      "title": "Lục Thức Châu"
+    },
+    {
+      "num": 522,
+      "title": "Đánh thức"
+    },
+    {
+      "num": 523,
+      "title": "Ông nói gà, bà nói vịt"
+    },
+    {
+      "num": 524,
+      "title": "Không hối hận"
+    },
+    {
+      "num": 525,
+      "title": "Tiếng chuông"
+    },
+    {
+      "num": 526,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 527,
+      "title": "Số điện thoại bí ẩn"
+    },
+    {
+      "num": 528,
+      "title": "Thà chết"
+    },
+    {
+      "num": 529,
+      "title": "Vật phẩm"
+    },
+    {
+      "num": 530,
+      "title": "Tòa nhà sụp đổ"
+    },
+    {
+      "num": 531,
+      "title": "Nghi ngờ (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 532,
+      "title": "Vì muốn cứu lấy thế giới (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 533,
+      "title": "Phương Bắc (Đầu tháng xin phiếu tháng)"
+    },
+    {
+      "num": 534,
+      "title": "Tranh cãi (Đầu tháng cầu vé tháng)"
+    },
+    {
+      "num": 535,
+      "title": "Đường hẹp (Đầu tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 536,
+      "title": "Mỹ sắc hại người (Đầu tháng xin phiếu tháng)"
+    },
+    {
+      "num": 537,
+      "title": "Khống chế cảm giác đau"
+    },
+    {
+      "num": 538,
+      "title": "Dũng khí"
+    },
+    {
+      "num": 539,
+      "title": "Cấp cứu"
+    },
+    {
+      "num": 540,
+      "title": "Bàn bạc xong xuôi"
+    },
+    {
+      "num": 541,
+      "title": "Hành động"
+    },
+    {
+      "num": 542,
+      "title": "Lời an ủi của Genava"
+    },
+    {
+      "num": 543,
+      "title": "Không hẹn mà gặp"
+    },
+    {
+      "num": 544,
+      "title": "“Lo xa để khỏi trở tay không kịp”"
+    },
+    {
+      "num": 545,
+      "title": "Hợp nhất (Cảm ơn bạn đọc Yêu Tinh Lạc đã tặng Bạch Ngân Minh cho Thương Kiến Diệu)"
+    },
+    {
+      "num": 546,
+      "title": "Di chuyển"
+    },
+    {
+      "num": 547,
+      "title": "Niềm tin"
+    },
+    {
+      "num": 548,
+      "title": "Chia tay"
+    },
+    {
+      "num": 549,
+      "title": "Đoạn kết (Kết thúc phần chính)"
+    },
+    {
+      "num": 550,
+      "title": "“Hành Lang Tâm Linh”"
+    },
+    {
+      "num": 551,
+      "title": "Lần đầu tiên thăm dò"
+    },
+    {
+      "num": 552,
+      "title": "Giới hạn của năng lực"
+    },
+    {
+      "num": 553,
+      "title": "Tái khám"
+    },
+    {
+      "num": 554,
+      "title": "Lần thẩm tra đầu tiên"
+    },
+    {
+      "num": 555,
+      "title": "Trùng hợp?"
+    },
+    {
+      "num": 556,
+      "title": "Giả thiết"
+    },
+    {
+      "num": 557,
+      "title": "Tìm hiểu quy luật"
+    },
+    {
+      "num": 558,
+      "title": "Đổng sự"
+    },
+    {
+      "num": 559,
+      "title": "“Làm loạn”"
+    },
+    {
+      "num": 560,
+      "title": "Hai câu hỏi"
+    },
+    {
+      "num": 561,
+      "title": "Trở lại"
+    },
+    {
+      "num": 562,
+      "title": "Phần thưởng"
+    },
+    {
+      "num": 563,
+      "title": "“Bí kíp”"
+    },
+    {
+      "num": 564,
+      "title": "Do dự"
+    },
+    {
+      "num": 565,
+      "title": "Quyết định khó khăn"
+    },
+    {
+      "num": 566,
+      "title": "Cái giá phải trả"
+    },
+    {
+      "num": 567,
+      "title": "“Thích nghi”"
+    },
+    {
+      "num": 568,
+      "title": "Duyên phận"
+    },
+    {
+      "num": 569,
+      "title": "Ánh mắt dõi theo"
+    },
+    {
+      "num": 570,
+      "title": "Chốt phương án"
+    },
+    {
+      "num": 571,
+      "title": "Thử nghiệm tinh thần (Xin vé tháng gấp đôi)"
+    },
+    {
+      "num": 572,
+      "title": "Vật phẩm (Xin vé tháng nhân đôi)"
+    },
+    {
+      "num": 573,
+      "title": "Dữ liệu (xin vé tháng gấp đôi)"
+    },
+    {
+      "num": 574,
+      "title": "Bức ảnh (Xin phiếu tháng)"
+    },
+    {
+      "num": 575,
+      "title": "“Trở” về điểm xuất phát (Ngày cuối cùng của tháng Chín, xin vé tháng)"
+    },
+    {
+      "num": 576,
+      "title": "“Đủ người” (Nửa ngày cuối cùng của tháng Chín, cầu vé tháng)"
+    },
+    {
+      "num": 577,
+      "title": "Người quen cũ (Cập nhật sớm, xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 578,
+      "title": "Lần thứ ba vẫn chưa xong (Đầu tháng xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 579,
+      "title": "Bất ngờ (Cầu phiếu tháng bảo đảm)"
+    },
+    {
+      "num": 580,
+      "title": "Dị biến (Xin phiếu tháng nhân đôi)"
+    },
+    {
+      "num": 581,
+      "title": "Nâng cao (Xin phiếu tháng nhân đôi)"
+    },
+    {
+      "num": 582,
+      "title": "Trở lại (Cầu nguyệt phiếu nhân đôi)"
+    },
+    {
+      "num": 583,
+      "title": "Khác biệt"
+    },
+    {
+      "num": 584,
+      "title": "Liều một phen"
+    },
+    {
+      "num": 585,
+      "title": "Điềm báo"
+    },
+    {
+      "num": 586,
+      "title": "Hóa ra “ngươi” cũng ở đây"
+    },
+    {
+      "num": 587,
+      "title": "Trên du thuyền"
+    },
+    {
+      "num": 588,
+      "title": "“Giàu có”"
+    },
+    {
+      "num": 589,
+      "title": "Lai lịch"
+    },
+    {
+      "num": 590,
+      "title": "Hỗn loạn"
+    },
+    {
+      "num": 591,
+      "title": "Tư duy rất quan trọng"
+    },
+    {
+      "num": 592,
+      "title": "Sở Cách"
+    },
+    {
+      "num": 593,
+      "title": "Cảnh giác là trên hết"
+    },
+    {
+      "num": 594,
+      "title": "Sắp xếp"
+    },
+    {
+      "num": 595,
+      "title": "Mục đích"
+    },
+    {
+      "num": 596,
+      "title": "“Ác quỷ đã mở mắt”"
+    },
+    {
+      "num": 597,
+      "title": "Ngày đêm mong nhớ"
+    },
+    {
+      "num": 598,
+      "title": "Gặp lại người cá"
+    },
+    {
+      "num": 599,
+      "title": "Giả thuyết mới"
+    },
+    {
+      "num": 600,
+      "title": "Bàn tay thân thiện"
+    },
+    {
+      "num": 601,
+      "title": "Một nhóm người khác"
+    },
+    {
+      "num": 602,
+      "title": "Dòng họ lớn"
+    },
+    {
+      "num": 603,
+      "title": "Dữ liệu được khôi phục"
+    },
+    {
+      "num": 604,
+      "title": "“Cường giả gặp nhau”"
+    },
+    {
+      "num": 605,
+      "title": "Chung một lý tưởng"
+    },
+    {
+      "num": 606,
+      "title": "Trao đổi những gì mình biết"
+    },
+    {
+      "num": 607,
+      "title": "Hòn đảo mới"
+    },
+    {
+      "num": 608,
+      "title": "Hội nghị chung của các giáo phái"
+    },
+    {
+      "num": 609,
+      "title": "Lấy ra"
+    },
+    {
+      "num": 610,
+      "title": "Xương cá"
+    },
+    {
+      "num": 611,
+      "title": "Không một bóng người"
+    },
+    {
+      "num": 612,
+      "title": "Thử nghiệm"
+    },
+    {
+      "num": 613,
+      "title": "Cảnh tượng trong quá khứ"
+    },
+    {
+      "num": 614,
+      "title": "Chuyện tình cảm?"
+    },
+    {
+      "num": 615,
+      "title": "Cái giá của việc khoác lác"
+    },
+    {
+      "num": 616,
+      "title": "Sàng lọc"
+    },
+    {
+      "num": 617,
+      "title": "Kế hoạch"
+    },
+    {
+      "num": 618,
+      "title": "Đi theo con đường của phe phản diện"
+    },
+    {
+      "num": 619,
+      "title": "Cuộc sống thường ngày nơi hoang dã"
+    },
+    {
+      "num": 620,
+      "title": "Hai kẻ"
+    },
+    {
+      "num": 621,
+      "title": "Nhiễm từ"
+    },
+    {
+      "num": 622,
+      "title": "Sự yên ổn mong manh"
+    },
+    {
+      "num": 623,
+      "title": "Tình hình hiện tại"
+    },
+    {
+      "num": 624,
+      "title": "Giấc mơ tập thể"
+    },
+    {
+      "num": 625,
+      "title": "“Quái vật”"
+    },
+    {
+      "num": 626,
+      "title": "Trí tưởng tượng"
+    },
+    {
+      "num": 627,
+      "title": "Chuyện tiếp theo"
+    },
+    {
+      "num": 628,
+      "title": "Tìm người giúp đỡ"
+    },
+    {
+      "num": 629,
+      "title": "Người canh giữ giấc mơ (Đầu tháng xin vé tháng bảo đảm)"
+    },
+    {
+      "num": 630,
+      "title": "“Giao tiếp” (Đầu tháng xin vé tháng giữ hạng)"
+    },
+    {
+      "num": 631,
+      "title": "“Chữa trị”"
+    },
+    {
+      "num": 632,
+      "title": "Kết thúc? (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 633,
+      "title": "Bọn họ (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 634,
+      "title": "Khích lệ (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 635,
+      "title": "Rà soát mọi khả năng"
+    },
+    {
+      "num": 636,
+      "title": "Ghé thăm lần nữa"
+    },
+    {
+      "num": 637,
+      "title": "Những điểm bất thường xuất hiện thêm"
+    },
+    {
+      "num": 638,
+      "title": "Cuộc gọi"
+    },
+    {
+      "num": 639,
+      "title": "Cách của Thương Kiến Diệu"
+    },
+    {
+      "num": 640,
+      "title": "Phân chia"
+    },
+    {
+      "num": 641,
+      "title": "“Ký ức”"
+    },
+    {
+      "num": 642,
+      "title": "Suýt chút nữa"
+    },
+    {
+      "num": 643,
+      "title": "Kiên nhẫn"
+    },
+    {
+      "num": 644,
+      "title": "Đào một cái hố nhỏ"
+    },
+    {
+      "num": 645,
+      "title": "Trong hang"
+    },
+    {
+      "num": 646,
+      "title": "Không nghe"
+    },
+    {
+      "num": 647,
+      "title": "Những khu phố khác nhau"
+    },
+    {
+      "num": 648,
+      "title": "Sắp đến nơi"
+    },
+    {
+      "num": 649,
+      "title": "Ngoài cửa"
+    },
+    {
+      "num": 650,
+      "title": "“Góc nhìn”"
+    },
+    {
+      "num": 651,
+      "title": "Chậm phản ứng"
+    },
+    {
+      "num": 652,
+      "title": "Trung tâm Y tế Sinh sản Trung tâm Y tế Sinh sản Holm"
+    },
+    {
+      "num": 653,
+      "title": "Nghiên cứu gen"
+    },
+    {
+      "num": 654,
+      "title": "Tên gọi"
+    },
+    {
+      "num": 655,
+      "title": "Từng tầng một"
+    },
+    {
+      "num": 656,
+      "title": "Phòng trước vẫn hơn"
+    },
+    {
+      "num": 657,
+      "title": "Ánh sáng trắng"
+    },
+    {
+      "num": 658,
+      "title": "Mạnh đến đáng sợ"
+    },
+    {
+      "num": 659,
+      "title": "Giải cứu binh nhì Genava"
+    },
+    {
+      "num": 660,
+      "title": "Phòng thí nghiệm"
+    },
+    {
+      "num": 661,
+      "title": "Tri thức chính là sức mạnh"
+    },
+    {
+      "num": 662,
+      "title": "Bên trong phòng thí nghiệm"
+    },
+    {
+      "num": 663,
+      "title": "“Khôi phục hiện trường”"
+    },
+    {
+      "num": 664,
+      "title": "“Cỗ máy hỏi đáp” vô tình"
+    },
+    {
+      "num": 665,
+      "title": "Kẻ lừa đảo"
+    },
+    {
+      "num": 666,
+      "title": "Cảnh ngộ"
+    },
+    {
+      "num": 667,
+      "title": "Miệng lưỡi khéo léo"
+    },
+    {
+      "num": 668,
+      "title": "“Khán giả”"
+    },
+    {
+      "num": 669,
+      "title": "Thử nghiệm"
+    },
+    {
+      "num": 670,
+      "title": "Cướp đường"
+    },
+    {
+      "num": 671,
+      "title": "Lên kế hoạch"
+    },
+    {
+      "num": 672,
+      "title": "Thư giãn"
+    },
+    {
+      "num": 673,
+      "title": "Hắn còn phải cảm ơn chúng ta"
+    },
+    {
+      "num": 674,
+      "title": "Đồng hoang nhuốm máu"
+    },
+    {
+      "num": 675,
+      "title": "Thương Kiến Diệu của tương lai"
+    },
+    {
+      "num": 676,
+      "title": "Thuyền trưởng (Cuối tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 677,
+      "title": "Phát hiện bất ngờ (Cuối tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 678,
+      "title": "Cập bến (Ngày cuối cùng, xin nguyệt phiếu)"
+    },
+    {
+      "num": 679,
+      "title": "Nguồn gốc của nỗi ám ảnh tâm lý (Nửa ngày cuối cùng, xin phiếu tháng)"
+    },
+    {
+      "num": 680,
+      "title": "Quy luật (Đầu tháng, cầu phiếu tháng bảo đảm)"
+    },
+    {
+      "num": 681,
+      "title": "Dùng lại chiêu cũ (Đầu tháng xin phiếu tháng bảo đảm)"
+    },
+    {
+      "num": 682,
+      "title": "Học một biết mười (Đầu tháng cầu vé tháng)"
+    },
+    {
+      "num": 683,
+      "title": "Tân Nguyên (Đầu tháng, xin vé tháng)"
+    },
+    {
+      "num": 684,
+      "title": "Tranh cãi (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 685,
+      "title": "Điểm mấu chốt (Đầu tháng xin phiếu tháng)"
+    },
+    {
+      "num": 686,
+      "title": "Nâng cao"
+    },
+    {
+      "num": 687,
+      "title": "Trong núi"
+    },
+    {
+      "num": 688,
+      "title": "Đinh Linh"
+    },
+    {
+      "num": 689,
+      "title": "Cập nhật dữ liệu"
+    },
+    {
+      "num": 690,
+      "title": "Đồng hành"
+    },
+    {
+      "num": 691,
+      "title": "Phiếu cung ứng"
+    },
+    {
+      "num": 692,
+      "title": "Kẻ thần kinh"
+    },
+    {
+      "num": 693,
+      "title": "Phòng nhập cảnh"
+    },
+    {
+      "num": 694,
+      "title": "Chia sẻ tình báo"
+    },
+    {
+      "num": 695,
+      "title": "Thiết quân luật"
+    },
+    {
+      "num": 696,
+      "title": "Hỏi chuyện"
+    },
+    {
+      "num": 697,
+      "title": "Thể hiện thiện ý"
+    },
+    {
+      "num": 698,
+      "title": "Điều khiển não bộ"
+    },
+    {
+      "num": 699,
+      "title": "“Ăn vạ”"
+    },
+    {
+      "num": 700,
+      "title": "Lần theo từng manh mối"
+    },
+    {
+      "num": 701,
+      "title": "Lợi bất cập hại"
+    },
+    {
+      "num": 702,
+      "title": "Phản hồi"
+    },
+    {
+      "num": 703,
+      "title": "Kẻ xui xẻo"
+    },
+    {
+      "num": 704,
+      "title": "Lời giải thích hợp lý"
+    },
+    {
+      "num": 705,
+      "title": "Ám chỉ"
+    },
+    {
+      "num": 706,
+      "title": "Tương tác"
+    },
+    {
+      "num": 707,
+      "title": "Huy hiệu"
+    },
+    {
+      "num": 708,
+      "title": "“Nội chiến”"
+    },
+    {
+      "num": 709,
+      "title": "Đến tận cửa"
+    },
+    {
+      "num": 710,
+      "title": "Nỗi lo tiềm ẩn"
+    },
+    {
+      "num": 711,
+      "title": "Lời cảnh báo quá mức"
+    },
+    {
+      "num": 712,
+      "title": "Lời kinh người"
+    },
+    {
+      "num": 713,
+      "title": "Ánh sáng của chính nghĩa"
+    },
+    {
+      "num": 714,
+      "title": "Khẩn cấp"
+    },
+    {
+      "num": 715,
+      "title": "Người không có lý tưởng chẳng biết đau lòng"
+    },
+    {
+      "num": 716,
+      "title": "Hy sinh"
+    },
+    {
+      "num": 717,
+      "title": "Đột ngột kết thúc"
+    },
+    {
+      "num": 718,
+      "title": "Phát hiện bất ngờ"
+    },
+    {
+      "num": 719,
+      "title": "Kết quả của những sự trùng hợp"
+    },
+    {
+      "num": 720,
+      "title": "Tin tình báo"
+    },
+    {
+      "num": 721,
+      "title": "Đội thám hiểm mất tích"
+    },
+    {
+      "num": 722,
+      "title": "Cánh đồng băng"
+    },
+    {
+      "num": 723,
+      "title": "Điểm nghỉ chân"
+    },
+    {
+      "num": 724,
+      "title": "Đôi bên cùng có lợi"
+    },
+    {
+      "num": 725,
+      "title": "Bộ Khổ Hạnh"
+    },
+    {
+      "num": 726,
+      "title": "Oan uổng (Cuối tháng xin vé tháng nhân đôi)"
+    },
+    {
+      "num": 727,
+      "title": "Kỳ lạ (Cuối tháng xin phiếu tháng nhân đôi)"
+    },
+    {
+      "num": 728,
+      "title": "Thật và giả (Cuối tháng xin vé tháng nhân đôi)"
+    },
+    {
+      "num": 729,
+      "title": "Mái nhà bên vịnh (Cuối tháng xin vé tháng nhân đôi)"
+    },
+    {
+      "num": 730,
+      "title": "Duyên với Phật"
+    },
+    {
+      "num": 731,
+      "title": "Trường học (Ngày cuối cùng, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 732,
+      "title": "“Giao lưu” (Ngày cuối cùng, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 733,
+      "title": "Bày mưu tính kế (Năm mới cầu nguyệt phiếu)"
+    },
+    {
+      "num": 734,
+      "title": "Phong cách này không đúng lắm (Đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 735,
+      "title": "Phỏng đoán (Đầu tháng cầu vé tháng nhân đôi)"
+    },
+    {
+      "num": 736,
+      "title": "Điều tra viên Genava (Đầu tháng xin vé tháng nhân đôi)"
+    },
+    {
+      "num": 737,
+      "title": "Cùng một giấc mơ"
+    },
+    {
+      "num": 738,
+      "title": "Lấy độc trị độc"
+    },
+    {
+      "num": 739,
+      "title": "Đáp án"
+    },
+    {
+      "num": 740,
+      "title": "Lan rộng"
+    },
+    {
+      "num": 741,
+      "title": "Lần lượt"
+    },
+    {
+      "num": 742,
+      "title": "Tiếng chuông"
+    },
+    {
+      "num": 743,
+      "title": "Kết nối"
+    },
+    {
+      "num": 744,
+      "title": "Đã đến đây rồi thì cứ vào thôi"
+    },
+    {
+      "num": 745,
+      "title": "Những thay đổi phía sau cánh cửa"
+    },
+    {
+      "num": 746,
+      "title": "Phá hủy"
+    },
+    {
+      "num": 747,
+      "title": "Trong đường cùng lại thấy lối ra"
+    },
+    {
+      "num": 748,
+      "title": "Niềm tin"
+    },
+    {
+      "num": 749,
+      "title": "Di thư"
+    },
+    {
+      "num": 750,
+      "title": "Ước mơ của mỗi người (Hết phần này)"
+    },
+    {
+      "num": 751,
+      "title": "Cuộc sống nhàn nhã"
+    },
+    {
+      "num": 752,
+      "title": "Trở lại cuộc sống thường ngày"
+    },
+    {
+      "num": 753,
+      "title": "Trò nghịch ngợm"
+    },
+    {
+      "num": 754,
+      "title": "Đêm quen thuộc"
+    },
+    {
+      "num": 755,
+      "title": "“Tán gẫu”"
+    },
+    {
+      "num": 756,
+      "title": "Vui vẻ"
+    },
+    {
+      "num": 757,
+      "title": "Đối mặt với “nguy hiểm”"
+    },
+    {
+      "num": 758,
+      "title": "Thi thể"
+    },
+    {
+      "num": 759,
+      "title": "Cách giải quyết"
+    },
+    {
+      "num": 760,
+      "title": "Thuật dẫn dắt"
+    },
+    {
+      "num": 761,
+      "title": "Khu vực nguy hiểm"
+    },
+    {
+      "num": 762,
+      "title": "Mục Thanh Thanh"
+    },
+    {
+      "num": 763,
+      "title": "Tin tốt và tin xấu"
+    },
+    {
+      "num": 764,
+      "title": "Cuộc gọi điện thoại"
+    },
+    {
+      "num": 765,
+      "title": "Phần thưởng"
+    },
+    {
+      "num": 766,
+      "title": "Đau lòng"
+    },
+    {
+      "num": 767,
+      "title": "Chuyện năm xưa"
+    },
+    {
+      "num": 768,
+      "title": "Đánh tiếng dò hỏi"
+    },
+    {
+      "num": 769,
+      "title": "Cây muốn lặng"
+    },
+    {
+      "num": 770,
+      "title": "Đục nước béo cò"
+    },
+    {
+      "num": 771,
+      "title": "Thử tìm cách giao tiếp"
+    },
+    {
+      "num": 772,
+      "title": "Bàn bạc"
+    },
+    {
+      "num": 773,
+      "title": "Đánh thẳng vào vấn đề"
+    },
+    {
+      "num": 774,
+      "title": "Khả năng hành động"
+    },
+    {
+      "num": 775,
+      "title": "Thánh Sư"
+    },
+    {
+      "num": 776,
+      "title": "Tiếng kêu gào (Hết phần này)"
+    },
+    {
+      "num": 777,
+      "title": "Tuyết trắng (Chúc mọi người năm Dần đại cát)"
+    },
+    {
+      "num": 778,
+      "title": "Thông báo"
+    },
+    {
+      "num": 779,
+      "title": "Đạo cụ"
+    },
+    {
+      "num": 780,
+      "title": "Trở lại"
+    },
+    {
+      "num": 781,
+      "title": "Nơi chốn cũ"
+    },
+    {
+      "num": 782,
+      "title": "Kiên trì đến cùng"
+    },
+    {
+      "num": 783,
+      "title": "Chôn giấu"
+    },
+    {
+      "num": 784,
+      "title": "Hài cốt"
+    },
+    {
+      "num": 785,
+      "title": "Nơi cuối cùng"
+    },
+    {
+      "num": 786,
+      "title": "Tìm kiếm điều bất thường"
+    },
+    {
+      "num": 787,
+      "title": "Ghép xương"
+    },
+    {
+      "num": 788,
+      "title": "Chuyện năm xưa"
+    },
+    {
+      "num": 789,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 790,
+      "title": "Dân làng mất tích"
+    },
+    {
+      "num": 791,
+      "title": "Bức tranh"
+    },
+    {
+      "num": 792,
+      "title": "Tiễn bệnh nhân xuất viện"
+    },
+    {
+      "num": 793,
+      "title": "Cái cớ"
+    },
+    {
+      "num": 794,
+      "title": "Phía trước"
+    },
+    {
+      "num": 795,
+      "title": "Hướng điều tra"
+    },
+    {
+      "num": 796,
+      "title": "Cầu viện"
+    },
+    {
+      "num": 797,
+      "title": "Xác minh"
+    },
+    {
+      "num": 798,
+      "title": "Trao đổi “Phật pháp”"
+    },
+    {
+      "num": 799,
+      "title": "Sự khác biệt giữa các tăng lữ"
+    },
+    {
+      "num": 800,
+      "title": "Một cách khác"
+    },
+    {
+      "num": 801,
+      "title": "Giấc mơ"
+    },
+    {
+      "num": 802,
+      "title": "Ăn thịt người"
+    },
+    {
+      "num": 803,
+      "title": "Ngôi làng bên vách núi"
+    },
+    {
+      "num": 804,
+      "title": "Khách quý"
+    },
+    {
+      "num": 805,
+      "title": "Mong ước"
+    },
+    {
+      "num": 806,
+      "title": "Tình nguyện viên"
+    },
+    {
+      "num": 807,
+      "title": "“Ôm cây đợi thỏ”"
+    },
+    {
+      "num": 808,
+      "title": "Vấn đề thuộc về ai"
+    },
+    {
+      "num": 809,
+      "title": "Lão Hà"
+    },
+    {
+      "num": 810,
+      "title": "Đã thế thì mặc kệ tất cả!"
+    },
+    {
+      "num": 811,
+      "title": "Chuyện năm xưa"
+    },
+    {
+      "num": 812,
+      "title": "Lời cầu nguyện buổi sáng"
+    },
+    {
+      "num": 813,
+      "title": "Đội nghiên cứu"
+    },
+    {
+      "num": 814,
+      "title": "“Duyên phận”"
+    },
+    {
+      "num": 815,
+      "title": "Thành phố tuyết"
+    },
+    {
+      "num": 816,
+      "title": "Người bạn mới"
+    },
+    {
+      "num": 817,
+      "title": "Nguồn gốc"
+    },
+    {
+      "num": 818,
+      "title": "Connemis"
+    },
+    {
+      "num": 819,
+      "title": "Niềm tin"
+    },
+    {
+      "num": 820,
+      "title": "Quán cà phê"
+    },
+    {
+      "num": 821,
+      "title": "Ảo ảnh?"
+    },
+    {
+      "num": 822,
+      "title": "Âm thanh"
+    },
+    {
+      "num": 823,
+      "title": "Người quen cũ"
+    },
+    {
+      "num": 824,
+      "title": "Mỗi người một ngả"
+    },
+    {
+      "num": 825,
+      "title": "Quảng trường"
+    },
+    {
+      "num": 826,
+      "title": "Điểm bất thường"
+    },
+    {
+      "num": 827,
+      "title": "Mèo vờn chuột"
+    },
+    {
+      "num": 828,
+      "title": "Chi bằng nhảy múa"
+    },
+    {
+      "num": 829,
+      "title": "Sự kết hợp giữa các năng lực"
+    },
+    {
+      "num": 830,
+      "title": "Hội hợp"
+    },
+    {
+      "num": 831,
+      "title": "Lao động gương mẫu Genava"
+    },
+    {
+      "num": 832,
+      "title": "Gestburg"
+    },
+    {
+      "num": 833,
+      "title": "Đoàn Kỵ Sĩ Trắng"
+    },
+    {
+      "num": 834,
+      "title": "Phong tục tập quán"
+    },
+    {
+      "num": 835,
+      "title": "Thiếu tiền"
+    },
+    {
+      "num": 836,
+      "title": "Những hướng đi khác nhau"
+    },
+    {
+      "num": 837,
+      "title": "Tượng Bồ-đề"
+    },
+    {
+      "num": 838,
+      "title": "Kẻ buôn bán tin tức?"
+    },
+    {
+      "num": 839,
+      "title": "Lời mời"
+    },
+    {
+      "num": 840,
+      "title": "Manh mối"
+    },
+    {
+      "num": 841,
+      "title": "Hồi âm"
+    },
+    {
+      "num": 842,
+      "title": "Năm người"
+    },
+    {
+      "num": 843,
+      "title": "Trang bị đầy đủ"
+    },
+    {
+      "num": 844,
+      "title": "Kẻ biết thời thế mới là người khôn"
+    },
+    {
+      "num": 845,
+      "title": "Những người bạn mới"
+    },
+    {
+      "num": 846,
+      "title": "Aster"
+    },
+    {
+      "num": 847,
+      "title": "Chuyện nuối tiếc"
+    },
+    {
+      "num": 848,
+      "title": "Yêu cầu"
+    },
+    {
+      "num": 849,
+      "title": "Phản ứng"
+    },
+    {
+      "num": 850,
+      "title": "Tay bắn tỉa"
+    },
+    {
+      "num": 851,
+      "title": "Thoát thân"
+    },
+    {
+      "num": 852,
+      "title": "Nhận việc"
+    },
+    {
+      "num": 853,
+      "title": "Kỳ diệu"
+    },
+    {
+      "num": 854,
+      "title": "Giao lưu thân thiện"
+    },
+    {
+      "num": 855,
+      "title": "Viện trưởng chính thức"
+    },
+    {
+      "num": 856,
+      "title": "Đường tắt"
+    },
+    {
+      "num": 857,
+      "title": "Liên tưởng"
+    },
+    {
+      "num": 858,
+      "title": "“Thăm dò”"
+    },
+    {
+      "num": 859,
+      "title": "Một thân phận khác"
+    },
+    {
+      "num": 860,
+      "title": "Lý tưởng"
+    },
+    {
+      "num": 861,
+      "title": "Phương án dự phòng"
+    },
+    {
+      "num": 862,
+      "title": "“Tỉnh táo”"
+    },
+    {
+      "num": 863,
+      "title": "Lời tiên đoán"
+    },
+    {
+      "num": 864,
+      "title": "Nửa đêm"
+    },
+    {
+      "num": 865,
+      "title": "“Trả tiền đây”"
+    },
+    {
+      "num": 866,
+      "title": "“Bịa chuyện” (Đầu tháng, xin vé tháng)"
+    },
+    {
+      "num": 867,
+      "title": "Giáo sư Tần (Đầu tháng xin vé tháng giữ chỗ)"
+    },
+    {
+      "num": 868,
+      "title": "Lành thay, lành thay (Xin vé tháng giữ hạng)"
+    },
+    {
+      "num": 869,
+      "title": "Thu hoạch (Xin vé tháng giữ hạng)"
+    },
+    {
+      "num": 870,
+      "title": "Chim sẻ rình bắt ve sầu"
+    },
+    {
+      "num": 871,
+      "title": "Chuyện sau đó"
+    },
+    {
+      "num": 872,
+      "title": "Những điều bị bỏ sót"
+    },
+    {
+      "num": 873,
+      "title": "Kinh nghiệm"
+    },
+    {
+      "num": 874,
+      "title": "Tăng Buff"
+    },
+    {
+      "num": 875,
+      "title": "Trạng thái"
+    },
+    {
+      "num": 876,
+      "title": "Tầng trên cùng"
+    },
+    {
+      "num": 877,
+      "title": "Cuốn sổ ghi chép"
+    },
+    {
+      "num": 878,
+      "title": "Những điều chưa rõ"
+    },
+    {
+      "num": 879,
+      "title": "Họ tên"
+    },
+    {
+      "num": 880,
+      "title": "Thay đổi"
+    },
+    {
+      "num": 881,
+      "title": "Căn phòng mới"
+    },
+    {
+      "num": 882,
+      "title": "Ở đây không có bạc ba trăm lượng"
+    },
+    {
+      "num": 883,
+      "title": "Câu cá bằng lưỡi câu thẳng"
+    },
+    {
+      "num": 884,
+      "title": "Hỏi đáp"
+    },
+    {
+      "num": 885,
+      "title": "Manh mối"
+    },
+    {
+      "num": 886,
+      "title": "“Tiếng hét”"
+    },
+    {
+      "num": 887,
+      "title": "Tình cờ gặp mặt"
+    },
+    {
+      "num": 888,
+      "title": "“Cơ hội”"
+    },
+    {
+      "num": 889,
+      "title": "Chia đường hành động"
+    },
+    {
+      "num": 890,
+      "title": "Giấc mơ khiến người ta đau đầu"
+    },
+    {
+      "num": 891,
+      "title": "Đích đến"
+    },
+    {
+      "num": 892,
+      "title": "Đi sâu vào bên trong"
+    },
+    {
+      "num": 893,
+      "title": "Điểm cuối của giấc mơ"
+    },
+    {
+      "num": 894,
+      "title": "Phía sau cánh cửa"
+    },
+    {
+      "num": 895,
+      "title": "“Thế giới mới”"
+    },
+    {
+      "num": 896,
+      "title": "Ánh đèn"
+    },
+    {
+      "num": 897,
+      "title": "Giao lưu"
+    },
+    {
+      "num": 898,
+      "title": "Quán bar"
+    },
+    {
+      "num": 899,
+      "title": "Cách trở về"
+    },
+    {
+      "num": 900,
+      "title": "Trì hoãn"
+    },
+    {
+      "num": 901,
+      "title": "Kẻ thân thiện?"
+    },
+    {
+      "num": 902,
+      "title": "Dò xét trong đêm"
+    },
+    {
+      "num": 903,
+      "title": "Thật giả lẫn lộn"
+    },
+    {
+      "num": 904,
+      "title": "Hai địa điểm"
+    },
+    {
+      "num": 905,
+      "title": "“Gặp” được"
+    },
+    {
+      "num": 906,
+      "title": "Không một ai"
+    },
+    {
+      "num": 907,
+      "title": "Giấc mơ"
+    },
+    {
+      "num": 908,
+      "title": "Da hổ (Cuối tháng xin phiếu tháng nhân đôi)"
+    },
+    {
+      "num": 909,
+      "title": "Cứ liều một phen (Cuối tháng cầu vé tháng nhân đôi)"
+    },
+    {
+      "num": 910,
+      "title": "Gặp lại (Ngày cuối cùng của tháng Tư, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 911,
+      "title": "“Âm mưu” (Đầu tháng xin vé tháng gấp đôi)"
+    },
+    {
+      "num": 912,
+      "title": "Điều gọi là dung nạp (Đầu tháng xin vé tháng nhân đôi)"
+    },
+    {
+      "num": 913,
+      "title": "Kiểm tra (Đầu tháng cầu vé tháng nhân đôi)"
+    },
+    {
+      "num": 914,
+      "title": "Khôi phục (Đầu tháng cầu phiếu tháng nhân đôi)"
+    },
+    {
+      "num": 915,
+      "title": "Chương 21: Tiếng khóc đau thương (Đầu tháng xin vé tháng nhân đôi)"
+    },
+    {
+      "num": 916,
+      "title": "Công trình kỳ lạ (Trong thời gian nhân đôi, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 917,
+      "title": "Chuẩn bị (Trong thời gian nhân đôi điểm thưởng, cầu phiếu tháng)"
+    },
+    {
+      "num": 918,
+      "title": "Quá khứ của mỗi người"
+    },
+    {
+      "num": 919,
+      "title": "Tiến lên"
+    },
+    {
+      "num": 920,
+      "title": "Bao vây tấn công"
+    },
+    {
+      "num": 921,
+      "title": "Mảnh vỡ ánh đèn"
+    },
+    {
+      "num": 922,
+      "title": "Xương cốt"
+    },
+    {
+      "num": 923,
+      "title": "Hợp sức"
+    },
+    {
+      "num": 924,
+      "title": "Quen mặt"
+    },
+    {
+      "num": 925,
+      "title": "Ngăn cản"
+    },
+    {
+      "num": 926,
+      "title": "Sứ mệnh thực sự của đội thám hiểm cũ"
+    },
+    {
+      "num": 927,
+      "title": "Chương 33, 34: Khu nghiên cứu (Gộp hai chương)"
+    },
+    {
+      "num": 928,
+      "title": "Vẫn còn một vấn đề"
+    },
+    {
+      "num": 929,
+      "title": "Phân công"
+    },
+    {
+      "num": 930,
+      "title": "Trên đường đi"
+    },
+    {
+      "num": 931,
+      "title": "Một cách giải thích khác"
+    },
+    {
+      "num": 932,
+      "title": "Chip sinh học"
+    },
+    {
+      "num": 933,
+      "title": "Chuyện năm xưa"
+    },
+    {
+      "num": 934,
+      "title": "Bất đồng giữa hai bên"
+    },
+    {
+      "num": 935,
+      "title": "Lời thỉnh cầu"
+    },
+    {
+      "num": 936,
+      "title": "Hành động"
+    },
+    {
+      "num": 937,
+      "title": "Những người xưa"
+    },
+    {
+      "num": 938,
+      "title": "Lứa đầu tiên"
+    },
+    {
+      "num": 939,
+      "title": "Vạch trần"
+    },
+    {
+      "num": 940,
+      "title": "Bất lợi"
+    },
+    {
+      "num": 941,
+      "title": "Giữa cơn tai ương (Thứ hai, thứ ba, thứ tư)"
+    },
+    {
+      "num": 942,
+      "title": "Trái tim yếu đuối (Cập nhật lần thứ nhất)"
+    },
+    {
+      "num": 943,
+      "title": "Chiến trường của mỗi người (Càng 2)"
+    },
+    {
+      "num": 944,
+      "title": "Dám khiến nhật nguyệt đổi trời mới (Canh ba, canh tư)"
+    },
+    {
+      "num": 945,
+      "title": "Tàn lửa"
+    }
+  ],
+  "slug": "truong_da_du_hoa",
+  "title": "Trường Dạ Dư Hỏa",
+  "author": "Ái Tiềm Thủy Đích Ô Tặc",
+  "coverColor": "#3b4a5a",
+  "synopsis": "Thế giới cũ đã sụp đổ, con người co cụm trong các tòa nhà ngầm của những thế lực lớn, đến tuổi thì được phân phối bạn đời. Thương Kiến Diệu, chàng trai mắc chứng bệnh lạ của Bàn Cổ Sinh Vật, gia nhập tổ điều tra của Tưởng Bạch Miên, rời khỏi công ty đi vào vùng hoang dã để tìm nguyên nhân hủy diệt thế giới cũ, giữa năng lực thức tỉnh, hiểm nguy và không ít trò đùa."
+}
