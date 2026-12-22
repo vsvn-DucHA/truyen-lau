@@ -1,0 +1,706 @@
+{
+  "totalChapters": 174,
+  "chapters": [
+    {
+      "num": 2,
+      "title": ""
+    },
+    {
+      "num": 3,
+      "title": ""
+    },
+    {
+      "num": 4,
+      "title": ""
+    },
+    {
+      "num": 5,
+      "title": ""
+    },
+    {
+      "num": 6,
+      "title": ""
+    },
+    {
+      "num": 7,
+      "title": ""
+    },
+    {
+      "num": 8,
+      "title": ""
+    },
+    {
+      "num": 9,
+      "title": ""
+    },
+    {
+      "num": 10,
+      "title": ""
+    },
+    {
+      "num": 11,
+      "title": ""
+    },
+    {
+      "num": 12,
+      "title": ""
+    },
+    {
+      "num": 13,
+      "title": ""
+    },
+    {
+      "num": 14,
+      "title": ""
+    },
+    {
+      "num": 15,
+      "title": ""
+    },
+    {
+      "num": 16,
+      "title": "Đình Sinh"
+    },
+    {
+      "num": 17,
+      "title": "Tĩnh vương"
+    },
+    {
+      "num": 18,
+      "title": "Chọn chủ"
+    },
+    {
+      "num": 19,
+      "title": "Bạn cũ"
+    },
+    {
+      "num": 20,
+      "title": "Chuyện xưa như khói"
+    },
+    {
+      "num": 21,
+      "title": "Bách Lý Kỳ"
+    },
+    {
+      "num": 22,
+      "title": "Mục phủ tẩy mã"
+    },
+    {
+      "num": 23,
+      "title": "Lương đế"
+    },
+    {
+      "num": 24,
+      "title": "Thách đấu"
+    },
+    {
+      "num": 25,
+      "title": "Trí kích sứ địch"
+    },
+    {
+      "num": 26,
+      "title": "Dạy dỗ trẻ nhỏ"
+    },
+    {
+      "num": 27,
+      "title": "Khách đến đêm khuya"
+    },
+    {
+      "num": 28,
+      "title": "Kiếm trận"
+    },
+    {
+      "num": 29,
+      "title": "Việt quý phi"
+    },
+    {
+      "num": 30,
+      "title": "Khéo lời tự biện"
+    },
+    {
+      "num": 31,
+      "title": "Mắc tội"
+    },
+    {
+      "num": 32,
+      "title": "Hiểu lầm"
+    },
+    {
+      "num": 33,
+      "title": "Phiền não"
+    },
+    {
+      "num": 34,
+      "title": "Huyền kính sứ"
+    },
+    {
+      "num": 35,
+      "title": "Tử sĩ"
+    },
+    {
+      "num": 36,
+      "title": "Hạ Đông"
+    },
+    {
+      "num": 37,
+      "title": "Nỗi đau chuyện xưa"
+    },
+    {
+      "num": 38,
+      "title": "Vườn hoang"
+    },
+    {
+      "num": 39,
+      "title": "Tần Ban Nhược"
+    },
+    {
+      "num": 40,
+      "title": "phố La Thị"
+    },
+    {
+      "num": 41,
+      "title": "Hà Kính Trung"
+    },
+    {
+      "num": 42,
+      "title": "Bạn cũ trong trà trang"
+    },
+    {
+      "num": 43,
+      "title": "Thập Tam tiên sinh"
+    },
+    {
+      "num": 44,
+      "title": "Dụ hổ rời núi"
+    },
+    {
+      "num": 45,
+      "title": "Cao thủ Bắc Yên"
+    },
+    {
+      "num": 46,
+      "title": "Giết người ban đêm"
+    },
+    {
+      "num": 47,
+      "title": "Khách đến nhà mới"
+    },
+    {
+      "num": 48,
+      "title": "Bỏ tốt thí"
+    },
+    {
+      "num": 49,
+      "title": "Món quà của Phi Lưu"
+    },
+    {
+      "num": 50,
+      "title": "Thổ lộ gan ruột"
+    },
+    {
+      "num": 51,
+      "title": "Nan đề"
+    },
+    {
+      "num": 52,
+      "title": "án xâm địa"
+    },
+    {
+      "num": 53,
+      "title": "nhân chứng"
+    },
+    {
+      "num": 54,
+      "title": "tế lễ"
+    },
+    {
+      "num": 55,
+      "title": "lỗ hổng"
+    },
+    {
+      "num": 56,
+      "title": "điều binh khiển tướng"
+    },
+    {
+      "num": 57,
+      "title": "Chu Huyền Thanh"
+    },
+    {
+      "num": 58,
+      "title": "Lòng ta thăm thẳm"
+    },
+    {
+      "num": 59,
+      "title": "Quá khứ không dấu vết"
+    },
+    {
+      "num": 60,
+      "title": "Lễ cảm ơn"
+    },
+    {
+      "num": 61,
+      "title": "Đồng Lộ"
+    },
+    {
+      "num": 62,
+      "title": "Hôm nay có rượu"
+    },
+    {
+      "num": 63,
+      "title": "Mối ngờ trong cung"
+    },
+    {
+      "num": 64,
+      "title": "Thuốc súng"
+    },
+    {
+      "num": 65,
+      "title": "Vén màn sương mù"
+    },
+    {
+      "num": 66,
+      "title": "Ngôn Khuyết"
+    },
+    {
+      "num": 67,
+      "title": "Tiệc năm mới"
+    },
+    {
+      "num": 68,
+      "title": "Chúc Tết"
+    },
+    {
+      "num": 69,
+      "title": "Vụ án máu đêm giao thừa"
+    },
+    {
+      "num": 70,
+      "title": "Nhận được thư"
+    },
+    {
+      "num": 71,
+      "title": "Đêm thăm Mông phủ"
+    },
+    {
+      "num": 72,
+      "title": "Khách đến như mây"
+    },
+    {
+      "num": 73,
+      "title": "Sinh nhật"
+    },
+    {
+      "num": 74,
+      "title": "Tế bái"
+    },
+    {
+      "num": 75,
+      "title": "Đêm Thượng Nguyên"
+    },
+    {
+      "num": 76,
+      "title": "Cung Vũ"
+    },
+    {
+      "num": 77,
+      "title": "xưởng pháo lậu"
+    },
+    {
+      "num": 78,
+      "title": "Thẩm Truy"
+    },
+    {
+      "num": 79,
+      "title": "Huynh đệ"
+    },
+    {
+      "num": 80,
+      "title": "Biến cố kinh hoàng nơi pháp trường"
+    },
+    {
+      "num": 81,
+      "title": "Dạo vườn"
+    },
+    {
+      "num": 82,
+      "title": "Tấm lòng son"
+    },
+    {
+      "num": 83,
+      "title": "Mật thất"
+    },
+    {
+      "num": 84,
+      "title": "Tĩnh tần"
+    },
+    {
+      "num": 85,
+      "title": "Sứ giả Đại Sở đến"
+    },
+    {
+      "num": 86,
+      "title": "Niệm Niệm"
+    },
+    {
+      "num": 87,
+      "title": "Phi Lưu"
+    },
+    {
+      "num": 88,
+      "title": "Khách quý đến cửa"
+    },
+    {
+      "num": 89,
+      "title": "Thử kiếm"
+    },
+    {
+      "num": 90,
+      "title": "Tráng sĩ đoạn cổ tay"
+    },
+    {
+      "num": 91,
+      "title": "Tình sao chịu nổi"
+    },
+    {
+      "num": 92,
+      "title": "Kề vai chiến đấu"
+    },
+    {
+      "num": 93,
+      "title": "Tuyệt xứ phùng sinh"
+    },
+    {
+      "num": 94,
+      "title": "Oán lữ"
+    },
+    {
+      "num": 95,
+      "title": "Đêm thảm thương"
+    },
+    {
+      "num": 96,
+      "title": "Thương thệ"
+    },
+    {
+      "num": 97,
+      "title": "Hạ Giang"
+    },
+    {
+      "num": 98,
+      "title": "thiên lao (phần trên)"
+    },
+    {
+      "num": 99,
+      "title": "thiên lao (phần dưới)"
+    },
+    {
+      "num": 100,
+      "title": "Kinh tâm"
+    },
+    {
+      "num": 101,
+      "title": "quốc tang"
+    },
+    {
+      "num": 102,
+      "title": "Lưu đày"
+    },
+    {
+      "num": 103,
+      "title": "Lưu đày (hạ)"
+    },
+    {
+      "num": 104,
+      "title": "Ân sủng"
+    },
+    {
+      "num": 105,
+      "title": "Ân sủng (hạ)"
+    },
+    {
+      "num": 106,
+      "title": "Mưu cục"
+    },
+    {
+      "num": 107,
+      "title": "Chị em"
+    },
+    {
+      "num": 108,
+      "title": "Mục tiêu"
+    },
+    {
+      "num": 109,
+      "title": "Tiễn biệt"
+    },
+    {
+      "num": 110,
+      "title": "Bắt đầu biến đổi"
+    },
+    {
+      "num": 111,
+      "title": "Mưa gió sắp đến"
+    },
+    {
+      "num": 112,
+      "title": "Ân tình"
+    },
+    {
+      "num": 113,
+      "title": "Mây ngờ vực"
+    },
+    {
+      "num": 114,
+      "title": "Bước đầu lộ mũi nhọn"
+    },
+    {
+      "num": 115,
+      "title": "Oán hận"
+    },
+    {
+      "num": 116,
+      "title": "Gió tuyết"
+    },
+    {
+      "num": 117,
+      "title": "Cướp tù"
+    },
+    {
+      "num": 118,
+      "title": "Cục diện nguy hiểm"
+    },
+    {
+      "num": 119,
+      "title": "Nghe tin"
+    },
+    {
+      "num": 120,
+      "title": "Biện luận trước triều"
+    },
+    {
+      "num": 121,
+      "title": "Gai ẩn"
+    },
+    {
+      "num": 122,
+      "title": "Tình nghĩa"
+    },
+    {
+      "num": 123,
+      "title": "Đúng sai"
+    },
+    {
+      "num": 124,
+      "title": "Khởi đầu"
+    },
+    {
+      "num": 125,
+      "title": "Nước cờ ẩn"
+    },
+    {
+      "num": 126,
+      "title": "Lá thư cũ"
+    },
+    {
+      "num": 127,
+      "title": "Mê cục"
+    },
+    {
+      "num": 128,
+      "title": "Phá cục"
+    },
+    {
+      "num": 129,
+      "title": "Bão tố"
+    },
+    {
+      "num": 130,
+      "title": "Bão tố (hạ)"
+    },
+    {
+      "num": 131,
+      "title": "Giao phong"
+    },
+    {
+      "num": 132,
+      "title": "Giao phong (phần giữa)"
+    },
+    {
+      "num": 133,
+      "title": "Giao phong (phần dưới)"
+    },
+    {
+      "num": 134,
+      "title": "Tuyệt sát"
+    },
+    {
+      "num": 135,
+      "title": "Vụ án cũ"
+    },
+    {
+      "num": 136,
+      "title": "Đạo làm vua"
+    },
+    {
+      "num": 137,
+      "title": "Vấn vương"
+    },
+    {
+      "num": 138,
+      "title": "Thăm hỏi"
+    },
+    {
+      "num": 139,
+      "title": "Dẫn kiến"
+    },
+    {
+      "num": 140,
+      "title": "Thăm ngục"
+    },
+    {
+      "num": 141,
+      "title": "Trùng phùng"
+    },
+    {
+      "num": 142,
+      "title": "Sự thật"
+    },
+    {
+      "num": 143,
+      "title": "Xá lợi răng Phật"
+    },
+    {
+      "num": 144,
+      "title": "Gặp nhau"
+    },
+    {
+      "num": 145,
+      "title": "Tin kinh người"
+    },
+    {
+      "num": 146,
+      "title": "Điều binh"
+    },
+    {
+      "num": 147,
+      "title": "Giữ vững"
+    },
+    {
+      "num": 148,
+      "title": "Dẹp loạn"
+    },
+    {
+      "num": 149,
+      "title": "Quái thú"
+    },
+    {
+      "num": 150,
+      "title": "Kỳ độc"
+    },
+    {
+      "num": 151,
+      "title": "Đêm mê"
+    },
+    {
+      "num": 152,
+      "title": "Thẫn thờ"
+    },
+    {
+      "num": 153,
+      "title": "Về kinh"
+    },
+    {
+      "num": 154,
+      "title": "Gặp trên đường"
+    },
+    {
+      "num": 155,
+      "title": "Lận Thần"
+    },
+    {
+      "num": 156,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 157,
+      "title": "Chuyến du ngoạn năm xưa"
+    },
+    {
+      "num": 158,
+      "title": "Lòng đau"
+    },
+    {
+      "num": 159,
+      "title": "Tiết lộ"
+    },
+    {
+      "num": 160,
+      "title": "Trả tù nhân"
+    },
+    {
+      "num": 161,
+      "title": "Đêm trò chuyện"
+    },
+    {
+      "num": 162,
+      "title": "Hồi sinh"
+    },
+    {
+      "num": 163,
+      "title": "Đến chúc mừng"
+    },
+    {
+      "num": 164,
+      "title": "Trốn tránh"
+    },
+    {
+      "num": 165,
+      "title": "Cỏ lạ"
+    },
+    {
+      "num": 166,
+      "title": "Điểm mù"
+    },
+    {
+      "num": 167,
+      "title": "Trở về"
+    },
+    {
+      "num": 168,
+      "title": "Thỉnh cầu"
+    },
+    {
+      "num": 169,
+      "title": "Hứa hẹn"
+    },
+    {
+      "num": 170,
+      "title": "Thân phận"
+    },
+    {
+      "num": 171,
+      "title": "Bắt đầu"
+    },
+    {
+      "num": 172,
+      "title": "Trình oan"
+    },
+    {
+      "num": 173,
+      "title": "Xét lại"
+    },
+    {
+      "num": 174,
+      "title": "Rửa oan"
+    },
+    {
+      "num": 175,
+      "title": "Gió nổi"
+    }
+  ],
+  "slug": "lang_gia_bang",
+  "title": "Lang Gia Bảng",
+  "author": "Hải Yến",
+  "coverColor": "#7a3b3b",
+  "synopsis": "Mười hai năm sau vụ án oan khiến bảy vạn quân Xích Diễm vùi xương, thiếu soái Lâm Thù sống sót dưới thân phận Mai Trường Tô, tông chủ Giang Tả minh, một mưu sĩ ốm yếu được Lang Gia Các xưng tụng là kỳ tài. Chàng trở lại kinh thành Kim Lăng, bề ngoài để dưỡng bệnh, thực chất âm thầm phò tá Tĩnh vương Tiêu Cảnh Diễm, người bạn thuở nhỏ không còn nhận ra mình, giữa cuộc tranh đoạt ngôi báu của Thái tử và Dự vương. Từng bước bày mưu trong triều đình đầy hiểm ác, chàng quyết rửa sạch nỗi oan năm xưa."
+}
