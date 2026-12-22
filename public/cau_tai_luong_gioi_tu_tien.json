@@ -1,0 +1,3026 @@
+{
+  "totalChapters": 754,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Chuyển thế (Chúc mừng năm mới!)"
+    },
+    {
+      "num": 2,
+      "title": "Đạo sinh (Cầu cất giữ!)"
+    },
+    {
+      "num": 3,
+      "title": "Sinh nhật Long Vương (Cầu đề cử!)"
+    },
+    {
+      "num": 4,
+      "title": "Lại hiện (Cầu cất giữ)"
+    },
+    {
+      "num": 5,
+      "title": "Tế lễ bắt đầu (Cầu đề cử)"
+    },
+    {
+      "num": 6,
+      "title": "Cầu Xà (Cầu theo dõi)"
+    },
+    {
+      "num": 7,
+      "title": "Tiên duyên (Cầu cất giữ)"
+    },
+    {
+      "num": 8,
+      "title": "Nhập môn (Cầu đề cử)"
+    },
+    {
+      "num": 9,
+      "title": "Thủy Kinh Chú (Cầu đề cử)"
+    },
+    {
+      "num": 10,
+      "title": "Luyện Khí (Cầu theo dõi)"
+    },
+    {
+      "num": 11,
+      "title": "Ba năm (Cầu cất giữ)"
+    },
+    {
+      "num": 12,
+      "title": "Đoàn xe (Cầu đề cử)"
+    },
+    {
+      "num": 13,
+      "title": "Phù Chu Phường (Cầu cất giữ)"
+    },
+    {
+      "num": 14,
+      "title": "Chẩn Thủy và Cơ Thủy (Cầu theo dõi)"
+    },
+    {
+      "num": 15,
+      "title": "Đông Cực Ngọc Thanh (Cầu cất giữ)"
+    },
+    {
+      "num": 16,
+      "title": "Bốn năm (Cầu đề cử)"
+    },
+    {
+      "num": 17,
+      "title": "Quan Hắc Lăng Thư (Cầu cất giữ)"
+    },
+    {
+      "num": 18,
+      "title": "Suối trong gió nhẹ (Cầu theo dõi)"
+    },
+    {
+      "num": 19,
+      "title": "Đan Trúc Cơ (Cầu cất giữ)"
+    },
+    {
+      "num": 20,
+      "title": "Chân truyền (Cầu đề cử)"
+    },
+    {
+      "num": 21,
+      "title": "Cốt Phù Linh Thể (Cầu cất giữ)"
+    },
+    {
+      "num": 22,
+      "title": "Phi kiếm và dị hỏa (Cầu theo dõi)"
+    },
+    {
+      "num": 23,
+      "title": "Thần công hộ pháp (Cầu đề cử)"
+    },
+    {
+      "num": 24,
+      "title": "Diệu dụng (Cầu theo dõi)"
+    },
+    {
+      "num": 25,
+      "title": "Một năm (Cầu cất giữ)"
+    },
+    {
+      "num": 26,
+      "title": "Ngưng Thần Tán và ra khơi (Cầu theo dõi)"
+    },
+    {
+      "num": 27,
+      "title": "Thu hoạch (Cầu đề cử)"
+    },
+    {
+      "num": 28,
+      "title": "Nghĩa quân (Cầu theo dõi)"
+    },
+    {
+      "num": 29,
+      "title": "Đấu pháp (Cầu cất giữ)"
+    },
+    {
+      "num": 30,
+      "title": "Bốn năm (Cầu theo dõi)"
+    },
+    {
+      "num": 31,
+      "title": "Tầng thứ bảy (Cầu cất giữ)"
+    },
+    {
+      "num": 32,
+      "title": "Tin dữ (Cầu theo dõi)"
+    },
+    {
+      "num": 33,
+      "title": "Thiên cơ (Cầu đề cử)"
+    },
+    {
+      "num": 34,
+      "title": "Thần lực Đại Kim Cang (Cầu theo dõi)"
+    },
+    {
+      "num": 35,
+      "title": "Giết trong chớp mắt (Cầu đề cử)"
+    },
+    {
+      "num": 36,
+      "title": "Hội trao đổi (Cầu theo dõi)"
+    },
+    {
+      "num": 37,
+      "title": "Đánh bắt cá (Cầu cất giữ)"
+    },
+    {
+      "num": 38,
+      "title": "Sự thật (Cầu phiếu tháng)"
+    },
+    {
+      "num": 39,
+      "title": "Trở về (Cầu đề cử)"
+    },
+    {
+      "num": 40,
+      "title": "Độ kiếp (Cầu theo dõi)"
+    },
+    {
+      "num": 41,
+      "title": "Hội Ngũ Long Hội tan rã (Cầu cất giữ)"
+    },
+    {
+      "num": 42,
+      "title": "Thôi Chiết Trúc Cơ (Cầu đề cử)"
+    },
+    {
+      "num": 43,
+      "title": "Diệt môn (Cầu cất giữ)"
+    },
+    {
+      "num": 44,
+      "title": "Cướp giết (Cầu theo dõi)"
+    },
+    {
+      "num": 45,
+      "title": "Trúc Cơ thất bại (Cầu phiếu tháng)"
+    },
+    {
+      "num": 46,
+      "title": "Đại Nhật Quán Đỉnh Bí Công (Cầu theo dõi)"
+    },
+    {
+      "num": 47,
+      "title": "Diệu Linh Huyên (Cầu cất giữ)"
+    },
+    {
+      "num": 48,
+      "title": "Quán đỉnh (Cầu theo dõi)"
+    },
+    {
+      "num": 49,
+      "title": "không nơi nào không đến (Cầu phiếu tháng)"
+    },
+    {
+      "num": 50,
+      "title": "Trí Nhuận Pháp (Cầu theo dõi)"
+    },
+    {
+      "num": 51,
+      "title": "Tàn lửa (Cầu cất giữ)"
+    },
+    {
+      "num": 52,
+      "title": "Luyện Khí tầng chín (Cầu đề cử)"
+    },
+    {
+      "num": 53,
+      "title": "Khảo hạch cấp hai (Cầu phiếu tháng)"
+    },
+    {
+      "num": 54,
+      "title": "Chân truyền (Cầu theo dõi đọc)"
+    },
+    {
+      "num": 55,
+      "title": "Đạo hóa (Cầu cất giữ)"
+    },
+    {
+      "num": 56,
+      "title": "Tam Thủy (Cầu đề cử)"
+    },
+    {
+      "num": 57,
+      "title": "Tứ Thủy (Cầu phiếu tháng)"
+    },
+    {
+      "num": 58,
+      "title": "Phúc Địa (Cầu theo dõi đọc)"
+    },
+    {
+      "num": 59,
+      "title": "Đặc quyền (Cầu cất giữ)"
+    },
+    {
+      "num": 60,
+      "title": "Đại chiến lại khởi (Cầu đề cử)"
+    },
+    {
+      "num": 61,
+      "title": "Trúc Cơ (Cầu phiếu tháng)"
+    },
+    {
+      "num": 62,
+      "title": "Thủy Hỏa Đan Quyết (Cầu theo dõi đọc)"
+    },
+    {
+      "num": 63,
+      "title": "Ngũ Minh Tử (Cầu đặt mua đầu tiên!)"
+    },
+    {
+      "num": 64,
+      "title": "Tiểu Bạch Đảo (Cầu đăng ký!)"
+    },
+    {
+      "num": 65,
+      "title": "Một con cá ăn ba cách (Chúc mừng minh chủ Thanh Ninh Tử!)"
+    },
+    {
+      "num": 66,
+      "title": "Săn yêu và Thủy Nguyên Đan (Chúc mừng minh chủ Thanh Ninh Tử!)"
+    },
+    {
+      "num": 67,
+      "title": "Tấn công đảo (Chúc mừng minh chủ Thanh Ninh Tử!)"
+    },
+    {
+      "num": 68,
+      "title": "Vạn Hồn Phiên (Chúc mừng minh chủ Bạch Trú Đích Dạ Quang!)"
+    },
+    {
+      "num": 69,
+      "title": "Phá tập (Chúc mừng minh chủ Bạch Trú Đích Dạ Quang!)"
+    },
+    {
+      "num": 70,
+      "title": "Trung phẩm (Chúc mừng minh chủ Bạch Trú Đích Dạ Quang!)"
+    },
+    {
+      "num": 71,
+      "title": "Bảy năm (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 72,
+      "title": "Trận phá (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 73,
+      "title": "Kết thúc (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 74,
+      "title": "Bì Gia (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 75,
+      "title": "Tin tức công pháp (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 76,
+      "title": "Phúc địa mở ra (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 77,
+      "title": "Thiên Độn Kiếm Quyết (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 78,
+      "title": "Táo Quân (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 79,
+      "title": "Tin tức bí cảnh (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 80,
+      "title": "Tiểu Phá Chướng Đan (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 81,
+      "title": "Trúc Cơ trung kỳ (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 82,
+      "title": "Kết Đan (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 83,
+      "title": "Luyện chế đan Trúc Cơ (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 84,
+      "title": "Đạo cơ! (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 85,
+      "title": "Chính ma (Cầu đăng ký)"
+    },
+    {
+      "num": 86,
+      "title": "Nhân quả (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 87,
+      "title": "Giao tương sát (Chúc mừng minh chủ Vũ Sinh Giáng Tướng Loan)"
+    },
+    {
+      "num": 88,
+      "title": "Cố nhân (Chúc mừng minh chủ Vũ Sinh Giáng Tướng Loan)"
+    },
+    {
+      "num": 89,
+      "title": "Đấu pháp (Cầu đăng ký)"
+    },
+    {
+      "num": 90,
+      "title": "Sát Phá Lang (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 91,
+      "title": "Kinh biến (Chúc mừng minh chủ Vũ Sinh Giáng Tướng Loan)"
+    },
+    {
+      "num": 92,
+      "title": "Truyền thừa luyện đan (Chúc mừng minh chủ ⟦June123⟧)"
+    },
+    {
+      "num": 93,
+      "title": "Quyền điện chủ (Cầu đăng ký)"
+    },
+    {
+      "num": 94,
+      "title": "Tôi tớ (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 95,
+      "title": "Rời chức (Chúc mừng minh chủ ⟦June123⟧)"
+    },
+    {
+      "num": 96,
+      "title": "Quỳnh Hoa Chi (Chúc mừng minh chủ ⟦June123⟧)"
+    },
+    {
+      "num": 97,
+      "title": "Hội đấu giá"
+    },
+    {
+      "num": 98,
+      "title": "Phong Độn Thuật"
+    },
+    {
+      "num": 99,
+      "title": "Uy thế của kiếm tu (Chúc mừng minh chủ Thập Lý Huyền Ca)"
+    },
+    {
+      "num": 100,
+      "title": "Cơ Phong Tất Vũ (Chúc mừng minh chủ Thập Lý Huyền Ca)"
+    },
+    {
+      "num": 101,
+      "title": "Đại Phá Chướng Đan (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 102,
+      "title": "Giao dịch (Cầu đăng ký)"
+    },
+    {
+      "num": 103,
+      "title": "Tiệc thọ (Mừng minh chủ Thập Lý Huyền Ca)"
+    },
+    {
+      "num": 104,
+      "title": "Quang Câu Liễm (Mừng minh chủ UTS)"
+    },
+    {
+      "num": 105,
+      "title": "Hai mươi tám tinh tú (Cầu đăng ký)"
+    },
+    {
+      "num": 106,
+      "title": "Chia bảo vật (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 107,
+      "title": "Mật tăng vượt biển sang Đông (Mừng minh chủ UTS)"
+    },
+    {
+      "num": 108,
+      "title": "Khám phá bí cảnh (Mừng minh chủ UTS)"
+    },
+    {
+      "num": 109,
+      "title": "Chim sẻ ở phía sau (Cầu đăng ký)"
+    },
+    {
+      "num": 110,
+      "title": "Kiểm kê thu hoạch (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 111,
+      "title": "Triều Sinh Châu (Mừng minh chủ Hải Dữl)"
+    },
+    {
+      "num": 112,
+      "title": "Trấn thủ (Mừng minh chủ Hải Dữl)"
+    },
+    {
+      "num": 113,
+      "title": "Vị Lâm Phong (Cầu đăng ký)"
+    },
+    {
+      "num": 114,
+      "title": "Diệu Hỏa Minh Tử (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 115,
+      "title": "Nhà Khương (Mừng minh chủ Hải Dữl)"
+    },
+    {
+      "num": 116,
+      "title": "Ngang ngược (Mừng minh chủ Tô Diệp Thiền)"
+    },
+    {
+      "num": 117,
+      "title": "Uy lực ngoại đan (Cầu đăng ký)"
+    },
+    {
+      "num": 118,
+      "title": "Liệt thần (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 119,
+      "title": "Mưu tính (Mừng minh chủ Tô Diệp Thiền)"
+    },
+    {
+      "num": 120,
+      "title": "Đấu pháp (Mừng minh chủ Tô Diệp Thiền)"
+    },
+    {
+      "num": 121,
+      "title": "Khắc chế"
+    },
+    {
+      "num": 122,
+      "title": "Kim Linh"
+    },
+    {
+      "num": 123,
+      "title": "Đại thắng (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 124,
+      "title": "Đại bại (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 125,
+      "title": "Hậu kỳ Trúc Cơ"
+    },
+    {
+      "num": 126,
+      "title": "Cưỡng ép độ hóa"
+    },
+    {
+      "num": 127,
+      "title": "Bí mật lớn của trời đất (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 128,
+      "title": "Bốn Minh Tử (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 129,
+      "title": "Mệnh Tuyền Hoa"
+    },
+    {
+      "num": 130,
+      "title": "Phượng dục ngũ sồ"
+    },
+    {
+      "num": 131,
+      "title": "Ghé thăm và phỏng đoán (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 132,
+      "title": "Luyện đan (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 133,
+      "title": "Cầu đan"
+    },
+    {
+      "num": 134,
+      "title": "Huyền hồn"
+    },
+    {
+      "num": 135,
+      "title": "Ngọc Tương Nhi (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 136,
+      "title": "Thiên hạ đại loạn (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 137,
+      "title": "Không hai sắc"
+    },
+    {
+      "num": 138,
+      "title": "Động phủ"
+    },
+    {
+      "num": 139,
+      "title": "Quân Thiên Hồ (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 140,
+      "title": "Định cư (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 141,
+      "title": "Diệu Tuyền Tịnh Bình"
+    },
+    {
+      "num": 142,
+      "title": "Thiệp mời"
+    },
+    {
+      "num": 143,
+      "title": "Thái Âm thích bạc (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 144,
+      "title": "Chứng Kim vị (Giao thừa vui vẻ!!!)"
+    },
+    {
+      "num": 145,
+      "title": "Kim vị biến đổi"
+    },
+    {
+      "num": 146,
+      "title": "Phường thị kinh biến (Cầu đăng ký)"
+    },
+    {
+      "num": 147,
+      "title": "Tử quan (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 148,
+      "title": "Đánh nhau (Năm mới vui vẻ!)"
+    },
+    {
+      "num": 149,
+      "title": "Nữ tử nhà họ Nhạc"
+    },
+    {
+      "num": 150,
+      "title": "Rời đi"
+    },
+    {
+      "num": 151,
+      "title": "Truy sát (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 152,
+      "title": "Hồng Tụ Trúc Cơ (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 153,
+      "title": "Mười năm"
+    },
+    {
+      "num": 154,
+      "title": "Mệnh số"
+    },
+    {
+      "num": 155,
+      "title": "Luyện Nguyên Đỉnh (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 156,
+      "title": "Quân cờ (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 157,
+      "title": "Mười lăm năm"
+    },
+    {
+      "num": 158,
+      "title": "Các phía"
+    },
+    {
+      "num": 159,
+      "title": "Hội tụ (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 160,
+      "title": "Thái Hoàng Thiên (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 161,
+      "title": "Đức dày nâng đỡ"
+    },
+    {
+      "num": 162,
+      "title": "Lại chứng"
+    },
+    {
+      "num": 163,
+      "title": "Thái Thái Tố Kim Thư (Thêm chương cầu sưu tầm)"
+    },
+    {
+      "num": 164,
+      "title": "Nằm thắng (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 165,
+      "title": "Việc về sau"
+    },
+    {
+      "num": 166,
+      "title": "Không Tước Độ Mẫu"
+    },
+    {
+      "num": 167,
+      "title": "So sánh chiến lực (Thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 168,
+      "title": "Luyện đan (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 169,
+      "title": "Bạch Cốt Xá Lợi"
+    },
+    {
+      "num": 170,
+      "title": "Tiến công"
+    },
+    {
+      "num": 171,
+      "title": "Khí tượng binh họa (Chúc mừng minh chủ Trần Thệ Niên Hoa)"
+    },
+    {
+      "num": 172,
+      "title": "Kẻ địch đến (Chúc mừng minh chủ Trần Thệ Niên Hoa)"
+    },
+    {
+      "num": 173,
+      "title": "Đấu pháp"
+    },
+    {
+      "num": 174,
+      "title": "Nhập chủ"
+    },
+    {
+      "num": 175,
+      "title": "Trúc Cơ viên mãn (Chúc mừng minh chủ Trần Thệ Niên Hoa)"
+    },
+    {
+      "num": 176,
+      "title": "Bất Lão Tuyền (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 177,
+      "title": "Bí cảnh lại mở"
+    },
+    {
+      "num": 178,
+      "title": "Ngũ Hành Linh Quả"
+    },
+    {
+      "num": 179,
+      "title": "Thôn Hải và Quy Linh (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 180,
+      "title": "Thu hoạch (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 181,
+      "title": "Phượng Cầu Hoàng"
+    },
+    {
+      "num": 182,
+      "title": "Nghe trộm tiếng lòng"
+    },
+    {
+      "num": 183,
+      "title": "Luyện chế Kết Kim Đan (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 184,
+      "title": "Kết Đan (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 185,
+      "title": "Hỏi đạo nơi trời"
+    },
+    {
+      "num": 186,
+      "title": "Giết chết"
+    },
+    {
+      "num": 187,
+      "title": "Vinh quy (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 188,
+      "title": "Chuyển hóa chân đan (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 189,
+      "title": "Mỏ Thanh Ngọc"
+    },
+    {
+      "num": 190,
+      "title": "Vào cục"
+    },
+    {
+      "num": 191,
+      "title": "Bí mật của Chủy Hỏa (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 192,
+      "title": "Bạch gia Đông Thủy (Cuối tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 193,
+      "title": "Lâm Khê Kiến Lộc"
+    },
+    {
+      "num": 194,
+      "title": "Nhiệm vụ"
+    },
+    {
+      "num": 195,
+      "title": "Chém giết (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 196,
+      "title": "Hắc Miêu (Đầu tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 197,
+      "title": "Đầu lâu"
+    },
+    {
+      "num": 198,
+      "title": "Vị cách"
+    },
+    {
+      "num": 199,
+      "title": "Độ tử ngược (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 200,
+      "title": "Sức Kim Cang (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 201,
+      "title": "Đông Hải"
+    },
+    {
+      "num": 202,
+      "title": "Tư chất"
+    },
+    {
+      "num": 203,
+      "title": "Pháp bảo bản mệnh (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 204,
+      "title": "Thiên Xan (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 205,
+      "title": "Đấu pháp viên mãn"
+    },
+    {
+      "num": 206,
+      "title": "Nộ Sa"
+    },
+    {
+      "num": 207,
+      "title": "Giành thức ăn trước miệng hổ (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 208,
+      "title": "Ma công và Oán Anh (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 209,
+      "title": "Thiên Phù Thượng Nhân"
+    },
+    {
+      "num": 210,
+      "title": "Thu mua"
+    },
+    {
+      "num": 211,
+      "title": "Bạch Diệu Thiên (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 212,
+      "title": "Tiến vào (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 213,
+      "title": "Thần đạo"
+    },
+    {
+      "num": 214,
+      "title": "Thần Chiêu Nghi"
+    },
+    {
+      "num": 215,
+      "title": "Âm Thiên Tử (Thêm chương cầu sưu tầm)"
+    },
+    {
+      "num": 216,
+      "title": "Thiên Tuyền Đảo (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 217,
+      "title": "Cảnh Phong Châu"
+    },
+    {
+      "num": 218,
+      "title": "Đoán đề"
+    },
+    {
+      "num": 219,
+      "title": "Huyết Sát Đảo (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 220,
+      "title": "Nguyên Anh xuất khiếu (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 221,
+      "title": "Trốn chạy"
+    },
+    {
+      "num": 222,
+      "title": "Một chết một thương"
+    },
+    {
+      "num": 223,
+      "title": "Cực hạn chín bậc (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 224,
+      "title": "Vào Trung Nguyên (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 225,
+      "title": "Lại đến"
+    },
+    {
+      "num": 226,
+      "title": "Đấu pháp Tử Phủ"
+    },
+    {
+      "num": 227,
+      "title": "Minh Mông (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 228,
+      "title": "Bình Toái (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 229,
+      "title": "Cái chết của Bạch Mộc"
+    },
+    {
+      "num": 230,
+      "title": "Động thiên phúc địa"
+    },
+    {
+      "num": 231,
+      "title": "Thu phục (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 232,
+      "title": "Chia binh và trấn thủ (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 233,
+      "title": "Hoa tỷ muội"
+    },
+    {
+      "num": 234,
+      "title": "Thực Tâm"
+    },
+    {
+      "num": 235,
+      "title": "Vui vẻ (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 236,
+      "title": "Minh Diệu Tinh (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 237,
+      "title": "Tu luyện"
+    },
+    {
+      "num": 238,
+      "title": "Viên mãn"
+    },
+    {
+      "num": 239,
+      "title": "Cái khó của thần thông (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 240,
+      "title": "Tin tức (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 241,
+      "title": "Rắn biển"
+    },
+    {
+      "num": 242,
+      "title": "Ngọc Sấu"
+    },
+    {
+      "num": 243,
+      "title": "Hoán Hoa (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 244,
+      "title": "Trận chiến Tử Uyển (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 245,
+      "title": "Kết Đan trung kỳ"
+    },
+    {
+      "num": 246,
+      "title": "Ngã xuống"
+    },
+    {
+      "num": 247,
+      "title": "Đảo giữa sông"
+    },
+    {
+      "num": 248,
+      "title": "Nguyên Thủy"
+    },
+    {
+      "num": 249,
+      "title": "Đại Bằng Minh Vương (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 250,
+      "title": "Cổ pháp tân pháp (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 251,
+      "title": "Dư ba"
+    },
+    {
+      "num": 252,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 253,
+      "title": "Trở lại (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 254,
+      "title": "Hoài niệm (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 255,
+      "title": "Tam Huyền Nhất Tâm"
+    },
+    {
+      "num": 256,
+      "title": "Tử Phủ"
+    },
+    {
+      "num": 257,
+      "title": "Đột phá (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 258,
+      "title": "Thần thông biến ảo (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 259,
+      "title": "Mọi việc"
+    },
+    {
+      "num": 260,
+      "title": "Đạo Linh"
+    },
+    {
+      "num": 261,
+      "title": "Nhân quả (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 262,
+      "title": "Đấu giá (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 263,
+      "title": "Thiên Thủy Đan Kinh"
+    },
+    {
+      "num": 264,
+      "title": "Ngô Việt"
+    },
+    {
+      "num": 265,
+      "title": "Hỏi kiếm (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 266,
+      "title": "Vấn Kiếm Sơn (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 267,
+      "title": "Huyền Hư Thiên"
+    },
+    {
+      "num": 268,
+      "title": "Kiến thức cấm kỵ"
+    },
+    {
+      "num": 269,
+      "title": "Vả mặt (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 270,
+      "title": "Thương Hải Tông (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 271,
+      "title": "Giao dịch"
+    },
+    {
+      "num": 272,
+      "title": "Ngăn cản"
+    },
+    {
+      "num": 273,
+      "title": "Hội Kiếm Xem Triều (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 274,
+      "title": "Thiếu niên (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 275,
+      "title": "Phẩm kiếm"
+    },
+    {
+      "num": 276,
+      "title": "Ba vòng"
+    },
+    {
+      "num": 277,
+      "title": "Bắc Chu xâm lấn phía nam (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 278,
+      "title": "Chân tướng (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 279,
+      "title": "Di hận"
+    },
+    {
+      "num": 280,
+      "title": "Chấn Lôi"
+    },
+    {
+      "num": 281,
+      "title": "Tiềm tu (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 282,
+      "title": "Thất bại (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 283,
+      "title": "Ngoại hải"
+    },
+    {
+      "num": 284,
+      "title": "Si Lân"
+    },
+    {
+      "num": 285,
+      "title": "Tìm u (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 286,
+      "title": "Khảm Diễm (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 287,
+      "title": "Ly Diễm"
+    },
+    {
+      "num": 288,
+      "title": "Gần đạt bậc bốn"
+    },
+    {
+      "num": 289,
+      "title": "Vinh quy (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 290,
+      "title": "Kết Đan hậu kỳ"
+    },
+    {
+      "num": 291,
+      "title": "Mở ra"
+    },
+    {
+      "num": 292,
+      "title": "Yêu Anh"
+    },
+    {
+      "num": 293,
+      "title": "Dốc hết thủ đoạn (Chúc mừng minh chủ Mộng Trần Chân!)"
+    },
+    {
+      "num": 294,
+      "title": "Tế luyện (Chúc mừng minh chủ Mộng Trần Chân!)"
+    },
+    {
+      "num": 295,
+      "title": "Giả trì Nguyên Anh"
+    },
+    {
+      "num": 296,
+      "title": "Đối chiến Thiên Phù"
+    },
+    {
+      "num": 297,
+      "title": "Gặp lại (Chúc mừng minh chủ Mộng Trần Chân!)"
+    },
+    {
+      "num": 298,
+      "title": "Báo thù (Thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 299,
+      "title": "Thần uy"
+    },
+    {
+      "num": 300,
+      "title": "Tu hành"
+    },
+    {
+      "num": 301,
+      "title": "Tằng gia suy tàn (Thêm chương cầu vé tháng)"
+    },
+    {
+      "num": 302,
+      "title": "Cục Đông Hải"
+    },
+    {
+      "num": 303,
+      "title": "Đàm phán"
+    },
+    {
+      "num": 304,
+      "title": "Trung kỳ Tử Phủ"
+    },
+    {
+      "num": 305,
+      "title": "Quảng Mộc (Thêm chương cầu vé tháng)"
+    },
+    {
+      "num": 306,
+      "title": "Đông Hải Phúc Địa (Thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 307,
+      "title": "Diệu cảnh"
+    },
+    {
+      "num": 308,
+      "title": "Cục ắt chết"
+    },
+    {
+      "num": 309,
+      "title": "Chẩn Thủy Truất Bích (Mừng minh chủ Khuynh Thế Vũ!)"
+    },
+    {
+      "num": 310,
+      "title": "Viên mãn (Mừng minh chủ Khuynh Thế Vũ!)"
+    },
+    {
+      "num": 311,
+      "title": "Thả người"
+    },
+    {
+      "num": 312,
+      "title": "Quân cờ"
+    },
+    {
+      "num": 313,
+      "title": "Ý hướng chủ vị (Chúc mừng minh chủ Khuynh Thế Vũ!)"
+    },
+    {
+      "num": 314,
+      "title": "Kết Đan viên mãn (Chúc mừng minh chủ Tiên Lộ Mạn Mạn Đạo Hữu Tiểu Tâm Nột!)"
+    },
+    {
+      "num": 315,
+      "title": "Mười người con của Đông Hải (Đầu tháng cầu vé tháng)"
+    },
+    {
+      "num": 316,
+      "title": "Cát vàng"
+    },
+    {
+      "num": 317,
+      "title": "Hải nhãn Quy Khư (Mừng minh chủ đạo hữu Tiên Lộ Mạn Mạn Đạo Hữu Tiểu Tâm Nột!)"
+    },
+    {
+      "num": 318,
+      "title": "Các phương"
+    },
+    {
+      "num": 319,
+      "title": "Truy sát và Thiên Nguyên"
+    },
+    {
+      "num": 320,
+      "title": "Tranh đoạt (Mừng minh chủ đạo hữu Tiên Lộ Mạn Mạn Đạo Hữu Tiểu Tâm Nột!)"
+    },
+    {
+      "num": 321,
+      "title": "Tử Vi"
+    },
+    {
+      "num": 322,
+      "title": "Vạn Thủy"
+    },
+    {
+      "num": 323,
+      "title": "Tà ma (Thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 324,
+      "title": "Đại chiến"
+    },
+    {
+      "num": 325,
+      "title": "Luyện đan"
+    },
+    {
+      "num": 326,
+      "title": "Hàng tinh phẩm (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 327,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 328,
+      "title": "Chứng thành Nguyên Anh"
+    },
+    {
+      "num": 329,
+      "title": "Đạo hạnh (Thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 330,
+      "title": "Bất ngờ ập tới"
+    },
+    {
+      "num": 331,
+      "title": "Vân du tăng"
+    },
+    {
+      "num": 332,
+      "title": "Bất Động Minh Vương (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 333,
+      "title": "Vị chứng"
+    },
+    {
+      "num": 334,
+      "title": "Biện kinh"
+    },
+    {
+      "num": 335,
+      "title": "Lên đài (Thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 336,
+      "title": "Phúc địa hoa sen"
+    },
+    {
+      "num": 337,
+      "title": "Không tính"
+    },
+    {
+      "num": 338,
+      "title": "Phản phệ (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 339,
+      "title": "Nguồn gốc truyền thừa pháp mạch"
+    },
+    {
+      "num": 340,
+      "title": "Quan tâm"
+    },
+    {
+      "num": 341,
+      "title": "Thiếu chủ nhà họ Thương (Thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 342,
+      "title": "Tiên Què"
+    },
+    {
+      "num": 343,
+      "title": "Áp đảo"
+    },
+    {
+      "num": 344,
+      "title": "Khế ước vu thuật (Thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 345,
+      "title": "Toàn Cơ Bất Diệt Cung"
+    },
+    {
+      "num": 346,
+      "title": "Ma lôi"
+    },
+    {
+      "num": 347,
+      "title": "Huyền Hỏa Ma Cương (Thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 348,
+      "title": "Xem lễ"
+    },
+    {
+      "num": 349,
+      "title": "Huyền Đào"
+    },
+    {
+      "num": 350,
+      "title": "Kỳ lân đất"
+    },
+    {
+      "num": 351,
+      "title": "Thủy Hỏa"
+    },
+    {
+      "num": 352,
+      "title": "Thái Tố"
+    },
+    {
+      "num": 353,
+      "title": "Quảng Mộc chứng Kim vị (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 354,
+      "title": "Bỏ nhường, làm soán"
+    },
+    {
+      "num": 355,
+      "title": "Khuê Tàng Giác Thủ"
+    },
+    {
+      "num": 356,
+      "title": "Chia nhau hành động (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 357,
+      "title": "Hai bộ truyền thừa"
+    },
+    {
+      "num": 358,
+      "title": "Bí mật của Bạch Trạch"
+    },
+    {
+      "num": 359,
+      "title": "Hậu kỳ Tử Phủ (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 360,
+      "title": "Nguyên Anh trung kỳ"
+    },
+    {
+      "num": 361,
+      "title": "Giới thần thông"
+    },
+    {
+      "num": 362,
+      "title": "Đan Bồi Anh (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 363,
+      "title": "Đấu pháp"
+    },
+    {
+      "num": 364,
+      "title": "Sức ép hậu kỳ"
+    },
+    {
+      "num": 365,
+      "title": "Chính ma (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 366,
+      "title": "Diệt môn"
+    },
+    {
+      "num": 367,
+      "title": "Vạn vật sinh"
+    },
+    {
+      "num": 368,
+      "title": "Ăn con (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 369,
+      "title": "Tôn danh"
+    },
+    {
+      "num": 370,
+      "title": "Đại chiến"
+    },
+    {
+      "num": 371,
+      "title": "Bẫy (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 372,
+      "title": "Mời khách chém đầu"
+    },
+    {
+      "num": 373,
+      "title": "Hung thú"
+    },
+    {
+      "num": 374,
+      "title": "Dư ba (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 375,
+      "title": "Hồng Tụ Nguyên Anh"
+    },
+    {
+      "num": 376,
+      "title": "Huyền Thăng Tiêu"
+    },
+    {
+      "num": 377,
+      "title": "Giao dịch (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 378,
+      "title": "Phá trận"
+    },
+    {
+      "num": 379,
+      "title": "Hóa thân ngoài thân"
+    },
+    {
+      "num": 380,
+      "title": "Hậu kỳ Kim Đan (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 381,
+      "title": "Ý chỉ"
+    },
+    {
+      "num": 382,
+      "title": "Tuyển chọn"
+    },
+    {
+      "num": 383,
+      "title": "Dược Vương Thanh (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 384,
+      "title": "Tin dữ"
+    },
+    {
+      "num": 385,
+      "title": "Tàn cục"
+    },
+    {
+      "num": 386,
+      "title": "Hậu kỳ Nguyên Anh (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 387,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 388,
+      "title": "Nuốt Kim"
+    },
+    {
+      "num": 389,
+      "title": "Thất bại (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 390,
+      "title": "Trận chiến thiên cơ"
+    },
+    {
+      "num": 391,
+      "title": "Ra tay"
+    },
+    {
+      "num": 392,
+      "title": "Truyền kỳ (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 393,
+      "title": "Hậu thủ"
+    },
+    {
+      "num": 394,
+      "title": "Huyền lôi"
+    },
+    {
+      "num": 395,
+      "title": "Trăm năm (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 396,
+      "title": "Dư âm"
+    },
+    {
+      "num": 397,
+      "title": "Lễ hội"
+    },
+    {
+      "num": 398,
+      "title": "Đại thế (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 399,
+      "title": "Chủ Cơ Thủy"
+    },
+    {
+      "num": 400,
+      "title": "Tỉnh Trung Nguyệt"
+    },
+    {
+      "num": 401,
+      "title": "Thanh Tố (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 402,
+      "title": "Thiên Nhất Sinh Thủy"
+    },
+    {
+      "num": 403,
+      "title": "Diệt khẩu"
+    },
+    {
+      "num": 404,
+      "title": "Ván Chấp Tuế (cuối tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 405,
+      "title": "Kéo người"
+    },
+    {
+      "num": 406,
+      "title": "Bạch Thủy Sơn"
+    },
+    {
+      "num": 407,
+      "title": "Các phương (đầu tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 408,
+      "title": "Quân cờ"
+    },
+    {
+      "num": 409,
+      "title": "Diệt Ngô"
+    },
+    {
+      "num": 410,
+      "title": "Động mở (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 411,
+      "title": "Bốn cung mười sáu điện"
+    },
+    {
+      "num": 412,
+      "title": "Tứ pháp"
+    },
+    {
+      "num": 413,
+      "title": "Ra tay (mừng minh chủ Phi Hoa Lạc Hồ)"
+    },
+    {
+      "num": 414,
+      "title": "Long Quân"
+    },
+    {
+      "num": 415,
+      "title": "Thêm cược"
+    },
+    {
+      "num": 416,
+      "title": "Sau chuyện (mừng minh chủ Phi Hoa Lạc Hồ)"
+    },
+    {
+      "num": 417,
+      "title": "Yêu xưa"
+    },
+    {
+      "num": 418,
+      "title": "Đoán xét"
+    },
+    {
+      "num": 419,
+      "title": "Đầu mối chiến sự (mừng minh chủ Phi Hoa Lạc Hồ)"
+    },
+    {
+      "num": 420,
+      "title": "Dời núi"
+    },
+    {
+      "num": 421,
+      "title": "Đấu pháp"
+    },
+    {
+      "num": 422,
+      "title": "Một kiếm (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 423,
+      "title": "Chém giết"
+    },
+    {
+      "num": 424,
+      "title": "Đại Xuân"
+    },
+    {
+      "num": 425,
+      "title": "Bí pháp Bột Nguyệt (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 426,
+      "title": "Song viên mãn"
+    },
+    {
+      "num": 427,
+      "title": "Thần Diêu Cung"
+    },
+    {
+      "num": 428,
+      "title": "Truy sát (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 429,
+      "title": "Vũ Dân"
+    },
+    {
+      "num": 430,
+      "title": "Thi Giải Cầu Đạo Huyền Pháp"
+    },
+    {
+      "num": 431,
+      "title": "Thế cục Chấp Tuế mở ra (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 432,
+      "title": "Các phương"
+    },
+    {
+      "num": 433,
+      "title": "Rừng rậm hắc ám"
+    },
+    {
+      "num": 434,
+      "title": "Đồ cùng (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 435,
+      "title": "Dao găm hiện"
+    },
+    {
+      "num": 436,
+      "title": "Rà soát lại"
+    },
+    {
+      "num": 437,
+      "title": "Thị hiện (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 438,
+      "title": "Nương bám"
+    },
+    {
+      "num": 439,
+      "title": "Chặn chết"
+    },
+    {
+      "num": 440,
+      "title": "Thú triều"
+    },
+    {
+      "num": 441,
+      "title": "Đảo bay di động"
+    },
+    {
+      "num": 442,
+      "title": "Ma uy (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 443,
+      "title": "Thiên Tinh"
+    },
+    {
+      "num": 444,
+      "title": "Thần quang Bắc Đẩu"
+    },
+    {
+      "num": 445,
+      "title": "Cung chủ Thần Diêu Cung (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 446,
+      "title": "Thu phục dễ dàng"
+    },
+    {
+      "num": 447,
+      "title": "Đấu Hóa Thần"
+    },
+    {
+      "num": 448,
+      "title": "Ra tay"
+    },
+    {
+      "num": 449,
+      "title": "Luyện thể bậc năm"
+    },
+    {
+      "num": 450,
+      "title": "Luyện đan"
+    },
+    {
+      "num": 451,
+      "title": "Biến cục (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 452,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 453,
+      "title": "Đột phá"
+    },
+    {
+      "num": 454,
+      "title": "Đạo Hóa Thần thành (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 455,
+      "title": "Duyên pháp"
+    },
+    {
+      "num": 456,
+      "title": "Tiểu Lôi Hải"
+    },
+    {
+      "num": 457,
+      "title": "Đột phá đạo Luyện Khí"
+    },
+    {
+      "num": 458,
+      "title": "Khánh hạ"
+    },
+    {
+      "num": 459,
+      "title": "Chỉ điểm"
+    },
+    {
+      "num": 460,
+      "title": "Đồ Sơn (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 461,
+      "title": "cầu Kim"
+    },
+    {
+      "num": 462,
+      "title": "Mưu đồ"
+    },
+    {
+      "num": 463,
+      "title": "Thiên ngoại (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 464,
+      "title": "Truyền tin"
+    },
+    {
+      "num": 465,
+      "title": "Nguyên Lôi Cung"
+    },
+    {
+      "num": 466,
+      "title": "Giao thủ"
+    },
+    {
+      "num": 467,
+      "title": "Khai chiến"
+    },
+    {
+      "num": 468,
+      "title": "Tin chết"
+    },
+    {
+      "num": 469,
+      "title": "Manh mối"
+    },
+    {
+      "num": 470,
+      "title": "Thân phận"
+    },
+    {
+      "num": 471,
+      "title": "Cảm ứng"
+    },
+    {
+      "num": 472,
+      "title": "vị chứng"
+    },
+    {
+      "num": 473,
+      "title": "Luyện hóa"
+    },
+    {
+      "num": 474,
+      "title": "Công thủ"
+    },
+    {
+      "num": 475,
+      "title": "Độ kiếp"
+    },
+    {
+      "num": 476,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 477,
+      "title": "Âm Dương"
+    },
+    {
+      "num": 478,
+      "title": "Xoáy nước"
+    },
+    {
+      "num": 479,
+      "title": "Thái Ất"
+    },
+    {
+      "num": 480,
+      "title": "Đạo đồ dị đức"
+    },
+    {
+      "num": 481,
+      "title": "Không chứng Tư Âm"
+    },
+    {
+      "num": 482,
+      "title": "Giải cứu"
+    },
+    {
+      "num": 483,
+      "title": "Tranh đạo"
+    },
+    {
+      "num": 484,
+      "title": "Mày mò"
+    },
+    {
+      "num": 485,
+      "title": "Tặng lễ"
+    },
+    {
+      "num": 486,
+      "title": "Đại Nhật (thêm chương cầu nguyệt phiếu)"
+    },
+    {
+      "num": 487,
+      "title": "Cái cớ"
+    },
+    {
+      "num": 488,
+      "title": "Bái phỏng"
+    },
+    {
+      "num": 489,
+      "title": "Bị từ chối (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 490,
+      "title": "Thần Đan"
+    },
+    {
+      "num": 491,
+      "title": "Lôi biến"
+    },
+    {
+      "num": 492,
+      "title": "Vị huyền lôi"
+    },
+    {
+      "num": 493,
+      "title": "Luyện đan"
+    },
+    {
+      "num": 494,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 495,
+      "title": "Huyền Minh Nhuận Tế Chân Quân"
+    },
+    {
+      "num": 496,
+      "title": "Truy sát"
+    },
+    {
+      "num": 497,
+      "title": "Thu lửa"
+    },
+    {
+      "num": 498,
+      "title": "Nhật nguyệt trảm suy"
+    },
+    {
+      "num": 499,
+      "title": "Hậu tục"
+    },
+    {
+      "num": 500,
+      "title": "Đại Chu"
+    },
+    {
+      "num": 501,
+      "title": "Khí Công"
+    },
+    {
+      "num": 502,
+      "title": "Trù tính"
+    },
+    {
+      "num": 503,
+      "title": "Nhâm Đốc"
+    },
+    {
+      "num": 504,
+      "title": "thanh trọc"
+    },
+    {
+      "num": 505,
+      "title": "Công văn"
+    },
+    {
+      "num": 506,
+      "title": "Phù lục"
+    },
+    {
+      "num": 507,
+      "title": "Tàu hỏa"
+    },
+    {
+      "num": 508,
+      "title": "Nội ngoại cảnh"
+    },
+    {
+      "num": 509,
+      "title": "Tràn đầy"
+    },
+    {
+      "num": 510,
+      "title": "Lôi đài"
+    },
+    {
+      "num": 511,
+      "title": "Ra tay"
+    },
+    {
+      "num": 512,
+      "title": "Hiển thánh (nội dung tiếp nối)"
+    },
+    {
+      "num": 513,
+      "title": "Người đầu tiên (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 514,
+      "title": "Thiên địa nhân"
+    },
+    {
+      "num": 515,
+      "title": "Bí mật không chứng"
+    },
+    {
+      "num": 516,
+      "title": "Huyền Thủy (Kỳ thi đại học cố lên!!)"
+    },
+    {
+      "num": 517,
+      "title": "Cứu viện"
+    },
+    {
+      "num": 518,
+      "title": "Thiên địa mới"
+    },
+    {
+      "num": 519,
+      "title": "Minh Cốt Lão Tổ (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 520,
+      "title": "Ra tay"
+    },
+    {
+      "num": 521,
+      "title": "Dò la"
+    },
+    {
+      "num": 522,
+      "title": "Đối chiếu (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 523,
+      "title": "Si Long"
+    },
+    {
+      "num": 524,
+      "title": "Tam Thánh Quan và Tông Hoàn Vũ"
+    },
+    {
+      "num": 525,
+      "title": "Nghịch Lân Tam Huyền (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 526,
+      "title": "Luyện đan"
+    },
+    {
+      "num": 527,
+      "title": "Ép buộc"
+    },
+    {
+      "num": 528,
+      "title": "Luyện Hư (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 529,
+      "title": "Cửu Hoàn Thiên Thư"
+    },
+    {
+      "num": 530,
+      "title": "Huyền Quang Thượng Nhân"
+    },
+    {
+      "num": 531,
+      "title": "Nhiệm vụ (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 532,
+      "title": "Tam Thánh Quan"
+    },
+    {
+      "num": 533,
+      "title": "Sơn Hải Lệnh"
+    },
+    {
+      "num": 534,
+      "title": "Linh Hư Tử (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 535,
+      "title": "Yêu cầu"
+    },
+    {
+      "num": 536,
+      "title": "Quá khứ"
+    },
+    {
+      "num": 537,
+      "title": "Bí kinh (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 538,
+      "title": "Thủy tổ"
+    },
+    {
+      "num": 539,
+      "title": "Gặp trên đường"
+    },
+    {
+      "num": 540,
+      "title": "Tiên đan (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 541,
+      "title": "Mai phục"
+    },
+    {
+      "num": 542,
+      "title": "Động Huyền"
+    },
+    {
+      "num": 543,
+      "title": "Đột biến (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 544,
+      "title": "Hóa Anh"
+    },
+    {
+      "num": 545,
+      "title": "Năm mươi ba"
+    },
+    {
+      "num": 546,
+      "title": "Cầu Kim (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 547,
+      "title": "Hậu kỳ"
+    },
+    {
+      "num": 548,
+      "title": "Cầu Kim"
+    },
+    {
+      "num": 549,
+      "title": "Tự cầu"
+    },
+    {
+      "num": 550,
+      "title": "Sự ẩn giấu của Thái Âm"
+    },
+    {
+      "num": 551,
+      "title": "Ám tử (thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 552,
+      "title": "Mộng Chu"
+    },
+    {
+      "num": 553,
+      "title": "Giúp đỡ"
+    },
+    {
+      "num": 554,
+      "title": "Chân lôi kiếp (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 555,
+      "title": "Lẻn vào"
+    },
+    {
+      "num": 556,
+      "title": "Đấu pháp"
+    },
+    {
+      "num": 557,
+      "title": "Trong bí cảnh (thêm chương cầu đăng ký)"
+    },
+    {
+      "num": 558,
+      "title": "Lôi Hỏa Chùy"
+    },
+    {
+      "num": 559,
+      "title": "Hội hợp"
+    },
+    {
+      "num": 560,
+      "title": "Tử Nguyên"
+    },
+    {
+      "num": 561,
+      "title": "Vây công"
+    },
+    {
+      "num": 562,
+      "title": "Vương gặp vương (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 563,
+      "title": "Đấu pháp"
+    },
+    {
+      "num": 564,
+      "title": "Đánh lui"
+    },
+    {
+      "num": 565,
+      "title": "Tiến giai Đại Thừa"
+    },
+    {
+      "num": 566,
+      "title": "Vạn Thú"
+    },
+    {
+      "num": 567,
+      "title": "Thế gia"
+    },
+    {
+      "num": 568,
+      "title": "Nhân quả"
+    },
+    {
+      "num": 569,
+      "title": "Cố nhân đột phá (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 570,
+      "title": "Thương Hải Thiên"
+    },
+    {
+      "num": 571,
+      "title": "Âm ty"
+    },
+    {
+      "num": 572,
+      "title": "Chứng đạo Trị Tuế (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 573,
+      "title": "Chủ nhân âm ty"
+    },
+    {
+      "num": 574,
+      "title": "Thân thể pháp tắc"
+    },
+    {
+      "num": 575,
+      "title": "Màn khép lại"
+    },
+    {
+      "num": 576,
+      "title": "Tàng Hài Chủ"
+    },
+    {
+      "num": 577,
+      "title": "Quái đàm (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 578,
+      "title": "Giải quyết"
+    },
+    {
+      "num": 579,
+      "title": "Phòng Ngự Cục"
+    },
+    {
+      "num": 580,
+      "title": "Nghi thức (cuối tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 581,
+      "title": "Huyền Quân Cửu Chương"
+    },
+    {
+      "num": 582,
+      "title": "Lũ lụt"
+    },
+    {
+      "num": 583,
+      "title": "Hiến tế (đầu tháng cầu phiếu tháng)"
+    },
+    {
+      "num": 584,
+      "title": "Tử La Lan"
+    },
+    {
+      "num": 585,
+      "title": "Thất thủ"
+    },
+    {
+      "num": 586,
+      "title": "Các phương"
+    },
+    {
+      "num": 587,
+      "title": "Thì thầm"
+    },
+    {
+      "num": 588,
+      "title": "Giải quyết (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 589,
+      "title": "Thủy thứ năm"
+    },
+    {
+      "num": 590,
+      "title": "Ban tặng"
+    },
+    {
+      "num": 591,
+      "title": "Mục đích (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 592,
+      "title": "Nguyên Ương Thiên"
+    },
+    {
+      "num": 593,
+      "title": "Nhiệm vụ"
+    },
+    {
+      "num": 594,
+      "title": "Sương Hoa Điện (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 595,
+      "title": "Chia phần"
+    },
+    {
+      "num": 596,
+      "title": "Quảng Hàn Cung"
+    },
+    {
+      "num": 597,
+      "title": "Tiên dược (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 598,
+      "title": "Bảo thụ"
+    },
+    {
+      "num": 599,
+      "title": "Thanh Điểu truyền chỉ"
+    },
+    {
+      "num": 600,
+      "title": "Đạo cơ và Tử Phủ"
+    },
+    {
+      "num": 601,
+      "title": "Ngoài trời còn có trời"
+    },
+    {
+      "num": 602,
+      "title": "Bốn đứa nhỏ (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 603,
+      "title": "Phật kệ"
+    },
+    {
+      "num": 604,
+      "title": "Từ phụ thành chủ"
+    },
+    {
+      "num": 605,
+      "title": "Gặp mặt (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 606,
+      "title": "Tính toán"
+    },
+    {
+      "num": 607,
+      "title": "Thần thông Thái Âm"
+    },
+    {
+      "num": 608,
+      "title": "Đi về đông (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 609,
+      "title": "Mưu tính"
+    },
+    {
+      "num": 610,
+      "title": "Truyền văn"
+    },
+    {
+      "num": 611,
+      "title": "Cơ duyên"
+    },
+    {
+      "num": 612,
+      "title": "Đấu tướng"
+    },
+    {
+      "num": 613,
+      "title": "Lâm trận đột phá (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 614,
+      "title": "Động thiên"
+    },
+    {
+      "num": 615,
+      "title": "Ra tay"
+    },
+    {
+      "num": 616,
+      "title": "Trốn chạy"
+    },
+    {
+      "num": 617,
+      "title": "Phiên Sơn Phúc Hải Ấn"
+    },
+    {
+      "num": 618,
+      "title": "Hai vị chân quân (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 619,
+      "title": "Chân Tiên"
+    },
+    {
+      "num": 620,
+      "title": "Tấc vàng"
+    },
+    {
+      "num": 621,
+      "title": "Tử Phủ (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 622,
+      "title": "Chặn đường"
+    },
+    {
+      "num": 623,
+      "title": "Thần diệu"
+    },
+    {
+      "num": 624,
+      "title": "Cầu Kim Pháp"
+    },
+    {
+      "num": 625,
+      "title": "Binh giải"
+    },
+    {
+      "num": 626,
+      "title": "Thần Đan (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 627,
+      "title": "Nguyên Quân"
+    },
+    {
+      "num": 628,
+      "title": "Hàn Nhuận"
+    },
+    {
+      "num": 629,
+      "title": "hậu kỳ Kim Đan"
+    },
+    {
+      "num": 630,
+      "title": "Mưu tính"
+    },
+    {
+      "num": 631,
+      "title": "Thu hoạch (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 632,
+      "title": "Nâng đỡ"
+    },
+    {
+      "num": 633,
+      "title": "Yêu loạn"
+    },
+    {
+      "num": 634,
+      "title": "Lông vũ vàng (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 635,
+      "title": "Pháp giới Đại Nhật"
+    },
+    {
+      "num": 636,
+      "title": "Giấc mộng"
+    },
+    {
+      "num": 637,
+      "title": "Cầu Trị Tuế"
+    },
+    {
+      "num": 638,
+      "title": "Cửu Tụy Tuế Linh Tố Diệu Nguyên Quân"
+    },
+    {
+      "num": 639,
+      "title": "Huých Khuỷu Tay (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 640,
+      "title": "Cầu Kim và Tranh Đoạt"
+    },
+    {
+      "num": 641,
+      "title": "Bốn dòng nước"
+    },
+    {
+      "num": 642,
+      "title": "Thăng cấp"
+    },
+    {
+      "num": 643,
+      "title": "Nắm giữ năm tháng"
+    },
+    {
+      "num": 644,
+      "title": "Tính Chấp Tuế Thiên Thủy Định Xu"
+    },
+    {
+      "num": 645,
+      "title": "Mi Sơn"
+    },
+    {
+      "num": 646,
+      "title": "Bàng môn tạp gia"
+    },
+    {
+      "num": 647,
+      "title": "Ba mươi sáu pháp"
+    },
+    {
+      "num": 648,
+      "title": "Truyền thừa"
+    },
+    {
+      "num": 649,
+      "title": "Cảnh giới"
+    },
+    {
+      "num": 650,
+      "title": "Độ người"
+    },
+    {
+      "num": 651,
+      "title": "Xem quẻ"
+    },
+    {
+      "num": 652,
+      "title": "Ngũ Độc Tử"
+    },
+    {
+      "num": 653,
+      "title": "Hoa Hoa Thái Tuế"
+    },
+    {
+      "num": 654,
+      "title": "Nhập môn"
+    },
+    {
+      "num": 655,
+      "title": "Nhất Bần"
+    },
+    {
+      "num": 656,
+      "title": "Mưu tính ngầm"
+    },
+    {
+      "num": 657,
+      "title": "La Phù"
+    },
+    {
+      "num": 658,
+      "title": "Vội vã"
+    },
+    {
+      "num": 659,
+      "title": "Trì hoãn"
+    },
+    {
+      "num": 660,
+      "title": "Đấu kiếm lần hai"
+    },
+    {
+      "num": 661,
+      "title": "Đền định số"
+    },
+    {
+      "num": 662,
+      "title": "Đấu kiếm lần ba"
+    },
+    {
+      "num": 663,
+      "title": "Hoàn trả"
+    },
+    {
+      "num": 664,
+      "title": "Tân Thục Sơn"
+    },
+    {
+      "num": 665,
+      "title": "Đến nương nhờ"
+    },
+    {
+      "num": 666,
+      "title": "Sơn môn (Mừng minh chủ DMU Lý Thần Hạo!)"
+    },
+    {
+      "num": 667,
+      "title": "Uất ức"
+    },
+    {
+      "num": 668,
+      "title": "Khách"
+    },
+    {
+      "num": 669,
+      "title": "Rối loạn"
+    },
+    {
+      "num": 670,
+      "title": "Ngã chấp"
+    },
+    {
+      "num": 671,
+      "title": "Tung tích ma"
+    },
+    {
+      "num": 672,
+      "title": "Đoạt lấy"
+    },
+    {
+      "num": 673,
+      "title": "Diệt thế"
+    },
+    {
+      "num": 674,
+      "title": "Tinh Quân"
+    },
+    {
+      "num": 675,
+      "title": "Bí sử"
+    },
+    {
+      "num": 676,
+      "title": "Ma nhân"
+    },
+    {
+      "num": 677,
+      "title": "Nguyên Ma"
+    },
+    {
+      "num": 678,
+      "title": "Gặp mặt"
+    },
+    {
+      "num": 679,
+      "title": "Chết oan"
+    },
+    {
+      "num": 680,
+      "title": "Âm ty"
+    },
+    {
+      "num": 681,
+      "title": "Kết nối"
+    },
+    {
+      "num": 682,
+      "title": "Hồng Lô Dung Tượng Vạn Sinh Tính"
+    },
+    {
+      "num": 683,
+      "title": "Giết chết (mừng minh chủ DMU Lý Thần Hạo!)"
+    },
+    {
+      "num": 684,
+      "title": "Nghịch luyện ngũ thái"
+    },
+    {
+      "num": 685,
+      "title": "Thời đại thú khổng lồ"
+    },
+    {
+      "num": 686,
+      "title": "Cửu Lê (mừng minh chủ DMU Lý Thần Hạo!)"
+    },
+    {
+      "num": 687,
+      "title": "Thông Thiên Tháp"
+    },
+    {
+      "num": 688,
+      "title": "Ra đời"
+    },
+    {
+      "num": 689,
+      "title": "Vu Hích"
+    },
+    {
+      "num": 690,
+      "title": "Ngự địch"
+    },
+    {
+      "num": 691,
+      "title": "Đông Quân"
+    },
+    {
+      "num": 692,
+      "title": "Mục Dã"
+    },
+    {
+      "num": 693,
+      "title": "Phân phong"
+    },
+    {
+      "num": 694,
+      "title": "Diệt sạch"
+    },
+    {
+      "num": 695,
+      "title": "Năm tháng (thêm chương cầu phiếu tháng)"
+    },
+    {
+      "num": 696,
+      "title": "Về già"
+    },
+    {
+      "num": 697,
+      "title": "Vua mới"
+    },
+    {
+      "num": 698,
+      "title": "Bạo động"
+    },
+    {
+      "num": 699,
+      "title": "Vua Tố"
+    },
+    {
+      "num": 700,
+      "title": "Thần diệu (thêm chương cầu đặt mua)"
+    },
+    {
+      "num": 701,
+      "title": "Trộm"
+    },
+    {
+      "num": 702,
+      "title": "Đột phá"
+    },
+    {
+      "num": 703,
+      "title": "Được lân tuyệt bút"
+    },
+    {
+      "num": 704,
+      "title": "Phi"
+    },
+    {
+      "num": 705,
+      "title": "Đông Hoàng Thái Nhất"
+    },
+    {
+      "num": 706,
+      "title": "Vị thứ"
+    },
+    {
+      "num": 707,
+      "title": "Hai trăm năm"
+    },
+    {
+      "num": 708,
+      "title": "Kinh biến"
+    },
+    {
+      "num": 711,
+      "title": "Sơn quỷ"
+    },
+    {
+      "num": 712,
+      "title": "Truyền đạo"
+    },
+    {
+      "num": 713,
+      "title": "Lập quốc"
+    },
+    {
+      "num": 714,
+      "title": "Không chết"
+    },
+    {
+      "num": 715,
+      "title": "Trộm linh dược"
+    },
+    {
+      "num": 716,
+      "title": "Ba lần"
+    },
+    {
+      "num": 717,
+      "title": "Chia bảo"
+    },
+    {
+      "num": 718,
+      "title": "Sắp xếp"
+    },
+    {
+      "num": 719,
+      "title": "Đại lục phía Tây"
+    },
+    {
+      "num": 720,
+      "title": "Sở Vương"
+    },
+    {
+      "num": 721,
+      "title": "Thiên mệnh"
+    },
+    {
+      "num": 722,
+      "title": "Sông Sở"
+    },
+    {
+      "num": 723,
+      "title": "Tương Quân"
+    },
+    {
+      "num": 724,
+      "title": "Đế Quân"
+    },
+    {
+      "num": 725,
+      "title": "Vân Trung"
+    },
+    {
+      "num": 726,
+      "title": "Sinh tử"
+    },
+    {
+      "num": 727,
+      "title": "Âm ty"
+    },
+    {
+      "num": 728,
+      "title": "đạo thống"
+    },
+    {
+      "num": 729,
+      "title": "Gông"
+    },
+    {
+      "num": 730,
+      "title": "cầu Kim"
+    },
+    {
+      "num": 731,
+      "title": "Lại tròn khuyết"
+    },
+    {
+      "num": 732,
+      "title": "Kiếp trước"
+    },
+    {
+      "num": 733,
+      "title": "Kiếp tro"
+    },
+    {
+      "num": 734,
+      "title": "Thiên phú"
+    },
+    {
+      "num": 735,
+      "title": "Cơ duyên"
+    },
+    {
+      "num": 736,
+      "title": "Vô tình"
+    },
+    {
+      "num": 737,
+      "title": "Nuốt lửa"
+    },
+    {
+      "num": 738,
+      "title": "trung kỳ"
+    },
+    {
+      "num": 739,
+      "title": "Thiên đạo (mừng minh chủ Thố Lục Hương)"
+    },
+    {
+      "num": 740,
+      "title": "Tìm địch"
+    },
+    {
+      "num": 741,
+      "title": "Hỏi bói"
+    },
+    {
+      "num": 742,
+      "title": "Vượt giới"
+    },
+    {
+      "num": 743,
+      "title": "Che mờ"
+    },
+    {
+      "num": 744,
+      "title": "Hẹn ước"
+    },
+    {
+      "num": 745,
+      "title": "Trận chiến phong thần"
+    },
+    {
+      "num": 746,
+      "title": "Chinh phạt (mừng minh chủ Thố Lục Hương)"
+    },
+    {
+      "num": 747,
+      "title": "Thanh Khâu"
+    },
+    {
+      "num": 748,
+      "title": "Mưu ngầm"
+    },
+    {
+      "num": 749,
+      "title": "Nuốt trăng (mừng minh chủ Thố Lục Hương)"
+    },
+    {
+      "num": 750,
+      "title": "Nhường ngôi"
+    },
+    {
+      "num": 751,
+      "title": "Thức tỉnh"
+    },
+    {
+      "num": 752,
+      "title": "Trở lại"
+    },
+    {
+      "num": 753,
+      "title": "Thủy Hỏa"
+    },
+    {
+      "num": 754,
+      "title": "Bắt về"
+    },
+    {
+      "num": 755,
+      "title": "Đạo quả"
+    },
+    {
+      "num": 756,
+      "title": "Đại kết cục"
+    }
+  ],
+  "slug": "cau_tai_luong_gioi_tu_tien",
+  "title": "Cẩu Tại Lưỡng Giới Tu Tiên",
+  "synopsis": "Phương Thanh chuyển thế đến đất Cổ Thục loạn lạc, từ một thiếu niên lưu dân mồ côi mà bước vào con đường tu tiên đầy hiểm ác. Không cậy thiên phú hay khí vận, hắn chỉ tin vào sự thận trọng, tính toán từng bước và nguyên tắc sống sót trước hết. Cơ duyên đi lại giữa hai giới cho hắn tài nguyên và đường lui mà kẻ khác không có, nhưng cũng buộc hắn phải giấu kín mọi dấu vết. Giữa tông môn, thế gia và những lão quái thọ nguyên dài dằng dặc, một kẻ cẩu đạo lạnh lùng thực tế sẽ lặng lẽ tích lũy, chờ ngày trường sinh.",
+  "author": "Văn Sao Công",
+  "coverColor": "#2f6b4f"
+}

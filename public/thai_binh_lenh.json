@@ -1,0 +1,2322 @@
+{
+  "totalChapters": 578,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Lý Quan Nhất"
+    },
+    {
+      "num": 2,
+      "title": "Rồng Và Đỉnh Đồng"
+    },
+    {
+      "num": 3,
+      "title": "Truyền ngươi diệu pháp"
+    },
+    {
+      "num": 4,
+      "title": "Mộ Dung Thu Thủy"
+    },
+    {
+      "num": 5,
+      "title": "Đồng phạm!"
+    },
+    {
+      "num": 6,
+      "title": "Thế nào là võ?"
+    },
+    {
+      "num": 7,
+      "title": "Đêm mưa, cầm đao, giết người"
+    },
+    {
+      "num": 8,
+      "title": "Thiên ngoại thiên, lầu ngoại lâu"
+    },
+    {
+      "num": 9,
+      "title": "Thiên tài tuyệt thế"
+    },
+    {
+      "num": 10,
+      "title": "Dấu Vết Thương Long!"
+    },
+    {
+      "num": 11,
+      "title": "Quy củ"
+    },
+    {
+      "num": 12,
+      "title": "Một quan tiền"
+    },
+    {
+      "num": 13,
+      "title": "Ngọc bội"
+    },
+    {
+      "num": 14,
+      "title": "Thanh Đồng Đỉnh lại chuyển động, Bạch Hổ nuốt trời"
+    },
+    {
+      "num": 15,
+      "title": "Pháp tướng lần đầu xuất hiện!"
+    },
+    {
+      "num": 16,
+      "title": "Rồng Đỏ Sắp Trở Về"
+    },
+    {
+      "num": 17,
+      "title": "Long Hỏa Kình Khí"
+    },
+    {
+      "num": 18,
+      "title": "Tiếng đàn khơi dậy binh đao"
+    },
+    {
+      "num": 19,
+      "title": "Cứ đạp đổ cả thiên hạ này"
+    },
+    {
+      "num": 20,
+      "title": "Ngàn vàng phong tước"
+    },
+    {
+      "num": 21,
+      "title": "Cung thuật nhà Tiết gia vô song"
+    },
+    {
+      "num": 22,
+      "title": "Tiên sinh quả là bậc kỳ tài"
+    },
+    {
+      "num": 23,
+      "title": "Thần binh!"
+    },
+    {
+      "num": 24,
+      "title": "Thần tướng số một thiên hạ!"
+    },
+    {
+      "num": 25,
+      "title": "Rồng ngâm hổ gầm, tay nắm thần binh"
+    },
+    {
+      "num": 26,
+      "title": "Truyền thừa vô thượng"
+    },
+    {
+      "num": 27,
+      "title": "Mỹ nhân trao tặng cầu vồng bằng đôi tay ngọc"
+    },
+    {
+      "num": 28,
+      "title": "Có qua có lại"
+    },
+    {
+      "num": 29,
+      "title": "Thần binh thức tỉnh"
+    },
+    {
+      "num": 30,
+      "title": "Sư phụ tìm đến"
+    },
+    {
+      "num": 31,
+      "title": "Nên tu luyện theo pháp môn thượng thừa nhất"
+    },
+    {
+      "num": 32,
+      "title": "Dao Quang gặp Bạch Hổ"
+    },
+    {
+      "num": 33,
+      "title": "Kẻ đến sau, bước lên đây!"
+    },
+    {
+      "num": 34,
+      "title": "Pháp tướng lột xác, Bạch Hổ hiện thế！"
+    },
+    {
+      "num": 35,
+      "title": "Bạch Hổ Thất Diệu, đêm chém ác đồ!"
+    },
+    {
+      "num": 36,
+      "title": "Chém ngược võ giả nhập cảnh!"
+    },
+    {
+      "num": 37,
+      "title": "Đều là do ta giết"
+    },
+    {
+      "num": 38,
+      "title": "Tăng thêm tiền cược!!!"
+    },
+    {
+      "num": 39,
+      "title": "Lời hẹn giữa thời loạn"
+    },
+    {
+      "num": 40,
+      "title": "Văn thành võ tựu！"
+    },
+    {
+      "num": 41,
+      "title": "Thư nhà đáng giá ngàn vàng"
+    },
+    {
+      "num": 42,
+      "title": "Một người địch muôn người!"
+    },
+    {
+      "num": 43,
+      "title": "Huyền Vũ！"
+    },
+    {
+      "num": 44,
+      "title": "Cơ hội nhập cảnh, thời đại tranh hùng"
+    },
+    {
+      "num": 45,
+      "title": "Phượng hoàng tung cánh!"
+    },
+    {
+      "num": 46,
+      "title": "Cơ hội nhập cảnh"
+    },
+    {
+      "num": 47,
+      "title": "Thiên hạ đệ nhất!"
+    },
+    {
+      "num": 48,
+      "title": "Mở thái bình! (Cầu đặt mua đầu tiên!)"
+    },
+    {
+      "num": 49,
+      "title": "Văn võ hội tụ, rồng hổ gõ cửa quan ải!"
+    },
+    {
+      "num": 50,
+      "title": "Khí phách thiếu niên (Canh ba)"
+    },
+    {
+      "num": 51,
+      "title": "Nhập cảnh thượng thừa (Canh bốn)"
+    },
+    {
+      "num": 52,
+      "title": "Tiếng đàn lay động (Canh năm, cầu đặt mua đầu tiên)"
+    },
+    {
+      "num": 53,
+      "title": "Tuyệt thế cao nhân"
+    },
+    {
+      "num": 54,
+      "title": "Bạch Hổ Đại Tông!"
+    },
+    {
+      "num": 55,
+      "title": "Trên Cả Tứ Tượng Của Trời"
+    },
+    {
+      "num": 56,
+      "title": "Khí phách thiếu niên tựa ánh trăng"
+    },
+    {
+      "num": 57,
+      "title": "Lý Quan Nhất, ta đến đây!"
+    },
+    {
+      "num": 58,
+      "title": "Lại nắm giữ thần binh!"
+    },
+    {
+      "num": 59,
+      "title": "Truyền thừa chiến kích, kỳ tài tuyệt thế"
+    },
+    {
+      "num": 60,
+      "title": "Khởi đầu truyền thuyết!"
+    },
+    {
+      "num": 61,
+      "title": "Quyền lực của Nhiếp Chính Vương"
+    },
+    {
+      "num": 62,
+      "title": "Chuyện xưa đủ cả, một kiếm chém phăng!"
+    },
+    {
+      "num": 63,
+      "title": "Tiếng đàn lay động muôn phép"
+    },
+    {
+      "num": 64,
+      "title": "Phượng hoàng gửi thư, Tiểu Đăng trèo tường"
+    },
+    {
+      "num": 65,
+      "title": "Tinh tượng biến động, Bạch Hổ đặt vuốt"
+    },
+    {
+      "num": 66,
+      "title": "Thiên duyên, ta định đoạt!"
+    },
+    {
+      "num": 67,
+      "title": "Đột phá!"
+    },
+    {
+      "num": 68,
+      "title": "Thật và giả, thiên mệnh của ta và nàng"
+    },
+    {
+      "num": 69,
+      "title": "Bí tàng vô thượng!"
+    },
+    {
+      "num": 70,
+      "title": "Thiên hạ có biến"
+    },
+    {
+      "num": 71,
+      "title": "Món quà của Phượng Hoàng"
+    },
+    {
+      "num": 72,
+      "title": "Diệt Quốc"
+    },
+    {
+      "num": 73,
+      "title": "Ước hẹn"
+    },
+    {
+      "num": 74,
+      "title": "Vương đồ bá nghiệp, chỉ là chuyện cười nói"
+    },
+    {
+      "num": 75,
+      "title": "Nửa đường cướp mất đại tiểu thư"
+    },
+    {
+      "num": 76,
+      "title": "Công pháp, đột phá!"
+    },
+    {
+      "num": 77,
+      "title": "Ta đã luyện thành thân thể rồi"
+    },
+    {
+      "num": 78,
+      "title": "Truyền pháp, lập uy!"
+    },
+    {
+      "num": 79,
+      "title": "Lập uy, vang danh, Việt Thiên Phong trở về!"
+    },
+    {
+      "num": 80,
+      "title": "Đột phá, đột phá!!!"
+    },
+    {
+      "num": 81,
+      "title": "Công thể Long Hổ"
+    },
+    {
+      "num": 82,
+      "title": "Hổ Khiếu Đoán Cốt Quyết！"
+    },
+    {
+      "num": 83,
+      "title": "Kim Cơ Ngọc Cốt, Pháp Tướng Thứ Tư"
+    },
+    {
+      "num": 84,
+      "title": "Tứ tượng hội tụ, công thể thành, Hoàng Cực Kinh Thế!"
+    },
+    {
+      "num": 85,
+      "title": "Ta đã thông mạch!"
+    },
+    {
+      "num": 86,
+      "title": "Hỗn Nguyên Vô Cực, Phượng Hoàng Sắp Đến"
+    },
+    {
+      "num": 87,
+      "title": "Tiết Thần Tướng, quyết chiến và chiến thắng!"
+    },
+    {
+      "num": 88,
+      "title": "Thế nào là thần tướng? Bí bảo của Trần Quốc"
+    },
+    {
+      "num": 89,
+      "title": "Kỳ lân động!"
+    },
+    {
+      "num": 90,
+      "title": "Phượng hoàng dạo chơi"
+    },
+    {
+      "num": 91,
+      "title": "Đại trận đồ Hoàng Cực Kinh Thế"
+    },
+    {
+      "num": 92,
+      "title": "Danh hiệu của ngài!"
+    },
+    {
+      "num": 93,
+      "title": "Phá Quân gặp Bạch Hổ"
+    },
+    {
+      "num": 94,
+      "title": "Pháp tướng, đột phá!"
+    },
+    {
+      "num": 95,
+      "title": "Đệ Nhị Cảnh!"
+    },
+    {
+      "num": 96,
+      "title": "Minh ước đầu tiên giữa thời loạn!"
+    },
+    {
+      "num": 97,
+      "title": "Kỳ lân, trở về vị trí!"
+    },
+    {
+      "num": 98,
+      "title": "Trọng lễ của Tiết Quý Phi!"
+    },
+    {
+      "num": 99,
+      "title": "Thần binh Phá Quân đến!"
+    },
+    {
+      "num": 100,
+      "title": "Phá Quân mang binh, Dao Quang giáng xuống giữa trời"
+    },
+    {
+      "num": 101,
+      "title": "Là ta chọn ngài"
+    },
+    {
+      "num": 102,
+      "title": "Vào trận gặp Kỳ Lân"
+    },
+    {
+      "num": 103,
+      "title": "Chuyện cũ thiên hạ, cướp lấy khí vận thiên mệnh"
+    },
+    {
+      "num": 104,
+      "title": "Trăng Thương Muôn Thuở, Kỳ Ngộ Vô Thượng"
+    },
+    {
+      "num": 105,
+      "title": "Tứ linh hợp nhất, đột phá, giết địch！"
+    },
+    {
+      "num": 106,
+      "title": "Pháp tướng khởi nguyên, rồng đỏ vút trời"
+    },
+    {
+      "num": 107,
+      "title": "Phá thế thoát thân, vang danh thiên hạ"
+    },
+    {
+      "num": 108,
+      "title": "Trong xe ngựa, hai người ngồi đối diện bàn chuyện thiên hạ"
+    },
+    {
+      "num": 109,
+      "title": "Phá Quân vào dưới trướng"
+    },
+    {
+      "num": 110,
+      "title": "Phá Quân, Dao Quang; mật đàm với Tiết lão"
+    },
+    {
+      "num": 111,
+      "title": "Dao Quang biết Phá Quân; thu hoạch đầy ắp, phong thưởng thăng quan"
+    },
+    {
+      "num": 112,
+      "title": "Cuối cùng gặp cố nhân"
+    },
+    {
+      "num": 113,
+      "title": "Tuyệt học hoàng thất nước Trần! (canh ba cầu phiếu tháng)"
+    },
+    {
+      "num": 114,
+      "title": "Võ đạo có thể thông thần, bộ hạ cũ của Thái Bình Công"
+    },
+    {
+      "num": 115,
+      "title": "Trưởng công chúa, cô cô Thanh Diễm"
+    },
+    {
+      "num": 116,
+      "title": "Ta chưa thấy phượng hoàng, phượng hoàng đã thấy ta"
+    },
+    {
+      "num": 117,
+      "title": "Tại hạ, Lý Quan Nhất Giang Châu!"
+    },
+    {
+      "num": 118,
+      "title": "Loan phượng mới gặp nhau, anh hùng già trẻ!"
+    },
+    {
+      "num": 119,
+      "title": "Món quà của phượng hoàng"
+    },
+    {
+      "num": 120,
+      "title": "Truyền thuyết võ đạo, thần công bất diệt"
+    },
+    {
+      "num": 121,
+      "title": "Nam Nhạc sơn tủy, lại gặp cô cô"
+    },
+    {
+      "num": 122,
+      "title": "Đột phá, trên chín khiếu, còn có huyền quan tổ khiếu!"
+    },
+    {
+      "num": 123,
+      "title": "Gia phụ Thái Bình Công"
+    },
+    {
+      "num": 124,
+      "title": "Lý Quan Nhất, rút kiếm!"
+    },
+    {
+      "num": 125,
+      "title": "thương long thất túc, hiển hiện!"
+    },
+    {
+      "num": 126,
+      "title": "Ta sẽ làm Xích Đế!"
+    },
+    {
+      "num": 127,
+      "title": "Có ơn báo ơn, có thù báo thù"
+    },
+    {
+      "num": 128,
+      "title": "Vua của khinh kỵ binh, Phá Quân gặp Dao Quang"
+    },
+    {
+      "num": 129,
+      "title": "Nguyện làm tiền khu cho ngài, xông nước sôi đạp lưỡi đao!"
+    },
+    {
+      "num": 130,
+      "title": "Ý khí phong phát, phong lưu nghìn xưa"
+    },
+    {
+      "num": 131,
+      "title": "Thần công tuyệt đỉnh thiên hạ, tung tích hai mươi bốn tướng"
+    },
+    {
+      "num": 132,
+      "title": "Tỉ võ trong đại tế, lại được thần công"
+    },
+    {
+      "num": 133,
+      "title": "Lại nắm thần binh!"
+    },
+    {
+      "num": 134,
+      "title": "Bá Vương chấn động, Xích Tiêu Kiếm ngân vang!"
+    },
+    {
+      "num": 135,
+      "title": "Tuyệt thức của Bá Vương, giết chết Tư Thanh!"
+    },
+    {
+      "num": 136,
+      "title": "Xích Tiêu ngân dài, kẻ thù chết chóc gặp nhau"
+    },
+    {
+      "num": 137,
+      "title": "Tử khí"
+    },
+    {
+      "num": 138,
+      "title": "Thần công tầng ba, bộ hạ cũ của Thái Bình Công"
+    },
+    {
+      "num": 139,
+      "title": "Khí số là giả, mệnh do ta định!"
+    },
+    {
+      "num": 140,
+      "title": "Tỉ võ mở ra, lễ phượng hoàng"
+    },
+    {
+      "num": 141,
+      "title": "Phong thái vương giả, phải giết Trần Ngọc Quân"
+    },
+    {
+      "num": 142,
+      "title": "Ba kế của Phá Quân, lời mời của nước Ứng"
+    },
+    {
+      "num": 143,
+      "title": "Quả nhiên, không đội trời chung!"
+    },
+    {
+      "num": 144,
+      "title": "Đạo hiệp của Mặc giả, đạo vương của bậc quân vương, mối thù máu của thân này"
+    },
+    {
+      "num": 145,
+      "title": "Lệnh của Quỷ Thị, hai mươi bốn tướng; nhấc chân gõ cửa ải, thể phách mạnh nhất"
+    },
+    {
+      "num": 146,
+      "title": "Thể phách mạnh nhất, thân thể lưu ly"
+    },
+    {
+      "num": 147,
+      "title": "Tên thật của Thanh Đồng Đỉnh"
+    },
+    {
+      "num": 148,
+      "title": "Thể phách vô thượng, tâm cảnh vô địch"
+    },
+    {
+      "num": 149,
+      "title": "Xách kiếm giết giặc đi!"
+    },
+    {
+      "num": 150,
+      "title": "Trần Ngọc Quân, chết!"
+    },
+    {
+      "num": 151,
+      "title": "Cửu Đỉnh hợp nhất, lại lên trùng lâu!"
+    },
+    {
+      "num": 152,
+      "title": "Bệ hạ, con trai ngài chết rồi"
+    },
+    {
+      "num": 153,
+      "title": "Thần binh Xích Tiêu, cuồng đồ thiên hạ!"
+    },
+    {
+      "num": 154,
+      "title": "Báu vật thần binh, nửa đêm khách đến"
+    },
+    {
+      "num": 155,
+      "title": "Truyền pháp tặng bảo, hai mươi bốn tướng"
+    },
+    {
+      "num": 156,
+      "title": "Thuốc trường sinh bất tử, trận chiến thiên hạ chú mục"
+    },
+    {
+      "num": 157,
+      "title": "Rồng ngâm hổ gầm, truyền thừa Xích Đế!"
+    },
+    {
+      "num": 158,
+      "title": "Phong hiệu ban tước, Huyền Quy như nguyện"
+    },
+    {
+      "num": 159,
+      "title": "Tung hoành thiên hạ, mưu chủ giao phong, bí bảo nước Trần, nền móng lập quốc"
+    },
+    {
+      "num": 160,
+      "title": "Áo nghĩa vô thượng của Binh gia, báu vật xé đất phong vương"
+    },
+    {
+      "num": 161,
+      "title": "Hẹn ước của phượng hoàng, cơ hội của Xích Tiêu Kiếm"
+    },
+    {
+      "num": 162,
+      "title": "Đại tế khai mạc, Xích Tiêu phân ảnh, kỳ mưu của Phá Quân, quả có biến lớn"
+    },
+    {
+      "num": 163,
+      "title": "Chân tướng phơi bày"
+    },
+    {
+      "num": 164,
+      "title": "Phải vì thiếu chủ vác cờ!!!"
+    },
+    {
+      "num": 165,
+      "title": "Anh hùng thiên hạ!"
+    },
+    {
+      "num": 166,
+      "title": "Gian hùng, anh hùng, cục thế đảo ngược!"
+    },
+    {
+      "num": 167,
+      "title": "Kỳ Lân, động!"
+    },
+    {
+      "num": 168,
+      "title": "Con trai của Lý Vạn Lý là Lý Quan Nhất!"
+    },
+    {
+      "num": 169,
+      "title": "Văn võ, trung gian, hào hùng, gian nịnh, sống chết!"
+    },
+    {
+      "num": 170,
+      "title": "Thiếu niên hiệp khí, kết giao hào hùng năm đô"
+    },
+    {
+      "num": 171,
+      "title": "Lão tử năm đó, giáo vàng ngựa sắt, khí nuốt vạn dặm như hổ!"
+    },
+    {
+      "num": 172,
+      "title": "Ước hẹn thiên hạ!"
+    },
+    {
+      "num": 173,
+      "title": "Mặc giáp kỳ lân che mặt lang, thiên hạ ai không biết quân!"
+    },
+    {
+      "num": 174,
+      "title": "Mưu tính thương sinh, quân cờ cuối cùng"
+    },
+    {
+      "num": 175,
+      "title": "Rồng về biển lớn, hổ gầm trời cao!"
+    },
+    {
+      "num": 176,
+      "title": "Món quà của Tổ Lão"
+    },
+    {
+      "num": 177,
+      "title": "Phong vân thiên hạ ra từ chúng ta! (Quyển này hết)"
+    },
+    {
+      "num": 178,
+      "title": "Kiếm Cuồng xuất quan!"
+    },
+    {
+      "num": 179,
+      "title": "Giang hồ của Lý Quan Nhất"
+    },
+    {
+      "num": 180,
+      "title": "Phong vân thiên hạ, cuối cùng gặp Dao Quang"
+    },
+    {
+      "num": 181,
+      "title": "Truyền thuyết võ đạo, Xích Tiêu Kiếm ngân vang"
+    },
+    {
+      "num": 182,
+      "title": "Giang hồ nhỏ bé, đầu người cuồn cuộn giết không hết!"
+    },
+    {
+      "num": 183,
+      "title": "Tự tại khoái ý, nên cầm kiếm quét sạch chuyện bất bình"
+    },
+    {
+      "num": 184,
+      "title": "Đạp núi phá trại!"
+    },
+    {
+      "num": 185,
+      "title": "Đốt sạch tội nghiệt, biết nước giang hồ nông; thiên hạ rộng lớn, có Kiếm Cuồng Tư Mệnh"
+    },
+    {
+      "num": 186,
+      "title": "Kiếm Cuồng quyết ý, Đạo Tông truyền võ!"
+    },
+    {
+      "num": 187,
+      "title": "Đại tai Càn nguyên, tuyệt thế thần công!"
+    },
+    {
+      "num": 188,
+      "title": "Đạo Tông phá giới truyền thêm công, người Lý Quan Nhất tất giết"
+    },
+    {
+      "num": 189,
+      "title": "Sát thủ thứ mười thiên hạ, lại xuất hiện giữa nhân gian!"
+    },
+    {
+      "num": 190,
+      "title": "Giết ngay trước mặt mọi người!!"
+    },
+    {
+      "num": 191,
+      "title": "Lý Quan Nhất hạ cờ thiên hạ!"
+    },
+    {
+      "num": 192,
+      "title": "Uy năng Hỏa Kỳ Lân tái hiện, sóng gió Trấn Bắc Thành chợt nổi"
+    },
+    {
+      "num": 193,
+      "title": "Gió lớn nổi lên! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 194,
+      "title": "Xích Tiêu nhận chủ, đêm thăm dò cuộc săn lân"
+    },
+    {
+      "num": 195,
+      "title": "Thiên hạ phong vân, đều hội tụ trên thân này"
+    },
+    {
+      "num": 196,
+      "title": "May mắn không phụ lòng người!"
+    },
+    {
+      "num": 197,
+      "title": "Lửa kỳ lân nổi giận!"
+    },
+    {
+      "num": 198,
+      "title": "Hào khí ngút trời, bái kiến thiếu chủ"
+    },
+    {
+      "num": 199,
+      "title": "Lý Quan Nhất và Kiếm Cuồng"
+    },
+    {
+      "num": 200,
+      "title": "Kiếm Cuồng Xuất Kiếm, Mưu Chủ Hiến Kế, Giang Hồ Và Miếu Đường!"
+    },
+    {
+      "num": 201,
+      "title": "Bái thiếp của Kiếm Cuồng, khí phách của danh tướng！"
+    },
+    {
+      "num": 202,
+      "title": "Anh hùng vung tay, trời xanh chứng giám"
+    },
+    {
+      "num": 203,
+      "title": "Bí cảnh của phủ quốc công Trần Quốc Công, người có đạo nghĩa sẽ được nhiều người giúp sức"
+    },
+    {
+      "num": 204,
+      "title": "Chiến! Chiến! Chiến!!!"
+    },
+    {
+      "num": 205,
+      "title": "Thiên hạ danh tướng, trận chiến thành danh! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 206,
+      "title": "Đại thắng, toàn diệt!"
+    },
+    {
+      "num": 207,
+      "title": "Thần Tướng Bảng, ghi tên!"
+    },
+    {
+      "num": 208,
+      "title": "Ta đưa mọi người về nhà"
+    },
+    {
+      "num": 209,
+      "title": "Ngựa giẫm giang hồ！"
+    },
+    {
+      "num": 210,
+      "title": "Phá núi, dẹp miếu!"
+    },
+    {
+      "num": 211,
+      "title": "Kiếm Cuồng gửi bái thiếp, bước chân vào giang hồ"
+    },
+    {
+      "num": 212,
+      "title": "Kỳ lân đất Giang Châu, thiên hạ đều biết tên ta"
+    },
+    {
+      "num": 213,
+      "title": "Danh tướng, hay bậc hùng chủ?"
+    },
+    {
+      "num": 214,
+      "title": "Đặt chân đến mười tám châu Giang Nam"
+    },
+    {
+      "num": 215,
+      "title": "Kỳ lân, Lý Quan Nhất!"
+    },
+    {
+      "num": 216,
+      "title": "Đại thắng! Đại thắng!"
+    },
+    {
+      "num": 217,
+      "title": "Kim qua thiết mã, khí thế nuốt trọn vạn dặm như hổ!"
+    },
+    {
+      "num": 218,
+      "title": "Danh vang khắp bốn phương, Long Vương tìm đến nương nhờ!"
+    },
+    {
+      "num": 219,
+      "title": "Bát Môn Kim Tỏa, trấn giữ Giang Nam! (Chương lớn, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 220,
+      "title": "Một trận chiến này, chấn động thiên hạ!"
+    },
+    {
+      "num": 221,
+      "title": "Sắc phong danh hiệu, đứng vào hàng ngũ chư hầu hào kiệt!"
+    },
+    {
+      "num": 222,
+      "title": "Đối Đầu Với Cả Thiên Hạ"
+    },
+    {
+      "num": 223,
+      "title": "Thiên hạ anh hùng, ai địch nổi?!"
+    },
+    {
+      "num": 224,
+      "title": "Khí phách hào hùng, truyền thuyết võ đạo cuối cùng"
+    },
+    {
+      "num": 225,
+      "title": "Tần Vũ Hầu, Lý Quan Nhất"
+    },
+    {
+      "num": 226,
+      "title": "Lá thư của Sương Đào, lời hẹn nơi Học Cung"
+    },
+    {
+      "num": 227,
+      "title": "Kiếm Cuồng rút kiếm, chín mươi bảy thanh huyền binh!"
+    },
+    {
+      "num": 228,
+      "title": "Biến cố của Kiếm Cuồng, Kỳ Lân Quân kéo đến"
+    },
+    {
+      "num": 229,
+      "title": "Dưới tiếng vó thiết kỵ, gặp lại Phá Quân"
+    },
+    {
+      "num": 230,
+      "title": "Mưu chủ Phá Quân, hào kiệt thiên hạ, nhân tài kiệt xuất đều hội tụ về Giang Nam"
+    },
+    {
+      "num": 231,
+      "title": "Kiếm khách thiên hạ, nên vào hoàng cung uống rượu!"
+    },
+    {
+      "num": 232,
+      "title": "Lên lầu, hào chủ, kiếm khách, truyền thuyết"
+    },
+    {
+      "num": 233,
+      "title": "Võ Đạo Truyền Thuyết Thứ Năm! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 234,
+      "title": "Mở lối đi cho giang hồ, chẳng thua kém chư tử bách gia"
+    },
+    {
+      "num": 235,
+      "title": "Chuyện thiên hạ, chuyện giang hồ, hôm nay mới thật sự thuộc về ta!"
+    },
+    {
+      "num": 236,
+      "title": "Mưu thân, mưu thiên hạ, thần kiếm, thần tướng"
+    },
+    {
+      "num": 237,
+      "title": "Đi cứu lấy thương sinh thiên hạ"
+    },
+    {
+      "num": 238,
+      "title": "Khách áo xanh trường sinh tái xuất, Lý Quan Nhất ngắm đạo ngộ pháp"
+    },
+    {
+      "num": 239,
+      "title": "Kiếm Cuồng phá trường sinh, Kẻ Câu Cá Voi cuối cùng cũng xuất thế"
+    },
+    {
+      "num": 240,
+      "title": "Giang hồ của Lý Quan Nhất và Dao Quang"
+    },
+    {
+      "num": 241,
+      "title": "Hôn ước?"
+    },
+    {
+      "num": 242,
+      "title": "Liên minh giữa thời loạn của Lý Quan Nhất!"
+    },
+    {
+      "num": 243,
+      "title": "Thuật sĩ đứng đầu gặp lại, truyền thuyết tóc bạc cuối cùng cũng xuất hiện!"
+    },
+    {
+      "num": 244,
+      "title": "Thuật sĩ nên tự tay chặt đứt con đường trường sinh, Kình Khách đã gặp Quan Nhất (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 245,
+      "title": "Chư vị, có biết Lý Quan Nhất đất Giang Nam chăng? (Cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 246,
+      "title": "Dựng tường cao, tích trữ lương thực, chậm xưng vương"
+    },
+    {
+      "num": 247,
+      "title": "Miệng còn hôi sữa; Cuồng đồ to gan; Hào kiệt đương thời"
+    },
+    {
+      "num": 248,
+      "title": "Lời hẹn định mệnh, danh tiếng vang khắp bốn phương"
+    },
+    {
+      "num": 249,
+      "title": "Võ phu giang hồ, phải giết truyền thuyết!!"
+    },
+    {
+      "num": 250,
+      "title": "Lý Quan Nhất và Điếu Kình Khách"
+    },
+    {
+      "num": 251,
+      "title": "Kẻ câu cá câu cá voi, câu cá, câu rồng; người luyện võ ngông cuồng, kiêu hãnh và hung hãn"
+    },
+    {
+      "num": 252,
+      "title": "Bốn vị cung chủ, cùng đối đầu với truyền thuyết"
+    },
+    {
+      "num": 253,
+      "title": "Chém kẻ trường sinh, Lý Quan Nhất!"
+    },
+    {
+      "num": 254,
+      "title": "Chủ nhân Xích Tiêu Kiếm, cha con gặp lại (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 255,
+      "title": "Kiếm của Mộ Dung Long Đồ!"
+    },
+    {
+      "num": 256,
+      "title": "Giao ước với Thái Cổ Xích Long"
+    },
+    {
+      "num": 257,
+      "title": "Quân vương thiên hạ, hào hùng bốn phương!"
+    },
+    {
+      "num": 258,
+      "title": "Tiếng kiếm ngân vang Giang Nam"
+    },
+    {
+      "num": 259,
+      "title": "Chúa Công Liệu Việc Như Thần, Đỉnh Đồng Kết Tụ Khí Vận Truyền Thuyết"
+    },
+    {
+      "num": 260,
+      "title": "Tiếng ngâm vang vọng của Xích Long, minh ước tám trăm năm!"
+    },
+    {
+      "num": 261,
+      "title": "Giang Nam Lý Quan Nhất đâu rồi?!"
+    },
+    {
+      "num": 262,
+      "title": "Uy thế của Tần Vũ Hầu"
+    },
+    {
+      "num": 263,
+      "title": "Văn Hạc tiên sinh, Lý Quan Nhất đến đây!"
+    },
+    {
+      "num": 264,
+      "title": "Văn Hạc cũng về dưới trướng!"
+    },
+    {
+      "num": 265,
+      "title": "Quả đắng của Kỳ Lân"
+    },
+    {
+      "num": 266,
+      "title": "Trong thành đô, vua gặp vua"
+    },
+    {
+      "num": 267,
+      "title": "Thánh chỉ thứ hai"
+    },
+    {
+      "num": 268,
+      "title": "Gia phong, gia phong! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 269,
+      "title": "Xích Tiêu Kiếm, đến đây!"
+    },
+    {
+      "num": 270,
+      "title": "Tần Vũ Hầu nổi danh một phương, bậc tài năng phò tá quân vương trở về"
+    },
+    {
+      "num": 271,
+      "title": "Lời hẹn đã định, chuyện trò tri kỷ"
+    },
+    {
+      "num": 272,
+      "title": "Học cung, chư tử, đại nho, danh sĩ, kỳ lân"
+    },
+    {
+      "num": 273,
+      "title": "Hỏa Kỳ Lân Ăn Quả Ngon, Kế Sách Song Kiệt Học Cung, Danh Tiếng Quân Hầu Chấn Động Thiên Hạ"
+    },
+    {
+      "num": 274,
+      "title": "Luận đạo ở Học Cung, chẳng qua chỉ là một kẻ thất phu!"
+    },
+    {
+      "num": 275,
+      "title": "Kẻ thất phu, nho sinh, Tố Vương"
+    },
+    {
+      "num": 276,
+      "title": "Thư sinh gan lớn, Đạo Tông thong thả bước đến"
+    },
+    {
+      "num": 277,
+      "title": "Gió! Gió! Gió lớn!"
+    },
+    {
+      "num": 278,
+      "title": "Tái ngộ trong Trường Phong Lâu"
+    },
+    {
+      "num": 279,
+      "title": "Hai người năm đó, hai người nay (cảm tạ Noãn Dương Cự bạch ngân minh)"
+    },
+    {
+      "num": 280,
+      "title": "Sen trắng nở ở Tây Vực, học trò tiến về Giang Nam, tháo mặt nạ gặp nhau, tung tú cầu cầu duyên"
+    },
+    {
+      "num": 281,
+      "title": "Món quà, Giang Nam, đại thế, Kiếm Cuồng cùng uống rượu với giang hồ"
+    },
+    {
+      "num": 282,
+      "title": "Mộ Dung Long Đồ, chỉ cầu một trận bại!"
+    },
+    {
+      "num": 283,
+      "title": "Vào giang hồ hào mại"
+    },
+    {
+      "num": 284,
+      "title": "Mộ Dung Long Đồ khép lại"
+    },
+    {
+      "num": 285,
+      "title": "Thiên Sách Thượng Tướng vào cung giết người!"
+    },
+    {
+      "num": 286,
+      "title": "Tranh lộc"
+    },
+    {
+      "num": 287,
+      "title": "Nứt vỡ!"
+    },
+    {
+      "num": 288,
+      "title": "Rồng ngâm bốn phương, anh hùng đều nổi dậy"
+    },
+    {
+      "num": 289,
+      "title": "Lý Quan Nhất đại thế đã thành!"
+    },
+    {
+      "num": 290,
+      "title": "Lựa chọn, ai dám cản ta?!"
+    },
+    {
+      "num": 291,
+      "title": "Vượt thiên hạ, đến Giang Nam"
+    },
+    {
+      "num": 292,
+      "title": "Đại thế thiên hạ đệ nhất!"
+    },
+    {
+      "num": 293,
+      "title": "Vạn thắng, vạn thắng!"
+    },
+    {
+      "num": 294,
+      "title": "Giang Nam thống nhất, mũi binh lại nổi, bàn thiên hạ! (Cầu phiếu tháng nào)"
+    },
+    {
+      "num": 295,
+      "title": "Hành trình Tây Vực, tranh thiên hạ, lại gặp đại ca (Cầu phiếu tháng)"
+    },
+    {
+      "num": 296,
+      "title": "Lý Quan Nhất và Điếu Kình Khách (Cầu phiếu tháng!)"
+    },
+    {
+      "num": 297,
+      "title": "Tâm phòng Điếu Kình Khách vỡ, Xích Long hiện tuyệt học thiên tử (Cầu phiếu tháng)"
+    },
+    {
+      "num": 298,
+      "title": "Thiên tử? Không phải! (Cầu phiếu tháng nào)"
+    },
+    {
+      "num": 299,
+      "title": "Cửu Đỉnh lại hiện, cảnh giới đột phá! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 300,
+      "title": "Một chữ trấn thế gia (Cầu phiếu tháng)"
+    },
+    {
+      "num": 301,
+      "title": "Đúc Cửu Đỉnh (Cầu phiếu tháng)"
+    },
+    {
+      "num": 302,
+      "title": "Khí vận núi sông mênh mông, đại đạo nhân hoàng đường hoàng (Cầu phiếu tháng)"
+    },
+    {
+      "num": 303,
+      "title": "Chém đại tông, phá trận pháp, Dao Quang và Lý Quan Nhất (Cầu phiếu tháng)"
+    },
+    {
+      "num": 304,
+      "title": "Không phải sắc lệnh của ta, không thể làm thần (Cầu phiếu tháng)"
+    },
+    {
+      "num": 305,
+      "title": "Ước hẹn nghìn năm, cưỡi rồng, ngự sương, vào Tây Vực (Cầu phiếu tháng)"
+    },
+    {
+      "num": 306,
+      "title": "Một vào giang hồ năm tháng thúc (Quyển này hết)"
+    },
+    {
+      "num": 307,
+      "title": "Điềm lành Tây Vực, truyền thuyết bắt đầu (Cầu phiếu tháng)"
+    },
+    {
+      "num": 308,
+      "title": "Nỗi khổ của Tây Vực, sự giàu có của Tây Vực, chí hướng tráng lệ, lòng từ bi (cầu vé tháng)"
+    },
+    {
+      "num": 309,
+      "title": "Biến đổi của Cửu Đỉnh, gặp Ma Tông (cầu vé tháng)"
+    },
+    {
+      "num": 310,
+      "title": "Anh hùng trời ban, Thiên Sách! (cầu vé tháng)"
+    },
+    {
+      "num": 311,
+      "title": "Anh hùng của anh hùng, xung phong, xung phong! (cầu vé tháng)"
+    },
+    {
+      "num": 312,
+      "title": "Đại thắng, chặt đứt gông xiềng (cầu vé tháng)"
+    },
+    {
+      "num": 313,
+      "title": "Phong vân mới nổi, mộng của Phá Quân tan vỡ, Hoàng Kim Loan Đao Kỵ Binh (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 314,
+      "title": "Dưới trướng Lý Quan Nhất, binh đoàn đỉnh cao (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 315,
+      "title": "Con rể ngoan (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 316,
+      "title": "Ngươi cũng xứng?! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 317,
+      "title": "Dưới diệu kế thắng vạn quân, mưu sĩ Phá Quân cuối cùng trở về (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 318,
+      "title": "Mưu kế của Phá Quân, vương ấn hoàng kim, chấn động của Cửu Sắc Thần Lộc (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 319,
+      "title": "Thảo phạt Ma Tông! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 320,
+      "title": "Quỳ xuống! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 321,
+      "title": "Công thành, xung phong! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 322,
+      "title": "Đại thắng (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 323,
+      "title": "Chiếm thành của hắn! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 324,
+      "title": "Huyền thông Phật môn, thần kiếm tru tà, trảm! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 325,
+      "title": "Mời một nước đi chết (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 326,
+      "title": "Gió mây bốn phía, ai là bá chủ (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 327,
+      "title": "Hợp tung liên hoành, long phượng gặp nhau (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 328,
+      "title": "Minh ước của Lý Quan Nhất và Lý Chiêu Văn (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 329,
+      "title": "Đường tông sư, không nói hai lời (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 330,
+      "title": "Đường hoàng chính đại, tông sư? Nhân hoàng? Bá chủ? (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 331,
+      "title": "Bá nghiệp lấy định bốn phương, phải được Thần Xạ Tướng Quân (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 332,
+      "title": "Nguyện lớn của Thái Bình Quân, kỳ lân và gió dài (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 333,
+      "title": "Con trai của Thái Bình Công Lý Quan Nhất (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 334,
+      "title": "Ngựa chạy nhanh như Đích Lô, cung vang như sấm sét dây kinh hồn (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 335,
+      "title": "Kỳ lân sắp tới Tây Ý Thành, phong vân tụ hội thêm một người (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 336,
+      "title": "Nguyện vì tôn thượng dâng tôn hiệu (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 337,
+      "title": "Đại thế thiên hạ, ở giữa ngươi và ta (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 338,
+      "title": "Mưu của Phá Quân, binh đao nổi dậy (cầu phiếu tháng)"
+    },
+    {
+      "num": 339,
+      "title": "Khi danh động thiên hạ, ước hẹn ngươi ta (cầu phiếu tháng)"
+    },
+    {
+      "num": 340,
+      "title": "Xung trận, Phá Quân, đắc thắng (cầu phiếu tháng)"
+    },
+    {
+      "num": 341,
+      "title": "Gió mây bốn phía nổi ở một nơi (cầu phiếu tháng)"
+    },
+    {
+      "num": 342,
+      "title": "Dưới đại thế cuồn cuộn, thấy trăm trạng chúng sinh (cầu phiếu tháng)"
+    },
+    {
+      "num": 343,
+      "title": "Lòng dân, xung trận, kiêu hùng, hào kiệt, xứng danh lưu truyền ngàn đời (xin vé tháng)"
+    },
+    {
+      "num": 344,
+      "title": "Đệ nhất ngàn đời! (xin vé tháng)"
+    },
+    {
+      "num": 345,
+      "title": "Tướng quân họ Lý uy trời! (xin vé tháng)"
+    },
+    {
+      "num": 346,
+      "title": "Uy chấn Tây Vực (xin vé tháng)"
+    },
+    {
+      "num": 347,
+      "title": "Lâu ngày xa cách nên gặp lại (xin vé tháng)"
+    },
+    {
+      "num": 348,
+      "title": "Ta tự thành một phen khí phách (xin vé tháng)"
+    },
+    {
+      "num": 349,
+      "title": "Trong loạn thế, chẳng qua là vương giết vương, vương gặp vương! (xin vé tháng nhé)"
+    },
+    {
+      "num": 350,
+      "title": "Thanh uy dậy bốn phương, ai biết tên ta (xin vé tháng)"
+    },
+    {
+      "num": 351,
+      "title": "Ước hẹn của ngươi ta, hãy tới dự tiệc nghe tiếng đàn (xin vé tháng)"
+    },
+    {
+      "num": 352,
+      "title": "Nhạc Tần Vương Phá Trận (xin vé tháng)"
+    },
+    {
+      "num": 353,
+      "title": "Lệnh của Tần Vũ Hầu (xin vé tháng)"
+    },
+    {
+      "num": 354,
+      "title": "Quần hùng nhập cục, mưu của Lang Vương! (xin vé tháng)"
+    },
+    {
+      "num": 355,
+      "title": "Gió nổi mây cuộn, kỳ binh đã ra (xin vé tháng)"
+    },
+    {
+      "num": 356,
+      "title": "Cục thế động động, Ma Tông đường cùng... đường cùng (xin vé tháng)"
+    },
+    {
+      "num": 357,
+      "title": "Song mưu luận Tây Vực, lại gặp Tiết Thần Tướng (xin vé tháng)"
+    },
+    {
+      "num": 358,
+      "title": "Cầm kiếm vào thành (cầu vé tháng)"
+    },
+    {
+      "num": 359,
+      "title": "Đoạn tuyệt nhân quả đến (cầu vé tháng)"
+    },
+    {
+      "num": 360,
+      "title": "Tiêu Ngọc Tuyết, chết! (cầu vé tháng)"
+    },
+    {
+      "num": 361,
+      "title": "Vàng bạc như núi, thần binh chém nghiệp, ta làm vương (cầu vé tháng)"
+    },
+    {
+      "num": 362,
+      "title": "Trận chiến mạnh nhất đương thời! (cầu vé tháng)"
+    },
+    {
+      "num": 363,
+      "title": "Công thủ đổi thế! (Cầu vé tháng)"
+    },
+    {
+      "num": 364,
+      "title": "Dùng ngọn lửa dữ dội này, đặt quân cờ xuống thiên hạ! (Cầu vé tháng)"
+    },
+    {
+      "num": 365,
+      "title": "Độc sĩ đệ nhất thiên cổ (Cầu vé tháng)"
+    },
+    {
+      "num": 366,
+      "title": "Rong ruổi loạn thế, đều đặt cược nặng (Cầu vé tháng)"
+    },
+    {
+      "num": 367,
+      "title": "Đột phá, thần tướng diệt quốc Lý Quan Nhất (Cầu vé tháng)"
+    },
+    {
+      "num": 368,
+      "title": "Cuối cùng cũng phải lấy binh đao định thiên hạ (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 369,
+      "title": "Kỳ binh từ trời giáng xuống, xé rách đại cục（cầu nguyệt phiếu）"
+    },
+    {
+      "num": 370,
+      "title": "Cô quân phấn dũng, xuyên ngang Tây Vực（cầu nguyệt phiếu）"
+    },
+    {
+      "num": 371,
+      "title": "Giặc có thể tới, ta cũng có thể tới!（cầu nguyệt phiếu）"
+    },
+    {
+      "num": 372,
+      "title": "Cửu Châu Đỉnh đầy, điềm lành sắp tới（cầu nguyệt phiếu）"
+    },
+    {
+      "num": 373,
+      "title": "Phong Cư Tư Sơn, khắc đá ghi công! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 374,
+      "title": "Thiên Khả Hãn (Cầu phiếu tháng)"
+    },
+    {
+      "num": 375,
+      "title": "Cửu Đỉnh thứ hai (Cầu phiếu tháng)"
+    },
+    {
+      "num": 376,
+      "title": "Cục thế đảo ngược, cùng thảo phạt Lang Vương (Cầu phiếu tháng)"
+    },
+    {
+      "num": 377,
+      "title": "Trí mưu trăm kế, công thủ đổi dạng (Cầu phiếu tháng)"
+    },
+    {
+      "num": 378,
+      "title": "Quần hùng cùng trỗi dậy, anh kiệt như rồng (Cầu phiếu tháng)"
+    },
+    {
+      "num": 379,
+      "title": "Tần Vũ Hầu, Lý Quan Nhất! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 380,
+      "title": "Ngươi, thua rồi! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 381,
+      "title": "Hào sảng vô biên, chung cục Lang Vương (Cầu phiếu tháng)"
+    },
+    {
+      "num": 382,
+      "title": "Thế lớn đường hoàng đã thành (Cầu phiếu tháng)"
+    },
+    {
+      "num": 383,
+      "title": "Lang vương vươn vuốt, thiên hạ lại biến (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 384,
+      "title": "Sự thay đổi của Thần Tướng Bảng, thần tướng đệ nhất quyết ý (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 385,
+      "title": "Đại thế, lựa chọn (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 386,
+      "title": "Khách áo xanh để lại món quà, thiên hạ đệ nhất sẽ trở về (Xin nguyệt phiếu)"
+    },
+    {
+      "num": 387,
+      "title": "Đồng minh (Xin nguyệt phiếu)"
+    },
+    {
+      "num": 388,
+      "title": "Lột Xác! (Cầu Nguyệt Phiếu)"
+    },
+    {
+      "num": 389,
+      "title": "Đột phá, thần công, đại quân cuối cùng cũng đến! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 390,
+      "title": "Đại chiến bùng nổ! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 391,
+      "title": "Lấy chính diện đối chính diện, lấy kỳ binh giành chiến thắng! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 392,
+      "title": "Người trong thiên hạ, đã quá xem thường ta rồi! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 393,
+      "title": "Dũng Liệt! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 394,
+      "title": "Nước Cờ Cuối Cùng, Thần Tướng Trở Về (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 395,
+      "title": "Đệ nhất thiên hạ xưa nay, thế cục đảo chiều (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 396,
+      "title": "Thiên Khả Hãn! (Cầu nguyệt phiếu~)"
+    },
+    {
+      "num": 397,
+      "title": "Loạn thế, ắt là vua đấu với vua (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 398,
+      "title": "Võ đạo truyền thuyết, thêm một người, bớt một người (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 399,
+      "title": "Tiếng trống cuối cùng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 400,
+      "title": "Lý Quan Nhất tỉnh lại (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 401,
+      "title": "Cảnh giới truyền thuyết võ đạo? (Cầu nguyệt phiếu) Dạ Trọng Đạo và Chu Tiên Bình đều cầm binh khí, đứng hộ vệ bên cạnh Trần Đỉnh Nghiệp. Vì thế, cả hai cũng nhìn thấy thủ cấp trong chiếc hộp. Khuôn mặt ấy trầm tĩnh, uy nghiêm, râu tóc đã bạc trắng, trên mặt còn mang thương tích, nhưng vẫn toát ra khí thế hung hãn, bá đạo."
+    },
+    {
+      "num": 402,
+      "title": "Lấy trận pháp phủ thân, Kim Cương độ người (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 403,
+      "title": "Truyền thừa của Lang Vương, cái tên trên Thần Tướng Bảng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 404,
+      "title": "Một chút sương thu, hai mươi bốn viên trăng sáng (Xin vé tháng)"
+    },
+    {
+      "num": 405,
+      "title": "Hoàng đế già sắp băng hà, Tần Võ Hầu được gia phong (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 406,
+      "title": "Thánh chỉ và thư tay, tiếng thứ ba của Cửu Đỉnh (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 407,
+      "title": "Trận chiến cuối cùng ở Tây Vực (Cầu nguyệt phiếu) Cửu Châu Đỉnh rung lên bần bật, phát ra tiếng ngân vang. Khí vận nhân đạo cuộn trào trên thân đỉnh."
+    },
+    {
+      "num": 408,
+      "title": "Kế sách của Phá Quân, hợp tung liên hoành (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 409,
+      "title": "Kế hiến thành (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 410,
+      "title": "Dâng thành lập công (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 411,
+      "title": "Thất bại của Lỗ Hữu Tiên (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 412,
+      "title": "Tướng quân trăm trận chết nơi sa trường, tráng sĩ cuối cùng chẳng trở về (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 413,
+      "title": "Hãy để người trong thiên hạ phong tặng ta (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 414,
+      "title": "Điềm lành Tây Nam, vụ án minh châu (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 415,
+      "title": "Đích thân đến Tây Nam, gặp Tây Nam Vương (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 416,
+      "title": "Khí vận Tây Nam, đều quy về Cửu Đỉnh, dưới Trường Phong vẫn là Kỳ Lân (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 417,
+      "title": "Kỳ Lân Nuốt Trọn Thiên Hạ (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 418,
+      "title": "Điềm lành, cơn ác mộng; một kiếm của Kiếm Cuồng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 419,
+      "title": "Ngày thiên hạ nổi sóng gió, cũng là ngày minh châu điềm lành xuất hiện (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 420,
+      "title": "Điềm lành dâng minh châu (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 421,
+      "title": "Mời quần hùng, cùng bước ra thiên hạ! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 422,
+      "title": "Vạn quân kéo đến (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 423,
+      "title": "Kiếm của Kiếm Cuồng, Bạch Hổ Đại Tông (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 424,
+      "title": "Chủ nhân thần binh, ba thế lực ẩn thế (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 425,
+      "title": "Tại Hạ, Lý Quan Nhất (Xin nguyệt phiếu)"
+    },
+    {
+      "num": 426,
+      "title": "Đột phá! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 427,
+      "title": "Một thanh kiếm từ Tây Nam mà đến (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 428,
+      "title": "Chém một tướng làm quà! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 429,
+      "title": "Một Kiếm Của Mộ Dung, Chém Tan Bạch Hổ (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 430,
+      "title": "Khí thế ngút trời, thế công thủ đổi chiều (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 431,
+      "title": "Thế cục nổi sóng, bốn phương cùng dấy binh (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 432,
+      "title": "Danh vọng như rồng, lễ ra mắt (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 433,
+      "title": "Lột Xác! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 434,
+      "title": "Một mạng đền một mạng, ăn miếng trả miếng! (Cầu nguyệt phiếu) Ngay lúc liên quân Tây Nam sắp xuất phát, Trần Văn Miện dẫn Thương Lang Vệ tới nơi. Khí tức của hắn trầm ổn, đã chẳng còn dáng vẻ như trước. Văn Thanh Vũ vô cùng kinh ngạc, ngay sau đó trong lòng mừng rỡ. Đoàn Kình Vũ thất trọng thiên làm chủ tướng, dẫn mấy vạn quân liên quân Tây Nam."
+    },
+    {
+      "num": 435,
+      "title": "Đại thắng, đột phá! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 436,
+      "title": "Thắng! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 437,
+      "title": "Cái giá phải trả và lời hứa (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 438,
+      "title": "Thương long xế bóng, mãnh hổ điên cuồng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 439,
+      "title": "Mùa thu lắm chuyện, nên phong tước vị gì đây? (Cầu nguyệt phiếu) Giang Nam lại đón một mùa thu nữa."
+    },
+    {
+      "num": 440,
+      "title": "Cửu Đỉnh, thứ ba! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 441,
+      "title": "Đột phá! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 442,
+      "title": "Khí vận thiên hạ, thu hết vào mắt (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 443,
+      "title": "Dị bảo trở về, gió tuyết phủ trời (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 444,
+      "title": "Điềm lành đều nhập đỉnh, ban thêm tôn hiệu (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 445,
+      "title": "Vương (Hết quyển)"
+    },
+    {
+      "num": 446,
+      "title": "Thần tướng trở về, ngày hội sư (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 447,
+      "title": "Danh hiệu Thần Tướng, cuối cùng cũng đổi thay (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 448,
+      "title": "Chuyện ở Thiên Sách, cơ hội lập tức lên đường phó hẹn (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 449,
+      "title": "Mưu kế thôn tính thiên hạ, đại lễ sắc phong (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 450,
+      "title": "Vương giả từ đâu mà đến (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 451,
+      "title": "Ba mũi tên định thiên hạ, khúc Phá Trận của Tần Vương! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 452,
+      "title": "Đúc lại Cửu Châu Đỉnh, khí tức truyền thuyết xuất hiện (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 453,
+      "title": "Truyền thuyết võ đạo (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 454,
+      "title": "Phép kế vị của Lý Chiêu Văn (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 455,
+      "title": "Ba lời hẹn giữa ta và nàng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 456,
+      "title": "Bạc triệu lượng giữa thời loạn (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 457,
+      "title": "Chiếu lệnh Tần Vương（ cầu phiếu tháng ）"
+    },
+    {
+      "num": 458,
+      "title": "Hiệp Khách! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 459,
+      "title": "Có đầu có cuối (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 460,
+      "title": "Gió tuyết mịt mù, Tần Vương đến (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 461,
+      "title": "Khí phách Tần Vương, uy thế ngút trời (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 462,
+      "title": "Các vị đại thần, lũ hề nhảy nhót (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 463,
+      "title": "Bí tàng của Xích Đế, bí cảnh của bá chủ (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 464,
+      "title": "Chiến, chiến! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 465,
+      "title": "Thực lực tăng vọt (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 466,
+      "title": "Bá giả huy hoàng (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 467,
+      "title": "Bá chủ và Tần Vương (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 468,
+      "title": "Khi ấy chỉ cho là chuyện thường (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 469,
+      "title": "Xong việc phất áo đi, giấu sâu thân và danh (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 470,
+      "title": "Về Giang Nam, nên được bảo vật (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 471,
+      "title": "Gia phong! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 472,
+      "title": "Xích Đế quyết ý, Tần Vương vào ải (cầu vé tháng)"
+    },
+    {
+      "num": 473,
+      "title": "Thuật trường sinh, cổ tục mệnh (cầu vé tháng)"
+    },
+    {
+      "num": 474,
+      "title": "Tính tình vốn ngông cuồng (cầu vé tháng)"
+    },
+    {
+      "num": 475,
+      "title": "Trận chiến đúc lại bá chủ! (cầu vé tháng)"
+    },
+    {
+      "num": 476,
+      "title": "Phục binh, viện quân! (cầu vé tháng)"
+    },
+    {
+      "num": 477,
+      "title": "Bọ ngựa bắt ve, chim sẻ vàng ở phía sau! (cầu vé tháng)"
+    },
+    {
+      "num": 478,
+      "title": "Một kiếm từ Giang Nam đến! (cầu vé tháng)"
+    },
+    {
+      "num": 479,
+      "title": "Đại thắng (cầu vé tháng)"
+    },
+    {
+      "num": 480,
+      "title": "Truyền thuyết võ đạo, giết chóc đệ nhất (cầu vé tháng)"
+    },
+    {
+      "num": 481,
+      "title": "Ba chuyện lớn thiên hạ (cầu vé tháng)"
+    },
+    {
+      "num": 482,
+      "title": "Quy tâm, phạt Trần! (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 483,
+      "title": "Phó thác (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 484,
+      "title": "Gió điềm lành, Tần Vương đội mũ (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 485,
+      "title": "Ơn mỹ nhân nặng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 486,
+      "title": "Tần Vương trong mắt tiền (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 487,
+      "title": "Nền tảng Thiên Sách, Tần Vương nhập cuộc (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 488,
+      "title": "Cùng người chung áo bào (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 489,
+      "title": "Đại tướng Kỳ Lân quân, thời cơ xuất hiện (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 490,
+      "title": "Thiên hạ động, bắc phạt, bắc phạt! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 491,
+      "title": "Tần Vương, nhập trận (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 492,
+      "title": "Lại là một ngày thái bình (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 493,
+      "title": "Khí nuốt vạn dặm như hổ! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 494,
+      "title": "Trở về (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 495,
+      "title": "Công thành diệt quốc (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 496,
+      "title": "Nhân nghĩa đạo đức (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 497,
+      "title": "Quân (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 498,
+      "title": "Kỳ Lân giẫm lửa, Trần mất đô thành (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 499,
+      "title": "Hân hoan đón vương sư! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 500,
+      "title": "Cố nhân như trăng không thể đuổi (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 501,
+      "title": "Đại thế liệt liệt (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 502,
+      "title": "Tần Vương cập quan! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 503,
+      "title": "Đặt cược lớn! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 504,
+      "title": "Hoàng! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 505,
+      "title": "Khí nuốt vạn dặm (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 506,
+      "title": "Thảo nguyên và độc long (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 507,
+      "title": "Lang Vương và Trần Hoàng (cầu vé tháng)"
+    },
+    {
+      "num": 508,
+      "title": "Dũng liệt cuối cùng (cầu vé tháng)"
+    },
+    {
+      "num": 509,
+      "title": "Ý khí phong lưu liệt liệt tám trăm năm Trung Nguyên kia (cầu vé tháng)"
+    },
+    {
+      "num": 510,
+      "title": "Đáng là trận diệt quốc! (cầu vé tháng)"
+    },
+    {
+      "num": 511,
+      "title": "Điều cầu qua nhiều trận chiến (cầu vé tháng)"
+    },
+    {
+      "num": 512,
+      "title": "Thần binh binh chủ, quyết chiến trong đêm (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 513,
+      "title": "Cái chết của đại hãn vương (xin vé tháng)"
+    },
+    {
+      "num": 514,
+      "title": "Thế chia đôi thiên hạ (xin vé tháng)"
+    },
+    {
+      "num": 515,
+      "title": "Kính rượu, đánh cờ, ba mươi năm ba mươi ván (xin vé tháng)"
+    },
+    {
+      "num": 516,
+      "title": "Truyền thuyết võ đạo, quyết ý báo thù (xin vé tháng)"
+    },
+    {
+      "num": 517,
+      "title": "Chương cuối của Trần Đỉnh Nghiệp! (xin vé tháng)"
+    },
+    {
+      "num": 518,
+      "title": "Trần Diệt (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 519,
+      "title": "Thụy hiệu và tôn danh (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 520,
+      "title": "Thản nhiên có khí nuốt hết thiên hạ (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 521,
+      "title": "Kỳ lân gầm trên đỉnh núi, thương long dạo bốn biển (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 522,
+      "title": "Thánh chỉ và phó thác (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 523,
+      "title": "Tấm lòng rực lửa, lời minh của Xích Đế! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 524,
+      "title": "Đoạt và hộ, lựa chọn (Cầu phiếu tháng)"
+    },
+    {
+      "num": 525,
+      "title": "Truyền thuyết! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 526,
+      "title": "Tiền mừng tuổi (Cầu phiếu tháng)"
+    },
+    {
+      "num": 527,
+      "title": "Dưới nghìn thu, cùng ung dung (Cầu phiếu tháng)"
+    },
+    {
+      "num": 528,
+      "title": "Danh vọng và nứt vỡ (Cầu phiếu tháng)"
+    },
+    {
+      "num": 529,
+      "title": "Cục diện gian nan nhất, tranh làm ta! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 530,
+      "title": "Mời thiên hạ đi vào chỗ chết (Cầu phiếu tháng)"
+    },
+    {
+      "num": 531,
+      "title": "Thiên hạ, giang hồ! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 532,
+      "title": "Anh hào thảo mãng thiên hạ, lớp này nối lớp kia (Cầu phiếu tháng)"
+    },
+    {
+      "num": 533,
+      "title": "Ký ức trở về (Cầu phiếu tháng)"
+    },
+    {
+      "num": 534,
+      "title": "Nên cầu thái bình (Cầu phiếu tháng)"
+    },
+    {
+      "num": 535,
+      "title": "Mặt trời sẽ lặn, nhưng cuối cùng sẽ mọc lên! (Cầu phiếu tháng)"
+    },
+    {
+      "num": 536,
+      "title": "Đế (Cầu phiếu tháng)"
+    },
+    {
+      "num": 537,
+      "title": "Hoàng! (Quyển này hết)"
+    },
+    {
+      "num": 538,
+      "title": "Công thủ đổi thế (Cầu phiếu tháng)"
+    },
+    {
+      "num": 539,
+      "title": "Ứng Đế thao tác (Cầu phiếu tháng)"
+    },
+    {
+      "num": 540,
+      "title": "Lòng người, tướng soái, đế vương, dòng lũ (Cầu phiếu tháng)"
+    },
+    {
+      "num": 541,
+      "title": "Ứng Đế vương, bốn phương chấn động (cầu vé tháng)"
+    },
+    {
+      "num": 542,
+      "title": "Kế của Yến Đại Thanh nơi Tái Bắc (cầu vé tháng)"
+    },
+    {
+      "num": 543,
+      "title": "Khí hào hùng tráng lệ phong lưu thiên hạ (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 544,
+      "title": "Loạn thế khói lửa, quân tử lột xác (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 545,
+      "title": "Huynh, đệ (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 546,
+      "title": "Lại là quần hùng tranh phong, rồng rắn cùng nổi (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 547,
+      "title": "Đối cục, thiên hạ, Tần Hoàng! (cầu nguyệt phiếu)"
+    },
+    {
+      "num": 548,
+      "title": "Thiên hạ thời loạn, nhi nữ tình trường (xin phiếu tháng)"
+    },
+    {
+      "num": 549,
+      "title": "Mở thái bình muôn đời (xin phiếu tháng)"
+    },
+    {
+      "num": 550,
+      "title": "Khai chiến!!! (xin phiếu tháng)"
+    },
+    {
+      "num": 551,
+      "title": "Lý Quan Nhất đối Khương Tố (xin phiếu tháng)"
+    },
+    {
+      "num": 552,
+      "title": "Lý Quan Nhất quân lược đại thế đặt quân đầu tiên (xin phiếu tháng)"
+    },
+    {
+      "num": 553,
+      "title": "Đánh trống, tiến quân! (xin phiếu tháng)"
+    },
+    {
+      "num": 554,
+      "title": "Quân cờ cuối cùng (xin phiếu tháng)"
+    },
+    {
+      "num": 555,
+      "title": "Khoảnh khắc quyết thắng! (xin phiếu tháng)"
+    },
+    {
+      "num": 556,
+      "title": "Khương Tố chết! (xin phiếu tháng)"
+    },
+    {
+      "num": 557,
+      "title": "Ngạo (xin phiếu tháng)"
+    },
+    {
+      "num": 558,
+      "title": "Cứ uống rượu! (xin phiếu tháng)"
+    },
+    {
+      "num": 559,
+      "title": "Bình định thiên hạ! (xin phiếu tháng)"
+    },
+    {
+      "num": 560,
+      "title": "Nuôi bách tính"
+    },
+    {
+      "num": 561,
+      "title": "Tế cố nhân"
+    },
+    {
+      "num": 562,
+      "title": "Lệnh thái bình (sách này hoàn)"
+    },
+    {
+      "num": 563,
+      "title": "Ngoại truyện Hoa Nở Bờ Ruộng (một)"
+    },
+    {
+      "num": 564,
+      "title": "Ngoại truyện Hoa Nở Bờ Ruộng (hai)"
+    },
+    {
+      "num": 565,
+      "title": "Ngoại truyện Hoa Nở Bờ Ruộng (ba)"
+    },
+    {
+      "num": 566,
+      "title": "Ngoại truyện Hoa Nở Bờ Ruộng (hết)"
+    },
+    {
+      "num": 567,
+      "title": "Ngoại truyện Ước Hẹn Định Mệnh (một)"
+    },
+    {
+      "num": 568,
+      "title": "Ngoại truyện Ước Hẹn Định Mệnh (hai)"
+    },
+    {
+      "num": 569,
+      "title": "Ngoại truyện Ước Hẹn Định Mệnh (ba)"
+    },
+    {
+      "num": 570,
+      "title": "Ngoại truyện Ước Hẹn Định Mệnh (hết)"
+    },
+    {
+      "num": 571,
+      "title": "Ngoại truyện Tư Thế Long Phượng (một)"
+    },
+    {
+      "num": 572,
+      "title": "Ngoại truyện Tư Thế Long Phượng (hai)"
+    },
+    {
+      "num": 573,
+      "title": "Ngoại truyện Tư Thế Long Phượng (ba)"
+    },
+    {
+      "num": 574,
+      "title": "Ngoại truyện · Tư Thế Long Phượng (hết)"
+    },
+    {
+      "num": 575,
+      "title": "Ngoại truyện Thần Tài Quỷ Nghèo (một)"
+    },
+    {
+      "num": 576,
+      "title": "Ngoại truyện · Thần Tài Quỷ Nghèo (hai)"
+    },
+    {
+      "num": 577,
+      "title": "Ngoại truyện · Thần Tài Quỷ Nghèo (ba)"
+    },
+    {
+      "num": 578,
+      "title": "Ngoại truyện · Thần Tài Quỷ Nghèo (Hết)"
+    }
+  ],
+  "slug": "thai_binh_lenh",
+  "title": "Thái Bình Lệnh",
+  "synopsis": "Mười năm trước, giữa đêm mưa máu, đứa trẻ sơ sinh Lý Quan Nhất được ôm chạy trốn khỏi thiết kỵ Dạ Trì của nước Trần, may mắn sống sót dưới mưa tên và lưỡi đao của kẻ thù. Mười năm sau, hắn chỉ là một tiểu dược sư lặng lẽ trong tiệm thuốc ở thành Quan Dực, giấu kín thân thế cùng mối hận chưa từng nguôi. Nhưng thiên hạ phân tranh, giang hồ dậy sóng, triều đình và các nước chư hầu đều cuốn vào vòng xoáy tranh bá không lối thoát. Từ thân phận nhỏ bé, Lý Quan Nhất bước ra giữa loạn thế, lấy hào khí làm kiếm, lấy chí lớn làm cờ, quyết giành lấy một đời thái bình cho thiên hạ.",
+  "author": "Diêm ZK",
+  "coverColor": "#8a6a2a"
+}

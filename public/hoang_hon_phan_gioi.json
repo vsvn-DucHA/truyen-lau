@@ -1,0 +1,3494 @@
+{
+  "totalChapters": 871,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Bà bà kỳ quái"
+    },
+    {
+      "num": 2,
+      "title": "Tiểu quỷ quái dị"
+    },
+    {
+      "num": 3,
+      "title": "Dê đứng thẳng"
+    },
+    {
+      "num": 4,
+      "title": "Ngôi miếu hoang vu"
+    },
+    {
+      "num": 5,
+      "title": "Bếp lửa tổ tiên"
+    },
+    {
+      "num": 6,
+      "title": "Tổ tiên hiển linh"
+    },
+    {
+      "num": 7,
+      "title": "Đúng là bắt nạt người ta mà"
+    },
+    {
+      "num": 8,
+      "title": "Lão Âm Sơn gọi đến"
+    },
+    {
+      "num": 9,
+      "title": "Huyết Thái Tuế"
+    },
+    {
+      "num": 10,
+      "title": "Bái sư"
+    },
+    {
+      "num": 11,
+      "title": "Nhị Gia gặp ma"
+    },
+    {
+      "num": 12,
+      "title": "Thái Tuế gia"
+    },
+    {
+      "num": 13,
+      "title": "Bang Huyết Thực"
+    },
+    {
+      "num": 14,
+      "title": "Bùa vẽ quỷ"
+    },
+    {
+      "num": 15,
+      "title": "Luyện Hỏa Lò"
+    },
+    {
+      "num": 16,
+      "title": "Lò lửa trừ tà ma"
+    },
+    {
+      "num": 17,
+      "title": "Thân xác người chết"
+    },
+    {
+      "num": 18,
+      "title": "Tiểu Hồng Đường mang cơm đến"
+    },
+    {
+      "num": 19,
+      "title": "Cháu trai tộc trưởng"
+    },
+    {
+      "num": 20,
+      "title": "Sơn thần cưới vợ"
+    },
+    {
+      "num": 21,
+      "title": "Đánh nhau dẫn theo tiểu quỷ"
+    },
+    {
+      "num": 22,
+      "title": "Lửa lò đã đến độ thuần thục"
+    },
+    {
+      "num": 23,
+      "title": "Bản lĩnh thực sự"
+    },
+    {
+      "num": 24,
+      "title": "Một nén hương rưỡi"
+    },
+    {
+      "num": 25,
+      "title": "Tên Chân Dương"
+    },
+    {
+      "num": 26,
+      "title": "Yêu quỷ nhà họ Mạnh"
+    },
+    {
+      "num": 27,
+      "title": "Quý nhân từ trong thành đến"
+    },
+    {
+      "num": 28,
+      "title": "Rượu vang trắng gọi cứu viện"
+    },
+    {
+      "num": 29,
+      "title": "Người chuyển sinh thứ hai"
+    },
+    {
+      "num": 30,
+      "title": "Anh hùng “cứu” mỹ nhân"
+    },
+    {
+      "num": 31,
+      "title": "Ngũ Quỷ Thuật Và Viên Quang Thuật"
+    },
+    {
+      "num": 32,
+      "title": "Tiếng rắn dụ hoặc (Thêm một chương, mong mọi người bỏ phiếu và ủng hộ!)"
+    },
+    {
+      "num": 33,
+      "title": "Con dê già dập đầu"
+    },
+    {
+      "num": 34,
+      "title": "Rốt cuộc ngươi là ai?"
+    },
+    {
+      "num": 35,
+      "title": "Ba trụ đạo hạnh, ba phần tính mạng"
+    },
+    {
+      "num": 36,
+      "title": "Lời nguyền của người chuyển sinh"
+    },
+    {
+      "num": 37,
+      "title": "Bà nội nhà họ Thôi"
+    },
+    {
+      "num": 38,
+      "title": "Thằng nhóc nhà họ Hồ lớn rồi"
+    },
+    {
+      "num": 39,
+      "title": "Trấn Tuế Thư"
+    },
+    {
+      "num": 40,
+      "title": "Linh miếu bản mệnh"
+    },
+    {
+      "num": 41,
+      "title": "Người thủ tuế"
+    },
+    {
+      "num": 42,
+      "title": "Hội Hồng Đăng Nương Nương"
+    },
+    {
+      "num": 43,
+      "title": "Vươn lên đổi đời"
+    },
+    {
+      "num": 44,
+      "title": "Quy củ trong trại"
+    },
+    {
+      "num": 45,
+      "title": "Phép yểm trấn"
+    },
+    {
+      "num": 46,
+      "title": "Chém cây cổ thụ cổ quái"
+    },
+    {
+      "num": 47,
+      "title": "Vu chú hại người"
+    },
+    {
+      "num": 48,
+      "title": "Tình người thế thái"
+    },
+    {
+      "num": 49,
+      "title": "Kinh nghiệm giang hồ"
+    },
+    {
+      "num": 50,
+      "title": "Học bản lĩnh chẳng dễ dàng"
+    },
+    {
+      "num": 51,
+      "title": "Ba nén hương dưới đàn đèn đỏ"
+    },
+    {
+      "num": 52,
+      "title": "Nến người hương đỏ"
+    },
+    {
+      "num": 53,
+      "title": "Tà ma nhập xác"
+    },
+    {
+      "num": 54,
+      "title": "Chồn vàng dọn nhà"
+    },
+    {
+      "num": 55,
+      "title": "Đồ cổ"
+    },
+    {
+      "num": 56,
+      "title": "Hai trụ rưỡi đạo hạnh"
+    },
+    {
+      "num": 57,
+      "title": "Một câu định đoạt số phận"
+    },
+    {
+      "num": 58,
+      "title": "Đối đầu gay gắt"
+    },
+    {
+      "num": 59,
+      "title": "Tranh quyền hẹn đấu"
+    },
+    {
+      "num": 60,
+      "title": "Đèn đỏ soi đêm"
+    },
+    {
+      "num": 61,
+      "title": "Cạnh tranh công bằng"
+    },
+    {
+      "num": 62,
+      "title": "Đêm trừ tà ma"
+    },
+    {
+      "num": 63,
+      "title": "Tà khí dưới giếng"
+    },
+    {
+      "num": 64,
+      "title": "Đêm mang đao đi đường"
+    },
+    {
+      "num": 65,
+      "title": "Hoàng Tiên Tặng Kiếm"
+    },
+    {
+      "num": 66,
+      "title": "Dẫn mọi người đi trừ tà"
+    },
+    {
+      "num": 68,
+      "title": "Tiếng khóc dưới đáy giếng"
+    },
+    {
+      "num": 69,
+      "title": "Xử lý chu toàn"
+    },
+    {
+      "num": 70,
+      "title": "Thời khắc truyền dạy pháp môn (Canh ba)"
+    },
+    {
+      "num": 71,
+      "title": "Pháp môn thủ tuế"
+    },
+    {
+      "num": 72,
+      "title": "Tượng thần bản mệnh"
+    },
+    {
+      "num": 73,
+      "title": "Quản sự Hồ Ma"
+    },
+    {
+      "num": 74,
+      "title": "Tà ma nơi thôn quê"
+    },
+    {
+      "num": 75,
+      "title": "Bóng ma xuất hiện giữa đêm khuya"
+    },
+    {
+      "num": 76,
+      "title": "Oán niệm của bà lão"
+    },
+    {
+      "num": 77,
+      "title": "Huyết thực bị đánh cắp (Cảm ơn minh chủ bạc J đại ca)"
+    },
+    {
+      "num": 78,
+      "title": "Em gái Tiểu Hòa"
+    },
+    {
+      "num": 79,
+      "title": "Cuộc sống có phụ nữ"
+    },
+    {
+      "num": 80,
+      "title": "Ghi chép tu hành"
+    },
+    {
+      "num": 81,
+      "title": "Người bán hàng rong nơi thôn quê"
+    },
+    {
+      "num": 82,
+      "title": "Dùng tà thuật bắt trẻ con"
+    },
+    {
+      "num": 83,
+      "title": "Cô Cô Đàn"
+    },
+    {
+      "num": 84,
+      "title": "Người đàn bà trong bộ da chó"
+    },
+    {
+      "num": 85,
+      "title": "Thuật biến người thành súc vật"
+    },
+    {
+      "num": 86,
+      "title": "Rèn dạy đặc biệt"
+    },
+    {
+      "num": 87,
+      "title": "Người nói chuyện bằng da người"
+    },
+    {
+      "num": 88,
+      "title": "Thuật tra khảo hình hồn"
+    },
+    {
+      "num": 89,
+      "title": "Lão Bạch Càn gọi Nhị Oa Đầu"
+    },
+    {
+      "num": 90,
+      "title": "Dò đường, hành động, phi tang (Cảm ơn đại lão Tuyết Ưng đã tặng Bạch Ngân Đại Minh)"
+    },
+    {
+      "num": 91,
+      "title": "Người thủ tuế lên bậc (Cảm ơn các minh chủ mới gần đây, danh sách cảm ơn ở cuối chương)"
+    },
+    {
+      "num": 92,
+      "title": "Bốn Quỷ Chắp Tay Hành Lễ"
+    },
+    {
+      "num": 93,
+      "title": "Một tiếng thở dài tiếc nuối"
+    },
+    {
+      "num": 94,
+      "title": "Men rượu thêm gan"
+    },
+    {
+      "num": 95,
+      "title": "Mượn thế"
+    },
+    {
+      "num": 96,
+      "title": "Nửa đêm quét mộ (Canh một)"
+    },
+    {
+      "num": 97,
+      "title": "Túi da người (Canh hai)"
+    },
+    {
+      "num": 98,
+      "title": "Bốn phép tế đàn và thuật mở cửa quỷ môn (Ba chương liên tiếp, xin phiếu đề cử!)"
+    },
+    {
+      "num": 99,
+      "title": "Trả xong ân tình (Hôm nay tiếp tục tăng chương, mong mọi người bỏ phiếu)"
+    },
+    {
+      "num": 100,
+      "title": "Kẻ đến hớt tay trên"
+    },
+    {
+      "num": 101,
+      "title": "Đèn đỏ soi đêm, bình an vô sự (thêm chương, cầu phiếu đề cử nhé!)"
+    },
+    {
+      "num": 102,
+      "title": "Chuyện không nhỏ"
+    },
+    {
+      "num": 103,
+      "title": "Ba phần huyết thực"
+    },
+    {
+      "num": 104,
+      "title": "Phần thưởng đặc biệt"
+    },
+    {
+      "num": 105,
+      "title": "Vị trí chưởng quầy"
+    },
+    {
+      "num": 106,
+      "title": "Nhà họ Hoàng tiên đi đâu cũng ngang ngược"
+    },
+    {
+      "num": 107,
+      "title": "Về trại thăm người thân"
+    },
+    {
+      "num": 108,
+      "title": "Náo nhiệt khắp thôn làng"
+    },
+    {
+      "num": 109,
+      "title": "Tế lễ bếp lửa"
+    },
+    {
+      "num": 110,
+      "title": "Mẹ nuôi của Tiểu Sắt"
+    },
+    {
+      "num": 111,
+      "title": "Tuyệt Hộ Thôn"
+    },
+    {
+      "num": 112,
+      "title": "Tảng đá trấn cửa bốn phương (Thêm chương, cầu phiếu)"
+    },
+    {
+      "num": 113,
+      "title": "Gốc cây già (tặng thêm hai chương liên tiếp)"
+    },
+    {
+      "num": 114,
+      "title": "Nỗi tiếc nuối của Nhị gia"
+    },
+    {
+      "num": 115,
+      "title": "Đến lúc chia của cải"
+    },
+    {
+      "num": 116,
+      "title": "Truyền thừa người thủ tuế"
+    },
+    {
+      "num": 117,
+      "title": "Hương đỏ Dương Cung"
+    },
+    {
+      "num": 118,
+      "title": "Tiểu sứ quỷ què chân"
+    },
+    {
+      "num": 119,
+      "title": "Miếu thần bên bờ sông"
+    },
+    {
+      "num": 120,
+      "title": "Một vò Huyết Thái Tuế (Chương thêm, cầu phiếu)"
+    },
+    {
+      "num": 121,
+      "title": "Người tẩu quỷ mời Hà Thần"
+    },
+    {
+      "num": 122,
+      "title": "Tà lễ hiến tế người"
+    },
+    {
+      "num": 123,
+      "title": "Pháp gọi tà của Trấn Tuế"
+    },
+    {
+      "num": 124,
+      "title": "Chiêu tà hỏi chuyện"
+    },
+    {
+      "num": 125,
+      "title": "Hà thần nổi giận"
+    },
+    {
+      "num": 126,
+      "title": "Thủ Tuế Bái Sông"
+    },
+    {
+      "num": 127,
+      "title": "Đại công huyết thực"
+    },
+    {
+      "num": 128,
+      "title": "Nghĩa khí anh em"
+    },
+    {
+      "num": 129,
+      "title": "Con nhóc tóc vàng (hôm nay đăng thêm chương, xin phiếu)"
+    },
+    {
+      "num": 130,
+      "title": "Sắp xếp quà cáp (Canh hai)"
+    },
+    {
+      "num": 131,
+      "title": "Tuyệt kỹ và đường lối"
+    },
+    {
+      "num": 132,
+      "title": "Pháp môn Trấn Tuế"
+    },
+    {
+      "num": 133,
+      "title": "Hương chủ Trịnh"
+    },
+    {
+      "num": 134,
+      "title": "Người thắp hương (Thêm chương, cầu phiếu đề cử!)"
+    },
+    {
+      "num": 135,
+      "title": "Hồng Đăng đấu pháp"
+    },
+    {
+      "num": 136,
+      "title": "Hạn Bạt dẫn họa"
+    },
+    {
+      "num": 137,
+      "title": "Thầy trừ tà họ Chu (Đăng trước một chương, xin mọi người bỏ phiếu!)"
+    },
+    {
+      "num": 138,
+      "title": "Mời nó ra đây (Canh hai cầu phiếu)"
+    },
+    {
+      "num": 139,
+      "title": "Xác lông trắng"
+    },
+    {
+      "num": 140,
+      "title": "Cọc người sống (Bốn lượt cầu phiếu!)"
+    },
+    {
+      "num": 141,
+      "title": "Nửa đêm canh xác (Canh một)"
+    },
+    {
+      "num": 142,
+      "title": "Thiêu chết Hạn Bạt (Canh hai)"
+    },
+    {
+      "num": 143,
+      "title": "Âm Cốt Ngọc (Canh ba)"
+    },
+    {
+      "num": 144,
+      "title": "Tiểu thư Rượu Vang Trắng gọi đến"
+    },
+    {
+      "num": 145,
+      "title": "Địa Qua Thiêu gọi"
+    },
+    {
+      "num": 146,
+      "title": "Cậu cả nhà họ Lư (phần 1)"
+    },
+    {
+      "num": 147,
+      "title": "Dị sĩ giang hồ (Canh hai)"
+    },
+    {
+      "num": 148,
+      "title": "Con khỉ già (ba canh)"
+    },
+    {
+      "num": 149,
+      "title": "Nửa đêm gọi hồn"
+    },
+    {
+      "num": 150,
+      "title": "Từ đường nhà họ Mã"
+    },
+    {
+      "num": 151,
+      "title": "Hình nhân giấy dò đường (Canh một)"
+    },
+    {
+      "num": 152,
+      "title": "Hình nhân giấy bám trên lưng (Canh hai)"
+    },
+    {
+      "num": 153,
+      "title": "Kẻ ác, hung đao (Ba lượt xin phiếu)"
+    },
+    {
+      "num": 154,
+      "title": "Giấy vàng của quan"
+    },
+    {
+      "num": 155,
+      "title": "Luyện người thành báu vật"
+    },
+    {
+      "num": 156,
+      "title": "Tiền mua mạng"
+    },
+    {
+      "num": 157,
+      "title": "Liều mạng đánh nhau với lừa dữ"
+    },
+    {
+      "num": 158,
+      "title": "Ác nhân và Trành quỷ"
+    },
+    {
+      "num": 159,
+      "title": "Hồng Đường chuyển của cải"
+    },
+    {
+      "num": 160,
+      "title": "Lệnh Hương Hỏa"
+    },
+    {
+      "num": 161,
+      "title": "Tiền giấy đập vào đầu (Canh một)"
+    },
+    {
+      "num": 162,
+      "title": "Năm vật trấn yểm (Hai)"
+    },
+    {
+      "num": 163,
+      "title": "Anh em Dương Cung, cứu mạng tôi với! (Ba chương cầu phiếu!)"
+    },
+    {
+      "num": 164,
+      "title": "Người một nhà (Canh một)"
+    },
+    {
+      "num": 165,
+      "title": "Giang hồ đâu đâu cũng có hố (Hai)"
+    },
+    {
+      "num": 166,
+      "title": "Đấu mạng trên võ đài (Ba chương liên tiếp)"
+    },
+    {
+      "num": 167,
+      "title": "Hộ pháp đại nhân"
+    },
+    {
+      "num": 168,
+      "title": "Lập được công lớn"
+    },
+    {
+      "num": 169,
+      "title": "Pháp môn khắc chế (Thêm chương, cầu phiếu!)"
+    },
+    {
+      "num": 170,
+      "title": "Tôn Ngưu Tử ra trận"
+    },
+    {
+      "num": 171,
+      "title": "Cách thắng chắc chắn"
+    },
+    {
+      "num": 172,
+      "title": "Bức tranh đoạt hồn"
+    },
+    {
+      "num": 173,
+      "title": "Hồng Đăng Nương Nương nhớ ngươi"
+    },
+    {
+      "num": 174,
+      "title": "Cách giết lợn mà lợn không chết"
+    },
+    {
+      "num": 175,
+      "title": "Quỷ Phùng Châm"
+    },
+    {
+      "num": 176,
+      "title": "Thông Âm Mạnh Gia (J đại minh chủ lên tiếng, nhất định phải thêm một chương)"
+    },
+    {
+      "num": 177,
+      "title": "Người chuyển sinh ẩn mình"
+    },
+    {
+      "num": 178,
+      "title": "Mật lệnh cho ác quỷ"
+    },
+    {
+      "num": 179,
+      "title": "Sơn Quân truyền lời"
+    },
+    {
+      "num": 180,
+      "title": "Đại chưởng quầy họ Hồ"
+    },
+    {
+      "num": 181,
+      "title": "Ngũ Lôi Kim Thiềm Hống"
+    },
+    {
+      "num": 182,
+      "title": "Trao đổi tuyệt kỹ"
+    },
+    {
+      "num": 183,
+      "title": "Truyền thừa thủ tuế"
+    },
+    {
+      "num": 184,
+      "title": "Thanh Y sinh chuyện ma quái (canh ba)"
+    },
+    {
+      "num": 185,
+      "title": "Minh Ước Thạch Đình"
+    },
+    {
+      "num": 186,
+      "title": "Ác quỷ đến cửa"
+    },
+    {
+      "num": 187,
+      "title": "Gương đen soi người"
+    },
+    {
+      "num": 188,
+      "title": "Nương nương nói rồi"
+    },
+    {
+      "num": 189,
+      "title": "Quý nhân Mạnh gia (canh ba cầu phiếu)"
+    },
+    {
+      "num": 190,
+      "title": "Lấy bất biến ứng vạn biến (canh một)"
+    },
+    {
+      "num": 191,
+      "title": "Sống lại rồi (canh hai)"
+    },
+    {
+      "num": 192,
+      "title": "Gõ quan tài (canh ba)"
+    },
+    {
+      "num": 193,
+      "title": "Đóng cửa tránh họa (canh tư)"
+    },
+    {
+      "num": 194,
+      "title": "Trốn không qua"
+    },
+    {
+      "num": 195,
+      "title": "Ông lớn pháp sư nhỏ"
+    },
+    {
+      "num": 196,
+      "title": "Cứng chọi cứng (canh một)"
+    },
+    {
+      "num": 197,
+      "title": "Tà ma nổi khắp nơi (canh hai)"
+    },
+    {
+      "num": 198,
+      "title": "Người tẩu quỷ trăm dặm (canh ba cầu phiếu)"
+    },
+    {
+      "num": 199,
+      "title": "Người giữ ranh giới"
+    },
+    {
+      "num": 200,
+      "title": "Gây loạn một châu"
+    },
+    {
+      "num": 201,
+      "title": "Thủ tuế đấu phụ linh"
+    },
+    {
+      "num": 202,
+      "title": "Hậu nhân Hồ gia"
+    },
+    {
+      "num": 203,
+      "title": "Trấn tuế câu linh"
+    },
+    {
+      "num": 204,
+      "title": "Lời ta là lệnh, lệnh ta là pháp"
+    },
+    {
+      "num": 205,
+      "title": "Thẩm vấn Thanh Y (canh ba)"
+    },
+    {
+      "num": 206,
+      "title": "Người Hồ gia (canh bốn cầu phiếu)"
+    },
+    {
+      "num": 207,
+      "title": "Chém Thanh Y"
+    },
+    {
+      "num": 208,
+      "title": "Yêu nhân gây loạn"
+    },
+    {
+      "num": 209,
+      "title": "Cảm giác làm người Hồ gia"
+    },
+    {
+      "num": 210,
+      "title": "Cứu người, trấn an tà ma"
+    },
+    {
+      "num": 211,
+      "title": "Hội nghị người chuyển sinh"
+    },
+    {
+      "num": 212,
+      "title": "Nguyên tắc đầu tiên"
+    },
+    {
+      "num": 213,
+      "title": "ĐịaQua Thiêu thật thảm (canh ba)"
+    },
+    {
+      "num": 214,
+      "title": "Nền tảng nhập phủ"
+    },
+    {
+      "num": 215,
+      "title": "Định tính sự việc"
+    },
+    {
+      "num": 216,
+      "title": "Hồng Đăng cầu nguyện (canh ba cầu phiếu)"
+    },
+    {
+      "num": 217,
+      "title": "Phí bịt miệng"
+    },
+    {
+      "num": 218,
+      "title": "Hương Nha Đầu"
+    },
+    {
+      "num": 219,
+      "title": "Dẫn hồn trong mơ (canh ba cầu phiếu)"
+    },
+    {
+      "num": 220,
+      "title": "Ngũ tạng đã thành"
+    },
+    {
+      "num": 221,
+      "title": "Quản gia Lý phủ"
+    },
+    {
+      "num": 222,
+      "title": "Thảo Tâm Đường (canh ba cầu phiếu!)"
+    },
+    {
+      "num": 223,
+      "title": "Chưởng quầy Ngũ Quỷ"
+    },
+    {
+      "num": 224,
+      "title": "Nhà Quỷ Động"
+    },
+    {
+      "num": 225,
+      "title": "pháp môn Tư Mệnh (canh ba cầu phiếu)"
+    },
+    {
+      "num": 226,
+      "title": "Cơ duyên Lý gia"
+    },
+    {
+      "num": 227,
+      "title": "Tổ chức người chuyển sinh"
+    },
+    {
+      "num": 228,
+      "title": "Kim Ti Thái Tuế (canh ba)"
+    },
+    {
+      "num": 229,
+      "title": "Chưởng quầy Hồ Ma nghĩa mỏng trời cao"
+    },
+    {
+      "num": 230,
+      "title": "Xin phong chính"
+    },
+    {
+      "num": 231,
+      "title": "Mèo đưa tin"
+    },
+    {
+      "num": 232,
+      "title": "Đưa người về quê"
+    },
+    {
+      "num": 233,
+      "title": "Cô tẩu quỷ (cảm ơn minh chủ mới)"
+    },
+    {
+      "num": 234,
+      "title": "Trương A Cô"
+    },
+    {
+      "num": 235,
+      "title": "Quy củ tẩu quỷ"
+    },
+    {
+      "num": 236,
+      "title": "Tà ma trong rừng"
+    },
+    {
+      "num": 237,
+      "title": "Chó dữ xin xác"
+    },
+    {
+      "num": 238,
+      "title": "Nhọt mặt người (canh ba cầu phiếu)"
+    },
+    {
+      "num": 239,
+      "title": "Chú tiêu ôn (canh một)"
+    },
+    {
+      "num": 240,
+      "title": "Trại quỷ (canh hai)"
+    },
+    {
+      "num": 241,
+      "title": "Tiểu quỷ không đầu (canh ba)"
+    },
+    {
+      "num": 242,
+      "title": "Vật của tẩu quỷ"
+    },
+    {
+      "num": 243,
+      "title": "Giày rách trên cầu"
+    },
+    {
+      "num": 244,
+      "title": "Địa ngục không cửa xông vào (cảm ơn tân minh chủ thêm chương)"
+    },
+    {
+      "num": 245,
+      "title": "Thôi Càn Nương"
+    },
+    {
+      "num": 246,
+      "title": "Hình nhân giấy khiêng kiệu"
+    },
+    {
+      "num": 247,
+      "title": "A Cô thỉnh linh (canh ba)"
+    },
+    {
+      "num": 248,
+      "title": "Phu quân ác quỷ"
+    },
+    {
+      "num": 249,
+      "title": "Bang Ăn Mày"
+    },
+    {
+      "num": 250,
+      "title": "Tẩu quỷ lập đàn (canh ba cầu phiếu)"
+    },
+    {
+      "num": 251,
+      "title": "Thất Già Hình Quan"
+    },
+    {
+      "num": 252,
+      "title": "Bản lĩnh trên đàn"
+    },
+    {
+      "num": 253,
+      "title": "Kẻ gây họa khắc tẩu quỷ (canh ba cầu phiếu)"
+    },
+    {
+      "num": 254,
+      "title": "Hai trụ đạo hạnh"
+    },
+    {
+      "num": 255,
+      "title": "Hồng Đăng Nương Nương không dễ chọc"
+    },
+    {
+      "num": 256,
+      "title": "Tuyệt kỹ giữ đáy hòm"
+    },
+    {
+      "num": 257,
+      "title": "Bái phúc giảm thọ"
+    },
+    {
+      "num": 258,
+      "title": "Ngũ Lôi hợp nhất (canh ba cầu phiếu)"
+    },
+    {
+      "num": 259,
+      "title": "Một giáp thuần dương"
+    },
+    {
+      "num": 260,
+      "title": "Tiểu quỷ cưỡi đầu"
+    },
+    {
+      "num": 261,
+      "title": "Đèn dầu tắt rồi"
+    },
+    {
+      "num": 262,
+      "title": "Bàn tay thứ ba"
+    },
+    {
+      "num": 263,
+      "title": "Âm điệp bẩm sinh (canh ba cầu phiếu)"
+    },
+    {
+      "num": 264,
+      "title": "Văn thư âm sai"
+    },
+    {
+      "num": 265,
+      "title": "Quỷ Môn Quan"
+    },
+    {
+      "num": 266,
+      "title": "Gọi người chuyển sinh"
+    },
+    {
+      "num": 267,
+      "title": "Quỷ mũ cao"
+    },
+    {
+      "num": 268,
+      "title": "Tiểu Thư Rượu Vang Trắng (canh ba cầu phiếu)"
+    },
+    {
+      "num": 269,
+      "title": "Âm lại đòi mạng"
+    },
+    {
+      "num": 270,
+      "title": "Quy tắc giang hồ"
+    },
+    {
+      "num": 271,
+      "title": "Hàn Nương Tử cắt da may áo"
+    },
+    {
+      "num": 272,
+      "title": "Khẩu quyết chữ lừa"
+    },
+    {
+      "num": 273,
+      "title": "Tiểu thư Rượu Vang Đỏ"
+    },
+    {
+      "num": 274,
+      "title": "Thế giới trong tranh"
+    },
+    {
+      "num": 275,
+      "title": "Kim Qua đại tướng quân (thêm chương cầu phiếu)"
+    },
+    {
+      "num": 276,
+      "title": "Món quà lớn của Tiểu thư Rượu Vang Đỏ"
+    },
+    {
+      "num": 277,
+      "title": "Đó chính là em gái ngươi đấy"
+    },
+    {
+      "num": 278,
+      "title": "Cơm người chết"
+    },
+    {
+      "num": 279,
+      "title": "Người bị khóa trong hang"
+    },
+    {
+      "num": 280,
+      "title": "Đại tế đàn"
+    },
+    {
+      "num": 281,
+      "title": "Dẫn hồn mười năm"
+    },
+    {
+      "num": 282,
+      "title": "Tuyệt kỹ thủ tuế"
+    },
+    {
+      "num": 283,
+      "title": "Hậu tạ của Lý gia"
+    },
+    {
+      "num": 284,
+      "title": "Áp được số mệnh"
+    },
+    {
+      "num": 285,
+      "title": "Nhập phủ lên đàn"
+    },
+    {
+      "num": 286,
+      "title": "Chấp sự nhận việc trừ tà"
+    },
+    {
+      "num": 287,
+      "title": "Quý Đường của Bang Ăn Mày"
+    },
+    {
+      "num": 288,
+      "title": "Hoạt động tập thể của người chuyển sinh"
+    },
+    {
+      "num": 289,
+      "title": "Một mình giăng bẫy"
+    },
+    {
+      "num": 290,
+      "title": "Bóng da lớp lớp"
+    },
+    {
+      "num": 291,
+      "title": "Mượn một bàn tay dùng tạm"
+    },
+    {
+      "num": 292,
+      "title": "Thuật lột da"
+    },
+    {
+      "num": 293,
+      "title": "Người thầy tốt nhất"
+    },
+    {
+      "num": 294,
+      "title": "Trò chơi dây thừng"
+    },
+    {
+      "num": 295,
+      "title": "Rời xác đoạt xá"
+    },
+    {
+      "num": 296,
+      "title": "Lục hồn hỏi chuyện (Thêm chương, cầu phiếu)"
+    },
+    {
+      "num": 297,
+      "title": "Ước hẹn đỏ trắng (Thêm một chương nữa, xin mọi người tặng phiếu!)"
+    },
+    {
+      "num": 298,
+      "title": "Món quà của Hương Nha Đầu (ba lượt cập nhật)"
+    },
+    {
+      "num": 299,
+      "title": "Thái Tuế phẩm vàng (bốn lượt cập nhật)"
+    },
+    {
+      "num": 300,
+      "title": "Chìa khóa của sách Trấn Tuế"
+    },
+    {
+      "num": 301,
+      "title": "Trấn Tuế Thư và bếp lửa tổ tiên"
+    },
+    {
+      "num": 302,
+      "title": "Đứa trẻ nhà phú hộ (Ba chương mới)"
+    },
+    {
+      "num": 303,
+      "title": "Tiểu đường quan (thêm chương theo nguyệt phiếu)"
+    },
+    {
+      "num": 304,
+      "title": "Chuyên tâm học nghề"
+    },
+    {
+      "num": 305,
+      "title": "Thứ phản bội"
+    },
+    {
+      "num": 306,
+      "title": "Tà ma giếng quấn thân (Ba chương liên tiếp)"
+    },
+    {
+      "num": 307,
+      "title": "Pháp sư áo đen"
+    },
+    {
+      "num": 308,
+      "title": "Uy phong của Thất Cô Nãi Nãi"
+    },
+    {
+      "num": 309,
+      "title": "Thế gia đường quan"
+    },
+    {
+      "num": 310,
+      "title": "ngõ Mai Hoa"
+    },
+    {
+      "num": 311,
+      "title": "Chọn tân hoàng đế rồi (thêm chương)"
+    },
+    {
+      "num": 312,
+      "title": "Cơ hội nhập phủ"
+    },
+    {
+      "num": 313,
+      "title": "Ngũ Sát Lão Gia"
+    },
+    {
+      "num": 314,
+      "title": "Lấy báu vật ở linh tuyền"
+    },
+    {
+      "num": 315,
+      "title": "Người tìm bảo vật"
+    },
+    {
+      "num": 316,
+      "title": "Kéo tất cả xuống nước"
+    },
+    {
+      "num": 317,
+      "title": "Tính một phi vụ lớn"
+    },
+    {
+      "num": 318,
+      "title": "Tin tức lớn nhất Minh Châu phủ (Ba)"
+    },
+    {
+      "num": 319,
+      "title": "Gom được một phi vụ ngon lành"
+    },
+    {
+      "num": 320,
+      "title": "Sứ giả Ngũ Sát"
+    },
+    {
+      "num": 321,
+      "title": "Gã bán thịt"
+    },
+    {
+      "num": 322,
+      "title": "Người cầu phúc, quỷ tạo sát"
+    },
+    {
+      "num": 323,
+      "title": "Trồng Nhục Sát"
+    },
+    {
+      "num": 324,
+      "title": "Quỷ chiên dầu"
+    },
+    {
+      "num": 325,
+      "title": "Sứ giả đàn sát thịt"
+    },
+    {
+      "num": 326,
+      "title": "Ta thật sự là kẻ tẩu quỷ"
+    },
+    {
+      "num": 327,
+      "title": "Bốn phương tạo sát (Chương thêm)"
+    },
+    {
+      "num": 328,
+      "title": "Tiểu đông gia của Thảo Tâm Đường"
+    },
+    {
+      "num": 329,
+      "title": "Quỷ Đoạt Mạng Sống"
+    },
+    {
+      "num": 330,
+      "title": "Những đứa trẻ bằng vàng bạc"
+    },
+    {
+      "num": 331,
+      "title": "Người mới là báu vật"
+    },
+    {
+      "num": 332,
+      "title": "Nhãn lực và tầm nhìn (Canh một)"
+    },
+    {
+      "num": 333,
+      "title": "Thế loạn thực sự (Hai)"
+    },
+    {
+      "num": 334,
+      "title": "Hạt giống hoàng đế (Ba canh)"
+    },
+    {
+      "num": 335,
+      "title": "Kỳ hạn bảy ngày"
+    },
+    {
+      "num": 336,
+      "title": "Tiệc Quỷ"
+    },
+    {
+      "num": 337,
+      "title": "Khiêu khích trực diện (Ba canh giờ)"
+    },
+    {
+      "num": 338,
+      "title": "Ác quỷ cưới vợ"
+    },
+    {
+      "num": 339,
+      "title": "Sắc lệnh của Trấn Túy Phủ"
+    },
+    {
+      "num": 340,
+      "title": "Có người đứng ra nói lẽ (Ba canh)"
+    },
+    {
+      "num": 341,
+      "title": "Màn trướng xanh dựng lên"
+    },
+    {
+      "num": 342,
+      "title": "Đóng cửa lại"
+    },
+    {
+      "num": 343,
+      "title": "Sát khí ngút trời (Hôm nay ra bốn chương)"
+    },
+    {
+      "num": 344,
+      "title": "Dương Cung đến rồi (Hồi 2)"
+    },
+    {
+      "num": 345,
+      "title": "Dùng sát khí nuôi thế (Ba canh)"
+    },
+    {
+      "num": 346,
+      "title": "Nghịch thiên đổi mệnh (bốn lượt cập nhật)"
+    },
+    {
+      "num": 347,
+      "title": "A Cô lập đàn (Canh một)"
+    },
+    {
+      "num": 348,
+      "title": "Hậu nhân Hồ gia (Canh hai)"
+    },
+    {
+      "num": 349,
+      "title": "Tín vật Hồ gia (Ba canh)"
+    },
+    {
+      "num": 350,
+      "title": "Cưỡng ép bắt ác quỷ"
+    },
+    {
+      "num": 351,
+      "title": "Chém tượng thần"
+    },
+    {
+      "num": 352,
+      "title": "Bóng quen thuộc"
+    },
+    {
+      "num": 353,
+      "title": "Ba lần gõ cửa"
+    },
+    {
+      "num": 354,
+      "title": "Cảnh giới nhập phủ"
+    },
+    {
+      "num": 355,
+      "title": "Bám được vào chỗ dựa lớn"
+    },
+    {
+      "num": 356,
+      "title": "Quyền chia hương"
+    },
+    {
+      "num": 357,
+      "title": "Mệnh mỏng phúc bạc, số hoàng đế"
+    },
+    {
+      "num": 358,
+      "title": "Yêu nhân dưới đáy ngục (Canh ba)"
+    },
+    {
+      "num": 359,
+      "title": "Giáo phái Không Ăn Thịt Bò"
+    },
+    {
+      "num": 360,
+      "title": "Người chuyển sinh đời trước"
+    },
+    {
+      "num": 361,
+      "title": "Thứ kỳ dị nhất"
+    },
+    {
+      "num": 362,
+      "title": "Chủ mỏ huyết thực"
+    },
+    {
+      "num": 363,
+      "title": "Môn đạo của người làm phép"
+    },
+    {
+      "num": 364,
+      "title": "Con chó lạ trong núi sâu"
+    },
+    {
+      "num": 365,
+      "title": "Cô bé nuôi rắn"
+    },
+    {
+      "num": 366,
+      "title": "Trận cổ trùng ngoài thung lũng"
+    },
+    {
+      "num": 367,
+      "title": "Truyền thừa của người thủ tuế"
+    },
+    {
+      "num": 368,
+      "title": "Đại Thủ Tuế"
+    },
+    {
+      "num": 369,
+      "title": "Mạch quặng bí ẩn"
+    },
+    {
+      "num": 370,
+      "title": "Thái Tuế gia nhập xác"
+    },
+    {
+      "num": 371,
+      "title": "Thu sổ sách trước (Canh ba)"
+    },
+    {
+      "num": 372,
+      "title": "Tám vò huyết thực"
+    },
+    {
+      "num": 373,
+      "title": "Mật danh Hầu Nhi Tửu"
+    },
+    {
+      "num": 374,
+      "title": "Kẻ phong tỏa mỏ (Ba lượt cập nhật)"
+    },
+    {
+      "num": 375,
+      "title": "Mục tiêu hợp tác"
+    },
+    {
+      "num": 376,
+      "title": "Thiếu nữ Ô Nhã"
+    },
+    {
+      "num": 377,
+      "title": "Ý chỉ của Cổ Thần"
+    },
+    {
+      "num": 378,
+      "title": "Lập đàn luyện cổ"
+    },
+    {
+      "num": 379,
+      "title": "Côn trùng trong chậu (Canh một)"
+    },
+    {
+      "num": 380,
+      "title": "Thất Bộ Cổ (Canh hai)"
+    },
+    {
+      "num": 381,
+      "title": "Ý chí Cổ Thần (canh ba)"
+    },
+    {
+      "num": 382,
+      "title": "Cổ Đổi Lưỡi"
+    },
+    {
+      "num": 383,
+      "title": "Vu Nhân Đấu Cổ"
+    },
+    {
+      "num": 384,
+      "title": "Bà lão A Diêm"
+    },
+    {
+      "num": 385,
+      "title": "Kim Tằm Cổ"
+    },
+    {
+      "num": 386,
+      "title": "Cóc vàng áp chế Kim Tằm (Canh ba)"
+    },
+    {
+      "num": 387,
+      "title": "Tương sinh tương khắc"
+    },
+    {
+      "num": 388,
+      "title": "Trong mạch khoáng"
+    },
+    {
+      "num": 389,
+      "title": "Ăn Thái Tuế đen (ba canh)"
+    },
+    {
+      "num": 390,
+      "title": "Giáo Nhất Tiền Giáo"
+    },
+    {
+      "num": 391,
+      "title": "Ăn Thái Tuế đen"
+    },
+    {
+      "num": 392,
+      "title": "Nuôi ong bằng xác người"
+    },
+    {
+      "num": 393,
+      "title": "Thật hay giả?"
+    },
+    {
+      "num": 394,
+      "title": "Ta là tà ma"
+    },
+    {
+      "num": 395,
+      "title": "Thái Tuế ở năm Giáp Tý"
+    },
+    {
+      "num": 396,
+      "title": "Sát khí ập vào người"
+    },
+    {
+      "num": 397,
+      "title": "Phá pháp tướng"
+    },
+    {
+      "num": 398,
+      "title": "Tế lễ của người làm phép"
+    },
+    {
+      "num": 399,
+      "title": "Thứ tà vật do vu cổ luyện thành"
+    },
+    {
+      "num": 400,
+      "title": "Thần quang xóa sạch nghiệp chướng"
+    },
+    {
+      "num": 401,
+      "title": "Cách tốt nhất để giết chết Vu Thần"
+    },
+    {
+      "num": 402,
+      "title": "Đại Tà Ma"
+    },
+    {
+      "num": 403,
+      "title": "Nỗi ấm ức của Mã gia"
+    },
+    {
+      "num": 404,
+      "title": "Cứ để hắn điên tiếp"
+    },
+    {
+      "num": 405,
+      "title": "Giao tình giữa những người kế thừa"
+    },
+    {
+      "num": 406,
+      "title": "Đào mỏ, vào hang"
+    },
+    {
+      "num": 407,
+      "title": "Âm Tướng Quân"
+    },
+    {
+      "num": 408,
+      "title": "Đòn đá cân cả thiên hạ"
+    },
+    {
+      "num": 409,
+      "title": "Thịt máu đã bị hưởng dụng"
+    },
+    {
+      "num": 410,
+      "title": "Lệnh Tướng Quân"
+    },
+    {
+      "num": 411,
+      "title": "Ba tầng cửa phủ"
+    },
+    {
+      "num": 412,
+      "title": "Ta mới là tà ma"
+    },
+    {
+      "num": 413,
+      "title": "Điều phối tiền lương"
+    },
+    {
+      "num": 414,
+      "title": "Phú hộ giàu có nhất huyện Liễu (Canh ba)"
+    },
+    {
+      "num": 415,
+      "title": "Phép ăn khí"
+    },
+    {
+      "num": 416,
+      "title": "Cao nhân không ăn thịt bò"
+    },
+    {
+      "num": 417,
+      "title": "Rèn lại hung đao"
+    },
+    {
+      "num": 418,
+      "title": "Âm Tướng Quân mất tích"
+    },
+    {
+      "num": 419,
+      "title": "Giáo chủ Nhất Tiền Giáo"
+    },
+    {
+      "num": 420,
+      "title": "Thử thách trong giới cao nhân"
+    },
+    {
+      "num": 421,
+      "title": "Tuyệt kỹ thất khiếu (Một)"
+    },
+    {
+      "num": 422,
+      "title": "Thượng Thiện Diệu Cô (canh hai)"
+    },
+    {
+      "num": 423,
+      "title": "Đại Uy Thiên Công Tướng Quân Ấn (canh ba)"
+    },
+    {
+      "num": 424,
+      "title": "Nhất định có trá"
+    },
+    {
+      "num": 425,
+      "title": "Xác Âm Sinh Chuyện Ma"
+    },
+    {
+      "num": 426,
+      "title": "Trận chiến ác liệt với xác yêu (Phần 1)"
+    },
+    {
+      "num": 427,
+      "title": "Âm Tướng Quân điểm binh (Hai)"
+    },
+    {
+      "num": 428,
+      "title": "Quản sự Hồ Ma chính khí ngút trời (ba)"
+    },
+    {
+      "num": 429,
+      "title": "Nhập môn thuật ăn khí"
+    },
+    {
+      "num": 430,
+      "title": "Vào môn phái của ta"
+    },
+    {
+      "num": 431,
+      "title": "Pháp môn định sẵn số phận"
+    },
+    {
+      "num": 432,
+      "title": "Mật ngữ qua ải"
+    },
+    {
+      "num": 433,
+      "title": "Người nhà cả, đi cửa sau"
+    },
+    {
+      "num": 434,
+      "title": "Đã chuẩn bị xong chưa?"
+    },
+    {
+      "num": 435,
+      "title": "Tranh giành hoàng đế"
+    },
+    {
+      "num": 436,
+      "title": "Thông tin cuối cùng"
+    },
+    {
+      "num": 437,
+      "title": "Xác yêu khó đối phó"
+    },
+    {
+      "num": 438,
+      "title": "Đại Đường Quan"
+    },
+    {
+      "num": 439,
+      "title": "Mau chạy đi!"
+    },
+    {
+      "num": 440,
+      "title": "Mau gọi người đến"
+    },
+    {
+      "num": 441,
+      "title": "Chủ nhân của Thực Ngưu"
+    },
+    {
+      "num": 442,
+      "title": "Tiểu quỷ báo tin"
+    },
+    {
+      "num": 443,
+      "title": "Phép luyện thân thành thánh"
+    },
+    {
+      "num": 444,
+      "title": "Bí mật về mệnh số"
+    },
+    {
+      "num": 445,
+      "title": "Bí mật về cổ trùng"
+    },
+    {
+      "num": 446,
+      "title": "Quỷ Đài điểm binh"
+    },
+    {
+      "num": 447,
+      "title": "Cứ đường tắt mà đi, đã đi thì phải bước thật nhanh"
+    },
+    {
+      "num": 448,
+      "title": "Giáo chủ không cần bước chân ra khỏi cửa"
+    },
+    {
+      "num": 449,
+      "title": "Giúp ta tu hành"
+    },
+    {
+      "num": 450,
+      "title": "Đưa tiền mượn quỷ"
+    },
+    {
+      "num": 451,
+      "title": "Bái tướng quân"
+    },
+    {
+      "num": 452,
+      "title": "Gọi thần quát quỷ"
+    },
+    {
+      "num": 453,
+      "title": "Thẳng tay đẩy mở cửa phủ thứ hai"
+    },
+    {
+      "num": 454,
+      "title": "Tuân thủ quy củ"
+    },
+    {
+      "num": 455,
+      "title": "Quan tài đồng phong xác"
+    },
+    {
+      "num": 456,
+      "title": "Ông lão râu trắng"
+    },
+    {
+      "num": 457,
+      "title": "Truyền thuyết về ngựa đá"
+    },
+    {
+      "num": 458,
+      "title": "Một lạng hai phân"
+    },
+    {
+      "num": 459,
+      "title": "Hội Phúc Đèn Lửa"
+    },
+    {
+      "num": 460,
+      "title": "Phúc Thi Thí Phúc"
+    },
+    {
+      "num": 461,
+      "title": "Bát Suy Thần Thảo Đầu"
+    },
+    {
+      "num": 462,
+      "title": "Hung đao ra lò"
+    },
+    {
+      "num": 463,
+      "title": "Phúc lành cạn kiệt"
+    },
+    {
+      "num": 464,
+      "title": "Cưỡi ngựa, cầm đao"
+    },
+    {
+      "num": 465,
+      "title": "Thần tướng chém quỷ ôn dịch (ba lượt cập nhật)"
+    },
+    {
+      "num": 466,
+      "title": "Sát khí ngút trời, chém chết Suy Thần"
+    },
+    {
+      "num": 467,
+      "title": "Mệnh số của người nhà Mạnh gia"
+    },
+    {
+      "num": 468,
+      "title": "Người sống sai khiến quỷ"
+    },
+    {
+      "num": 469,
+      "title": "Du Thần Tám Phương"
+    },
+    {
+      "num": 470,
+      "title": "Yêu nhân không ăn thịt bò"
+    },
+    {
+      "num": 471,
+      "title": "Thế lớn của thiên mệnh"
+    },
+    {
+      "num": 472,
+      "title": "Đã đến lúc làm việc chính rồi"
+    },
+    {
+      "num": 473,
+      "title": "Uy phong của Đại Đường Quan"
+    },
+    {
+      "num": 474,
+      "title": "Ta đến giết ngươi"
+    },
+    {
+      "num": 475,
+      "title": "Phàm phu tục tử"
+    },
+    {
+      "num": 476,
+      "title": "Sát khí giang hồ thảo mãng"
+    },
+    {
+      "num": 477,
+      "title": "Đoàn nghi trượng Mạnh gia"
+    },
+    {
+      "num": 478,
+      "title": "Giáp rách khoác lên người (canh ba)"
+    },
+    {
+      "num": 479,
+      "title": "Cổ kim quang"
+    },
+    {
+      "num": 480,
+      "title": "Đi đường âm phủ"
+    },
+    {
+      "num": 481,
+      "title": "Đoạn mệnh yêu"
+    },
+    {
+      "num": 482,
+      "title": "Mời tổ tiên"
+    },
+    {
+      "num": 483,
+      "title": "Ở nhờ thiên mệnh (canh một)"
+    },
+    {
+      "num": 484,
+      "title": "Hầu Nhi Tửu truyền tin (canh hai)"
+    },
+    {
+      "num": 485,
+      "title": "Ba kỳ thuật lớn (canh ba)"
+    },
+    {
+      "num": 486,
+      "title": "Bốn đại chú trấn tuế"
+    },
+    {
+      "num": 487,
+      "title": "Trở về"
+    },
+    {
+      "num": 488,
+      "title": "Tà ma xuất thế"
+    },
+    {
+      "num": 489,
+      "title": "Đầu người tế cờ"
+    },
+    {
+      "num": 490,
+      "title": "Hội nghị người chuyển sinh"
+    },
+    {
+      "num": 491,
+      "title": "Không trốn được nữa"
+    },
+    {
+      "num": 492,
+      "title": "Ấn không Thực Ngưu"
+    },
+    {
+      "num": 493,
+      "title": "Ba quyển thiên thư"
+    },
+    {
+      "num": 494,
+      "title": "Thầy của không Thực Ngưu"
+    },
+    {
+      "num": 495,
+      "title": "Vỏ bọc của Đại Lương hiền sư"
+    },
+    {
+      "num": 496,
+      "title": "Không Thực Ngưu là gì"
+    },
+    {
+      "num": 497,
+      "title": "Bái Thạch Mã, treo đèn lồng đỏ"
+    },
+    {
+      "num": 498,
+      "title": "Trên ba nén hương"
+    },
+    {
+      "num": 499,
+      "title": "Nợ nhiều không lo"
+    },
+    {
+      "num": 500,
+      "title": "Sinh Nhân Thung"
+    },
+    {
+      "num": 501,
+      "title": "Pháp tà ma"
+    },
+    {
+      "num": 502,
+      "title": "Chuyến đi Minh Châu"
+    },
+    {
+      "num": 503,
+      "title": "Người sống gọi hồn"
+    },
+    {
+      "num": 504,
+      "title": "Quan thanh liêm khó xử việc nhà"
+    },
+    {
+      "num": 505,
+      "title": "Tuyệt kỹ lên đường"
+    },
+    {
+      "num": 506,
+      "title": "Tiểu quỷ khiêng kiệu và Lượng Thiên Ngoa"
+    },
+    {
+      "num": 507,
+      "title": "Thanh Nguyên Hồ gia"
+    },
+    {
+      "num": 508,
+      "title": "Chi phụ Hồ gia"
+    },
+    {
+      "num": 509,
+      "title": "Thiên Mệnh tướng quân"
+    },
+    {
+      "num": 510,
+      "title": "Kho huyết thực"
+    },
+    {
+      "num": 511,
+      "title": "Việc lớn đến rồi"
+    },
+    {
+      "num": 512,
+      "title": "Tiểu quỷ không tham"
+    },
+    {
+      "num": 513,
+      "title": "Tiểu Hồng Đường vận tài"
+    },
+    {
+      "num": 514,
+      "title": "Tiểu Hồng Đường mệt hỏng rồi"
+    },
+    {
+      "num": 515,
+      "title": "Uy phong của Hồng Đăng Nương Nương"
+    },
+    {
+      "num": 516,
+      "title": "Cho mượn hay không cho mượn"
+    },
+    {
+      "num": 517,
+      "title": "Việc lớn thật sự"
+    },
+    {
+      "num": 518,
+      "title": "Tín đồ Chân Lý Giáo"
+    },
+    {
+      "num": 519,
+      "title": "Mười vạn ngạ quỷ"
+    },
+    {
+      "num": 520,
+      "title": "Về trại lấy bảo vật"
+    },
+    {
+      "num": 521,
+      "title": "Một lễ vái tạ ơn"
+    },
+    {
+      "num": 522,
+      "title": "Đạp cương bố đấu"
+    },
+    {
+      "num": 523,
+      "title": "Cảnh ngũ tuyệt"
+    },
+    {
+      "num": 524,
+      "title": "Vẫn là đi lệch rồi"
+    },
+    {
+      "num": 525,
+      "title": "Ánh tàn ngày tận thế"
+    },
+    {
+      "num": 526,
+      "title": "Trấn Tuế Hồ gia"
+    },
+    {
+      "num": 527,
+      "title": "Trấn Túy Kích Kim Giản"
+    },
+    {
+      "num": 528,
+      "title": "Lễ tế núi"
+    },
+    {
+      "num": 529,
+      "title": "Chấp niệm của bà bà"
+    },
+    {
+      "num": 530,
+      "title": "Cảnh hỗn loạn dần nổi lên"
+    },
+    {
+      "num": 531,
+      "title": "Lệnh không Thực Ngưu"
+    },
+    {
+      "num": 532,
+      "title": "Giang hồ thảo mãng thời loạn"
+    },
+    {
+      "num": 533,
+      "title": "Sự dũng mãnh của Dương Cung"
+    },
+    {
+      "num": 534,
+      "title": "Người đồng trấn yểm"
+    },
+    {
+      "num": 535,
+      "title": "Nỗi sợ của Dương Cung"
+    },
+    {
+      "num": 536,
+      "title": "Hồ Ma mời rượu"
+    },
+    {
+      "num": 537,
+      "title": "Đường quan nói lý"
+    },
+    {
+      "num": 538,
+      "title": "Truyền thiên thư cho người"
+    },
+    {
+      "num": 539,
+      "title": "Trẻ con vàng bạc"
+    },
+    {
+      "num": 540,
+      "title": "Đặc sứ Hồng Đăng"
+    },
+    {
+      "num": 541,
+      "title": "Sát cá chép vàng"
+    },
+    {
+      "num": 542,
+      "title": "Chiếu bóng cả thành"
+    },
+    {
+      "num": 543,
+      "title": "Thế như chẻ tre"
+    },
+    {
+      "num": 544,
+      "title": "Lén nhận cúng tế trái phép"
+    },
+    {
+      "num": 545,
+      "title": "Vật trấn tà còn sót lại"
+    },
+    {
+      "num": 546,
+      "title": "Trách nhiệm sai khiến quỷ"
+    },
+    {
+      "num": 547,
+      "title": "Ra sức vì nương nương"
+    },
+    {
+      "num": 548,
+      "title": "Vật chí tà"
+    },
+    {
+      "num": 549,
+      "title": "Tẩu Quỷ Đại Tróc Đao"
+    },
+    {
+      "num": 550,
+      "title": "Thế nào mới gọi là thể diện"
+    },
+    {
+      "num": 551,
+      "title": "Ý chỉ của quý nhân"
+    },
+    {
+      "num": 552,
+      "title": "Bức ra lá bài tẩy"
+    },
+    {
+      "num": 553,
+      "title": "Quan Châu Phủ Quân ba vạn ngạ quỷ"
+    },
+    {
+      "num": 554,
+      "title": "Nỗi tiếc của Sơn Quân"
+    },
+    {
+      "num": 555,
+      "title": "Ta phải vào thành"
+    },
+    {
+      "num": 556,
+      "title": "Trận chiến hay mài đao"
+    },
+    {
+      "num": 557,
+      "title": "Quân ngạ quỷ đến"
+    },
+    {
+      "num": 558,
+      "title": "Ân oán dây dưa"
+    },
+    {
+      "num": 559,
+      "title": "Lập đàn trấn quỷ"
+    },
+    {
+      "num": 560,
+      "title": "Thư cáo quỷ thần"
+    },
+    {
+      "num": 561,
+      "title": "Điểm Dậu Thuật"
+    },
+    {
+      "num": 562,
+      "title": "Đốt giết ngạ quỷ"
+    },
+    {
+      "num": 563,
+      "title": "Tướng quân nhân ma"
+    },
+    {
+      "num": 564,
+      "title": "Ngạ quỷ kiếm ăn"
+    },
+    {
+      "num": 565,
+      "title": "Lập đàn Minh Châu"
+    },
+    {
+      "num": 566,
+      "title": "Một lệnh bảy giết"
+    },
+    {
+      "num": 567,
+      "title": "Không giấu nữa"
+    },
+    {
+      "num": 568,
+      "title": "Hồng Đăng đè ngạ quỷ (hôm nay chỉ một chương)"
+    },
+    {
+      "num": 569,
+      "title": "Thần phủ Hồng Đăng"
+    },
+    {
+      "num": 570,
+      "title": "Tru sát nhân ma"
+    },
+    {
+      "num": 571,
+      "title": "Đại nghịch bất đạo"
+    },
+    {
+      "num": 572,
+      "title": "Chính là dân chân đất"
+    },
+    {
+      "num": 573,
+      "title": "Ngươi nhận nhầm người"
+    },
+    {
+      "num": 574,
+      "title": "Trấn Túy Phủ mở"
+    },
+    {
+      "num": 575,
+      "title": "Phá thần phá miếu hủy thân vàng"
+    },
+    {
+      "num": 576,
+      "title": "Đại công tử Mạnh gia"
+    },
+    {
+      "num": 577,
+      "title": "Tuyên lệnh trấn tà"
+    },
+    {
+      "num": 578,
+      "title": "Ác quỷ vào cờ"
+    },
+    {
+      "num": 579,
+      "title": "Thành tiên nhi"
+    },
+    {
+      "num": 580,
+      "title": "Mượn đầu người dùng một phen"
+    },
+    {
+      "num": 581,
+      "title": "Trọng lượng của Quan Châu"
+    },
+    {
+      "num": 582,
+      "title": "Thế lực của quân Bảo Lương"
+    },
+    {
+      "num": 583,
+      "title": "Ba cánh cửa phủ của Địa Qua Thiêu"
+    },
+    {
+      "num": 584,
+      "title": "Sổ Bách Quỷ"
+    },
+    {
+      "num": 585,
+      "title": "Những cái đầu người lăn lông lốc"
+    },
+    {
+      "num": 586,
+      "title": "Giết quỷ, ăn khí"
+    },
+    {
+      "num": 587,
+      "title": "Tiền chuộc thân"
+    },
+    {
+      "num": 588,
+      "title": "Đến tận cửa giết người"
+    },
+    {
+      "num": 589,
+      "title": "Bốn mục tiêu lớn"
+    },
+    {
+      "num": 590,
+      "title": "Báu vật âm phủ"
+    },
+    {
+      "num": 591,
+      "title": "Công thần"
+    },
+    {
+      "num": 592,
+      "title": "Thiếp anh hùng Qua Châu"
+    },
+    {
+      "num": 593,
+      "title": "Nền móng của mười họ lớn"
+    },
+    {
+      "num": 594,
+      "title": "Đại tự tại đệ nhất thiên hạ"
+    },
+    {
+      "num": 595,
+      "title": "Người làm phép xem cổ trùng (Hồi 1)"
+    },
+    {
+      "num": 596,
+      "title": "Miếu thần rắn (canh hai)"
+    },
+    {
+      "num": 597,
+      "title": "Một ngụm tiên khí (Canh ba)"
+    },
+    {
+      "num": 598,
+      "title": "Người chuyển sinh gọi nhau"
+    },
+    {
+      "num": 599,
+      "title": "Mỗi người trổ tài"
+    },
+    {
+      "num": 600,
+      "title": "Ngày thu mạng"
+    },
+    {
+      "num": 601,
+      "title": "Đường quan trừ tà"
+    },
+    {
+      "num": 602,
+      "title": "Tiểu Bộ Khoái Tẩu Quỷ"
+    },
+    {
+      "num": 603,
+      "title": "Giờ Tý đã đến"
+    },
+    {
+      "num": 604,
+      "title": "Yêu Tinh Già Nhà Họ Nghiêm"
+    },
+    {
+      "num": 605,
+      "title": "Hung uy của Nghiêm gia"
+    },
+    {
+      "num": 606,
+      "title": "Nhà lớn của kẻ gây họa"
+    },
+    {
+      "num": 607,
+      "title": "Sát khí cuồn cuộn"
+    },
+    {
+      "num": 608,
+      "title": "Nghiêm gia tiêu đời"
+    },
+    {
+      "num": 609,
+      "title": "Giếng Hóa Rồng"
+    },
+    {
+      "num": 610,
+      "title": "Thi thể mang thánh chỉ"
+    },
+    {
+      "num": 611,
+      "title": "Không thích giết người, Rượu Khỉ Nhi"
+    },
+    {
+      "num": 612,
+      "title": "Qua Châu trở nên nhẹ hơn"
+    },
+    {
+      "num": 613,
+      "title": "Thói quen kỳ quặc của người chuyển sinh"
+    },
+    {
+      "num": 614,
+      "title": "Ban ngày phi thăng"
+    },
+    {
+      "num": 615,
+      "title": "Con dấu vô tự của Thiên Công"
+    },
+    {
+      "num": 616,
+      "title": "Nửa Ấn Trấn Tiên Nhân"
+    },
+    {
+      "num": 617,
+      "title": "Cái tên Trấn Tà Phủ"
+    },
+    {
+      "num": 618,
+      "title": "Thần Thủ Triệu, Giáng Đầu Trần"
+    },
+    {
+      "num": 619,
+      "title": "Gương Chiếu Yêu"
+    },
+    {
+      "num": 620,
+      "title": "Nhà họ Trương, dòng dõi quý nhân"
+    },
+    {
+      "num": 621,
+      "title": "Chào mọi người nhé"
+    },
+    {
+      "num": 622,
+      "title": "Thuật lấy một người địch cả nước"
+    },
+    {
+      "num": 623,
+      "title": "Cuộc Đại Thanh Trừng Lần Thứ Hai"
+    },
+    {
+      "num": 624,
+      "title": "Ưu tiên hàng đầu của người chuyển sinh"
+    },
+    {
+      "num": 625,
+      "title": "Hắn là người đáng tin cậy"
+    },
+    {
+      "num": 626,
+      "title": "Lén vào thành Vong Tử"
+    },
+    {
+      "num": 627,
+      "title": "Địa thư, Thiên thư"
+    },
+    {
+      "num": 628,
+      "title": "Trăm Quỷ Đến Đàn"
+    },
+    {
+      "num": 629,
+      "title": "Uy phong của Nhị Oa Đầu"
+    },
+    {
+      "num": 630,
+      "title": "Sai dịch âm phủ"
+    },
+    {
+      "num": 631,
+      "title": "Cửa Âm Phủ Mở Ra"
+    },
+    {
+      "num": 632,
+      "title": "Chém dưa thái rau"
+    },
+    {
+      "num": 633,
+      "title": "Quỷ vương bụng lớn"
+    },
+    {
+      "num": 634,
+      "title": "Tay lão luyện chốn âm phủ"
+    },
+    {
+      "num": 635,
+      "title": "Thôn người sống trong âm phủ"
+    },
+    {
+      "num": 636,
+      "title": "Kẻ phản bội trong đám người chuyển sinh"
+    },
+    {
+      "num": 637,
+      "title": "Bị dồn đến mức này rồi (canh một)"
+    },
+    {
+      "num": 638,
+      "title": "Tuyệt kỹ nhà họ Triệu (Hai)"
+    },
+    {
+      "num": 639,
+      "title": "Đại Uy Sư Công (ba canh)"
+    },
+    {
+      "num": 640,
+      "title": "Ba lá bùa"
+    },
+    {
+      "num": 641,
+      "title": "Tuyệt kỹ nhà họ Triệu"
+    },
+    {
+      "num": 642,
+      "title": "Thành trong thành của Uổng Tử Thành"
+    },
+    {
+      "num": 643,
+      "title": "Người chuyển sinh gặp nhau"
+    },
+    {
+      "num": 644,
+      "title": "Móc nối âm mạch, đài giáng thần"
+    },
+    {
+      "num": 645,
+      "title": "Thần tiên giáng trần"
+    },
+    {
+      "num": 646,
+      "title": "Vạn Mũi Tên Xuyên Tim"
+    },
+    {
+      "num": 647,
+      "title": "Đại La Pháp Giáo"
+    },
+    {
+      "num": 648,
+      "title": "Chuyển Sinh Thành Tiên"
+    },
+    {
+      "num": 649,
+      "title": "Tiểu thư nhà họ Chu"
+    },
+    {
+      "num": 650,
+      "title": "Đại Uy Sư Công"
+    },
+    {
+      "num": 651,
+      "title": "Chu gia trộm pháp"
+    },
+    {
+      "num": 652,
+      "title": "Miệng máu nuốt ác quỷ"
+    },
+    {
+      "num": 653,
+      "title": "Luyện hóa khí tím, đưa vào linh miếu"
+    },
+    {
+      "num": 654,
+      "title": "Hai mươi năm, bảy mũi tên"
+    },
+    {
+      "num": 655,
+      "title": "Mười pháp môn Hại Thủ"
+    },
+    {
+      "num": 656,
+      "title": "Âm phủ khai thiên"
+    },
+    {
+      "num": 657,
+      "title": "Sư phụ trong bình"
+    },
+    {
+      "num": 658,
+      "title": "Oan nghiệt phản phệ"
+    },
+    {
+      "num": 659,
+      "title": "Đinh người sống"
+    },
+    {
+      "num": 660,
+      "title": "Một bụng oán hận"
+    },
+    {
+      "num": 661,
+      "title": "Làm một trận (canh ba)"
+    },
+    {
+      "num": 662,
+      "title": "Một người trấn giữ cửa ải"
+    },
+    {
+      "num": 663,
+      "title": "Ông anh Nhị Oa"
+    },
+    {
+      "num": 664,
+      "title": "Tẩu Quỷ Lên Cầu"
+    },
+    {
+      "num": 665,
+      "title": "Người mà nhà họ Mạnh không thể đắc tội"
+    },
+    {
+      "num": 666,
+      "title": "Sổ Âm Phong"
+    },
+    {
+      "num": 667,
+      "title": "Hóa ra là hắn"
+    },
+    {
+      "num": 668,
+      "title": "Điên cuồng vét sạch Tử Thái Tuế"
+    },
+    {
+      "num": 669,
+      "title": "Người Tẩu Quỷ khắc Phụ Linh"
+    },
+    {
+      "num": 670,
+      "title": "Lão Nhân Ngũ Khuyết"
+    },
+    {
+      "num": 671,
+      "title": "Một mũi tên phá long huyệt"
+    },
+    {
+      "num": 672,
+      "title": "Mối thù mới, nợ cũ"
+    },
+    {
+      "num": 673,
+      "title": "Xin mời Trấn Tà Phủ"
+    },
+    {
+      "num": 674,
+      "title": "Trấn Tà Phủ mở cửa"
+    },
+    {
+      "num": 675,
+      "title": "Một giản nện lão tổ"
+    },
+    {
+      "num": 676,
+      "title": "Uy lực của mũi tên thứ bảy"
+    },
+    {
+      "num": 677,
+      "title": "Nỗi oan ở Quan Châu"
+    },
+    {
+      "num": 678,
+      "title": "Trọng nghĩa khí, Địa Qua Thiêu"
+    },
+    {
+      "num": 679,
+      "title": "Dưới đáy thành Quỷ Chết Oan"
+    },
+    {
+      "num": 680,
+      "title": "Nhà họ Lý trong hang động"
+    },
+    {
+      "num": 681,
+      "title": "Tổ tiên và hỏa đàn"
+    },
+    {
+      "num": 682,
+      "title": "Từ Đường Mười Họ Lớn"
+    },
+    {
+      "num": 683,
+      "title": "Số kiếp thiên tai"
+    },
+    {
+      "num": 684,
+      "title": "Cá Rồng Cùng Trỗi Dậy"
+    },
+    {
+      "num": 685,
+      "title": "Ta thật sự là"
+    },
+    {
+      "num": 686,
+      "title": "Thế nào là Tử Thái Tuế"
+    },
+    {
+      "num": 687,
+      "title": "Nhân vật có máu mặt"
+    },
+    {
+      "num": 688,
+      "title": "Đại sự tế núi"
+    },
+    {
+      "num": 689,
+      "title": "Chuông gọt mệnh thêm thọ (canh một)"
+    },
+    {
+      "num": 690,
+      "title": "Mười họ lớn thăng tiên (canh hai)"
+    },
+    {
+      "num": 691,
+      "title": "Thắp hương dẫn tai họa (canh ba cầu phiếu)"
+    },
+    {
+      "num": 692,
+      "title": "Mệnh môn của Hồ gia"
+    },
+    {
+      "num": 693,
+      "title": "Oán của Nhị Gia"
+    },
+    {
+      "num": 694,
+      "title": "Cố chiếm danh phận"
+    },
+    {
+      "num": 695,
+      "title": "Còn ra thể thống gì?"
+    },
+    {
+      "num": 696,
+      "title": "Thuật không bóng"
+    },
+    {
+      "num": 697,
+      "title": "Đi hố lửa"
+    },
+    {
+      "num": 698,
+      "title": "Thân phận của Sơn Quân (Phần 3)"
+    },
+    {
+      "num": 699,
+      "title": "Nỗi oán hận của người trong thôn"
+    },
+    {
+      "num": 700,
+      "title": "Xuất hiện Thánh Nhân"
+    },
+    {
+      "num": 701,
+      "title": "Tai Họa"
+    },
+    {
+      "num": 702,
+      "title": "Mời thần xuống núi"
+    },
+    {
+      "num": 703,
+      "title": "Một sáng, hai tối"
+    },
+    {
+      "num": 704,
+      "title": "Tế lễ thiên hạ"
+    },
+    {
+      "num": 705,
+      "title": "Mời Tai Ương, Tiễn Tai Ương (Canh một)"
+    },
+    {
+      "num": 706,
+      "title": "Người đến khuyên can (Hồi 2)"
+    },
+    {
+      "num": 707,
+      "title": "Giúp ngươi một tay (Canh ba)"
+    },
+    {
+      "num": 708,
+      "title": "Đại Tróc Đao Cao Nghĩa Trấn Tà"
+    },
+    {
+      "num": 709,
+      "title": "Một tai họa vừa sinh, tai họa thứ hai đã nổi lên"
+    },
+    {
+      "num": 710,
+      "title": "Mười Hai Đường Tai Họa"
+    },
+    {
+      "num": 711,
+      "title": "Lễ tế núi, mời thần"
+    },
+    {
+      "num": 712,
+      "title": "Nhị Gia đánh tai họa"
+    },
+    {
+      "num": 713,
+      "title": "Vị thần mới"
+    },
+    {
+      "num": 714,
+      "title": "Không Thu Được Tai Họa"
+    },
+    {
+      "num": 715,
+      "title": "Lưỡi đao nhuốm máu"
+    },
+    {
+      "num": 716,
+      "title": "Phụ Linh Tẩu Quỷ"
+    },
+    {
+      "num": 717,
+      "title": "108 Giáp Vàng Rời Núi Âm"
+    },
+    {
+      "num": 718,
+      "title": "Người Thủ Tuế Đấu Với Người Gánh Linh"
+    },
+    {
+      "num": 719,
+      "title": "Mệnh Trời Thọ Xương"
+    },
+    {
+      "num": 720,
+      "title": "Cùng quỳ lạy trên cầu"
+    },
+    {
+      "num": 721,
+      "title": "Người chuyển sinh cướp cầu"
+    },
+    {
+      "num": 722,
+      "title": "Mệnh tốt nhất"
+    },
+    {
+      "num": 723,
+      "title": "Vật gây tai họa đòi nợ"
+    },
+    {
+      "num": 724,
+      "title": "Một nhà họ Hồ, một nhà họ Mạnh"
+    },
+    {
+      "num": 725,
+      "title": "Quốc sư Động Huyền"
+    },
+    {
+      "num": 726,
+      "title": "Tất Cả Đều Không Quan Trọng"
+    },
+    {
+      "num": 727,
+      "title": "Vũ Khí Diệt Tà"
+    },
+    {
+      "num": 728,
+      "title": "Người trong vò"
+    },
+    {
+      "num": 729,
+      "title": "Người Chủ Trì Lễ Tế Đời Thứ Tư"
+    },
+    {
+      "num": 730,
+      "title": "Đại hội Đại La"
+    },
+    {
+      "num": 732,
+      "title": "Đỡ quan tài đi về phương Bắc"
+    },
+    {
+      "num": 733,
+      "title": "Im lặng đáp lời"
+    },
+    {
+      "num": 734,
+      "title": "Ba giai đoạn"
+    },
+    {
+      "num": 735,
+      "title": "Đại Đạo Nhân Gian"
+    },
+    {
+      "num": 736,
+      "title": "Giết thân đoạt mệnh"
+    },
+    {
+      "num": 737,
+      "title": "Ba cái bóng"
+    },
+    {
+      "num": 738,
+      "title": "Quỷ lao bệnh cưới vợ (Thêm chương cầu phiếu)"
+    },
+    {
+      "num": 739,
+      "title": "Mật danh Nữ Nhi Hồng (Thêm chương, cầu phiếu)"
+    },
+    {
+      "num": 740,
+      "title": "Tranh mệnh số với ông trời (Ba canh) Từ trước đến nay, hắn chưa từng gặp phải tình cảnh hiểm nghèo thế này. Hai bản lĩnh lớn nhất trên người, vậy mà lại bị áp chế cùng một lúc, chẳng hề báo trước. Trấn Túy Phủ là vì đối phương đảo lộn phương vị của mười môn, khiến hắn không thể gọi tới."
+    },
+    {
+      "num": 741,
+      "title": "Nén hương thứ tư (Bốn canh cầu nguyệt phiếu)"
+    },
+    {
+      "num": 742,
+      "title": "Yêu Trời Quỷ Đất"
+    },
+    {
+      "num": 743,
+      "title": "Trăm Người Gặp Tai Ương"
+    },
+    {
+      "num": 744,
+      "title": "Gió sấm hiện hình tai"
+    },
+    {
+      "num": 745,
+      "title": "Một mình gánh trăm mạng (ngày cuối rút thăm khi bỏ phiếu tháng)"
+    },
+    {
+      "num": 746,
+      "title": "Thân phận Hồ gia"
+    },
+    {
+      "num": 747,
+      "title": "Nén hương thứ năm"
+    },
+    {
+      "num": 748,
+      "title": "Vật gây tai họa quấn thân"
+    },
+    {
+      "num": 749,
+      "title": "Ca người rau"
+    },
+    {
+      "num": 750,
+      "title": "Giết người như ngóe"
+    },
+    {
+      "num": 751,
+      "title": "Chính đạo thủ tuế"
+    },
+    {
+      "num": 752,
+      "title": "Hỏi mệnh nơi sinh tử"
+    },
+    {
+      "num": 753,
+      "title": "Chủ động bày cục"
+    },
+    {
+      "num": 754,
+      "title": "Cưỡng xem Sinh Tử Bộ"
+    },
+    {
+      "num": 755,
+      "title": "Hai mệnh quấn thân"
+    },
+    {
+      "num": 756,
+      "title": "Hai cờ hiệu quán rượu lấp nhân quả"
+    },
+    {
+      "num": 757,
+      "title": "Pháp của quá khứ"
+    },
+    {
+      "num": 758,
+      "title": "Chỉ là một mệnh"
+    },
+    {
+      "num": 759,
+      "title": "Cưỡng sửa Sinh Tử Bộ"
+    },
+    {
+      "num": 760,
+      "title": "Giang hồ thảo mãng"
+    },
+    {
+      "num": 761,
+      "title": "Người làm mối vẫn phải có"
+    },
+    {
+      "num": 762,
+      "title": "Tự nguyện vào cục"
+    },
+    {
+      "num": 763,
+      "title": "Lên kinh đấu pháp"
+    },
+    {
+      "num": 764,
+      "title": "Họ Hồ trấn tà về kinh"
+    },
+    {
+      "num": 765,
+      "title": "Cơ nghiệp Hồ gia"
+    },
+    {
+      "num": 766,
+      "title": "Sáu mươi bốn người khiêng đòn"
+    },
+    {
+      "num": 767,
+      "title": "Bà bà Hồ gia"
+    },
+    {
+      "num": 768,
+      "title": "Chuyện cũ Hồ gia"
+    },
+    {
+      "num": 769,
+      "title": "Nhà cực giàu"
+    },
+    {
+      "num": 770,
+      "title": "Thượng Kinh thành quỷ"
+    },
+    {
+      "num": 771,
+      "title": "con cháu Thập Tính (hôm nay bù chương)"
+    },
+    {
+      "num": 772,
+      "title": "Khiến người chết sống lại, thịt mọc trên xương trắng"
+    },
+    {
+      "num": 773,
+      "title": "Thành bất tử"
+    },
+    {
+      "num": 774,
+      "title": "Thành thần tiên không chết không thương"
+    },
+    {
+      "num": 775,
+      "title": "Dựng một đại cục"
+    },
+    {
+      "num": 776,
+      "title": "Kế sách cứu đời"
+    },
+    {
+      "num": 777,
+      "title": "Bất tử Bạch Ngọc Kinh"
+    },
+    {
+      "num": 778,
+      "title": "Thủ đoạn thông thiên (bốn nghìn chữ)"
+    },
+    {
+      "num": 779,
+      "title": "Mượn mệnh mời đàn"
+    },
+    {
+      "num": 780,
+      "title": "Vạn pháp không dính"
+    },
+    {
+      "num": 781,
+      "title": "Ba cảnh giới lên cầu"
+    },
+    {
+      "num": 782,
+      "title": "Mẫu thức tẩu quỷ"
+    },
+    {
+      "num": 783,
+      "title": "Binh mã khó đi"
+    },
+    {
+      "num": 784,
+      "title": "Minh Châu Nhị Oa Đầu"
+    },
+    {
+      "num": 785,
+      "title": "Minh Châu mượn binh"
+    },
+    {
+      "num": 786,
+      "title": "Cậu cả nhà họ chính tẩu quỷ"
+    },
+    {
+      "num": 787,
+      "title": "Pháp phi thần"
+    },
+    {
+      "num": 788,
+      "title": "lão tổ tông Mạnh gia"
+    },
+    {
+      "num": 789,
+      "title": "Trả lại con gái cho ngươi"
+    },
+    {
+      "num": 790,
+      "title": "Lò đan huyết nhục"
+    },
+    {
+      "num": 791,
+      "title": "Tiền giấy mua mạng"
+    },
+    {
+      "num": 792,
+      "title": "Mây giấy đầy trời"
+    },
+    {
+      "num": 793,
+      "title": "Cao thủ vu môn"
+    },
+    {
+      "num": 794,
+      "title": "Thuật mở trời"
+    },
+    {
+      "num": 795,
+      "title": "Mười nén nhang (bốn nghìn chữ)"
+    },
+    {
+      "num": 796,
+      "title": "Thiên lôi địa hỏa (rút thưởng bỏ phiếu tháng đang diễn ra)"
+    },
+    {
+      "num": 797,
+      "title": "Ba đầu sáu tay (bỏ phiếu tháng rút giải lớn nào)"
+    },
+    {
+      "num": 798,
+      "title": "Vạn pháp không thương (canh ba cầu phiếu!)"
+    },
+    {
+      "num": 799,
+      "title": "Ai là người nhà (hoạt động rút thưởng bỏ phiếu tháng đang diễn ra)"
+    },
+    {
+      "num": 800,
+      "title": "Quan hệ sư huynh đệ (hoạt động bỏ phiếu tháng rút thưởng PS5 đang diễn ra)"
+    },
+    {
+      "num": 801,
+      "title": "Ngoại truyện miễn phí xin phiếu tháng: Địa Qua Thiêu (bản miễn phí đầy đủ)"
+    },
+    {
+      "num": 802,
+      "title": "Ta là tà ma"
+    },
+    {
+      "num": 803,
+      "title": "Hóa thân Thái Tuế"
+    },
+    {
+      "num": 804,
+      "title": "Đại pháp hội tà ma (bốn nghìn chữ)"
+    },
+    {
+      "num": 805,
+      "title": "Pháp hội Trấn Tuế"
+    },
+    {
+      "num": 806,
+      "title": "Sổ nợ da người"
+    },
+    {
+      "num": 807,
+      "title": "Người chủ trì lễ tế lớn mười nén hương"
+    },
+    {
+      "num": 808,
+      "title": "Thần Phật đầy thành"
+    },
+    {
+      "num": 809,
+      "title": "Ác mộng của người chuyển sinh"
+    },
+    {
+      "num": 810,
+      "title": "Thiết Quan Âm"
+    },
+    {
+      "num": 811,
+      "title": "Nhà cũ bị trộm mất rồi (canh một)"
+    },
+    {
+      "num": 812,
+      "title": "Chúng ta là thần (canh hai)"
+    },
+    {
+      "num": 813,
+      "title": "Nỗi khổ hình phạt vĩnh viễn (canh ba)"
+    },
+    {
+      "num": 814,
+      "title": "Con đường của Lão Quân Mi"
+    },
+    {
+      "num": 815,
+      "title": "Đại tế La Thiên"
+    },
+    {
+      "num": 816,
+      "title": "Kêu gọi tất cả người chuyển sinh (năm nghìn chữ)"
+    },
+    {
+      "num": 817,
+      "title": "Đấu pháp thiên hạ (sáu nghìn chữ)"
+    },
+    {
+      "num": 818,
+      "title": "Lập đại nguyện, phong Minh Vương (sáu nghìn chữ)"
+    },
+    {
+      "num": 819,
+      "title": "818~820"
+    },
+    {
+      "num": 820,
+      "title": "Đốt hồ nấu giao (năm nghìn chữ)"
+    },
+    {
+      "num": 821,
+      "title": "822~823"
+    },
+    {
+      "num": 822,
+      "title": "Hai quả cân"
+    },
+    {
+      "num": 823,
+      "title": "Năm quả cân đá"
+    },
+    {
+      "num": 824,
+      "title": "Quân hồ lô Mật Vân"
+    },
+    {
+      "num": 825,
+      "title": "Kẻ điên phá pháp, đại tướng kim trấp"
+    },
+    {
+      "num": 826,
+      "title": "Quyết chiến Quan Mãnh Hổ"
+    },
+    {
+      "num": 827,
+      "title": "Đại trận đầu người"
+    },
+    {
+      "num": 828,
+      "title": "Bà tổ nhỏ Địa Qua Thiêu"
+    },
+    {
+      "num": 829,
+      "title": "Chỗ dựa của Địa Qua Thiêu"
+    },
+    {
+      "num": 830,
+      "title": "Bà lão Lý gia"
+    },
+    {
+      "num": 831,
+      "title": "Năng lực về quê"
+    },
+    {
+      "num": 832,
+      "title": "Huyết Phù Đồ"
+    },
+    {
+      "num": 833,
+      "title": "Gà gáy đón trời sáng"
+    },
+    {
+      "num": 834,
+      "title": "Sát thần vào ao máu"
+    },
+    {
+      "num": 835,
+      "title": "Lấy giết dừng nghiệt ao máu nhơ"
+    },
+    {
+      "num": 836,
+      "title": "Tướng quân đồ người"
+    },
+    {
+      "num": 837,
+      "title": "Mẫu thức Lý gia, giếng cũ gọi tên"
+    },
+    {
+      "num": 838,
+      "title": "Người phát sát khí, trời long đất lở"
+    },
+    {
+      "num": 839,
+      "title": "Giết chuột lớn, cứu người sống"
+    },
+    {
+      "num": 840,
+      "title": "Cướp bóc, tàn sát nổi lên nhân gian"
+    },
+    {
+      "num": 841,
+      "title": "Cảnh giới về quê"
+    },
+    {
+      "num": 842,
+      "title": "Mười đế quỷ trong Minh Điện"
+    },
+    {
+      "num": 843,
+      "title": "Câu kết đế quỷ (sáu nghìn chữ)"
+    },
+    {
+      "num": 844,
+      "title": "Ba cảnh về quê, Minh Điện gửi mộng"
+    },
+    {
+      "num": 845,
+      "title": "Thân vào Minh Điện chém đế quỷ"
+    },
+    {
+      "num": 846,
+      "title": "Ta dẫn khí tím về nhân gian"
+    },
+    {
+      "num": 847,
+      "title": "Đao chém điện thứ mười"
+    },
+    {
+      "num": 848,
+      "title": "Quỷ vương bụng lớn ăn Minh Điện"
+    },
+    {
+      "num": 849,
+      "title": "Năm kiếp sát nhân gian"
+    },
+    {
+      "num": 850,
+      "title": "Tướng phi thi"
+    },
+    {
+      "num": 851,
+      "title": "Trời không cho ta sống, ta cùng trời chết chung"
+    },
+    {
+      "num": 852,
+      "title": "Muôn dân hóa oán, oán khí ngập trời"
+    },
+    {
+      "num": 853,
+      "title": "Danh của một đao"
+    },
+    {
+      "num": 854,
+      "title": "Cao thủ bốn phương xuất hiện"
+    },
+    {
+      "num": 855,
+      "title": "Một tiền đè trăm trò (sáu nghìn chữ cầu phiếu tháng)"
+    },
+    {
+      "num": 856,
+      "title": "Mở mắt cho muôn dân (lại cầu thêm lần nữa)"
+    },
+    {
+      "num": 857,
+      "title": "Hầu Nhi Tửu vào núi"
+    },
+    {
+      "num": 858,
+      "title": "Mãng xà lớn trở mình, giết người như bùn"
+    },
+    {
+      "num": 859,
+      "title": "Đao chém tượng đất phá trời cũ"
+    },
+    {
+      "num": 860,
+      "title": "Trả thần cho dân"
+    },
+    {
+      "num": 861,
+      "title": "Năm Giáp Tý, thiên hạ đại cát"
+    },
+    {
+      "num": 862,
+      "title": "Mệnh số nặng nhất, chủ Trấn Túy Hồ Gia"
+    },
+    {
+      "num": 863,
+      "title": "Lòng thành thật"
+    },
+    {
+      "num": 864,
+      "title": "Thời cơ đã đến, thiên mệnh sớm về"
+    },
+    {
+      "num": 865,
+      "title": "Tám cảnh về một"
+    },
+    {
+      "num": 866,
+      "title": "Bước ra bước ấy"
+    },
+    {
+      "num": 867,
+      "title": "Một giấc mộng vạn dặm, kiếm chém Thái Tuế"
+    },
+    {
+      "num": 868,
+      "title": "Chiến tranh với Thái Tuế"
+    },
+    {
+      "num": 869,
+      "title": "Cuối Thái Tuế, đầu luân hồi"
+    },
+    {
+      "num": 870,
+      "title": "Ngoại truyện một chương"
+    },
+    {
+      "num": 871,
+      "title": "Ngoại truyện hai (cập nhật miễn phí, xin vé tháng nào!)"
+    },
+    {
+      "num": 872,
+      "title": "Ngoại truyện ba (cập nhật miễn phí xin vé tháng nào!)"
+    },
+    {
+      "num": 873,
+      "title": "Ngoại truyện bốn Chúc mừng năm mới"
+    }
+  ],
+  "slug": "hoang_hon_phan_gioi",
+  "title": "Hoàng Hôn Phân Giới",
+  "synopsis": "Hồ Ma tỉnh lại trong một gian nhà âm u dán đầy giấy bùa, hai vai bị móc sắt xuyên qua xương bả vai, đêm đêm bị bà lão kỳ quái niệm chú hành hạ rồi cho ăn thịt lạ. Thế giới này là nơi hoàng hôn buông xuống, tà ma quỷ dị rình rập khắp thôn làng, còn người sống chỉ còn biết dựa vào pháp môn dân gian để giữ mạng. Không có tông môn hiển hách hay thiên tài khí vận, chỉ có những quy củ âm trầm, những điều cấm kỵ không ai dám phạm và một kẻ xuyên không phải học cách sống sót giữa ranh giới người và quỷ. Càng đi sâu vào màn đêm, Hồ Ma càng nhận ra thứ đáng sợ nhất chưa chắc đã là tà ma ngoài kia.",
+  "author": "Hắc Sơn Lão Quỷ",
+  "coverColor": "#7a3b2e"
+}
