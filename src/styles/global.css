@@ -269,9 +269,7 @@
     background: none;
     border: 0;
     -webkit-tap-highlight-color: transparent;
-    /* no filter here: a filter on the animated parent forces a full repaint every frame (choppy Safari "Listen to Page") */
-    will-change: transform;
-    animation: float-bob 2.4s ease-in-out infinite;
+    /* static on purpose: looping animations here made Safari "Listen to Page" choppy */
 
     &:active {
       transform: scale(0.92);
@@ -293,8 +291,6 @@
     color: #fff;
     font-size: 0.75rem;
     font-weight: 700;
-    will-change: transform, opacity;
-    animation: float-pulse 1.2s ease-in-out infinite;
   }
   .float-next-char {
     width: 8.5rem;
@@ -303,13 +299,5 @@
     /* white character: add a dark outline so it reads on light backgrounds */
     filter: drop-shadow(0 0 1px #3a3a3a) drop-shadow(0 0 2px #3a3a3a)
       drop-shadow(0 4px 8px rgba(20, 20, 19, 0.3));
-  }
-  @keyframes float-bob {
-    0%, 100% { transform: translateY(0) rotate(-3deg); }
-    50% { transform: translateY(-10px) rotate(3deg); }
-  }
-  @keyframes float-pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.6; transform: scale(1.1); }
   }
 }
