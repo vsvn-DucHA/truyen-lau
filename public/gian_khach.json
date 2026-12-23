@@ -1,0 +1,3818 @@
+{
+  "totalChapters": 952,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Cuộc tuần hành trên phố Chung Lâu"
+    },
+    {
+      "num": 2,
+      "title": "Phía sau một trăm thiếu niên áo đen"
+    },
+    {
+      "num": 3,
+      "title": "Hắn cô đơn hơn pháo hoa"
+    },
+    {
+      "num": 4,
+      "title": "Chiếc mũ này, không che nổi mặt cậu"
+    },
+    {
+      "num": 5,
+      "title": "Một ngón tay trong gió đêm"
+    },
+    {
+      "num": 6,
+      "title": "Hắn không phải đặc vụ"
+    },
+    {
+      "num": 7,
+      "title": "Hắn là thiên tài mà chính hắn không biết"
+    },
+    {
+      "num": 8,
+      "title": "Cuộc sống ở hầm mỏ bỏ hoang"
+    },
+    {
+      "num": 9,
+      "title": "Con bò đực phẫn nộ"
+    },
+    {
+      "num": 10,
+      "title": "Sắc chiều như máu"
+    },
+    {
+      "num": 11,
+      "title": "Cỗ máy đầu tiên được rèn thành như thế nào"
+    },
+    {
+      "num": 12,
+      "title": "Điệu nhảy cứng nhắc"
+    },
+    {
+      "num": 13,
+      "title": "Bức màn từ từ kéo ra"
+    },
+    {
+      "num": 14,
+      "title": "Hành trình của một vật chứng (thượng)"
+    },
+    {
+      "num": 15,
+      "title": "Hành trình của một vật chứng (hạ)"
+    },
+    {
+      "num": 16,
+      "title": "Ý chí của nhân vật lớn"
+    },
+    {
+      "num": 17,
+      "title": "Khi đối mặt với họng súng"
+    },
+    {
+      "num": 18,
+      "title": "Sự im lặng của nhân vật nhỏ"
+    },
+    {
+      "num": 19,
+      "title": "Nhân vật nhỏ còn có sự kiên trì và nắm đấm"
+    },
+    {
+      "num": 20,
+      "title": "Có nắm đấm thì phải ra quyền"
+    },
+    {
+      "num": 21,
+      "title": "Bốn phút mười hai giây"
+    },
+    {
+      "num": 22,
+      "title": "Hội hợp"
+    },
+    {
+      "num": 23,
+      "title": "Bí mật lớn và chiếc vòng tay nhỏ của ông chủ Phong"
+    },
+    {
+      "num": 24,
+      "title": "Sao trời biến đổi"
+    },
+    {
+      "num": 25,
+      "title": "Thân hổ rung lên"
+    },
+    {
+      "num": 26,
+      "title": "Bá vương tháo giáp"
+    },
+    {
+      "num": 27,
+      "title": "Ngón tay quyến rũ và ánh sao phẫn nộ"
+    },
+    {
+      "num": 28,
+      "title": "Vụ nổ lớn"
+    },
+    {
+      "num": 29,
+      "title": "Cổ Chung Hào"
+    },
+    {
+      "num": 30,
+      "title": "Tân sinh trong bão tố"
+    },
+    {
+      "num": 31,
+      "title": "Tình huống bất thường thứ bảy mươi hai"
+    },
+    {
+      "num": 32,
+      "title": "Kẻ bỏ ta mà đi"
+    },
+    {
+      "num": 33,
+      "title": "Kẻ làm loạn lòng ta"
+    },
+    {
+      "num": 34,
+      "title": "Cô bé trong ánh sao"
+    },
+    {
+      "num": 35,
+      "title": "Tiểu Tây Qua trốn nạn"
+    },
+    {
+      "num": 36,
+      "title": "Bụi lịch sử"
+    },
+    {
+      "num": 37,
+      "title": "Khao khát sửa cơ giáp"
+    },
+    {
+      "num": 38,
+      "title": "Thiên tài và kẻ ngốc"
+    },
+    {
+      "num": 39,
+      "title": "Lo âu của người Tây Lâm và bước đầu tiên của M02"
+    },
+    {
+      "num": 40,
+      "title": "Tìm thấy người trẻ tuổi"
+    },
+    {
+      "num": 41,
+      "title": "Vì sao tinh thần chính nghĩa không thể tràn lan?"
+    },
+    {
+      "num": 42,
+      "title": "Sự bùng nổ của thanh niên ba có"
+    },
+    {
+      "num": 43,
+      "title": "Uy lực một cú đá"
+    },
+    {
+      "num": 44,
+      "title": "Về chuyện Tu Thân quán và thực tập"
+    },
+    {
+      "num": 45,
+      "title": "Bi kịch của tuyết Thượng Lâm"
+    },
+    {
+      "num": 46,
+      "title": "Sân bay ngày đông"
+    },
+    {
+      "num": 47,
+      "title": "Chung gia và bánh quy cún con"
+    },
+    {
+      "num": 48,
+      "title": "Một màn kịch khi mới gặp nhau"
+    },
+    {
+      "num": 49,
+      "title": "Làm người gác cổng trong vườn Lê Hoa"
+    },
+    {
+      "num": 50,
+      "title": "Chúng ta đều là người có câu chuyện"
+    },
+    {
+      "num": 51,
+      "title": "Bạn bè"
+    },
+    {
+      "num": 52,
+      "title": "Đời người mặc kệ ba bảy (thượng)"
+    },
+    {
+      "num": 53,
+      "title": "Đời người mặc kệ ba bảy (trung)"
+    },
+    {
+      "num": 54,
+      "title": "Đời người mặc kệ ba bảy (hạ)"
+    },
+    {
+      "num": 55,
+      "title": "Thong thả ra tay (thượng)"
+    },
+    {
+      "num": 56,
+      "title": "Thong thả ra tay (hạ)"
+    },
+    {
+      "num": 57,
+      "title": "Đêm trò chuyện trong đồn cảnh sát, mười năm thật lòng"
+    },
+    {
+      "num": 58,
+      "title": "Thân phận thật sự của Thi công tử"
+    },
+    {
+      "num": 59,
+      "title": "George Carlin"
+    },
+    {
+      "num": 60,
+      "title": "Một đêm ở vườn lê sinh ngẩn ngơ"
+    },
+    {
+      "num": 61,
+      "title": "Phi đao của Hứa Nhạc"
+    },
+    {
+      "num": 62,
+      "title": "Một kẻ thất phu bên bờ hồ"
+    },
+    {
+      "num": 63,
+      "title": "Cái mầm của ngày sau"
+    },
+    {
+      "num": 64,
+      "title": "Cây lê khó chịu"
+    },
+    {
+      "num": 65,
+      "title": "Giáo sư Cận và khu H thư viện"
+    },
+    {
+      "num": 66,
+      "title": "Hai thanh niên mất ngủ (một)"
+    },
+    {
+      "num": 67,
+      "title": "Hai thanh niên mất ngủ (hai)"
+    },
+    {
+      "num": 68,
+      "title": "Hai thanh niên mất ngủ (ba)"
+    },
+    {
+      "num": 69,
+      "title": "Hai thanh niên mất ngủ (bốn)"
+    },
+    {
+      "num": 70,
+      "title": "Tiếng chuông Đông Lâm, khởi đầu của cỗ máy thứ nhất"
+    },
+    {
+      "num": 71,
+      "title": "Tiếng chuông Thượng Lâm, dây thần kinh thô"
+    },
+    {
+      "num": 72,
+      "title": "Tiếng chuông Thượng Lâm, tình người như giấy"
+    },
+    {
+      "num": 73,
+      "title": "Tiếng chuông Thượng Lâm, nàng sao có thể đẹp đến vậy"
+    },
+    {
+      "num": 74,
+      "title": "Tiếng chuông Thượng Lâm, một đêm trưởng thành"
+    },
+    {
+      "num": 75,
+      "title": "Tiếng chuông Thượng Lâm, nỗi lo của Thi công tử"
+    },
+    {
+      "num": 76,
+      "title": "Tiếng chuông Thượng Lâm, vở kịch nực cười về chuyện thất tình"
+    },
+    {
+      "num": 77,
+      "title": "Tiếng chuông Thượng Lâm, suy nghĩ của lũ bò đực"
+    },
+    {
+      "num": 78,
+      "title": "Tiếng chuông Thượng Lâm, đêm nay mưa lẫn tuyết"
+    },
+    {
+      "num": 79,
+      "title": "Tiếng chuông Thượng Lâm, lần đầu gặp Thai Chi Nguyên"
+    },
+    {
+      "num": 80,
+      "title": "Tiếng chuông Thượng Lâm, tổng thống trời sinh"
+    },
+    {
+      "num": 81,
+      "title": "Tiếng chuông Thượng Lâm, lễ trưởng thành (phần đầu)"
+    },
+    {
+      "num": 82,
+      "title": "Tiếng chuông Thượng Lâm, lễ trưởng thành (phần giữa)"
+    },
+    {
+      "num": 83,
+      "title": "Tiếng chuông Thượng Lâm, lễ trưởng thành (phần cuối)"
+    },
+    {
+      "num": 84,
+      "title": "Tiếng chuông Thượng Lâm, xin đừng quấy rầy niềm vui của tôi"
+    },
+    {
+      "num": 85,
+      "title": "Tiếng chuông Thượng Lâm, chiếc ô tô màu đen"
+    },
+    {
+      "num": 86,
+      "title": "Tiếng chuông Thượng Lâm, mặt trời"
+    },
+    {
+      "num": 87,
+      "title": "Tiếng chuông Thượng Lâm, đêm trước"
+    },
+    {
+      "num": 88,
+      "title": "Tiếng chuông Thượng Lâm, chấp nhận yêu cầu đối chiến?"
+    },
+    {
+      "num": 89,
+      "title": "Tiếng chuông Thượng Lâm, ngôn ngữ cơ giáp (phần đầu)"
+    },
+    {
+      "num": 90,
+      "title": "Tiếng chuông Thượng Lâm, ngôn ngữ cơ giáp (phần cuối)"
+    },
+    {
+      "num": 91,
+      "title": "Tiếng chuông Thượng Lâm, kẻ mạnh tự tin"
+    },
+    {
+      "num": 92,
+      "title": "Tiếng chuông Thượng Lâm, ôm bụng bỏ chạy (phần đầu)"
+    },
+    {
+      "num": 93,
+      "title": "Tiếng chuông Thượng Lâm, ôm bụng bỏ chạy (phần giữa)"
+    },
+    {
+      "num": 94,
+      "title": "Tiếng chuông Thượng Lâm, ôm bụng bỏ chạy (phần cuối)"
+    },
+    {
+      "num": 95,
+      "title": "Tiếng chuông Thượng Lâm, chấn động trong khuôn viên trường và nội tâm"
+    },
+    {
+      "num": 96,
+      "title": "Tiếng chuông Thượng Lâm, những người trẻ trong cửa hàng GU"
+    },
+    {
+      "num": 97,
+      "title": "Tiếng chuông Thượng Lâm, những gián điệp của quân phản chính phủ"
+    },
+    {
+      "num": 98,
+      "title": "Tiếng chuông Thượng Lâm, hắn từ trong núi đến"
+    },
+    {
+      "num": 99,
+      "title": "Tiếng chuông Thượng Lâm, xung đột trước vũ hội"
+    },
+    {
+      "num": 100,
+      "title": "Tiếng chuông Thượng Lâm, vũ hội lễ Song Nguyệt (phần đầu)"
+    },
+    {
+      "num": 101,
+      "title": "Tiếng chuông Thượng Lâm, vũ hội lễ Song Nguyệt (phần giữa)"
+    },
+    {
+      "num": 102,
+      "title": "Tiếng chuông Thượng Lâm, vũ hội lễ Song Nguyệt (phần cuối)"
+    },
+    {
+      "num": 103,
+      "title": "Tiếng chuông Thượng Lâm, dưới ánh trăng, em là của anh"
+    },
+    {
+      "num": 104,
+      "title": "Tiếng chuông Thượng Lâm, nhà họ Thai ấy"
+    },
+    {
+      "num": 105,
+      "title": "Tiếng chuông Thượng Lâm, Bảy đại gia tộc"
+    },
+    {
+      "num": 106,
+      "title": "Tiếng chuông Thượng Lâm, vinh dự"
+    },
+    {
+      "num": 107,
+      "title": "Tiếng chuông Thượng Lâm, cuộc trò chuyện ảnh hưởng toàn bộ Liên bang"
+    },
+    {
+      "num": 108,
+      "title": "Tiếng chuông Thượng Lâm, người trong cuộc của lịch sử"
+    },
+    {
+      "num": 109,
+      "title": "Tiếng chuông Thượng Lâm, chia tay trên tháp sắt"
+    },
+    {
+      "num": 110,
+      "title": "Tiếng chuông Thượng Lâm, quà năm mới"
+    },
+    {
+      "num": 111,
+      "title": "Tiếng chuông Thượng Lâm, kính tổng thống của chúng ta (xin phiếu tháng…"
+    },
+    {
+      "num": 112,
+      "title": "Tiếng chuông Thượng Lâm, câu chuyện về Giản Thủy Nhi"
+    },
+    {
+      "num": 113,
+      "title": "Tiếng chuông Thượng Lâm, tôi tới nghe buổi biểu diễn của nàng"
+    },
+    {
+      "num": 114,
+      "title": "Tiếng chuông Thượng Lâm, ám sát và hạt đá trắng"
+    },
+    {
+      "num": 115,
+      "title": "Tiếng chuông Thượng Lâm, rút lui khỏi nhà thi đấu"
+    },
+    {
+      "num": 116,
+      "title": "Tiếng chuông Thượng Lâm, cơ giáp đen phá tường xông ra!"
+    },
+    {
+      "num": 117,
+      "title": "Tiếng chuông Thượng Lâm, cỗ cơ giáp rách nát đáng đá này"
+    },
+    {
+      "num": 118,
+      "title": "Tiếng chuông Thượng Lâm, cối xay gió cũng phải run một tia"
+    },
+    {
+      "num": 119,
+      "title": "Tiếng chuông Thượng Lâm, thân tâm đều đến cảnh băng tuyết"
+    },
+    {
+      "num": 120,
+      "title": "Tiếng chuông Thượng Lâm, cơ giáp đến đường cùng"
+    },
+    {
+      "num": 121,
+      "title": "Tiếng chuông Thượng Lâm, ngài nghị viên"
+    },
+    {
+      "num": 122,
+      "title": "Tiếng chuông Thượng Lâm, điều tra vụ án"
+    },
+    {
+      "num": 123,
+      "title": "Chương 123"
+    },
+    {
+      "num": 124,
+      "title": "Tiếng chuông Thượng Lâm, liên lạc chủ động đến từ điều chưa biết"
+    },
+    {
+      "num": 125,
+      "title": "Tiếng chuông Thượng Lâm, cái bóng dưới quang huy Hiến chương（"
+    },
+    {
+      "num": 126,
+      "title": "Tiếng chuông Thượng Lâm, trong giấc mơ đen (, xin phiếu tháng!)"
+    },
+    {
+      "num": 127,
+      "title": "Tiếng chuông Thượng Lâm, ngôi sao lớn đã cứu tôi (……"
+    },
+    {
+      "num": 128,
+      "title": "Tiếng chuông Thượng Lâm, vô gian"
+    },
+    {
+      "num": 129,
+      "title": "Tiếng chuông Thượng Lâm, gió tuyết ở Lâm Hải (canh thứ tư"
+    },
+    {
+      "num": 130,
+      "title": "Tiếng chuông Thượng Lâm, hoa nở trong mắt"
+    },
+    {
+      "num": 131,
+      "title": "Tiếng chuông Thượng Lâm, bệnh nhân động kinh"
+    },
+    {
+      "num": 132,
+      "title": "Tiếng chuông Thượng Lâm, chẩn đoán và điều trị"
+    },
+    {
+      "num": 133,
+      "title": "Tiếng chuông Thượng Lâm, sản phẩm giả kém hại chết người?"
+    },
+    {
+      "num": 134,
+      "title": "Tiếng chuông Thượng Lâm, Nhị Thập Thất Bôi Tửu"
+    },
+    {
+      "num": 135,
+      "title": "Tiếng chuông Thượng Lâm, ngươi cũng giúp giúp một tay"
+    },
+    {
+      "num": 136,
+      "title": "Tiếng chuông Thượng Lâm, trở về Lâm Hải"
+    },
+    {
+      "num": 137,
+      "title": "Tiếng chuông Thượng Lâm, ai đang theo dõi ngươi?"
+    },
+    {
+      "num": 138,
+      "title": "Tiếng chuông Thượng Lâm, chiếc xe đua điên cuồng"
+    },
+    {
+      "num": 139,
+      "title": "Tiếng chuông Thượng Lâm, trốn chạy"
+    },
+    {
+      "num": 140,
+      "title": "Tiếng chuông Thượng Lâm, hai kẻ kỳ diệu"
+    },
+    {
+      "num": 141,
+      "title": "Tiếng chuông Thượng Lâm, mỗi người một con đường"
+    },
+    {
+      "num": 142,
+      "title": "Tiếng chuông Thượng Lâm, tưởng nhớ sự ra đi của một số người"
+    },
+    {
+      "num": 143,
+      "title": "Tiếng chuông Thượng Lâm, ảnh hưởng"
+    },
+    {
+      "num": 144,
+      "title": "Tiếng chuông Thượng Lâm, biển sao trời"
+    },
+    {
+      "num": 145,
+      "title": "Tiếng chuông Thượng Lâm, nơi có kim loại, liền có Quả Xác"
+    },
+    {
+      "num": 146,
+      "title": "Tiếng chuông Thượng Lâm, những điều gặp phải khi ứng tuyển"
+    },
+    {
+      "num": 147,
+      "title": "Tiếng chuông Thượng Lâm, khảo hạch"
+    },
+    {
+      "num": 148,
+      "title": "Tiếng chuông Thượng Lâm, đáp án"
+    },
+    {
+      "num": 149,
+      "title": "Tiếng chuông Thượng Lâm, ai là Hứa Nhạc?"
+    },
+    {
+      "num": 150,
+      "title": "Tiếng chuông Thượng Lâm, những việc hắn không biết (là phiếu tháng"
+    },
+    {
+      "num": 151,
+      "title": "Tiếng chuông Thượng Lâm, hoa sen đỏ"
+    },
+    {
+      "num": 152,
+      "title": "Tiếng chuông Thượng Lâm, Trâu gia có con gái mới lớn"
+    },
+    {
+      "num": 153,
+      "title": "Tiếng chuông Thượng Lâm, đừng ngông cuồng, ngông cuồng bị xe đâm"
+    },
+    {
+      "num": 154,
+      "title": "Tiếng chuông Thượng Lâm, quan hệ giữa thái độ và khí độ"
+    },
+    {
+      "num": 155,
+      "title": "Tiếng chuông Thượng Lâm, cuộc đàm phán về huyết mạch"
+    },
+    {
+      "num": 156,
+      "title": "Tiếng chuông Thượng Lâm, khác biệt giữa nhiệt huyết và máu chó"
+    },
+    {
+      "num": 157,
+      "title": "Tiếng chuông Thượng Lâm, cuộc sống ở viện nghiên cứu"
+    },
+    {
+      "num": 158,
+      "title": "Tiếng chuông Thượng Lâm, núi báu ở trước mặt"
+    },
+    {
+      "num": 159,
+      "title": "Tiếng chuông Thượng Lâm, nhị gia và nhị tẩu"
+    },
+    {
+      "num": 160,
+      "title": "Tiếng chuông Thượng Lâm, quán trà"
+    },
+    {
+      "num": 161,
+      "title": "Tiếng chuông Thượng Lâm, hoa rừng tàn, sắc xuân phai"
+    },
+    {
+      "num": 162,
+      "title": "Tiếng chuông Thượng Lâm, phòng thí nghiệm của tôi... (phần trên)"
+    },
+    {
+      "num": 163,
+      "title": "Tiếng chuông Thượng Lâm, phòng thí nghiệm của tôi... (phần giữa)"
+    },
+    {
+      "num": 164,
+      "title": "Tiếng chuông Thượng Lâm, phòng thí nghiệm của tôi... (phần dưới)"
+    },
+    {
+      "num": 165,
+      "title": "Tiếng chuông Thượng Lâm, cơ hội"
+    },
+    {
+      "num": 166,
+      "title": "Tiếng chuông Thượng Lâm, Lâm Viên"
+    },
+    {
+      "num": 167,
+      "title": "Tiếng chuông Thượng Lâm, con cháu Lợi gia, Lý Phong Tử"
+    },
+    {
+      "num": 168,
+      "title": "Tiếng chuông Thượng Lâm, dao trong ngực, máu giữa răng"
+    },
+    {
+      "num": 169,
+      "title": "Tiếng chuông Thượng Lâm, cuộc sống"
+    },
+    {
+      "num": 170,
+      "title": "Tiếng chuông Thượng Lâm, là một mớ bòng bong (đầu tháng xin phiếu tháng!"
+    },
+    {
+      "num": 171,
+      "title": "Tiếng chuông Thượng Lâm, tương lai không thể đo"
+    },
+    {
+      "num": 172,
+      "title": "Tiếng chuông Thượng Lâm, đã đi"
+    },
+    {
+      "num": 173,
+      "title": "Tiếng chuông Thượng Lâm, việc sau khi mất"
+    },
+    {
+      "num": 174,
+      "title": "Tiếng chuông Thượng Lâm, vũ trụ không có chuyện đạo lý"
+    },
+    {
+      "num": 175,
+      "title": "Tiếng chuông Thượng Lâm, lễ tang"
+    },
+    {
+      "num": 176,
+      "title": "Tiếng chuông Thượng Lâm, gánh tội thay"
+    },
+    {
+      "num": 177,
+      "title": "Tiếng chuông Thượng Lâm, đoạn nhỏ"
+    },
+    {
+      "num": 178,
+      "title": "Tiếng chuông Thượng Lâm, ánh dao trên đường Hổ Sơn (thượng)"
+    },
+    {
+      "num": 179,
+      "title": "Tiếng chuông Thượng Lâm, ánh dao trên đường Hổ Sơn (trung)"
+    },
+    {
+      "num": 180,
+      "title": "Tiếng chuông Thượng Lâm, ánh dao trên đường Hổ Sơn (hạ)"
+    },
+    {
+      "num": 181,
+      "title": "Tiếng chuông Thượng Lâm, đêm thăm Thanh Đằng Viên"
+    },
+    {
+      "num": 182,
+      "title": "Tiếng chuông Thượng Lâm, ánh sáng xanh"
+    },
+    {
+      "num": 183,
+      "title": "Tiếng chuông Thượng Lâm, một rìu phá thái bình"
+    },
+    {
+      "num": 184,
+      "title": "Tiếng chuông Thượng Lâm, lão già"
+    },
+    {
+      "num": 185,
+      "title": "Tiếng chuông Thượng Lâm, tồn tại vĩ đại chưa biết"
+    },
+    {
+      "num": 186,
+      "title": "Tiếng chuông Thượng Lâm, đêm chiến thắng"
+    },
+    {
+      "num": 187,
+      "title": "Tiếng chuông Thượng Lâm, nghi phạm"
+    },
+    {
+      "num": 188,
+      "title": "Tiếng chuông Thượng Lâm, thẩm vấn"
+    },
+    {
+      "num": 189,
+      "title": "Tiếng chuông Thượng Lâm, chờ đợi chứng cứ hoặc thứ khác……"
+    },
+    {
+      "num": 190,
+      "title": "Tiếng chuông Thượng Lâm, bước ngoặt lớn"
+    },
+    {
+      "num": 191,
+      "title": "Tiếng chuông Thượng Lâm, đại thư ký Thẩm"
+    },
+    {
+      "num": 192,
+      "title": "Tiếng chuông Thượng Lâm, trà buổi sáng của phu nhân Thai"
+    },
+    {
+      "num": 193,
+      "title": "Tiếng chuông Thượng Lâm, ai có tư cách hợp tác với nhà họ Thai"
+    },
+    {
+      "num": 194,
+      "title": "Tiếng chuông Thượng Lâm, lại vào Lâm Viên"
+    },
+    {
+      "num": 195,
+      "title": "Tiếng chuông Thượng Lâm, một nhát rìu bổ ra tương lai (thượng)"
+    },
+    {
+      "num": 196,
+      "title": "Tiếng chuông Thượng Lâm, một nhát rìu bổ ra tương lai (trung)"
+    },
+    {
+      "num": 197,
+      "title": "Tiếng chuông Thượng Lâm, một nhát rìu bổ ra tương lai (hạ)"
+    },
+    {
+      "num": 198,
+      "title": "Tiếng chuông Thượng Lâm, người báo thù"
+    },
+    {
+      "num": 199,
+      "title": "Tiếng chuông Thượng Lâm, Tổ thứ bảy"
+    },
+    {
+      "num": 200,
+      "title": "Tiếng chuông Thượng Lâm, câu chuyện cũ"
+    },
+    {
+      "num": 201,
+      "title": "Tiếng chuông Thượng Lâm, bạn đồng hành mới"
+    },
+    {
+      "num": 202,
+      "title": "Tiếng chuông Thượng Lâm, trong toa xe"
+    },
+    {
+      "num": 203,
+      "title": "Tiếng chuông Thượng Lâm, tuổi trẻ quá không ngông cuồng (thượng)"
+    },
+    {
+      "num": 204,
+      "title": "Tiếng chuông Thượng Lâm, tuổi trẻ quá không ngông cuồng (hạ)"
+    },
+    {
+      "num": 205,
+      "title": "Tiếng chuông Thượng Lâm, thanh niên phẫn nộ (thượng)"
+    },
+    {
+      "num": 206,
+      "title": "Tiếng chuông Thượng Lâm, thanh niên phẫn nộ (trung)"
+    },
+    {
+      "num": 207,
+      "title": "Tiếng chuông Thượng Lâm, thanh niên phẫn nộ (hạ)"
+    },
+    {
+      "num": 208,
+      "title": "Tiếng chuông Thượng Lâm, nấu rượu rửa giáp (thượng)"
+    },
+    {
+      "num": 209,
+      "title": "Tiếng chuông Thượng Lâm, nấu rượu rửa giáp (trung)"
+    },
+    {
+      "num": 210,
+      "title": "Tiếng chuông Thượng Lâm, nấu rượu rửa giáp (hạ)"
+    },
+    {
+      "num": 211,
+      "title": "Tiếng chuông Thượng Lâm, quái thai"
+    },
+    {
+      "num": 212,
+      "title": "Tiếng chuông Thượng Lâm, chuông gió sau mông kêu leng keng"
+    },
+    {
+      "num": 213,
+      "title": "Tiếng chuông Thượng Lâm, tháng bảy lửa chảy (thượng)"
+    },
+    {
+      "num": 214,
+      "title": "Tiếng chuông Thượng Lâm, tháng bảy lửa chảy (trung)"
+    },
+    {
+      "num": 215,
+      "title": "Tiếng chuông Thượng Lâm, tháng bảy lửa chảy (hạ)"
+    },
+    {
+      "num": 216,
+      "title": "Tiếng chuông Thượng Lâm, chưa dứt"
+    },
+    {
+      "num": 217,
+      "title": "Tiếng chuông Thượng Lâm, phòng bệnh trong sáng và bè cá"
+    },
+    {
+      "num": 218,
+      "title": "Tiếng chuông Thượng Lâm, khẩu súng lớn (thượng)"
+    },
+    {
+      "num": 219,
+      "title": "Tiếng chuông Thượng Lâm, khẩu súng lớn (hạ)"
+    },
+    {
+      "num": 220,
+      "title": "Tiếng chuông Thượng Lâm, quân nhân Liên bang"
+    },
+    {
+      "num": 221,
+      "title": "Tiếng chuông Thượng Lâm, kẻ thù truyền kiếp mười sáu tuổi"
+    },
+    {
+      "num": 222,
+      "title": "Tiếng chuông Thượng Lâm, chứng cứ"
+    },
+    {
+      "num": 223,
+      "title": "Tiếng chuông Thượng Lâm, ngôi miếu cũ, nguy cơ lớn nhất của Hứa Nhạc"
+    },
+    {
+      "num": 224,
+      "title": "Tiếng chuông Thượng Lâm, chuyện trước, quyết định cuối cùng của phu nhân"
+    },
+    {
+      "num": 225,
+      "title": "Tiếng chuông Thượng Lâm, phong cách, về đối chiến cơ giáp"
+    },
+    {
+      "num": 226,
+      "title": "Tiếng chuông Thượng Lâm, cơ giáp tĩnh lặng hoặc điên cuồng ("
+    },
+    {
+      "num": 227,
+      "title": "Tiếng chuông Thượng Lâm, cơ giáp tĩnh lặng hoặc điên cuồng ("
+    },
+    {
+      "num": 228,
+      "title": "Tiếng chuông Thượng Lâm, nhân vật lớn dưới ô mưa"
+    },
+    {
+      "num": 229,
+      "title": "Tiếng chuông Thượng Lâm, quyền lực có giới hạn"
+    },
+    {
+      "num": 230,
+      "title": "Tiếng chuông Thượng Lâm, độ thô của nòng súng đại diện cho tiếng nói"
+    },
+    {
+      "num": 231,
+      "title": "Tiếng chuông Thượng Lâm, thiếu tá Lan của 8384"
+    },
+    {
+      "num": 232,
+      "title": "Tiếng chuông Thượng Lâm, không thể bại"
+    },
+    {
+      "num": 233,
+      "title": "Tiếng chuông Thượng Lâm, tranh chấp cơ giáp mới của Liên bang"
+    },
+    {
+      "num": 234,
+      "title": "Tiếng chuông Thượng Lâm, thời gian một tuần"
+    },
+    {
+      "num": 235,
+      "title": "Tiếng chuông Thượng Lâm, nữ kỹ sư Thương Thu"
+    },
+    {
+      "num": 236,
+      "title": "Tiếng chuông Thượng Lâm, cửa tòa án đang từ từ mở ra"
+    },
+    {
+      "num": 237,
+      "title": "Tiếng chuông Thượng Lâm, ngàn lớp sóng của thành công"
+    },
+    {
+      "num": 238,
+      "title": "Tiếng chuông Thượng Lâm, phong ba sao chép"
+    },
+    {
+      "num": 239,
+      "title": "Tiếng chuông Thượng Lâm, Dinh Tổng thống"
+    },
+    {
+      "num": 240,
+      "title": "Tiếng chuông Thượng Lâm, cuộc gọi từ Phí Thành"
+    },
+    {
+      "num": 241,
+      "title": "Tiếng chuông Thượng Lâm, căn cứ Cựu Nguyệt"
+    },
+    {
+      "num": 242,
+      "title": "Tiếng chuông Thượng Lâm Lý Vô Địch hay chú nhỏ Hứa?"
+    },
+    {
+      "num": 243,
+      "title": "Tiếng chuông Thượng Lâm Một cơ giáp, bỏ xa tất cả (1)"
+    },
+    {
+      "num": 244,
+      "title": "Tiếng chuông Thượng Lâm Một cơ giáp, bỏ xa tất cả (2)"
+    },
+    {
+      "num": 245,
+      "title": "Tiếng chuông Thượng Lâm Một cơ giáp, bỏ xa tất cả (3)"
+    },
+    {
+      "num": 246,
+      "title": "Tiếng chuông Thượng Lâm Một cơ giáp, tuyệt trần (bốn)"
+    },
+    {
+      "num": 247,
+      "title": "Tiếng chuông Thượng Lâm Một cơ giáp, tuyệt trần (năm)"
+    },
+    {
+      "num": 248,
+      "title": "Tiếng chuông Thượng Lâm Một cơ giáp, tuyệt trần (sáu)"
+    },
+    {
+      "num": 249,
+      "title": "Tiếng chuông Thượng Lâm Một cơ giáp, tuyệt trần (bảy)"
+    },
+    {
+      "num": 250,
+      "title": "Tiếng chuông Thượng Lâm Một cơ giáp, tuyệt trần (tám)"
+    },
+    {
+      "num": 251,
+      "title": "Tiếng chuông Thượng Lâm Sóng gió trong sảnh chỉ huy"
+    },
+    {
+      "num": 252,
+      "title": "Tiếng chuông Thượng Lâm Chép còn chép phải cái sai!"
+    },
+    {
+      "num": 253,
+      "title": "Tiếng chuông Thượng Lâm Dẹp yên sóng gió"
+    },
+    {
+      "num": 254,
+      "title": "Tiếng chuông Thượng Lâm Những ngày ở căn cứ hạm đội"
+    },
+    {
+      "num": 255,
+      "title": "Tiếng chuông Thượng Lâm Kẻ sợ hãi, có phúc"
+    },
+    {
+      "num": 256,
+      "title": "Tiếng chuông Thượng Lâm Ngày chiến thắng bình lặng"
+    },
+    {
+      "num": 257,
+      "title": "Tiếng chuông Thượng Lâm Rượu ngon người đẹp không hợp nhau"
+    },
+    {
+      "num": 258,
+      "title": "Tiếng chuông Thượng Lâm"
+    },
+    {
+      "num": 259,
+      "title": "Tiếng chuông Thượng Lâm Một người cũng không tha thứ"
+    },
+    {
+      "num": 260,
+      "title": "Tiếng chuông Thượng Lâm Nhật báo Thủ Đô nổ tung vào khoảnh khắc này"
+    },
+    {
+      "num": 261,
+      "title": "Tiếng chuông Thượng Lâm Tin tức chỉ là sự thật"
+    },
+    {
+      "num": 262,
+      "title": "Tiếng chuông Thượng Lâm nghị viên Mạch Đức Lâm (thượng)"
+    },
+    {
+      "num": 263,
+      "title": "Tiếng chuông Thượng Lâm nghị viên Mạch Đức Lâm (hạ)"
+    },
+    {
+      "num": 264,
+      "title": "Tiếng chuông Thượng Lâm Mất kiểm soát"
+    },
+    {
+      "num": 265,
+      "title": "Tiếng chuông Thượng Lâm Trở về thôi"
+    },
+    {
+      "num": 266,
+      "title": "Tiếng chuông Thượng Lâm Cuộc gặp lại trước cửa tòa nhà Nghị viện"
+    },
+    {
+      "num": 267,
+      "title": "Tiếng chuông Thượng Lâm Lòng như cánh đồng tuyết, mờ mịt và bơ vơ"
+    },
+    {
+      "num": 268,
+      "title": "Tiếng chuông Thượng Lâm Chúng ta đang hành động"
+    },
+    {
+      "num": 269,
+      "title": "Tiếng chuông Thượng Lâm Những ông lão ghế áo đều đen"
+    },
+    {
+      "num": 270,
+      "title": "Tiếng chuông Thượng Lâm Lật tay mây, úp tay mưa"
+    },
+    {
+      "num": 271,
+      "title": "Tiếng chuông Thượng Lâm Rút lui"
+    },
+    {
+      "num": 272,
+      "title": "Tiếng chuông Thượng Lâm Tuyết đầu mùa ở thủ đô"
+    },
+    {
+      "num": 273,
+      "title": "Tiếng chuông Thượng Lâm Chuông và chim hoang"
+    },
+    {
+      "num": 274,
+      "title": "Tiếng chuông Thượng Lâm Đại tiệc (phần trên)"
+    },
+    {
+      "num": 275,
+      "title": "Tiếng chuông Thượng Lâm Đại tiệc (phần dưới)"
+    },
+    {
+      "num": 276,
+      "title": "Tiếng chuông Thượng Lâm Tuyết trên quảng trường Khói thuốc và tấm thẻ"
+    },
+    {
+      "num": 277,
+      "title": "Tiếng chuông Thượng Lâm Không phải mây trôi"
+    },
+    {
+      "num": 278,
+      "title": "Tiếng chuông Thượng Lâm Luôn sẵn sàng"
+    },
+    {
+      "num": 279,
+      "title": "Tiếng chuông Thượng Lâm Súng và hoa"
+    },
+    {
+      "num": 280,
+      "title": "Tiếng chuông Thượng Lâm Hộp đêm ở S2"
+    },
+    {
+      "num": 281,
+      "title": "Tiếng chuông Thượng Lâm Dùng bút giết Medellin (một)"
+    },
+    {
+      "num": 282,
+      "title": "Tiếng chuông Thượng Lâm Từng mảnh lá đỏ vỡ vụn"
+    },
+    {
+      "num": 283,
+      "title": "Tiếng chuông Thượng Lâm Bình minh nơi này trốn tìm"
+    },
+    {
+      "num": 284,
+      "title": "Tiếng chuông Thượng Lâm Nghe thấy tiếng súng"
+    },
+    {
+      "num": 285,
+      "title": "Tiếng chuông Thượng Lâm Gió lạnh khói lửa vào lầu"
+    },
+    {
+      "num": 286,
+      "title": "Tiếng chuông Thượng Lâm Tiếng súng (phần trên)"
+    },
+    {
+      "num": 287,
+      "title": "Tiếng chuông Thượng Lâm Tiếng súng (phần giữa)"
+    },
+    {
+      "num": 288,
+      "title": "Tiếng chuông Thượng Lâm Tiếng súng (phần dưới)"
+    },
+    {
+      "num": 289,
+      "title": "Tiếng chuông Thượng Lâm Nơi sâu mây trắng, mục đồng giết người"
+    },
+    {
+      "num": 290,
+      "title": "Tiếng chuông Thượng Lâm Đâm xuyên cách trở nghìn núi vạn sông, đến"
+    },
+    {
+      "num": 291,
+      "title": "Tiếng chuông Thượng Lâm An nguy của Liên bang, nằm ở nơi ngài"
+    },
+    {
+      "num": 292,
+      "title": "Tiếng chuông Thượng Lâm Một quyền cắt đứt đường về nhà"
+    },
+    {
+      "num": 293,
+      "title": "Tiếng chuông Thượng Lâm Cái chết của Medellin"
+    },
+    {
+      "num": 294,
+      "title": "Tiếng chuông Thượng Lâm Tiếng chuông vì ai mà ngân?"
+    },
+    {
+      "num": 295,
+      "title": "Chinh đồ Tây Lâm Căn cứ huấn luyện tác chiến"
+    },
+    {
+      "num": 296,
+      "title": "Chinh đồ Tây Lâm Nhà tù Khuynh Thành"
+    },
+    {
+      "num": 297,
+      "title": "Chinh đồ Tây Lâm Tù nhân phòng tối"
+    },
+    {
+      "num": 298,
+      "title": "Chinh đồ Tây Lâm Phiên tòa bắt đầu"
+    },
+    {
+      "num": 299,
+      "title": "Chinh đồ Tây Lâm Hạt giống của Đế quốc"
+    },
+    {
+      "num": 300,
+      "title": "Chinh đồ Tây Lâm Ý chí Liên bang"
+    },
+    {
+      "num": 301,
+      "title": "Chinh đồ Tây Lâm Trước bình minh"
+    },
+    {
+      "num": 302,
+      "title": "Chinh đồ Tây Lâm Ghi chép thẩm vấn"
+    },
+    {
+      "num": 303,
+      "title": "Chinh đồ Tây Lâm Vòng tay chẳng như xưa"
+    },
+    {
+      "num": 304,
+      "title": "Chinh đồ Tây Lâm Hai người áo trắng"
+    },
+    {
+      "num": 305,
+      "title": "Chinh đồ Tây Lâm Lão già rời Phí Thành"
+    },
+    {
+      "num": 306,
+      "title": "Chinh đồ Tây Lâm Hồi ức những ngày xưa cũ"
+    },
+    {
+      "num": 307,
+      "title": "Chinh đồ Tây Lâm Ngọn núi lớn nhất Liên bang"
+    },
+    {
+      "num": 308,
+      "title": "Chinh đồ Tây Lâm Sau tuyết trời vừa quang"
+    },
+    {
+      "num": 309,
+      "title": "Chinh đồ Tây Lâm Tổng thống tặng ta Tử Thần"
+    },
+    {
+      "num": 310,
+      "title": "Chinh đồ Tây Lâm Tự do và mài dao"
+    },
+    {
+      "num": 311,
+      "title": "Chinh đồ Tây Lâm Câu chuyện nơi lễ cưới"
+    },
+    {
+      "num": 312,
+      "title": "Chinh đồ Tây Lâm Một dao sau lưng"
+    },
+    {
+      "num": 313,
+      "title": "Chinh đồ Tây Lâm Lại xuất phát"
+    },
+    {
+      "num": 315,
+      "title": "Chinh đồ Tây Lâm Bài học đầu tiên"
+    },
+    {
+      "num": 316,
+      "title": "Chinh đồ Tây Lâm Ba ngọn núi lớn của giáo quan Hứa"
+    },
+    {
+      "num": 317,
+      "title": "Chinh đồ Tây Lâm Mười bảy gã đàn ông và một cái chân"
+    },
+    {
+      "num": 318,
+      "title": "Chinh đồ Tây Lâm Sư đoàn Thiết Thất rèn sắt"
+    },
+    {
+      "num": 319,
+      "title": "Chinh đồ Tây Lâm Đánh gục và điều tra"
+    },
+    {
+      "num": 320,
+      "title": "Chinh đồ Tây Lâm Câu chuyện của Sư đoàn Thiết Thất (thượng)"
+    },
+    {
+      "num": 321,
+      "title": "Chinh đồ Tây Lâm Câu chuyện của Sư đoàn Thiết Thất (hạ)"
+    },
+    {
+      "num": 322,
+      "title": "Chinh đồ Tây Lâm Một nhân vật như thế"
+    },
+    {
+      "num": 323,
+      "title": "Chinh đồ Tây Lâm Ngày tốt nghiệp (thượng)"
+    },
+    {
+      "num": 324,
+      "title": "Chinh đồ Tây Lâm Ngày tốt nghiệp (hạ)"
+    },
+    {
+      "num": 325,
+      "title": "Tiếng chuông Thượng Lâm Hai sư đoàn đối đầu"
+    },
+    {
+      "num": 326,
+      "title": "Tiếng chuông Thượng Lâm Kẻ dám nổi giận thắng"
+    },
+    {
+      "num": 327,
+      "title": "Tiếng chuông Thượng Lâm Tôi có thể"
+    },
+    {
+      "num": 328,
+      "title": "Chinh đồ Tây Lâm Phá doanh (Thượng)"
+    },
+    {
+      "num": 329,
+      "title": "Chinh đồ Tây Lâm Phá doanh (Trung)"
+    },
+    {
+      "num": 330,
+      "title": "Chinh đồ Tây Lâm Phá doanh (Lại trung)"
+    },
+    {
+      "num": 331,
+      "title": "Chinh đồ Tây Lâm Phá doanh (hạ)"
+    },
+    {
+      "num": 332,
+      "title": "Chinh đồ Tây Lâm Chiến thắng nhục nhã nhất (phần trên)"
+    },
+    {
+      "num": 333,
+      "title": "Chinh đồ Tây Lâm Chiến thắng nhục nhã nhất (phần dưới)"
+    },
+    {
+      "num": 334,
+      "title": "Chinh đồ Tây Lâm Sao trời ở trên"
+    },
+    {
+      "num": 335,
+      "title": "Chinh đồ Tây Lâm Việc bất thường ắt có yêu?"
+    },
+    {
+      "num": 336,
+      "title": "Chinh đồ Tây Lâm Bảy giây của lão già (phần trên)"
+    },
+    {
+      "num": 337,
+      "title": "Chinh đồ Tây Lâm Bảy giây của lão già (phần dưới)"
+    },
+    {
+      "num": 338,
+      "title": "Chinh đồ Tây Lâm Vấn đề chương trình"
+    },
+    {
+      "num": 339,
+      "title": "Chinh đồ Tây Lâm À, tạm biệt bạn"
+    },
+    {
+      "num": 340,
+      "title": "Chinh đồ Tây Lâm Hải tặc trong mệnh"
+    },
+    {
+      "num": 341,
+      "title": "Chinh đồ Tây Lâm Áo cũ"
+    },
+    {
+      "num": 342,
+      "title": "Chinh đồ Tây Lâm Tiệc rượu"
+    },
+    {
+      "num": 343,
+      "title": "Chinh đồ Tây Lâm Như hôm qua"
+    },
+    {
+      "num": 344,
+      "title": "Chinh đồ Tây Lâm Người tình cũ"
+    },
+    {
+      "num": 345,
+      "title": "Chinh đồ Tây Lâm Chỉ trong họng súng mới phun ra được gió nhẹ mây nhạt"
+    },
+    {
+      "num": 346,
+      "title": "Chinh đồ Tây Lâm Chuyện hậu sự"
+    },
+    {
+      "num": 347,
+      "title": "Lão Miêu lại có lời thừa muốn nói……"
+    },
+    {
+      "num": 348,
+      "title": "Chinh đồ Tây Lâm Ba năm"
+    },
+    {
+      "num": 349,
+      "title": "Chinh đồ Tây Lâm Nơi lặng im"
+    },
+    {
+      "num": 350,
+      "title": "Chinh đồ Tây Lâm Tiếng sấm kinh hoàng"
+    },
+    {
+      "num": 351,
+      "title": "Chinh đồ Tây Lâm Một mình"
+    },
+    {
+      "num": 352,
+      "title": "Chinh đồ Tây Lâm Giữa lưỡi đao (thượng)"
+    },
+    {
+      "num": 353,
+      "title": "Chinh đồ Tây Lâm Giữa rừng đao (hạ)"
+    },
+    {
+      "num": 354,
+      "title": "Chinh đồ Tây Lâm Tìm Tiểu Thi"
+    },
+    {
+      "num": 355,
+      "title": "Chinh đồ Tây Lâm Vách núi tường chắn thẹn gặp người"
+    },
+    {
+      "num": 356,
+      "title": "Chinh đồ Tây Lâm Khoản đầu tư sắp diễn ra trong sân"
+    },
+    {
+      "num": 357,
+      "title": "Chinh đồ Tây Lâm Trong rừng có giai nhân"
+    },
+    {
+      "num": 358,
+      "title": "Chinh đồ Tây Lâm Còn có sát thủ"
+    },
+    {
+      "num": 359,
+      "title": "Chinh đồ Tây Lâm Ba phát vỗ bàn"
+    },
+    {
+      "num": 360,
+      "title": "Chinh đồ Tây Lâm Các hạ quý tính (thượng)"
+    },
+    {
+      "num": 362,
+      "title": "Chinh đồ Tây Lâm Các hạ họ gì (hạ)"
+    },
+    {
+      "num": 363,
+      "title": "Chinh đồ Tây Lâm Điền Đại Bổng Tử và sĩ quan"
+    },
+    {
+      "num": 364,
+      "title": "Chinh đồ Tây Lâm Không đăng bừa"
+    },
+    {
+      "num": 365,
+      "title": "Chinh đồ Tây Lâm Ngoài biệt thự Thu Minh Sơn"
+    },
+    {
+      "num": 366,
+      "title": "Chinh đồ Tây Lâm Bóng tối của Lợi Tu Trúc"
+    },
+    {
+      "num": 367,
+      "title": "Chinh đồ Tây Lâm Đường lui"
+    },
+    {
+      "num": 368,
+      "title": "Chinh đồ Tây Lâm Lên đường"
+    },
+    {
+      "num": 369,
+      "title": "Chinh đồ Tây Lâm Thiếu nữ ánh sao cũng có thể xem mắt"
+    },
+    {
+      "num": 370,
+      "title": "Chinh đồ Tây Lâm Thiếu nữ quốc dân phái diễn xuất"
+    },
+    {
+      "num": 371,
+      "title": "Chinh đồ Tây Lâm Học tập trên chiến hạm"
+    },
+    {
+      "num": 372,
+      "title": "Chinh đồ Tây Lâm Uống một ly rượu vang"
+    },
+    {
+      "num": 373,
+      "title": "Chinh đồ Tây Lâm Đêm sinh nhật uống rượu một mình, chẳng phải xem mắt"
+    },
+    {
+      "num": 374,
+      "title": "Chinh đồ Tây Lâm not a sad song"
+    },
+    {
+      "num": 375,
+      "title": "Chinh đồ Tây Lâm Cậu ấm trẻ trên Tĩnh Vệ Nhị"
+    },
+    {
+      "num": 376,
+      "title": "Chinh đồ Tây Lâm Mới đến Tây Lâm"
+    },
+    {
+      "num": 377,
+      "title": "Chinh đồ Tây Lâm Xe lễ màu trắng"
+    },
+    {
+      "num": 378,
+      "title": "Chinh đồ Tây Lâm Tiệc rượu chào mừng"
+    },
+    {
+      "num": 379,
+      "title": "Chinh đồ Tây Lâm Tử Chung Nhị Lang"
+    },
+    {
+      "num": 380,
+      "title": "Chinh đồ Tây Lâm Sấm xuân (thượng)"
+    },
+    {
+      "num": 381,
+      "title": "Chinh đồ Tây Lâm Sấm xuân (hạ)"
+    },
+    {
+      "num": 382,
+      "title": "Chinh đồ Tây Lâm, cô út Lý gia vừa mới lớn lên"
+    },
+    {
+      "num": 383,
+      "title": "Chinh đồ Tây Lâm Hai người giữa biển biếc cát bạc"
+    },
+    {
+      "num": 384,
+      "title": "Chinh đồ Tây Lâm Câu chuyện và viên ngọc dưới đáy biển"
+    },
+    {
+      "num": 385,
+      "title": "Chinh đồ Tây Lâm Buổi họp báo"
+    },
+    {
+      "num": 386,
+      "title": "Chinh đồ Tây Lâm Tin tức"
+    },
+    {
+      "num": 387,
+      "title": "Chinh đồ Tây Lâm Phản ứng"
+    },
+    {
+      "num": 388,
+      "title": "Chinh đồ Tây Lâm 5460"
+    },
+    {
+      "num": 389,
+      "title": "Chinh đồ Tây Lâm Lá đỏ của Đế quốc"
+    },
+    {
+      "num": 390,
+      "title": "Chinh đồ Tây Lâm Cành gai của hoàng cung"
+    },
+    {
+      "num": 391,
+      "title": "Chinh đồ Tây Lâm Dã vọng của bộ quân sự"
+    },
+    {
+      "num": 392,
+      "title": "Chinh đồ Tây Lâm Bắc bán cầu cô đơn"
+    },
+    {
+      "num": 393,
+      "title": "Chinh đồ Tây Lâm Bệnh viện, nghĩa trang công cộng và cơ giáp sau ngọn cây rừng"
+    },
+    {
+      "num": 394,
+      "title": "Chinh đồ Tây Lâm Một buổi hòa nhạc chiến thắng"
+    },
+    {
+      "num": 395,
+      "title": "Tổng kết năm không thể không xem"
+    },
+    {
+      "num": 396,
+      "title": "Chinh đồ Tây Lâm Dòng sắt ập đến"
+    },
+    {
+      "num": 397,
+      "title": "Chinh đồ Tây Lâm Hạm Khách"
+    },
+    {
+      "num": 398,
+      "title": "Chinh đồ Tây Lâm Muốn đi mạo hiểm"
+    },
+    {
+      "num": 400,
+      "title": "Chinh đồ Tây Lâm Bắt đầu giai đoạn thứ hai"
+    },
+    {
+      "num": 401,
+      "title": "Chinh đồ Tây Lâm Màn sắt lung lay rơi, chén cũ vỡ"
+    },
+    {
+      "num": 402,
+      "title": "Chinh đồ Tây Lâm Trong khoang lái"
+    },
+    {
+      "num": 403,
+      "title": "Chinh đồ Tây Lâm Trên đường"
+    },
+    {
+      "num": 404,
+      "title": "Chinh đồ Tây Lâm Trận chiến nơi thung lũng"
+    },
+    {
+      "num": 405,
+      "title": "Chinh đồ Tây Lâm Khói lửa chiến tranh và mai phục lặng im"
+    },
+    {
+      "num": 406,
+      "title": "Chinh đồ Tây Lâm Chiếc MX đen bay như viên đạn……"
+    },
+    {
+      "num": 407,
+      "title": "Chinh đồ Tây Lâm Đây, chính là chiến tranh (phần trên)"
+    },
+    {
+      "num": 408,
+      "title": "Chinh đồ Tây Lâm Đây, chính là chiến tranh (phần giữa)"
+    },
+    {
+      "num": 409,
+      "title": "Chinh đồ Tây Lâm Đây, chính là chiến tranh (hạ)"
+    },
+    {
+      "num": 410,
+      "title": "Chinh đồ Tây Lâm Một chiếc MX và một nhóm MX lần đầu diễn"
+    },
+    {
+      "num": 411,
+      "title": "Chinh đồ Tây Lâm Phản truy"
+    },
+    {
+      "num": 412,
+      "title": "Chinh đồ Tây Lâm Sự điên cuồng cuối cùng của đại đội cơ giáp Nguyệt Lang"
+    },
+    {
+      "num": 413,
+      "title": "Chinh đồ Tây Lâm Điếu thuốc sau việc"
+    },
+    {
+      "num": 414,
+      "title": "Chinh đồ Tây Lâm Chiến tranh trong tình hình mới"
+    },
+    {
+      "num": 415,
+      "title": "Chinh đồ Tây Lâm Cuộc phản công thanh toán của Liên bang"
+    },
+    {
+      "num": 416,
+      "title": "Chinh đồ Tây Lâm Nước mì trong ánh sáng ban mai Trên quảng trường"
+    },
+    {
+      "num": 417,
+      "title": "Chinh đồ Tây Lâm Cảnh giới của chiến tranh"
+    },
+    {
+      "num": 418,
+      "title": "Chinh đồ Tây Lâm Hoa đen nhỏ"
+    },
+    {
+      "num": 419,
+      "title": "Chinh đồ Tây Lâm Đối thoại"
+    },
+    {
+      "num": 420,
+      "title": "Chinh đồ Tây Lâm Có điều suy nghĩ"
+    },
+    {
+      "num": 421,
+      "title": "Chinh đồ Tây Lâm Nghĩ có điều tà"
+    },
+    {
+      "num": 422,
+      "title": "Chinh đồ Tây Lâm Từng sinh tử khó làm kẻ ăn chơi"
+    },
+    {
+      "num": 423,
+      "title": "Chinh đồ Tây Lâm Sắc bén"
+    },
+    {
+      "num": 424,
+      "title": "Chinh đồ Tây Lâm Kẻ làm hồn người xiêu phách lạc, chỉ là chia ly mà thôi"
+    },
+    {
+      "num": 425,
+      "title": "Chinh đồ Tây Lâm Không phải người kiên nghị, không đến Kim Tinh (thượng)"
+    },
+    {
+      "num": 426,
+      "title": "Chinh đồ Tây Lâm Không phải người kiên nghị, không đến Kim Tinh (hạ)"
+    },
+    {
+      "num": 427,
+      "title": "Chinh đồ Tây Lâm Binh lão gia trong truyền thuyết"
+    },
+    {
+      "num": 428,
+      "title": "Chinh đồ Tây Lâm Một thanh đao của quân đội Liên bang (thượng)"
+    },
+    {
+      "num": 429,
+      "title": "Chinh đồ Tây Lâm Một con dao của quân đội Liên bang (phần giữa)"
+    },
+    {
+      "num": 430,
+      "title": "Chinh đồ Tây Lâm Một con dao của quân đội Liên bang (phần cuối)"
+    },
+    {
+      "num": 431,
+      "title": "Chinh đồ Tây Lâm Tên như mặt trời gay gắt"
+    },
+    {
+      "num": 432,
+      "title": "Chinh đồ Tây Lâm Phong Lan Ngược Nguyệt Quang"
+    },
+    {
+      "num": 433,
+      "title": "Chinh đồ Tây Lâm Giải cứu binh sĩ Liên bang (phần đầu)"
+    },
+    {
+      "num": 434,
+      "title": "Chinh đồ Tây Lâm Cứu đại binh Liên bang (phần dưới)"
+    },
+    {
+      "num": 435,
+      "title": "Chinh đồ Tây Lâm Bài động viên chiến đấu của một người nào đó"
+    },
+    {
+      "num": 436,
+      "title": "Chinh đồ Tây Lâm Dẹp tranh cãi"
+    },
+    {
+      "num": 437,
+      "title": "Chinh đồ Tây Lâm Xuất chinh"
+    },
+    {
+      "num": 438,
+      "title": "Chinh đồ Tây Lâm Pháo hoa trên chiến trường"
+    },
+    {
+      "num": 440,
+      "title": "Chinh đồ Tây Lâm Đồng cỏ bị đạn đạo cắt xẻ"
+    },
+    {
+      "num": 441,
+      "title": "Chinh đồ Tây Lâm Thiên thần giáng phàm"
+    },
+    {
+      "num": 442,
+      "title": "Chinh đồ Tây Lâm Về trại"
+    },
+    {
+      "num": 443,
+      "title": "Chinh đồ Tây Lâm Sắc đêm (thượng)"
+    },
+    {
+      "num": 444,
+      "title": "Chinh đồ Tây Lâm Sắc đêm (hạ)"
+    },
+    {
+      "num": 445,
+      "title": "Chinh đồ Tây Lâm Tổ 7 tít tít lên truyền hình"
+    },
+    {
+      "num": 446,
+      "title": "Chinh đồ Tây Lâm Bộ đồ ăn trong ánh nắng"
+    },
+    {
+      "num": 447,
+      "title": "Chinh đồ Tây Lâm Quân kỳ ngủ yên hay tung bay (phần trên)"
+    },
+    {
+      "num": 449,
+      "title": "Chinh đồ Tây Lâm Quân kỳ ngủ yên hay tung bay (phần giữa)"
+    },
+    {
+      "num": 450,
+      "title": "Chinh đồ Tây Lâm Quân kỳ ngủ yên hay tung bay (lại phần giữa)"
+    },
+    {
+      "num": 451,
+      "title": "Chinh đồ Tây Lâm Quân kỳ ngủ yên hay tung bay (để tôi lại"
+    },
+    {
+      "num": 452,
+      "title": "Chinh đồ Tây Lâm Quân kỳ ngủ yên hay tung bay (phần dưới)"
+    },
+    {
+      "num": 453,
+      "title": "Chinh đồ Tây Lâm Nhiệm vụ chết tiệt này (phần đầu)"
+    },
+    {
+      "num": 454,
+      "title": "Chinh đồ Tây Lâm Nhiệm vụ chết tiệt này (phần giữa)"
+    },
+    {
+      "num": 455,
+      "title": "Chinh đồ Tây Lâm Nhiệm vụ chết tiệt này (phần cuối)"
+    },
+    {
+      "num": 456,
+      "title": "Chinh đồ Tây Lâm Đêm quang huy"
+    },
+    {
+      "num": 457,
+      "title": "Chinh đồ Tây Lâm Khói xanh đau ly biệt"
+    },
+    {
+      "num": 458,
+      "title": "Chinh đồ Tây Lâm Kính vỡ đầy đất"
+    },
+    {
+      "num": 459,
+      "title": "Chinh đồ Tây Lâm Nắm đấm"
+    },
+    {
+      "num": 460,
+      "title": "Chinh đồ Tây Lâm Bút mực"
+    },
+    {
+      "num": 461,
+      "title": "Chinh đồ Tây Lâm Những ngày cấm túc"
+    },
+    {
+      "num": 462,
+      "title": "Chinh đồ Tây Lâm Vịn cửa không hiểu"
+    },
+    {
+      "num": 463,
+      "title": "Chinh đồ Tây Lâm giải tán mà không tan rã"
+    },
+    {
+      "num": 464,
+      "title": "Chinh đồ Tây Lâm vàng son rực rỡ"
+    },
+    {
+      "num": 465,
+      "title": "Chinh đồ Tây Lâm đời người không chỉ lần đầu gặp gỡ"
+    },
+    {
+      "num": 466,
+      "title": "Chinh đồ Tây Lâm chợ đêm hoa cúc, không kích và sự kiện nổ súng"
+    },
+    {
+      "num": 467,
+      "title": "Chinh đồ Tây Lâm chợ đêm hoa cúc, không kích và sự kiện nổ súng"
+    },
+    {
+      "num": 468,
+      "title": "Chinh đồ Tây Lâm Sự kiện không kích và nổ súng tại chợ đêm Cúc Hoa"
+    },
+    {
+      "num": 469,
+      "title": "Chinh đồ Tây Lâm Sự kiện không kích và nổ súng tại chợ đêm Cúc Hoa"
+    },
+    {
+      "num": 470,
+      "title": "Chinh đồ Tây Lâm Đạo làm thầy"
+    },
+    {
+      "num": 471,
+      "title": "Chinh đồ Tây Lâm Đại hội thắng lợi (thượng)"
+    },
+    {
+      "num": 472,
+      "title": "Chinh đồ Tây Lâm Đại hội thắng lợi (hạ)"
+    },
+    {
+      "num": 473,
+      "title": "Chinh đồ Tây Lâm Có che"
+    },
+    {
+      "num": 474,
+      "title": "Chinh đồ Tây Lâm Thiên phú"
+    },
+    {
+      "num": 475,
+      "title": "Chinh đồ Tây Lâm Hổ gầy"
+    },
+    {
+      "num": 476,
+      "title": "Tương lai của vũ trụ (Phần trên)"
+    },
+    {
+      "num": 477,
+      "title": "Chinh đồ Tây Lâm Tương lai của vũ trụ (Phần dưới)"
+    },
+    {
+      "num": 478,
+      "title": "Chinh đồ Tây Lâm Nhà cũ trong gió xuân, thứ trong lồng"
+    },
+    {
+      "num": 479,
+      "title": "Chinh đồ Tây Lâm Nhà cũ trong gió xuân, trong chiếc lồng"
+    },
+    {
+      "num": 480,
+      "title": "Chinh đồ Tây Lâm Chuyên gia"
+    },
+    {
+      "num": 481,
+      "title": "Chinh đồ Tây Lâm Hành lang"
+    },
+    {
+      "num": 482,
+      "title": "Chinh đồ Tây Lâm Xử đến chết"
+    },
+    {
+      "num": 484,
+      "title": "Chinh đồ Tây Lâm Canh đỏ cơm trắng gặp Chung Sấu Hổ"
+    },
+    {
+      "num": 485,
+      "title": "Chinh đồ Tây Lâm Bảy cân rưỡi"
+    },
+    {
+      "num": 486,
+      "title": "Chinh đồ Tây Lâm Pháo hoa đầy đất bẩn thỉu"
+    },
+    {
+      "num": 487,
+      "title": "Chinh đồ Tây Lâm Cuộc trò chuyện nhớ suốt đời"
+    },
+    {
+      "num": 488,
+      "title": "Chinh đồ Tây Lâm Trong gió tây hát khúc ca buồn"
+    },
+    {
+      "num": 489,
+      "title": "Chinh đồ Tây Lâm Tạm tránh"
+    },
+    {
+      "num": 490,
+      "title": "Chinh đồ Tây Lâm, sự cố sau cuộc cuồng hoan"
+    },
+    {
+      "num": 491,
+      "title": "Chinh đồ Tây Lâm, trang bị nặng ra trận"
+    },
+    {
+      "num": 492,
+      "title": "Chinh đồ Tây Lâm, sư trưởng của ai, sư đoàn của tôi"
+    },
+    {
+      "num": 493,
+      "title": "Chinh đồ Tây Lâm"
+    },
+    {
+      "num": 494,
+      "title": "Chinh đồ Tây Lâm, lịch sử và tương lai chưa biết"
+    },
+    {
+      "num": 495,
+      "title": "Chinh đồ Tây Lâm Vũ trụ Sinh mệnh Ông cháu Cha con Anh em"
+    },
+    {
+      "num": 496,
+      "title": "Chinh đồ Tây Lâm Thiên nữ sông băng"
+    },
+    {
+      "num": 497,
+      "title": "Chinh đồ Tây Lâm Hố trong tuyết"
+    },
+    {
+      "num": 498,
+      "title": "Chinh đồ Tây Lâm Tưởng niệm trong hố"
+    },
+    {
+      "num": 499,
+      "title": "Chinh đồ Tây Lâm Đêm trò chuyện trong túi ngủ nơi tuyết"
+    },
+    {
+      "num": 500,
+      "title": "Chinh đồ Tây Lâm phía đông có chuyện, chẳng thể yên lòng"
+    },
+    {
+      "num": 501,
+      "title": "Chinh đồ Tây Lâm đông bắc lệch bắc (1)"
+    },
+    {
+      "num": 502,
+      "title": "Chinh đồ Tây Lâm đông bắc lệch bắc (2)"
+    },
+    {
+      "num": 503,
+      "title": "Chinh đồ Tây Lâm đông bắc lệch bắc (3)"
+    },
+    {
+      "num": 504,
+      "title": "Chinh đồ Tây Lâm đông bắc lệch bắc (4)"
+    },
+    {
+      "num": 505,
+      "title": "Chinh đồ Tây Lâm Đông Bắc lệch về phía bắc (Năm)"
+    },
+    {
+      "num": 506,
+      "title": "Chinh đồ Tây Lâm Đông Bắc lệch về phía bắc (Sáu)"
+    },
+    {
+      "num": 507,
+      "title": "Chinh đồ Tây Lâm Đông Bắc lệch về phía bắc (Bảy)"
+    },
+    {
+      "num": 508,
+      "title": "Chinh đồ Tây Lâm Đông Bắc lệch về phía bắc (Tám)"
+    },
+    {
+      "num": 509,
+      "title": "Chinh đồ Tây Lâm Đông Bắc lệch về phía bắc (Chín)"
+    },
+    {
+      "num": 510,
+      "title": "Chinh đồ Tây Lâm Đông bắc lệch bắc (mười)"
+    },
+    {
+      "num": 511,
+      "title": "Chinh đồ Tây Lâm Giáp còn ấm đã chém kẻ vô danh"
+    },
+    {
+      "num": 512,
+      "title": "Chinh đồ Tây Lâm Chiến đấu trong tuyết đến cùng"
+    },
+    {
+      "num": 513,
+      "title": "Chinh đồ Tây Lâm Một khẩu súng chẳng từng ưa lạnh lẽo cô đơn"
+    },
+    {
+      "num": 514,
+      "title": "Chinh đồ Tây Lâm Khói và gia trên chiến trường"
+    },
+    {
+      "num": 515,
+      "title": "Chinh đồ Tây Lâm Mắt xích thất lạc"
+    },
+    {
+      "num": 516,
+      "title": "Chinh đồ Tây Lâm Ai có thể khiến tôi phớt lờ băng trôi?"
+    },
+    {
+      "num": 517,
+      "title": "Chinh đồ Tây Lâm Rút lui khẩn cấp"
+    },
+    {
+      "num": 518,
+      "title": "Chinh đồ Tây Lâm Không muốn qua, băng chặn sông"
+    },
+    {
+      "num": 519,
+      "title": "Chinh đồ Tây Lâm Dòng thép tuyết phương nam không thể cản"
+    },
+    {
+      "num": 520,
+      "title": "Chinh đồ Tây Lâm Tà dương của Quân viễn chinh Đế quốc"
+    },
+    {
+      "num": 521,
+      "title": "Chinh đồ Tây Lâm Niềm vui lớn hóa ngây ngô"
+    },
+    {
+      "num": 522,
+      "title": "Chinh đồ Tây Lâm Vinh quy"
+    },
+    {
+      "num": 523,
+      "title": "Chinh đồ Tây Lâm Buổi lễ"
+    },
+    {
+      "num": 524,
+      "title": "Chinh đồ Tây Lâm Capulet trong Đại viện Tây Sơn"
+    },
+    {
+      "num": 525,
+      "title": "Chinh đồ Tây Lâm Cầu hôn không thuận"
+    },
+    {
+      "num": 526,
+      "title": "Chinh đồ Tây Lâm Bữa tối ở Dinh Tổng thống"
+    },
+    {
+      "num": 527,
+      "title": "Chinh đồ Tây Lâm Một phen trò chuyện cùng ngài"
+    },
+    {
+      "num": 528,
+      "title": "Chinh đồ Tây Lâm Giải Tinh Vân (Thượng)"
+    },
+    {
+      "num": 529,
+      "title": "Chinh đồ Tây Lâm Giải Tinh Vân (Trung)"
+    },
+    {
+      "num": 530,
+      "title": "Chinh đồ Tây Lâm Giải Tinh Vân (phần sau)"
+    },
+    {
+      "num": 531,
+      "title": "Chinh đồ Tây Lâm Nanh sói của Đế quốc"
+    },
+    {
+      "num": 532,
+      "title": "Chinh đồ Tây Lâm Hành động báo thù của Hoài Thảo Thi và Hứa Nhạc"
+    },
+    {
+      "num": 533,
+      "title": "Chinh đồ Tây Lâm Lối riêng (phần trên)"
+    },
+    {
+      "num": 534,
+      "title": "Chinh đồ Tây Lâm Lối riêng (phần giữa)"
+    },
+    {
+      "num": 535,
+      "title": "Chinh đồ Tây Lâm Lối khác (hạ)"
+    },
+    {
+      "num": 536,
+      "title": "Chinh đồ Tây Lâm Cuộc điện thoại im lặng trong mưa đạn"
+    },
+    {
+      "num": 537,
+      "title": "Chinh đồ Tây Lâm Đừng trêu chọc hắn"
+    },
+    {
+      "num": 538,
+      "title": "Chinh đồ Tây Lâm Vũ khí sát thương lớn Sau khi điện thoại vẫn vang"
+    },
+    {
+      "num": 539,
+      "title": "Chinh đồ Tây Lâm Đối thoại"
+    },
+    {
+      "num": 540,
+      "title": "Chinh đồ Tây Lâm Ngôn tình"
+    },
+    {
+      "num": 541,
+      "title": "Chinh đồ Tây Lâm Vừa cúi đầu, mưa gió kéo đến"
+    },
+    {
+      "num": 542,
+      "title": "Chinh đồ Tây Lâm Lịch sử không do bánh xe thúc đẩy tiến lên"
+    },
+    {
+      "num": 543,
+      "title": "Chinh đồ Tây Lâm Kích thích Hiến lịch 70 (Phần trên)"
+    },
+    {
+      "num": 544,
+      "title": "Chinh đồ Tây Lâm Kích thích Hiến lịch 70 (Phần giữa)"
+    },
+    {
+      "num": 545,
+      "title": "Chinh đồ Tây Lâm Kích thích Hiến lịch 70 (phần sau)"
+    },
+    {
+      "num": 546,
+      "title": "Chinh đồ Tây Lâm Ta là một con hổ đến từ Tây Lâm("
+    },
+    {
+      "num": 548,
+      "title": "Chinh đồ Tây Lâm Ta là một con hổ đến từ Tây Lâm("
+    },
+    {
+      "num": 549,
+      "title": "Chinh đồ Tây Lâm Tìm thấy bọn chúng"
+    },
+    {
+      "num": 550,
+      "title": "Chinh đồ Tây Lâm Từ sáng đến tối"
+    },
+    {
+      "num": 551,
+      "title": "Chinh đồ Tây Lâm Chân dung mọi người ở Đặc khu Thủ đô trong đêm mưa"
+    },
+    {
+      "num": 552,
+      "title": "Tây Lâm Chinh Đồ Đi sang bên kia"
+    },
+    {
+      "num": 553,
+      "title": "Chinh đồ Tây Lâm Ném đá"
+    },
+    {
+      "num": 554,
+      "title": "Chinh đồ Tây Lâm Chinh đồ hoặc đường cùng (thượng)"
+    },
+    {
+      "num": 555,
+      "title": "Chinh đồ Tây Lâm Chỉ có một con đường"
+    },
+    {
+      "num": 556,
+      "title": "Chinh đồ Tây Lâm Sáng hỏi đạo, chiều có thể chết, ngươi"
+    },
+    {
+      "num": 557,
+      "title": "Chinh đồ Tây Lâm Trước biển sao"
+    },
+    {
+      "num": 558,
+      "title": "Chinh đồ Tây Lâm Đường cùng Đào Chướng"
+    },
+    {
+      "num": 559,
+      "title": "Chinh đồ Tây Lâm Giáo dài như tranh"
+    },
+    {
+      "num": 560,
+      "title": "Chinh đồ Tây Lâm Chính là mạnh mẽ"
+    },
+    {
+      "num": 561,
+      "title": "Chinh đồ Tây Lâm Sau cơn giận lặng im"
+    },
+    {
+      "num": 562,
+      "title": "Chinh đồ Tây Lâm Âm thanh ngoài đàn"
+    },
+    {
+      "num": 563,
+      "title": "Chinh đồ Tây Lâm Hà Hữu Hữu"
+    },
+    {
+      "num": 565,
+      "title": "Chinh đồ Tây Lâm Tây Môn Cẩn"
+    },
+    {
+      "num": 566,
+      "title": "Chinh đồ Tây Lâm Byron"
+    },
+    {
+      "num": 567,
+      "title": "Chinh đồ Tây Lâm Về nhà"
+    },
+    {
+      "num": 568,
+      "title": "Chinh đồ Tây Lâm Điên cuồng nhất là cái cúi đầu ấy"
+    },
+    {
+      "num": 569,
+      "title": "Chinh đồ Tây Lâm Sự thỏa hiệp của Tây Lâm, của Hậu Hồ"
+    },
+    {
+      "num": 570,
+      "title": "Chinh đồ Tây Lâm Nhìn lên trời, ngươi lại đi rồi"
+    },
+    {
+      "num": 571,
+      "title": "Tinh Quang Lưu Niên Mấy chục triệu tấn nước biển"
+    },
+    {
+      "num": 572,
+      "title": "Tinh Quang Lưu Niên Hy vọng có lối rẽ"
+    },
+    {
+      "num": 573,
+      "title": "Tinh Quang Lưu Niên Cứng rắn tàn nhẫn là một dòng thơ bi tráng"
+    },
+    {
+      "num": 574,
+      "title": "Tinh Quang Lưu Niên Phá công"
+    },
+    {
+      "num": 576,
+      "title": "Tinh Quang Lưu Niên Mấy ngày du ngoạn của thánh đồ (phần đầu)"
+    },
+    {
+      "num": 577,
+      "title": "Tinh Quang Lưu Niên Mấy ngày du ngoạn của thánh đồ (phần cuối)"
+    },
+    {
+      "num": 578,
+      "title": "Tinh Quang Lưu Niên Ngẩng đầu trong nhà hàng (Phần trên)"
+    },
+    {
+      "num": 579,
+      "title": "Tinh Quang Lưu Niên Ngẩng đầu trong nhà hàng (Phần dưới)"
+    },
+    {
+      "num": 580,
+      "title": "Tinh Quang Lưu Niên Cuộc chạy trốn của đại nhân (Phần trên)"
+    },
+    {
+      "num": 581,
+      "title": "Tinh Quang Lưu Niên Cuộc chạy trốn của đại nhân (Phần dưới)"
+    },
+    {
+      "num": 582,
+      "title": "Tinh Quang Lưu Niên Xưởng xay đỏ (Phần trên)"
+    },
+    {
+      "num": 583,
+      "title": "Tinh Quang Lưu Niên Hồng Ma Phòng (Phần dưới)"
+    },
+    {
+      "num": 584,
+      "title": "Tinh Quang Lưu Niên Thác Trừu Ti"
+    },
+    {
+      "num": 585,
+      "title": "Tinh Quang Lưu Niên Đào Chướng vô địch"
+    },
+    {
+      "num": 586,
+      "title": "Tinh Quang Lưu Niên thợ cơ tu phía sau bóng ma"
+    },
+    {
+      "num": 588,
+      "title": "Tinh Quang Lưu Niên Bên suối nhỏ, nơi đá ngổn ngang"
+    },
+    {
+      "num": 589,
+      "title": "Tinh Quang Lưu Niên Kho đạn hình người phá vòng vây"
+    },
+    {
+      "num": 590,
+      "title": "Tinh Quang Lưu Niên Ngã xuống chính là đứng thẳng"
+    },
+    {
+      "num": 591,
+      "title": "Tinh Quang Lưu Niên Tự sát cũng là chiến đấu"
+    },
+    {
+      "num": 592,
+      "title": "Tinh Quang Lưu Niên Sinh mệnh là một ván cược"
+    },
+    {
+      "num": 593,
+      "title": "Tinh Quang Lưu Niên Tu thân!"
+    },
+    {
+      "num": 594,
+      "title": "Tinh Quang Lưu Niên Vào cung"
+    },
+    {
+      "num": 595,
+      "title": "Tinh Quang Lưu Niên Roi gai trên thân ai"
+    },
+    {
+      "num": 596,
+      "title": "Tinh Quang Lưu Niên Đụ, là một thái độ sống"
+    },
+    {
+      "num": 597,
+      "title": "Tinh Quang Lưu Niên Một câu chuyện đơn giản"
+    },
+    {
+      "num": 598,
+      "title": "Tinh Quang Lưu Niên Liên bang năm ấy, tường cung hôm nay"
+    },
+    {
+      "num": 599,
+      "title": "Tinh Quang Lưu Niên Thuyền hủy, người chết"
+    },
+    {
+      "num": 600,
+      "title": "Tinh Quang Lưu Niên Một con cá trong hồ phong"
+    },
+    {
+      "num": 601,
+      "title": "Tinh Quang Lưu Niên Một ngón tay sai trong đường ngầm"
+    },
+    {
+      "num": 602,
+      "title": "Tinh Quang Lưu Niên Một giờ"
+    },
+    {
+      "num": 603,
+      "title": "Tinh Quang Lưu Niên Đau, là trải nghiệm của bỏ trốn"
+    },
+    {
+      "num": 604,
+      "title": "Tinh Quang Lưu Niên bác Susan"
+    },
+    {
+      "num": 605,
+      "title": "Tinh Quang Lưu Niên tiểu viện ấm áp nơi đất khách"
+    },
+    {
+      "num": 606,
+      "title": "Tinh Quang Lưu Niên chợ rau lầy lội khó đi"
+    },
+    {
+      "num": 607,
+      "title": "Tinh Quang Lưu Niên viện trắng, chiến tranh đột ngột ập đến"
+    },
+    {
+      "num": 609,
+      "title": "Tinh Quang Lưu Niên hắn không phải người thường"
+    },
+    {
+      "num": 610,
+      "title": "Tinh Quang Lưu Niên phủ Đại sư Phạm"
+    },
+    {
+      "num": 611,
+      "title": "Tinh Quang Lưu Niên Họ hàng phức tạp nhất, chấn động nhất vũ trụ"
+    },
+    {
+      "num": 612,
+      "title": "Tinh Quang Lưu Niên Giam cầm nhân danh văn học, hòa bình và tình yêu"
+    },
+    {
+      "num": 613,
+      "title": "Tinh Quang Lưu Niên Giam cầm nhân danh văn học, hòa bình và tình yêu"
+    },
+    {
+      "num": 614,
+      "title": "Tinh Quang Lưu Niên Giam cầm, là một vở kịch hoang đường"
+    },
+    {
+      "num": 615,
+      "title": "Tinh Quang Lưu Niên Ghi chép trong phòng tối (1)"
+    },
+    {
+      "num": 617,
+      "title": "Tinh Quang Lưu Niên Sự lạnh lẽo sắc bén trong phòng giam"
+    },
+    {
+      "num": 618,
+      "title": "Tinh Quang Lưu Niên Tiếng chuông trong sân nhỏ"
+    },
+    {
+      "num": 619,
+      "title": "Tinh Quang Lưu Niên Luận đạo đức trong phòng giam"
+    },
+    {
+      "num": 620,
+      "title": "Tinh Quang Lưu Niên Chó điên, cái chết, đại ích kỷ"
+    },
+    {
+      "num": 621,
+      "title": "Tinh Quang Lưu Niên Cánh cửa mẹ nó lại mở ra"
+    },
+    {
+      "num": 623,
+      "title": "Tinh Quang Lưu Niên Mãnh nam đoạt đường"
+    },
+    {
+      "num": 624,
+      "title": "Tinh Quang Lưu Niên Ao nước thối"
+    },
+    {
+      "num": 625,
+      "title": "Tinh Quang Lưu Niên Cứ điểm"
+    },
+    {
+      "num": 626,
+      "title": "Tinh Quang Lưu Niên Người trên lầu"
+    },
+    {
+      "num": 627,
+      "title": "Tinh Quang Lưu Niên Bàn tay người kháng chiến chìa ra"
+    },
+    {
+      "num": 628,
+      "title": "Tinh Quang Lưu Niên Trên mái hiên nhà người khác rơi tuyết nhà mình"
+    },
+    {
+      "num": 629,
+      "title": "Tinh Quang Lưu Niên Ta trên lầu ngắm mặt trời lặn"
+    },
+    {
+      "num": 630,
+      "title": "Tinh Quang Lưu Niên Giành đồng hồ"
+    },
+    {
+      "num": 631,
+      "title": "Tinh Quang Lưu Niên Muôn vàn cảm xúc một câu nói"
+    },
+    {
+      "num": 632,
+      "title": "Tinh Quang Lưu Niên Mùa thu hoạch của Đế quốc (một)"
+    },
+    {
+      "num": 633,
+      "title": "Tinh Quang Lưu Niên Mùa thu hoạch của Đế quốc (hai)"
+    },
+    {
+      "num": 634,
+      "title": "Tinh Quang Lưu Niên Mùa thu hoạch của Đế quốc (ba)"
+    },
+    {
+      "num": 635,
+      "title": "Tinh Quang Lưu Niên Nhật ký và chiến tranh"
+    },
+    {
+      "num": 636,
+      "title": "Tinh Quang Lưu Niên Mưa gió bão bùng tiễn người về"
+    },
+    {
+      "num": 637,
+      "title": "Tinh Quang Lưu Niên Người còn lại trên sân khấu"
+    },
+    {
+      "num": 638,
+      "title": "Tinh Quang Lưu Niên Họ và các nàng (thượng)"
+    },
+    {
+      "num": 639,
+      "title": "Tinh Quang Lưu Niên Họ và các nàng (trung)"
+    },
+    {
+      "num": 640,
+      "title": "Tinh Quang Lưu Niên Tổ 7 từng có"
+    },
+    {
+      "num": 641,
+      "title": "Tinh Quang Lưu Niên Cựu binh đang tàn lụi"
+    },
+    {
+      "num": 642,
+      "title": "Tinh Quang Lưu Niên Nhớ nhung, cướp bóc và sắc màu nơi đường cùng"
+    },
+    {
+      "num": 643,
+      "title": "Tinh Quang Lưu Niên Ngâm đọc trong vũ trụ"
+    },
+    {
+      "num": 644,
+      "title": "Tinh Quang Lưu Niên Anh hùng trở về (thượng)"
+    },
+    {
+      "num": 645,
+      "title": "Tinh Quang Lưu Niên Anh hùng trở về (hạ)"
+    },
+    {
+      "num": 646,
+      "title": "Tinh Quang Lưu Niên Trong khoang lái không buông tay"
+    },
+    {
+      "num": 647,
+      "title": "Tinh Quang Lưu Niên Về doanh trại"
+    },
+    {
+      "num": 648,
+      "title": "Tinh Quang Lưu Niên Gật đầu (thượng)"
+    },
+    {
+      "num": 649,
+      "title": "Tinh Quang Lưu Niên gật đầu (giữa)"
+    },
+    {
+      "num": 650,
+      "title": "Tinh Quang Lưu Niên gật đầu (phần cuối)"
+    },
+    {
+      "num": 651,
+      "title": "Tinh Quang Lưu Niên khói thuốc và mây của Lão Bạch"
+    },
+    {
+      "num": 652,
+      "title": "Tinh Quang Lưu Niên đá chắn đường hay rìu phá núi (phần đầu)"
+    },
+    {
+      "num": 653,
+      "title": "Tinh Quang Lưu Niên gặp lại Lâm Viên"
+    },
+    {
+      "num": 654,
+      "title": "Tinh Quang Lưu Niên Hứa Nhạc về vụ kiện nhà Chung gia và nhiều chuyện"
+    },
+    {
+      "num": 655,
+      "title": "Tinh Quang Lưu Niên Có một căn hộ"
+    },
+    {
+      "num": 656,
+      "title": "Tinh Quang Lưu Niên Hội bạn học bóng tối"
+    },
+    {
+      "num": 657,
+      "title": "Tinh Quang Lưu Niên Câu chuyện Phí Thành (một)"
+    },
+    {
+      "num": 658,
+      "title": "Tinh Quang Lưu Niên Câu chuyện Phí Thành (hai)"
+    },
+    {
+      "num": 659,
+      "title": "Tinh Quang Lưu Niên chuyện Phí Thành (ba)"
+    },
+    {
+      "num": 660,
+      "title": "Tinh Quang Lưu Niên chuyện Phí Thành (bốn)"
+    },
+    {
+      "num": 661,
+      "title": "Tinh Quang Lưu Niên chuyện Phí Thành (năm)"
+    },
+    {
+      "num": 662,
+      "title": "Tinh Quang Lưu Niên chuyện Phí Thành (sáu)"
+    },
+    {
+      "num": 663,
+      "title": "Tinh Quang Lưu Niên truyền thừa"
+    },
+    {
+      "num": 664,
+      "title": "Tinh Quang Lưu Niên Quyền giám hộ (một)"
+    },
+    {
+      "num": 665,
+      "title": "Tinh Quang Lưu Niên Quyền giám hộ (hai)"
+    },
+    {
+      "num": 666,
+      "title": "Tinh Quang Lưu Niên Quyền giám hộ (ba)"
+    },
+    {
+      "num": 667,
+      "title": "Tinh Quang Lưu Niên Quyền giám hộ (bốn)"
+    },
+    {
+      "num": 668,
+      "title": "Tinh Quang Lưu Niên Quyền giám hộ (năm)"
+    },
+    {
+      "num": 669,
+      "title": "Tinh Quang Lưu Niên Lưu Manh và Thạch Đầu hội quân (1)"
+    },
+    {
+      "num": 670,
+      "title": "Tinh Quang Lưu Niên Lưu Manh và Thạch Đầu hội quân (2)"
+    },
+    {
+      "num": 672,
+      "title": "Tinh Quang Lưu Niên Một ngày đứng sau lưng tổng thống"
+    },
+    {
+      "num": 673,
+      "title": "Tinh Quang Lưu Niên Bắt đầu điều tra"
+    },
+    {
+      "num": 674,
+      "title": "Tinh Quang Lưu Niên Thắng lợi liên tiếp"
+    },
+    {
+      "num": 675,
+      "title": "Tinh Quang Lưu Niên Những người chiến đấu với thời gian"
+    },
+    {
+      "num": 676,
+      "title": "Tinh Quang Lưu Niên Ông già càng có sức mạnh (phần trên)"
+    },
+    {
+      "num": 677,
+      "title": "Tinh Quang Lưu Niên Ông già càng có sức mạnh (phần dưới)"
+    },
+    {
+      "num": 678,
+      "title": "Tinh Quang Lưu Niên Những người cũ sau tấm gương"
+    },
+    {
+      "num": 679,
+      "title": "Tinh Quang Lưu Niên Phiên điều trần"
+    },
+    {
+      "num": 680,
+      "title": "Tinh Quang Lưu Niên Ta sẽ buộc tội"
+    },
+    {
+      "num": 681,
+      "title": "Tinh Quang Lưu Niên Tuyên ngôn chiến trường thời bình"
+    },
+    {
+      "num": 682,
+      "title": "Tinh Quang Lưu Niên Sự kiện tin tức (phần trên)"
+    },
+    {
+      "num": 683,
+      "title": "Tinh Quang Lưu Niên Sự kiện tin tức (phần dưới)"
+    },
+    {
+      "num": 684,
+      "title": "Tinh Quang Lưu Niên Mùi của nó như lan"
+    },
+    {
+      "num": 685,
+      "title": "Tinh Quang Lưu Niên Dũng sĩ thật sự dám đối mặt trực diện với con người thê thảm"
+    },
+    {
+      "num": 686,
+      "title": "Tinh Quang Lưu Niên Cuộc phỏng vấn riêng cuối cùng"
+    },
+    {
+      "num": 687,
+      "title": "Tinh Quang Lưu Niên Nghị viện bị buộc im lặng"
+    },
+    {
+      "num": 688,
+      "title": "Tinh Quang Lưu Niên Liên bang và cá nhân cùng nhượng bộ"
+    },
+    {
+      "num": 689,
+      "title": "Tinh Quang Lưu Niên Cuối cùng về nhà"
+    },
+    {
+      "num": 690,
+      "title": "Tinh Quang Lưu Niên Anh em (phần trên)"
+    },
+    {
+      "num": 691,
+      "title": "Tinh Quang Lưu Niên Anh em (phần dưới)"
+    },
+    {
+      "num": 692,
+      "title": "Tinh Quang Lưu Niên Tôi không muốn dựng tượng (phần trên)"
+    },
+    {
+      "num": 693,
+      "title": "Tinh Quang Lưu Niên Tôi không muốn dựng tượng (phần giữa)"
+    },
+    {
+      "num": 694,
+      "title": "Tinh Quang Lưu Niên Tôi không muốn dựng tượng (phần dưới)"
+    },
+    {
+      "num": 695,
+      "title": "Tinh Quang Lưu Niên Cuộc sống của người giám hộ"
+    },
+    {
+      "num": 696,
+      "title": "Tinh Quang Lưu Niên Một đêm trưởng thành hay mục nát (thượng)"
+    },
+    {
+      "num": 697,
+      "title": "Tinh Quang Lưu Niên Một đêm trưởng thành hay mục nát (trung)"
+    },
+    {
+      "num": 698,
+      "title": "Tinh Quang Lưu Niên Một đêm trưởng thành hay mục nát (hạ)"
+    },
+    {
+      "num": 699,
+      "title": "Tinh Quang Lưu Niên Đang chờ đợi"
+    },
+    {
+      "num": 700,
+      "title": "Tinh Quang Lưu Niên Trời se lạnh, thật là một mùa thu đẹp"
+    },
+    {
+      "num": 701,
+      "title": "Tinh Quang Lưu Niên Thi công tử (Thượng)"
+    },
+    {
+      "num": 702,
+      "title": "Tinh Quang Lưu Niên Thi công tử (Trung)"
+    },
+    {
+      "num": 703,
+      "title": "Tinh Quang Lưu Niên Thi công tử (Hạ)"
+    },
+    {
+      "num": 704,
+      "title": "Tinh Quang Lưu Niên Tòa bệnh (Thượng)"
+    },
+    {
+      "num": 705,
+      "title": "Tinh Quang Lưu Niên Người đàn ông đẹp có đôi môi tím (phần trên)"
+    },
+    {
+      "num": 706,
+      "title": "Tinh Quang Lưu Niên Người đàn ông đẹp thoa son môi tím (phần giữa)"
+    },
+    {
+      "num": 707,
+      "title": "Tinh Quang Lưu Niên Người đàn ông đẹp thoa son môi tím (phần cuối)"
+    },
+    {
+      "num": 708,
+      "title": "Tinh Quang Lưu Niên Chén rượu (phần trên)"
+    },
+    {
+      "num": 709,
+      "title": "Tinh Quang Lưu Niên Chén rượu (phần giữa)"
+    },
+    {
+      "num": 710,
+      "title": "Tinh Quang Lưu Niên Chén rượu (hạ)"
+    },
+    {
+      "num": 711,
+      "title": "Tinh Quang Lưu Niên Trên quảng trường (thượng)"
+    },
+    {
+      "num": 712,
+      "title": "Tinh Quang Lưu Niên Trên quảng trường (trung)"
+    },
+    {
+      "num": 713,
+      "title": "Tinh Quang Lưu Niên Trên quảng trường (hạ)"
+    },
+    {
+      "num": 714,
+      "title": "Tinh Quang Lưu Niên Sóng"
+    },
+    {
+      "num": 715,
+      "title": "Tinh Quang Lưu Niên Một đợt"
+    },
+    {
+      "num": 716,
+      "title": "Tinh Quang Lưu Niên Lại một đợt"
+    },
+    {
+      "num": 717,
+      "title": "Tinh Quang Lưu Niên Chuyện là thế này (Thượng)"
+    },
+    {
+      "num": 718,
+      "title": "Tinh Quang Lưu Niên Chuyện là thế này (Trung)"
+    },
+    {
+      "num": 719,
+      "title": "Tinh Quang Lưu Niên Chuyện là thế này (Hạ)"
+    },
+    {
+      "num": 720,
+      "title": "Tinh Quang Lưu Niên Thăm doanh trại ở kinh đô (thượng)"
+    },
+    {
+      "num": 721,
+      "title": "Tinh Quang Lưu Niên Thăm doanh trại ở kinh đô (trung)"
+    },
+    {
+      "num": 722,
+      "title": "Tinh Quang Lưu Niên Đêm mưa mùa xuân và buổi lễ long trọng (một"
+    },
+    {
+      "num": 723,
+      "title": "Tinh Quang Lưu Niên Đêm mưa mùa xuân và buổi lễ long trọng (hai"
+    },
+    {
+      "num": 724,
+      "title": "Tinh Quang Lưu Niên Đêm mưa mùa xuân và buổi lễ long trọng"
+    },
+    {
+      "num": 725,
+      "title": "Tinh Quang Lưu Niên Đêm mưa mùa xuân và buổi lễ long trọng"
+    },
+    {
+      "num": 726,
+      "title": "Tinh Quang Lưu Niên Đêm mưa mùa xuân và buổi lễ long trọng (năm"
+    },
+    {
+      "num": 727,
+      "title": "Tinh Quang Lưu Niên Đêm mưa mùa xuân và buổi lễ long trọng (sáu"
+    },
+    {
+      "num": 728,
+      "title": "Tinh Quang Lưu Niên Mùa xuân như hoa (một)"
+    },
+    {
+      "num": 729,
+      "title": "Tinh Quang Lưu Niên Mùa xuân như hoa (hai)"
+    },
+    {
+      "num": 730,
+      "title": "Tinh Quang Lưu Niên Mùa xuân như hoa (Ba)"
+    },
+    {
+      "num": 731,
+      "title": "Tinh Quang Lưu Niên Mùa xuân như hoa (Bốn)"
+    },
+    {
+      "num": 732,
+      "title": "Tinh Quang Lưu Niên Mùa xuân như hoa (Năm)"
+    },
+    {
+      "num": 733,
+      "title": "Tinh Quang Lưu Niên Mùa xuân như hoa (Sáu)"
+    },
+    {
+      "num": 734,
+      "title": "Tinh Quang Lưu Niên Mùa xuân như hoa (Bảy)"
+    },
+    {
+      "num": 735,
+      "title": "Tinh Quang Lưu Niên Không phải đàn ông, không phải phụ nữ, không phải"
+    },
+    {
+      "num": 736,
+      "title": "Tinh Quang Lưu Niên Lẻn vào trong đêm"
+    },
+    {
+      "num": 737,
+      "title": "Tinh Quang Lưu Niên Năm năm, hai người đàn ông đến từ Đông Lâm"
+    },
+    {
+      "num": 738,
+      "title": "Tinh Quang Lưu Niên Liên bang, một bức tường vỡ trong suốt lạnh lẽo"
+    },
+    {
+      "num": 739,
+      "title": "Tinh Quang Lưu Niên Quán rượu nhỏ, gã say và các thiên tài thay đổi"
+    },
+    {
+      "num": 740,
+      "title": "Tinh Quang Lưu Niên Câu chuyện đơn giản nhất là mạnh mẽ nhất, điên cuồng nhất"
+    },
+    {
+      "num": 741,
+      "title": "Tinh Quang Lưu Niên Chúng ta đều là những hòn đá thối"
+    },
+    {
+      "num": 742,
+      "title": "Tinh Quang Lưu Niên Cái chết của sự ngây thơ"
+    },
+    {
+      "num": 743,
+      "title": "Tinh Quang Lưu Niên Giết chết chính mình (thượng)"
+    },
+    {
+      "num": 744,
+      "title": "Tinh Quang Lưu Niên Giết chết chính mình (trung)"
+    },
+    {
+      "num": 745,
+      "title": "Tinh Quang Lưu Niên Giết chết chính mình (hạ)"
+    },
+    {
+      "num": 746,
+      "title": "Tinh Quang Lưu Niên Thần linh hoặc bóng ma của Liên bang"
+    },
+    {
+      "num": 747,
+      "title": "Tinh Quang Lưu Niên Liên bang đang hành động"
+    },
+    {
+      "num": 748,
+      "title": "Tinh Quang Lưu Niên Hoàng hôn như máu (một)"
+    },
+    {
+      "num": 749,
+      "title": "Tinh Quang Lưu Niên Lão thỏ nhảy dựng trong hoàng hôn"
+    },
+    {
+      "num": 750,
+      "title": "Tinh Quang Lưu Niên Sắc chiều như máu (2)"
+    },
+    {
+      "num": 751,
+      "title": "Tinh Quang Lưu Niên Sắc chiều như máu (3)"
+    },
+    {
+      "num": 752,
+      "title": "Tinh Quang Lưu Niên Sự thật lịch sử để lại trong quán cà phê"
+    },
+    {
+      "num": 753,
+      "title": "Tinh Quang Lưu Niên Mật danh \"Mắt nhỏ\""
+    },
+    {
+      "num": 754,
+      "title": "Tinh Quang Lưu Niên Lao nhanh về thời đại vũ khí lạnh (1)"
+    },
+    {
+      "num": 755,
+      "title": "Tinh Quang Lưu Niên Lao nhanh về thời đại vũ khí lạnh (2)"
+    },
+    {
+      "num": 756,
+      "title": "Tinh Quang Lưu Niên Lao nhanh về thời đại vũ khí lạnh (3)"
+    },
+    {
+      "num": 757,
+      "title": "Tinh Quang Lưu Niên Lao nhanh về thời đại vũ khí lạnh (4)"
+    },
+    {
+      "num": 758,
+      "title": "Tinh Quang Lưu Niên Cửa hàng bách hóa Sơn Lộc phần một"
+    },
+    {
+      "num": 759,
+      "title": "Tinh Quang Lưu Niên Cuộc diễu hành lớn và nguyệt thực trong lửa (phần trên)"
+    },
+    {
+      "num": 760,
+      "title": "Tinh Quang Lưu Niên Cuộc diễu hành lớn và nguyệt thực giữa biển lửa (phần giữa)"
+    },
+    {
+      "num": 761,
+      "title": "Tinh Quang Lưu Niên Cuộc diễu hành lớn và nguyệt thực giữa biển lửa (phần dưới)"
+    },
+    {
+      "num": 762,
+      "title": "Tinh Quang Lưu Niên Con đường (phần trên)"
+    },
+    {
+      "num": 763,
+      "title": "Tinh Quang Lưu Niên Con đường (phần giữa)"
+    },
+    {
+      "num": 764,
+      "title": "Tinh Quang Lưu Niên Con đường (phần dưới)"
+    },
+    {
+      "num": 765,
+      "title": "Tinh Quang Lưu Niên Trận chiến của tôi (một)"
+    },
+    {
+      "num": 766,
+      "title": "Tinh Quang Lưu Niên Trận chiến của tôi (hai)"
+    },
+    {
+      "num": 767,
+      "title": "Tinh Quang Lưu Niên Trận chiến của tôi (ba)"
+    },
+    {
+      "num": 768,
+      "title": "Tinh Quang Lưu Niên Trận chiến của tôi (bốn)"
+    },
+    {
+      "num": 769,
+      "title": "Tinh Quang Lưu Niên Trận chiến của tôi (năm)"
+    },
+    {
+      "num": 770,
+      "title": "Tinh Quang Lưu Niên Trận chiến của tôi (sáu)"
+    },
+    {
+      "num": 771,
+      "title": "Tinh Quang Lưu Niên Trận chiến của tôi (bảy)"
+    },
+    {
+      "num": 772,
+      "title": "Tinh Quang Lưu Niên Biển sâu nhất (một)"
+    },
+    {
+      "num": 773,
+      "title": "Tinh Quang Lưu Niên Biển sâu nhất (hai)"
+    },
+    {
+      "num": 774,
+      "title": "Tinh Quang Lưu Niên Bổ một phát súng"
+    },
+    {
+      "num": 775,
+      "title": "Tinh Quang Lưu Niên Hoa cúc trắng trong đêm"
+    },
+    {
+      "num": 776,
+      "title": "Tinh Quang Lưu Niên Đuổi theo tàu cao tốc"
+    },
+    {
+      "num": 777,
+      "title": "Tinh Quang Lưu Niên Đoán xem ai sẽ là người tiếp theo"
+    },
+    {
+      "num": 778,
+      "title": "Tinh Quang Lưu Niên Khoảng cách xa nhất trên thế giới là hiệu thuốc"
+    },
+    {
+      "num": 779,
+      "title": "Tinh Quang Lưu Niên Philip, tên của ta"
+    },
+    {
+      "num": 780,
+      "title": "Tinh Quang Lưu Niên như hổ rình mồi"
+    },
+    {
+      "num": 781,
+      "title": "Tinh Quang Lưu Niên Hắn không chiến đấu một mình"
+    },
+    {
+      "num": 782,
+      "title": "Tinh Quang Lưu Niên Chờ đợi đoàn tàu"
+    },
+    {
+      "num": 783,
+      "title": "Tinh Quang Lưu Niên Tên lửa và con trâu rừng giận dữ"
+    },
+    {
+      "num": 784,
+      "title": "Tinh Quang Lưu Niên Tiểu Bạch Hoa nở rộ bên đường ray, vực sâu"
+    },
+    {
+      "num": 785,
+      "title": "Tinh Quang Lưu Niên Vừa sinh ra đã là cái chết (Phần trên)"
+    },
+    {
+      "num": 786,
+      "title": "Tinh Quang Lưu Niên Vừa sinh ra đã là cái chết (Phần dưới)"
+    },
+    {
+      "num": 787,
+      "title": "Tinh Quang Lưu Niên Ai mẹ kiếp là người Đế quốc?"
+    },
+    {
+      "num": 788,
+      "title": "Tinh Quang Lưu Niên Lưỡi đao hướng tới vốn không địch thủ"
+    },
+    {
+      "num": 789,
+      "title": "Tinh Quang Lưu Niên Trăm trận tàn tạ không chịu hàng"
+    },
+    {
+      "num": 790,
+      "title": "Tinh Quang Lưu Niên Cơ hội cuối cùng dưới ACW"
+    },
+    {
+      "num": 791,
+      "title": "Tinh Quang Lưu Niên Công chúa Đế quốc đến Liên bang"
+    },
+    {
+      "num": 792,
+      "title": "Tinh Quang Lưu Niên Thời đại hoàn toàn mới đến"
+    },
+    {
+      "num": 793,
+      "title": "Tinh Quang Lưu Niên Phán quyết cuối cùng (, xin phiếu tháng!)"
+    },
+    {
+      "num": 794,
+      "title": "Tinh Quang Lưu Niên Hai người đàn ông và nụ cười như khóc"
+    },
+    {
+      "num": 795,
+      "title": "Tinh Quang Lưu Niên Ngắm bầu trời sao"
+    },
+    {
+      "num": 796,
+      "title": "Tinh Quang Lưu Niên Cậu thái tử trong phòng giam"
+    },
+    {
+      "num": 798,
+      "title": "Tinh Quang Lưu Niên Một nền bụi đất (9000 chữ)"
+    },
+    {
+      "num": 799,
+      "title": "Tinh Quang Lưu Niên Cậu và tôi, anh trai em gái và chị gái em trai"
+    },
+    {
+      "num": 800,
+      "title": "Tinh Quang Lưu Niên Loạn Khuynh Thành của những ác đồ già nua"
+    },
+    {
+      "num": 801,
+      "title": "Tinh Quang Lưu Niên Về nhà"
+    },
+    {
+      "num": 802,
+      "title": "Tinh Quang Lưu Niên Biển xanh, thảo nguyên và bức tường"
+    },
+    {
+      "num": 803,
+      "title": "Tinh Quang Lưu Niên Đơn giản đến và đi"
+    },
+    {
+      "num": 804,
+      "title": "Tinh Quang Lưu Niên Tìm một vệt xanh khác lạ trong ánh quang huy"
+    },
+    {
+      "num": 805,
+      "title": "Tinh Quang Lưu Niên Một đóa kỳ hoa trong mùa đông"
+    },
+    {
+      "num": 806,
+      "title": "Tinh Quang Lưu Niên Người Đế quốc không có tên"
+    },
+    {
+      "num": 807,
+      "title": "Tinh Quang Lưu Niên Nhìn trộm, mày mảnh, dưới cây như xưa"
+    },
+    {
+      "num": 809,
+      "title": "Tinh Quang Lưu Niên Thuyết tiến hóa trong sương sớm"
+    },
+    {
+      "num": 810,
+      "title": "Tinh Quang Lưu Niên"
+    },
+    {
+      "num": 811,
+      "title": "Tinh Quang Lưu Niên Người đàn ông như một đóa hoa, kẻ đẩy xe nát"
+    },
+    {
+      "num": 812,
+      "title": "Tinh Quang Lưu Niên Cách biệt năm ấy (thượng)"
+    },
+    {
+      "num": 813,
+      "title": "Tinh Quang Lưu Niên Cách biệt năm ấy (trung)"
+    },
+    {
+      "num": 814,
+      "title": "Tinh Quang Lưu Niên Xa cách năm nào (phần cuối)"
+    },
+    {
+      "num": 815,
+      "title": "Tinh Quang Lưu Niên Không phải người trên cùng một thuyền"
+    },
+    {
+      "num": 816,
+      "title": "Tinh Quang Lưu Niên Bài học cuối cùng"
+    },
+    {
+      "num": 817,
+      "title": "Tinh Quang Lưu Niên Chia tay là để chờ đợi gặp lại"
+    },
+    {
+      "num": 818,
+      "title": "Tinh Quang Lưu Niên Lan Hoa không phải cỏ, là ông"
+    },
+    {
+      "num": 819,
+      "title": "Tinh Quang Lưu Niên, khoản đầu tư lớn nhất trong lịch sử trôi qua kẽ tay"
+    },
+    {
+      "num": 820,
+      "title": "Tinh Quang Lưu Niên, từ lúc bắt đầu đến bây giờ"
+    },
+    {
+      "num": 821,
+      "title": "Tinh Quang Lưu Niên, Cửa hàng bách hóa Sơn Lộc mùa thứ hai"
+    },
+    {
+      "num": 822,
+      "title": "Tinh Quang Lưu Niên, vé thuyền cũ (thượng)"
+    },
+    {
+      "num": 823,
+      "title": "Tinh Quang Lưu Niên, vé thuyền cũ (hạ)"
+    },
+    {
+      "num": 824,
+      "title": "Tinh Quang Lưu Niên Con tàu rách làm nhục vùng biển xanh biếc"
+    },
+    {
+      "num": 825,
+      "title": "Tinh Quang Lưu Niên Tạm biệt, Liên bang!"
+    },
+    {
+      "num": 827,
+      "title": "Tinh Quang Lưu Niên Dòng năm tháng (thượng)"
+    },
+    {
+      "num": 828,
+      "title": "Tinh Quang Lưu Niên Dòng năm tháng (trung)"
+    },
+    {
+      "num": 829,
+      "title": "Tinh Quang Lưu Niên Dòng năm tháng (hạ)"
+    },
+    {
+      "num": 830,
+      "title": "Tinh Quang Lưu Niên Cô giáo thiếu nữ vùng quê"
+    },
+    {
+      "num": 831,
+      "title": "Tinh Quang Lưu Niên Tiểu quận chúa (phần sau)"
+    },
+    {
+      "num": 832,
+      "title": "Tinh Quang Lưu Niên Cuộc ở ẩn khác thường (phần trên)"
+    },
+    {
+      "num": 833,
+      "title": "Tinh Quang Lưu Niên Cuộc ở ẩn khác thường (phần dưới)"
+    },
+    {
+      "num": 834,
+      "title": "Tinh Quang Lưu Niên Luận chiến trong thư viện"
+    },
+    {
+      "num": 835,
+      "title": "Tinh Quang Lưu Niên Cuộc tuần hành im lặng (phần trên)"
+    },
+    {
+      "num": 836,
+      "title": "Tinh Quang Lưu Niên Cuộc tuần hành im lặng (phần giữa)"
+    },
+    {
+      "num": 837,
+      "title": "Tinh Quang Lưu Niên Cuộc tuần hành im lặng (phần dưới)"
+    },
+    {
+      "num": 838,
+      "title": "Tinh Quang Lưu Niên Đặc biệt tuần sát sứ"
+    },
+    {
+      "num": 839,
+      "title": "Tinh Quang Lưu Niên Lý tưởng của thiếu nữ"
+    },
+    {
+      "num": 840,
+      "title": "Tinh Quang Lưu Niên Hứa... Phi gì thế?"
+    },
+    {
+      "num": 841,
+      "title": "Tinh Quang Lưu Niên Câu chuyện đặt tên và những quả bom xấu"
+    },
+    {
+      "num": 842,
+      "title": "Tinh Quang Lưu Niên Thăm mộ (thượng)"
+    },
+    {
+      "num": 843,
+      "title": "Tinh Quang Lưu Niên Thăm mộ (trung)"
+    },
+    {
+      "num": 844,
+      "title": "Tinh Quang Lưu Niên Thăm mộ (trung tiếp)"
+    },
+    {
+      "num": 845,
+      "title": "Tinh Quang Lưu Niên Thăm mộ (hạ)"
+    },
+    {
+      "num": 846,
+      "title": "Tinh Quang Lưu Niên Ngoài tường cung"
+    },
+    {
+      "num": 847,
+      "title": "Tinh Quang Lưu Niên Tiểu viện thiên đường (thượng)"
+    },
+    {
+      "num": 848,
+      "title": "Tinh Quang Lưu Niên Tiểu viện thiên đường (trung)"
+    },
+    {
+      "num": 849,
+      "title": "Tinh Quang Lưu Niên"
+    },
+    {
+      "num": 850,
+      "title": "Tinh Quang Lưu Niên Thời đại lớn"
+    },
+    {
+      "num": 851,
+      "title": "Tinh Quang Lưu Niên Sự tái sinh của dân sót lại"
+    },
+    {
+      "num": 852,
+      "title": "Tinh Quang Lưu Niên Cách kết thúc"
+    },
+    {
+      "num": 853,
+      "title": "Tinh Quang Lưu Niên Cô bé nhỏ, sáng sớm thức dậy"
+    },
+    {
+      "num": 854,
+      "title": "Tinh Quang Lưu Niên Sở Tình báo"
+    },
+    {
+      "num": 855,
+      "title": "Tinh Quang Lưu Niên Mời quân vào cung (phần trên)"
+    },
+    {
+      "num": 856,
+      "title": "Tinh Quang Lưu Niên Mời quân vào cung (phần dưới)"
+    },
+    {
+      "num": 857,
+      "title": "Tinh Quang Lưu Niên Sự hy sinh của ai"
+    },
+    {
+      "num": 858,
+      "title": "Tinh Quang Lưu Niên Tinh thần chó điên tái hiện (phần trên)"
+    },
+    {
+      "num": 859,
+      "title": "Tinh Quang Lưu Niên Đồng môn cái con mẹ nhà anh"
+    },
+    {
+      "num": 860,
+      "title": "Tinh Quang Lưu Niên Bước trên mai nghĩ chuyện đổi thay"
+    },
+    {
+      "num": 861,
+      "title": "Tinh Quang Lưu Niên Quân vương cô đơn"
+    },
+    {
+      "num": 862,
+      "title": "Tinh Quang Lưu Niên Họ không có lý do phải chết"
+    },
+    {
+      "num": 863,
+      "title": "Tinh Quang Lưu Niên Đừng chơi nữa được không?"
+    },
+    {
+      "num": 864,
+      "title": "Tinh Quang Lưu Niên Người đào mộ của Liên bang (thượng)"
+    },
+    {
+      "num": 865,
+      "title": "Tinh Quang Lưu Niên Kẻ đào mộ của Liên bang (phần dưới)"
+    },
+    {
+      "num": 866,
+      "title": "Tinh Quang Lưu Niên Không từ thủ đoạn"
+    },
+    {
+      "num": 867,
+      "title": "Tinh Quang Lưu Niên Gió thê mưa khổ tập kích nửa núi"
+    },
+    {
+      "num": 868,
+      "title": "Tinh Quang Lưu Niên Món quà đáp lễ của Lâm Viên"
+    },
+    {
+      "num": 869,
+      "title": "Tinh Quang Lưu Niên Kiêu hùng (thượng)"
+    },
+    {
+      "num": 870,
+      "title": "Tinh Quang Lưu Niên Kiêu hùng (hạ)"
+    },
+    {
+      "num": 871,
+      "title": "Tinh Quang Lưu Niên Cứu viện (thượng)"
+    },
+    {
+      "num": 872,
+      "title": "Tinh Quang Lưu Niên Cứu viện (hạ)"
+    },
+    {
+      "num": 873,
+      "title": "Tinh Quang Lưu Niên Một chuyện nhỏ (phần trên)"
+    },
+    {
+      "num": 874,
+      "title": "Tinh Quang Lưu Niên Một chuyện nhỏ (phần dưới)"
+    },
+    {
+      "num": 875,
+      "title": "Tinh Quang Lưu Niên Sống sót (phần trên)"
+    },
+    {
+      "num": 876,
+      "title": "Tinh Quang Lưu Niên Sống sót (phần giữa)"
+    },
+    {
+      "num": 877,
+      "title": "Tinh Quang Lưu Niên Sống sót (phần dưới)"
+    },
+    {
+      "num": 878,
+      "title": "Tinh Quang Lưu Niên Gặp lại (phần đầu)"
+    },
+    {
+      "num": 879,
+      "title": "Tinh Quang Lưu Niên Gặp lại (phần sau)"
+    },
+    {
+      "num": 880,
+      "title": "Tinh Quang Lưu Niên Hộp thuốc lá màu xanh và người cũ phương đông"
+    },
+    {
+      "num": 881,
+      "title": "Tinh Quang Lưu Niên Tranh chấp và chim cắt xám trong bầu trời mưa"
+    },
+    {
+      "num": 882,
+      "title": "Tinh Quang Lưu Niên Quân cô độc nơi đất lạ (phần đầu)"
+    },
+    {
+      "num": 883,
+      "title": "Tinh Quang Lưu Niên Đội quân đơn độc nơi đất khách (giữa)"
+    },
+    {
+      "num": 884,
+      "title": "Tinh Quang Lưu Niên Đội quân đơn độc nơi đất khách (giữa nữa)"
+    },
+    {
+      "num": 885,
+      "title": "Tinh Quang Lưu Niên Đội quân đơn độc nơi đất khách (giữa nữa nữa)"
+    },
+    {
+      "num": 886,
+      "title": "Tinh Quang Lưu Niên Đội quân đơn độc nơi đất khách (giữa nữa nữa nữa)"
+    },
+    {
+      "num": 887,
+      "title": "Tinh Quang Lưu Niên Đội quân đơn độc nơi đất khách (giữa nữa nữa nữa nữa)"
+    },
+    {
+      "num": 888,
+      "title": "Tinh Quang Lưu Niên Cô quân nơi đất lạ (phần cuối)"
+    },
+    {
+      "num": 889,
+      "title": "Tinh Quang Lưu Niên Cùng sống hoặc cùng chết (phần đầu)"
+    },
+    {
+      "num": 890,
+      "title": "Tinh Quang Lưu Niên Cùng sống hoặc cùng chết (phần cuối)"
+    },
+    {
+      "num": 891,
+      "title": "Tinh Quang Lưu Niên Cùng sống hoặc cùng chết (phần cuối thật sự)"
+    },
+    {
+      "num": 893,
+      "title": "Tinh Quang Lưu Niên"
+    },
+    {
+      "num": 894,
+      "title": "Tinh Quang Lưu Niên Con gián ngoan cường"
+    },
+    {
+      "num": 895,
+      "title": "Tinh Quang Lưu Niên Trận chấn động mạnh bất ngờ ập đến"
+    },
+    {
+      "num": 896,
+      "title": "Tinh Quang Lưu Niên Bóng dáng hung bạo thấp thoáng phía trước"
+    },
+    {
+      "num": 897,
+      "title": "Tinh Quang Lưu Niên Ngày mai bàn tiếp"
+    },
+    {
+      "num": 898,
+      "title": "Tinh Quang Lưu Niên Loạn trước căn cứ (thượng)"
+    },
+    {
+      "num": 899,
+      "title": "Tinh Quang Lưu Niên Loạn trước căn cứ (hạ)"
+    },
+    {
+      "num": 900,
+      "title": "Tinh Quang Lưu Niên Ta là mắt của ta (thượng)"
+    },
+    {
+      "num": 901,
+      "title": "Tinh Quang Lưu Niên Ta là mắt của ta (trung)"
+    },
+    {
+      "num": 902,
+      "title": "Tinh Quang Lưu Niên Ta là mắt của ta (hạ)"
+    },
+    {
+      "num": 903,
+      "title": "Tinh Quang Lưu Niên Sư trưởng Tiểu Lý (thượng)"
+    },
+    {
+      "num": 904,
+      "title": "Tinh Quang Lưu Niên Tiểu Lý sư trưởng (giữa)"
+    },
+    {
+      "num": 905,
+      "title": "Tinh Quang Lưu Niên Tiểu Lý sư trưởng (hạ)"
+    },
+    {
+      "num": 906,
+      "title": "Tinh Quang Lưu Niên Xử bắn"
+    },
+    {
+      "num": 907,
+      "title": "Tinh Quang Lưu Niên Liên bang hôm nay (thượng)"
+    },
+    {
+      "num": 908,
+      "title": "Tinh Quang Lưu Niên Liên bang hôm nay (giữa)"
+    },
+    {
+      "num": 909,
+      "title": "Tinh Quang Lưu Niên Liên bang hôm nay (phần sau)"
+    },
+    {
+      "num": 910,
+      "title": "Tinh Quang Lưu Niên Mũ đen nhỏ (phần trên)"
+    },
+    {
+      "num": 911,
+      "title": "Tinh Quang Lưu Niên Mũ đen nhỏ (phần giữa)"
+    },
+    {
+      "num": 912,
+      "title": "Tinh Quang Lưu Niên Mũ đen nhỏ (phần dưới)"
+    },
+    {
+      "num": 913,
+      "title": "Tinh Quang Lưu Niên Bermuda có một con chó dữ nhe răng"
+    },
+    {
+      "num": 914,
+      "title": "Tinh Quang Lưu Niên Bermuda có một con chó dữ nhe răng ("
+    },
+    {
+      "num": 915,
+      "title": "Tinh Quang Lưu Niên Một đám đàn ông"
+    },
+    {
+      "num": 916,
+      "title": "Tinh Quang Lưu Niên Trên đỉnh đầu mỗi người đàn ông đều có thuộc về"
+    },
+    {
+      "num": 917,
+      "title": "Tinh Quang Lưu Niên Hắn đã đến Bermuda"
+    },
+    {
+      "num": 918,
+      "title": "Tinh Quang Lưu Niên Chấm đỏ nhỏ của TP, khẩu súng hoa lớn của Văn Tây"
+    },
+    {
+      "num": 919,
+      "title": "Tinh Quang Lưu Niên Ân oán cá nhân, lời hứa sắt máu"
+    },
+    {
+      "num": 920,
+      "title": "Tinh Quang Lưu Niên Lý tưởng ban đầu"
+    },
+    {
+      "num": 921,
+      "title": "Tinh Quang Lưu Niên Anh em bên quầy nướng"
+    },
+    {
+      "num": 922,
+      "title": "Tinh Quang Lưu Niên Một cốc rượu chua, một bàn tay nhỏ"
+    },
+    {
+      "num": 923,
+      "title": "Tinh Quang Lưu Niên Ụ tàu cũ (thượng)"
+    },
+    {
+      "num": 924,
+      "title": "Tinh Quang Lưu Niên Xưởng tàu cũ (hạ)"
+    },
+    {
+      "num": 925,
+      "title": "Tinh Quang Lưu Niên Trở về như pháo hoa (thượng)"
+    },
+    {
+      "num": 926,
+      "title": "Tinh Quang Lưu Niên Trở về như pháo hoa (hạ)"
+    },
+    {
+      "num": 927,
+      "title": "Tinh Quang Lưu Niên Tổ 7 tập hợp (thượng)"
+    },
+    {
+      "num": 928,
+      "title": "Tinh Quang Lưu Niên Tổ 7 tập hợp (hạ)"
+    },
+    {
+      "num": 929,
+      "title": "Tinh Quang Lưu Niên Bay qua viện điên (phần trên)"
+    },
+    {
+      "num": 930,
+      "title": "Tinh Quang Lưu Niên Bay qua viện điên (phần dưới)"
+    },
+    {
+      "num": 931,
+      "title": "Tinh Quang Lưu Niên Đã lâu không gặp"
+    },
+    {
+      "num": 933,
+      "title": "Tinh Quang Lưu Niên Nước cờ nguy hiểm trên bàn cờ Liên bang"
+    },
+    {
+      "num": 934,
+      "title": "Tinh Quang Lưu Niên Tòa nhà sụp đổ"
+    },
+    {
+      "num": 935,
+      "title": "Tinh Quang Lưu Niên Súng và ca khúc giữa Mai Sơn"
+    },
+    {
+      "num": 936,
+      "title": "Tinh Quang Lưu Niên Việc đến như gió xuân lướt mặt, việc đi như biếc"
+    },
+    {
+      "num": 937,
+      "title": "Tinh Lưu Niên Tập thể mạnh nhất"
+    },
+    {
+      "num": 938,
+      "title": "Tinh Quang Lưu Niên Người đàn ông xăm hoa xanh"
+    },
+    {
+      "num": 939,
+      "title": "Tinh Quang Lưu Niên Ẩn mình ở nơi khác không ngờ tới"
+    },
+    {
+      "num": 940,
+      "title": "Tinh Quang Lưu Niên Thương yêu từ lúc bắt đầu đến nay"
+    },
+    {
+      "num": 941,
+      "title": "Tinh Quang Lưu Niên Bãi tuyết và bàn ăn"
+    },
+    {
+      "num": 942,
+      "title": "Tinh Quang Lưu Niên Như thể tổng thống Pabur năm đó"
+    },
+    {
+      "num": 943,
+      "title": "Tinh Quang Lưu Niên Giơ tay lên (Thượng)"
+    },
+    {
+      "num": 944,
+      "title": "Tinh Quang Lưu Niên Giơ tay lên (giữa)"
+    },
+    {
+      "num": 945,
+      "title": "Tinh Quang Lưu Niên Giơ tay lên (lại giữa)"
+    },
+    {
+      "num": 946,
+      "title": "Tinh Quang Lưu Niên Giơ tay lên (dưới)"
+    },
+    {
+      "num": 947,
+      "title": "Tinh Quang Lưu Niên Mưa gió u ám (một)"
+    },
+    {
+      "num": 948,
+      "title": "Tinh Quang Lưu Niên Mưa gió u ám (hai)"
+    },
+    {
+      "num": 949,
+      "title": "Tinh Quang Lưu Niên Mưa gió mịt mù (ba)"
+    },
+    {
+      "num": 950,
+      "title": "Tinh Quang Lưu Niên Mưa gió mịt mù (bốn)"
+    },
+    {
+      "num": 951,
+      "title": "Tinh Quang Lưu Niên Mưa gió mịt mù (năm)"
+    },
+    {
+      "num": 952,
+      "title": "Tinh Quang Lưu Niên Ngày này trên đường núi rèn sắt bắn tỉa lẫn nhau"
+    },
+    {
+      "num": 953,
+      "title": "Tinh Quang Lưu Niên Ngày này núi sông rung chuyển không rời"
+    },
+    {
+      "num": 954,
+      "title": "Tinh Quang Lưu Niên, ngày này trong sơn cốc độn giáp chẳng yên"
+    },
+    {
+      "num": 955,
+      "title": "Tinh Quang Lưu Niên, ngày này đai áo dần rộng chẳng hối hận"
+    },
+    {
+      "num": 956,
+      "title": "Tinh Quang Lưu Niên, dù ngàn vạn người, tôi không đồng ý (thượng)"
+    },
+    {
+      "num": 957,
+      "title": "Tinh Quang Lưu Niên Dù nghìn vạn người, ta không đồng ý (hạ)"
+    },
+    {
+      "num": 958,
+      "title": "Tinh Quang Lưu Niên Niềm kiêu hãnh cuối cùng của tảng đá Đông Lâm"
+    },
+    {
+      "num": 959,
+      "title": "Tinh Quang Lưu Niên Ngươi ở trên đạo, ta đang đuổi theo đạo của ngươi ("
+    },
+    {
+      "num": 960,
+      "title": "Tinh Quang Lưu Niên Ngươi ở trên đạo, ta đang đuổi theo đạo của ngươi ("
+    },
+    {
+      "num": 961,
+      "title": "Tinh Quang Lưu Niên Ngươi ở trên đạo, ta đang đuổi theo đạo của ngươi ("
+    },
+    {
+      "num": 962,
+      "title": "Tinh Quang Lưu Niên Tiến lên! Tiến lên! Tiến lên!"
+    },
+    {
+      "num": 963,
+      "title": "Tinh Quang Lưu Niên Tôi là mặt trời"
+    },
+    {
+      "num": 964,
+      "title": "Tinh Quang Lưu Niên Vậy tiểu gia ta chính là bầu trời sao rực rỡ"
+    },
+    {
+      "num": 965,
+      "title": "Tinh Quang Lưu Niên Giữa hai thế giới"
+    },
+    {
+      "num": 966,
+      "title": "Tinh Quang Lưu Niên Vĩnh viễn đúng thì xin hãy không tự do mà vĩnh"
+    },
+    {
+      "num": 967,
+      "title": "Tinh Quang Lưu Niên Tận cùng của chuyến bay"
+    },
+    {
+      "num": 968,
+      "title": "Tinh Quang Lưu Niên Mặt trời vẫn mọc như thường"
+    },
+    {
+      "num": 969,
+      "title": "Chương cuối Những điều tốt đẹp (thượng)"
+    },
+    {
+      "num": 970,
+      "title": "Chương cuối Những điều tốt đẹp (phần giữa)"
+    },
+    {
+      "num": 971,
+      "title": "Chương cuối Những điều tốt đẹp (phần dưới)"
+    }
+  ],
+  "slug": "gian_khach",
+  "title": "Gian Khách",
+  "author": "Miêu Nị",
+  "synopsis": "Ở thời đại Liên bang và Đế quốc đối đầu giữa các vì sao, Hứa Nhạc, một cậu thợ sửa máy mồ côi nơi khu mỏ hẻo lánh, vô tình bị cuốn vào âm mưu chính trị và chiến tranh. Bằng tay nghề cơ giáp và sự cố chấp với lẽ phải, cậu từng bước đi từ đáy xã hội vào tâm bão của thời đại.",
+  "coverColor": "#24403f"
+}
