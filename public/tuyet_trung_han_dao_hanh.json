@@ -1,0 +1,8350 @@
+{
+  "totalChapters": 2085,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Quán nhỏ, mang rượu lên (1)"
+    },
+    {
+      "num": 2,
+      "title": "Tiểu nhị, mang rượu lên! (2)"
+    },
+    {
+      "num": 3,
+      "title": "Bạch Hồ Nhi Kiểm (1)"
+    },
+    {
+      "num": 4,
+      "title": "Bạch Hồ Nhi Kiểm (2)"
+    },
+    {
+      "num": 5,
+      "title": "Hai lúm đồng tiền"
+    },
+    {
+      "num": 6,
+      "title": "Hai lúm đồng tiền (2)"
+    },
+    {
+      "num": 7,
+      "title": "Lên ngọn núi kia hái quả sơn tra (1)"
+    },
+    {
+      "num": 8,
+      "title": "Đến ngọn núi kia hái sơn tra (2)"
+    },
+    {
+      "num": 9,
+      "title": "Thiên hạ đệ nhất mỹ nhân (1)"
+    },
+    {
+      "num": 10,
+      "title": "Người đẹp số một thiên hạ (2)"
+    },
+    {
+      "num": 11,
+      "title": "Đi một chuyến (1)"
+    },
+    {
+      "num": 12,
+      "title": "Đi làm một chén"
+    },
+    {
+      "num": 13,
+      "title": "Võ Mỵ Nương ngắm nhìn đầu tường (1)"
+    },
+    {
+      "num": 14,
+      "title": "Võ Mỵ Nương ngắm đầu thành (2)"
+    },
+    {
+      "num": 15,
+      "title": "Đông Khôi (1)"
+    },
+    {
+      "num": 16,
+      "title": "Đông Khôi (2)"
+    },
+    {
+      "num": 17,
+      "title": "Đao trong tuyết (1)"
+    },
+    {
+      "num": 18,
+      "title": "Tuyết Trung Đao (2)"
+    },
+    {
+      "num": 19,
+      "title": "Hâm rượu, gõ chuông, ngắm cảnh lần nữa (1)"
+    },
+    {
+      "num": 20,
+      "title": "Ôn rượu, gõ chuông, ngắm cảnh lần nữa (2)"
+    },
+    {
+      "num": 21,
+      "title": "Thám hoa son phấn"
+    },
+    {
+      "num": 22,
+      "title": "Trong hồ có một lão quái (1)"
+    },
+    {
+      "num": 23,
+      "title": "Trong hồ có lão quái (2)"
+    },
+    {
+      "num": 24,
+      "title": "Lão già đeo đao, lão Hoàng vác hòm (1)"
+    },
+    {
+      "num": 25,
+      "title": "Lão Quái Cầm Đao, Lão Hoàng Mang Hộp Kiếm (2)"
+    },
+    {
+      "num": 26,
+      "title": "Ngựa hèn, rượu vàng, sáu nghìn dặm (1)"
+    },
+    {
+      "num": 27,
+      "title": "Ngựa tồi rượu vàng sáu nghìn dặm (2)"
+    },
+    {
+      "num": 28,
+      "title": "Trên núi có một kẻ cưỡi trâu (1)"
+    },
+    {
+      "num": 29,
+      "title": "Trên núi có một người cưỡi trâu (2)"
+    },
+    {
+      "num": 30,
+      "title": "Tốt nhất, thật sự rất tốt (1)"
+    },
+    {
+      "num": 31,
+      "title": "Tốt nhất là thật tốt (2)"
+    },
+    {
+      "num": 32,
+      "title": "Nói cho sơn quỷ nghe (1)"
+    },
+    {
+      "num": 33,
+      "title": "Nói cho sơn quỷ nghe (2)"
+    },
+    {
+      "num": 34,
+      "title": "Những vò rượu vàng (1)"
+    },
+    {
+      "num": 35,
+      "title": "Những vò rượu vàng ấy (2)"
+    },
+    {
+      "num": 36,
+      "title": "Luyện đao (1)"
+    },
+    {
+      "num": 37,
+      "title": "Luyện đao (2)"
+    },
+    {
+      "num": 38,
+      "title": "Giết người ngắm tuyết (1)"
+    },
+    {
+      "num": 39,
+      "title": "Giết người ngắm tuyết (2)"
+    },
+    {
+      "num": 40,
+      "title": "Tay cờ cao thủ thật lợi hại (1)"
+    },
+    {
+      "num": 41,
+      "title": "Cao thủ cờ vây thật tài giỏi (2)"
+    },
+    {
+      "num": 42,
+      "title": "Lão đạo sĩ trên núi"
+    },
+    {
+      "num": 43,
+      "title": "Chú chó nhỏ và người đất nhỏ"
+    },
+    {
+      "num": 44,
+      "title": "Dời Núi (1)"
+    },
+    {
+      "num": 45,
+      "title": "Dời Núi (2)"
+    },
+    {
+      "num": 46,
+      "title": "Cô gái dưới núi dữ như cọp (1)"
+    },
+    {
+      "num": 47,
+      "title": "Thiếu nữ dưới núi là cọp cái (2)"
+    },
+    {
+      "num": 48,
+      "title": "Công chúa hà tất làm khó công chúa"
+    },
+    {
+      "num": 49,
+      "title": "Thứ đáng sợ nhất chính là giết người (1)"
+    },
+    {
+      "num": 50,
+      "title": "Kẻ tương tư mới là kẻ giết người (2)"
+    },
+    {
+      "num": 51,
+      "title": "Tấm thiếp thề giết viết chữ lớn (1)"
+    },
+    {
+      "num": 52,
+      "title": "Tờ huyết thư thề giết chữ lớn (2)"
+    },
+    {
+      "num": 53,
+      "title": "Hiểu không (1)"
+    },
+    {
+      "num": 54,
+      "title": "Hiểu không (2)"
+    },
+    {
+      "num": 55,
+      "title": "Khiến thiên hạ tức điên"
+    },
+    {
+      "num": 56,
+      "title": "Đại Hoàng Đình"
+    },
+    {
+      "num": 57,
+      "title": "Một vai gánh lấy đạo thống"
+    },
+    {
+      "num": 58,
+      "title": "Núi chẳng cần cao (1)"
+    },
+    {
+      "num": 59,
+      "title": "Núi chẳng cốt cao (2)"
+    },
+    {
+      "num": 60,
+      "title": "Đưa tay, cúi đầu, cảnh đẹp đều là thiền (1)"
+    },
+    {
+      "num": 61,
+      "title": "Đưa tay giúp người, cúi đầu niệm Phật, cảnh đẹp đều là thiền (2)"
+    },
+    {
+      "num": 62,
+      "title": "Nửa cân son phấn"
+    },
+    {
+      "num": 63,
+      "title": "Bắc Tạ Nam Lý (1)"
+    },
+    {
+      "num": 64,
+      "title": "Bắc Tạ Nam Lý (2)"
+    },
+    {
+      "num": 65,
+      "title": "Trâu già gặm cỏ non (1)"
+    },
+    {
+      "num": 66,
+      "title": "Trâu già gặm cỏ non (2)"
+    },
+    {
+      "num": 67,
+      "title": "Ngươi là thiền"
+    },
+    {
+      "num": 68,
+      "title": "Kẹo hồ lô và đầu người (1)"
+    },
+    {
+      "num": 69,
+      "title": "Kẹo hồ lô và đầu người (2)"
+    },
+    {
+      "num": 70,
+      "title": "Khúc ca trấn giữ Bắc Lương hào hùng (1)"
+    },
+    {
+      "num": 71,
+      "title": "Khúc ca trấn giữ Bắc Lương huy hoàng (2)"
+    },
+    {
+      "num": 72,
+      "title": "Tòa đình trấn áp lão yêu quái"
+    },
+    {
+      "num": 73,
+      "title": "Âm phủ đổi đao, dương gian uống rượu (1)"
+    },
+    {
+      "num": 74,
+      "title": "Âm phủ đổi đao, dương gian uống rượu (2)"
+    },
+    {
+      "num": 75,
+      "title": "Nhân đồ (1)"
+    },
+    {
+      "num": 76,
+      "title": "Nhân đồ (2)"
+    },
+    {
+      "num": 77,
+      "title": "Đọc sách chăm chú để làm gì"
+    },
+    {
+      "num": 78,
+      "title": "Sơn tra trên núi, hoa sen dưới hồ (Thượng)"
+    },
+    {
+      "num": 79,
+      "title": "Núi có sơn tra, hồ có hoa sen (trung) (1)"
+    },
+    {
+      "num": 80,
+      "title": "Quả sơn trà trên núi, đóa sen dưới hồ (trung) (2)"
+    },
+    {
+      "num": 81,
+      "title": "Ngọn núi ấy có cây sơn trà, mặt hồ này có hoa sen (Hạ) (1)"
+    },
+    {
+      "num": 82,
+      "title": "Ngọn núi ấy có cây sơn trà, mặt hồ này có đóa sen (Hạ)"
+    },
+    {
+      "num": 83,
+      "title": "Lão tốt và quả dâu tằm (1)"
+    },
+    {
+      "num": 84,
+      "title": "Lão tốt và quả dâu tằm (2)"
+    },
+    {
+      "num": 85,
+      "title": "cô nương Hề Hề"
+    },
+    {
+      "num": 86,
+      "title": "Lão già mắt lé (1)"
+    },
+    {
+      "num": 87,
+      "title": "Lão già mắt lé (2)"
+    },
+    {
+      "num": 88,
+      "title": "Mượn Tú Đông, cho chó săn (1)"
+    },
+    {
+      "num": 89,
+      "title": "Mượn Tú Đông, ban cho chó săn (2)"
+    },
+    {
+      "num": 90,
+      "title": "Bạch Mã Rời Lương Châu"
+    },
+    {
+      "num": 91,
+      "title": "Trống trận cá hóa rồng trên vương kỳ (1)"
+    },
+    {
+      "num": 92,
+      "title": "Trống Cá Rồng Dưới Cờ Vương (2)"
+    },
+    {
+      "num": 93,
+      "title": "Tiễn biệt trong áo trắng (1)"
+    },
+    {
+      "num": 94,
+      "title": "Áo trắng tiễn biệt (2)"
+    },
+    {
+      "num": 95,
+      "title": "Một kiếm chính là trăm vạn quân (1)"
+    },
+    {
+      "num": 96,
+      "title": "Một kiếm địch muôn quân (2)"
+    },
+    {
+      "num": 97,
+      "title": "Lục Địa Thần Tiên (1)"
+    },
+    {
+      "num": 98,
+      "title": "Lục địa thần tiên (2)"
+    },
+    {
+      "num": 99,
+      "title": "Trời Mưa Lớn, Tiểu Đạo Sĩ Khoác Giáp Đỏ (1)"
+    },
+    {
+      "num": 100,
+      "title": "Mưa lớn, con đường nhỏ xuất hiện giáp đỏ (2)"
+    },
+    {
+      "num": 101,
+      "title": "Giọt nước đối đầu giáp nước (1)"
+    },
+    {
+      "num": 102,
+      "title": "Giọt nước đối đầu giáp nước (2)"
+    },
+    {
+      "num": 103,
+      "title": "Chiếc ô nhỏ, cơn lốc lớn (1)"
+    },
+    {
+      "num": 104,
+      "title": "Chiếc ô nhỏ, cơn lốc lớn (2)"
+    },
+    {
+      "num": 105,
+      "title": "Vẽ tranh bằng đao chậm"
+    },
+    {
+      "num": 106,
+      "title": "Tiểu Thiên Sư trong Thiên Sư Phủ (Thượng)"
+    },
+    {
+      "num": 107,
+      "title": "Thiên Sư phủ có tiểu thiên sư (trung) (1)"
+    },
+    {
+      "num": 108,
+      "title": "Thiên Sư Phủ có tiểu thiên sư (trung) (2)"
+    },
+    {
+      "num": 109,
+      "title": "Tiểu thiên sư trên Thiên Sư Phủ (Hạ) (1)"
+    },
+    {
+      "num": 110,
+      "title": "Tiểu thiên sư trên Thiên Sư phủ (Hạ) (2)"
+    },
+    {
+      "num": 111,
+      "title": "Hai con ngỗng đổi lấy chức Đại Hoàng Môn"
+    },
+    {
+      "num": 112,
+      "title": "Uống ba bát rồi lại ba bát (1)"
+    },
+    {
+      "num": 113,
+      "title": "Ba bát rồi lại ba bát (2)"
+    },
+    {
+      "num": 114,
+      "title": "Đáng thưởng hay không đáng thưởng (1)"
+    },
+    {
+      "num": 115,
+      "title": "Nên thưởng hay không nên thưởng (2)"
+    },
+    {
+      "num": 116,
+      "title": "Buồn cười chết mất (1)"
+    },
+    {
+      "num": 117,
+      "title": "Buồn cười chết mất (2)"
+    },
+    {
+      "num": 118,
+      "title": "Kẻ cướp đường"
+    },
+    {
+      "num": 119,
+      "title": "Tử khí từ phương Đông kéo đến (1)"
+    },
+    {
+      "num": 120,
+      "title": "Tử khí từ phương Đông (2)"
+    },
+    {
+      "num": 121,
+      "title": "Vẫn là bọn cướp đường (1)"
+    },
+    {
+      "num": 122,
+      "title": "Vẫn là đi cướp (2)"
+    },
+    {
+      "num": 123,
+      "title": "Trên Thanh Dương Cung ngắm nhìn thần tiên (1)"
+    },
+    {
+      "num": 124,
+      "title": "Trên Thanh Dương Cung ngắm thần tiên (2)"
+    },
+    {
+      "num": 125,
+      "title": "Giết thần tiên trong Thanh Dương Cung (Thượng) (1)"
+    },
+    {
+      "num": 126,
+      "title": "Trong Thanh Dương Cung giết thần tiên (Thượng) (2)"
+    },
+    {
+      "num": 127,
+      "title": "Giết thần tiên trong Thanh Dương Cung (Trung) (1)"
+    },
+    {
+      "num": 128,
+      "title": "Bên trong Thanh Dương Cung, giết thần tiên (Trung) (2)"
+    },
+    {
+      "num": 129,
+      "title": "Giết thần tiên trong Thanh Dương Cung (Hạ) (1)"
+    },
+    {
+      "num": 130,
+      "title": "Giết thần tiên trong Thanh Dương Cung (Hạ) (2)"
+    },
+    {
+      "num": 131,
+      "title": "Thanh Thành Vương cúi đầu (1)"
+    },
+    {
+      "num": 132,
+      "title": "Thanh Thành Vương cúi đầu (2)"
+    },
+    {
+      "num": 133,
+      "title": "Tỳ nữ khoác giáp"
+    },
+    {
+      "num": 134,
+      "title": "Đi trước năm mươi chiêu"
+    },
+    {
+      "num": 135,
+      "title": "Trống mỹ nhân, Đại Lương Long Tước"
+    },
+    {
+      "num": 136,
+      "title": "Phật Bồ Tát bên phải, Kim Cương bên trái (1)"
+    },
+    {
+      "num": 137,
+      "title": "Phải Bồ Tát, Trái Kim Cương (2)"
+    },
+    {
+      "num": 138,
+      "title": "Biết Rồi (1)"
+    },
+    {
+      "num": 139,
+      "title": "Biết (2)"
+    },
+    {
+      "num": 140,
+      "title": "Một bước vào cảnh Thiên Tượng"
+    },
+    {
+      "num": 141,
+      "title": "Long Vương gia dùng một cây sào chặn ngang dòng sông"
+    },
+    {
+      "num": 142,
+      "title": "Cứu người"
+    },
+    {
+      "num": 143,
+      "title": "Mấy tiếng cười, một thanh phi kiếm (1)"
+    },
+    {
+      "num": 144,
+      "title": "Mấy tiếng cười, một đường kiếm bay (2)"
+    },
+    {
+      "num": 145,
+      "title": "Cá chép vượt vũ môn (1)"
+    },
+    {
+      "num": 146,
+      "title": "Cá chép vượt vũ môn (2)"
+    },
+    {
+      "num": 147,
+      "title": "Dạy nàng luyện chữ, không được học"
+    },
+    {
+      "num": 148,
+      "title": "Lên núi, vào thành, tiến cung (Thượng)"
+    },
+    {
+      "num": 149,
+      "title": "Lên núi, vào thành, tiến cung (Thượng) (2)"
+    },
+    {
+      "num": 150,
+      "title": "Lên núi, vào thành, tiến cung (1)"
+    },
+    {
+      "num": 151,
+      "title": "Lên núi, vào thành, tiến cung (2)"
+    },
+    {
+      "num": 152,
+      "title": "Phá giáp (1)"
+    },
+    {
+      "num": 153,
+      "title": "Phá Giáp (2)"
+    },
+    {
+      "num": 154,
+      "title": "Ngồi trên lưng rùa ngắm kiếm (Thượng)"
+    },
+    {
+      "num": 155,
+      "title": "Ngồi trên lưng rùa ngắm kiếm (Thượng) (2)"
+    },
+    {
+      "num": 156,
+      "title": "Ngồi trên lưng rùa ngắm kiếm (Trung) (1)"
+    },
+    {
+      "num": 157,
+      "title": "Ngồi trên lưng rùa xem kiếm (Trung) (2)"
+    },
+    {
+      "num": 158,
+      "title": "Ngồi trên lưng rùa ngắm kiếm (Hạ) (1)"
+    },
+    {
+      "num": 159,
+      "title": "Ngồi trên lưng rùa ngắm kiếm (hạ) (2)"
+    },
+    {
+      "num": 160,
+      "title": "Có dám đánh một trận? (1)"
+    },
+    {
+      "num": 161,
+      "title": "Có dám đánh một trận không? (2)"
+    },
+    {
+      "num": 162,
+      "title": "Quyết chiến sinh tử (1)"
+    },
+    {
+      "num": 163,
+      "title": "Tử chiến (2)"
+    },
+    {
+      "num": 164,
+      "title": "Mỗi người một ý (1)"
+    },
+    {
+      "num": 165,
+      "title": "Mỗi người một tính toán (2)"
+    },
+    {
+      "num": 166,
+      "title": "Một cước đạp xuống Hoàng Long (1)"
+    },
+    {
+      "num": 167,
+      "title": "Một cước đạp lật thuyền Hoàng Long (2)"
+    },
+    {
+      "num": 168,
+      "title": "Kẻ lên thuyền, người nhảy thuyền, đều đáng ghét như nhau"
+    },
+    {
+      "num": 169,
+      "title": "Đến Tương Phàn (1)"
+    },
+    {
+      "num": 170,
+      "title": "Đến Tương Phàn (2)"
+    },
+    {
+      "num": 171,
+      "title": "Đại lễ tế trời dậy sóng (1)"
+    },
+    {
+      "num": 172,
+      "title": "Đại lễ cầu đảo, sóng lớn (2)"
+    },
+    {
+      "num": 173,
+      "title": "Sau lưng Quan Âm, vạn quỷ dạ hành"
+    },
+    {
+      "num": 174,
+      "title": "Bạch Y Quan Thế Âm"
+    },
+    {
+      "num": 175,
+      "title": "Tự tại hay chẳng tự tại (1)"
+    },
+    {
+      "num": 176,
+      "title": "Tự tại hay chẳng tự tại (2)"
+    },
+    {
+      "num": 177,
+      "title": "Chỉ cách gang tấc, gió nổi sấm vang (Thượng)"
+    },
+    {
+      "num": 178,
+      "title": "Gần trong gang tấc, gió sấm nổi lên (trung)"
+    },
+    {
+      "num": 179,
+      "title": "Gần trong gang tấc, gió sấm nổi lên (Hạ) (1)"
+    },
+    {
+      "num": 180,
+      "title": "Khoảng cách gang tấc, gió nổi sấm vang (hạ) (2)"
+    },
+    {
+      "num": 181,
+      "title": "Gặp lại người quen nơi đất khách (1)"
+    },
+    {
+      "num": 182,
+      "title": "Gặp lại người quen nơi đất khách (2)"
+    },
+    {
+      "num": 183,
+      "title": "Một tiếng công tử, một bữa rượu thịt (1)"
+    },
+    {
+      "num": 184,
+      "title": "Một tiếng công tử, đổi một bữa rượu thịt (2)"
+    },
+    {
+      "num": 185,
+      "title": "Hôm nay không đọc sách (1)"
+    },
+    {
+      "num": 186,
+      "title": "Hôm nay không đọc sách (2)"
+    },
+    {
+      "num": 187,
+      "title": "Mưu tính hoang đường (1)"
+    },
+    {
+      "num": 188,
+      "title": "Mưu mô và chuyện hoang đường (2)"
+    },
+    {
+      "num": 189,
+      "title": "Nơi lòng thấy yên chính là quê hương (1)"
+    },
+    {
+      "num": 190,
+      "title": "Nơi lòng thấy bình yên chính là quê hương (2)"
+    },
+    {
+      "num": 191,
+      "title": "Không đội trời chung (1)"
+    },
+    {
+      "num": 192,
+      "title": "Không đội trời chung (2)"
+    },
+    {
+      "num": 193,
+      "title": "Không Thiền, Đa Tình, Có Đạo (1)"
+    },
+    {
+      "num": 194,
+      "title": "Vô Thiền đa tình hữu đạo (2)"
+    },
+    {
+      "num": 195,
+      "title": "Vô Thiền đa tình hữu đạo (3)"
+    },
+    {
+      "num": 196,
+      "title": "Chuyện mười ván cờ ở ngõ Vĩnh Tử (1)"
+    },
+    {
+      "num": 197,
+      "title": "Mười ván cờ Vĩnh Tử và một câu chuyện (2)"
+    },
+    {
+      "num": 198,
+      "title": "Ngòi bút vẽ nên Thanh Xà"
+    },
+    {
+      "num": 199,
+      "title": "Lão lưu manh đặt quân cờ (12) (1)"
+    },
+    {
+      "num": 200,
+      "title": "Lão già lưu manh đặt xuống quân cờ thứ mười hai (2)"
+    },
+    {
+      "num": 201,
+      "title": "Chốn tốt đẹp (1)"
+    },
+    {
+      "num": 202,
+      "title": "Chốn tốt để chết (2)"
+    },
+    {
+      "num": 203,
+      "title": "Phong thủy (1)"
+    },
+    {
+      "num": 204,
+      "title": "Phong thủy (2)"
+    },
+    {
+      "num": 205,
+      "title": "Dưa cải chua và số mười một (1)"
+    },
+    {
+      "num": 206,
+      "title": "Dưa muối và người thứ mười một (2)"
+    },
+    {
+      "num": 207,
+      "title": "Đầu người (1)"
+    },
+    {
+      "num": 208,
+      "title": "Đầu người (2)"
+    },
+    {
+      "num": 209,
+      "title": "Sảng khoái (1)"
+    },
+    {
+      "num": 210,
+      "title": "Sảng khoái (2)"
+    },
+    {
+      "num": 211,
+      "title": "Nhát đao đầu tiên (1)"
+    },
+    {
+      "num": 212,
+      "title": "Nhát đao đầu tiên (2)"
+    },
+    {
+      "num": 213,
+      "title": "Tháo giáp và nụ cười dữ tợn (1)"
+    },
+    {
+      "num": 214,
+      "title": "Tháo giáp và nụ cười dữ tợn (2)"
+    },
+    {
+      "num": 215,
+      "title": "Một nhát đâm (1)"
+    },
+    {
+      "num": 216,
+      "title": "Một nhát đâm (2)"
+    },
+    {
+      "num": 217,
+      "title": "Chín nhát đao (1)"
+    },
+    {
+      "num": 218,
+      "title": "Chín nhát đao (2)"
+    },
+    {
+      "num": 219,
+      "title": "Đối đầu (1)"
+    },
+    {
+      "num": 220,
+      "title": "Đối đầu (2)"
+    },
+    {
+      "num": 221,
+      "title": "Thu đao"
+    },
+    {
+      "num": 222,
+      "title": "Ma đầu (1)"
+    },
+    {
+      "num": 223,
+      "title": "Đại Ma Đầu (2)"
+    },
+    {
+      "num": 224,
+      "title": "Hoàng hậu (1)"
+    },
+    {
+      "num": 225,
+      "title": "Hoàng hậu (2)"
+    },
+    {
+      "num": 226,
+      "title": "Khúc ca thần xuân (1)"
+    },
+    {
+      "num": 227,
+      "title": "Khúc Ca Thần Mùa Xuân (2)"
+    },
+    {
+      "num": 228,
+      "title": "Tám lần bắt chéo tay"
+    },
+    {
+      "num": 229,
+      "title": "Thượng trụ quốc lão cung phụng (1)"
+    },
+    {
+      "num": 230,
+      "title": "Lão cung phụng Thượng Trụ Quốc (2)"
+    },
+    {
+      "num": 231,
+      "title": "Thời cơ (1)"
+    },
+    {
+      "num": 232,
+      "title": "Độ lửa (2)"
+    },
+    {
+      "num": 233,
+      "title": "Lên lầu"
+    },
+    {
+      "num": 234,
+      "title": "Tào Quan Tử (1)"
+    },
+    {
+      "num": 235,
+      "title": "Tào Quan Tử (2)"
+    },
+    {
+      "num": 236,
+      "title": "Tâm sự trên lầu"
+    },
+    {
+      "num": 237,
+      "title": "Một tay áo sao thành hai con rắn xanh?"
+    },
+    {
+      "num": 238,
+      "title": "Để xem ngươi còn luyện kiếm được không (1)"
+    },
+    {
+      "num": 239,
+      "title": "Để ngươi khỏi phải luyện kiếm (2)"
+    },
+    {
+      "num": 240,
+      "title": "Ta ở trên núi, nàng đến Giang Nam (1)"
+    },
+    {
+      "num": 241,
+      "title": "Ta ở trên núi, nàng đến Giang Nam (2)"
+    },
+    {
+      "num": 242,
+      "title": "Uống, uống, uống (1)"
+    },
+    {
+      "num": 243,
+      "title": "Uống! Uống! Uống! (2)"
+    },
+    {
+      "num": 244,
+      "title": "Mầm họa (1)"
+    },
+    {
+      "num": 245,
+      "title": "Mầm họa (2)"
+    },
+    {
+      "num": 246,
+      "title": "Ngựa giẫm cửa giữa (1)"
+    },
+    {
+      "num": 247,
+      "title": "Ngựa giẫm nát cửa chính (2)"
+    },
+    {
+      "num": 248,
+      "title": "Tiên sinh, bán cho ta mấy cân nhân nghĩa đạo lý (1)"
+    },
+    {
+      "num": 249,
+      "title": "Tiên sinh bán cho ta mấy cân nhân nghĩa đạo lý (2)"
+    },
+    {
+      "num": 250,
+      "title": "Trò chuyện trong đình (1)"
+    },
+    {
+      "num": 251,
+      "title": "Trò chuyện trong đình (2)"
+    },
+    {
+      "num": 252,
+      "title": "Đồng tiền (1)"
+    },
+    {
+      "num": 253,
+      "title": "Đồng tiền (2)"
+    },
+    {
+      "num": 254,
+      "title": "Dòng nước sống (1)"
+    },
+    {
+      "num": 255,
+      "title": "Nước sống (2)"
+    },
+    {
+      "num": 256,
+      "title": "Chết cũng phải được thụy hiệu Văn Chính (1)"
+    },
+    {
+      "num": 257,
+      "title": "Chết cũng đáng được đặt thụy hiệu Văn Chính (2)"
+    },
+    {
+      "num": 258,
+      "title": "Không đau (1)"
+    },
+    {
+      "num": 259,
+      "title": "Không đau (2)"
+    },
+    {
+      "num": 260,
+      "title": "Khúc thủy bàn chuyện vương bá (1)"
+    },
+    {
+      "num": 261,
+      "title": "Bàn chuyện vương đạo và bá đạo bên dòng nước uốn khúc (2)"
+    },
+    {
+      "num": 262,
+      "title": "Áo xanh trước đình (1)"
+    },
+    {
+      "num": 263,
+      "title": "Áo xanh trước đình (2)"
+    },
+    {
+      "num": 264,
+      "title": "Sắp phải đi rồi sao? (1)"
+    },
+    {
+      "num": 265,
+      "title": "Sắp phải đi rồi sao (2)"
+    },
+    {
+      "num": 266,
+      "title": "Áo xanh giết áo trắng (1)"
+    },
+    {
+      "num": 267,
+      "title": "Áo xanh giết áo trắng (2)"
+    },
+    {
+      "num": 268,
+      "title": "Ta Vẽ Rồng, Ngươi Điểm Mắt (1)"
+    },
+    {
+      "num": 269,
+      "title": "Ta vẽ rồng, ngươi điểm mắt (2)"
+    },
+    {
+      "num": 270,
+      "title": "Cân nhắc được mất"
+    },
+    {
+      "num": 271,
+      "title": "Kiếp sau nhận lúm đồng tiền (1)"
+    },
+    {
+      "num": 272,
+      "title": "Kiếp sau gặp lại, đừng nhận ra nhau (2)"
+    },
+    {
+      "num": 273,
+      "title": "Một chữ (1)"
+    },
+    {
+      "num": 274,
+      "title": "Một chữ (2)"
+    },
+    {
+      "num": 275,
+      "title": "Đồng tiền chồng đồng tiền"
+    },
+    {
+      "num": 276,
+      "title": "Thông gia, rời kinh, kiếm lời hay chịu lỗ (1)"
+    },
+    {
+      "num": 277,
+      "title": "Người nhà thông gia, rời kinh thành, được mất (2)"
+    },
+    {
+      "num": 278,
+      "title": "Điềm dữ (1)"
+    },
+    {
+      "num": 279,
+      "title": "Điềm dữ (2)"
+    },
+    {
+      "num": 280,
+      "title": "Giang Tây Long Hổ Giang Đông Hiên Viên (1)"
+    },
+    {
+      "num": 281,
+      "title": "Giang Tây Long Hổ, Giang Đông Hiên Viên (2)"
+    },
+    {
+      "num": 282,
+      "title": "Bần đạo mười năm câu một lần (1)"
+    },
+    {
+      "num": 283,
+      "title": "Bần đạo mười năm câu một lần (2)"
+    },
+    {
+      "num": 284,
+      "title": "Có người xuất khiếu đến từ cõi trời (1)"
+    },
+    {
+      "num": 285,
+      "title": "Có thiên nhân xuất khiếu mà đến (2)"
+    },
+    {
+      "num": 286,
+      "title": "Chém rồng trong mộng (1)"
+    },
+    {
+      "num": 287,
+      "title": "Chém Rồng Trong Mộng (2)"
+    },
+    {
+      "num": 288,
+      "title": "Cười khì mà chẳng cười khì"
+    },
+    {
+      "num": 289,
+      "title": "Giang hồ phiêu bạt, khó tránh khỏi đao kiếm (1)"
+    },
+    {
+      "num": 290,
+      "title": "Giang hồ phiêu bạt, khó tránh khỏi bị đao chém (2)"
+    },
+    {
+      "num": 291,
+      "title": "Hẹp đường gặp nhau (1)"
+    },
+    {
+      "num": 292,
+      "title": "Gặp nhau nơi đường hẹp (2)"
+    },
+    {
+      "num": 293,
+      "title": "Thư sinh và thớt gỗ (1)"
+    },
+    {
+      "num": 294,
+      "title": "Thư sinh và tấm thớt (2)"
+    },
+    {
+      "num": 295,
+      "title": "Đáng thương (1)"
+    },
+    {
+      "num": 296,
+      "title": "Đáng thương (2)"
+    },
+    {
+      "num": 297,
+      "title": "Đáng yêu (1)"
+    },
+    {
+      "num": 298,
+      "title": "Đáng yêu (2)"
+    },
+    {
+      "num": 299,
+      "title": "Đáng giận"
+    },
+    {
+      "num": 300,
+      "title": "Đáng hận, đáng kính (1)"
+    },
+    {
+      "num": 301,
+      "title": "Đáng hận, đáng kính (2)"
+    },
+    {
+      "num": 302,
+      "title": "Chương 302"
+    },
+    {
+      "num": 303,
+      "title": "Chương 303"
+    },
+    {
+      "num": 304,
+      "title": "Điện hạ họ Từ (1)"
+    },
+    {
+      "num": 305,
+      "title": "Thế tử họ Từ (2)"
+    },
+    {
+      "num": 306,
+      "title": "Khúc ca dao (1)"
+    },
+    {
+      "num": 307,
+      "title": "Khúc ca dao (2)"
+    },
+    {
+      "num": 308,
+      "title": "Cấp cấp như luật lệnh (1)"
+    },
+    {
+      "num": 309,
+      "title": "Gấp gáp như luật lệnh (2)"
+    },
+    {
+      "num": 310,
+      "title": "Từng bước nở sen trường sinh"
+    },
+    {
+      "num": 311,
+      "title": "Người trên núi lên núi"
+    },
+    {
+      "num": 312,
+      "title": "Ngồi núi xem hổ đấu"
+    },
+    {
+      "num": 313,
+      "title": "Chỉ Huyền đối đầu Chỉ Huyền (1)"
+    },
+    {
+      "num": 314,
+      "title": "Chỉ Huyền đấu Chỉ Huyền (2)"
+    },
+    {
+      "num": 315,
+      "title": "Thiên Tượng đối đầu Thiên Tượng (1)"
+    },
+    {
+      "num": 316,
+      "title": "Thiên Tượng Đấu Thiên Tượng (2)"
+    },
+    {
+      "num": 317,
+      "title": "Đương Quy (1)"
+    },
+    {
+      "num": 318,
+      "title": "Đương Quy (2)"
+    },
+    {
+      "num": 319,
+      "title": "Đương Quy (3)"
+    },
+    {
+      "num": 320,
+      "title": "Xin lão tổ tông lên đường (1)"
+    },
+    {
+      "num": 321,
+      "title": "Mời lão tổ tông lên đường (2)"
+    },
+    {
+      "num": 322,
+      "title": "Nho Thánh"
+    },
+    {
+      "num": 323,
+      "title": "Kiếm Tiên (1)"
+    },
+    {
+      "num": 324,
+      "title": "Kiếm tiên (2)"
+    },
+    {
+      "num": 325,
+      "title": "Trả lại một tiếng đánh rắm (1)"
+    },
+    {
+      "num": 326,
+      "title": "Lại đổ thừa một câu (2)"
+    },
+    {
+      "num": 327,
+      "title": "Túi gấm"
+    },
+    {
+      "num": 328,
+      "title": "Tứ đại thiên sư (1)"
+    },
+    {
+      "num": 329,
+      "title": "Tứ đại thiên sư (2)"
+    },
+    {
+      "num": 330,
+      "title": "Giang hồ hiểm ác thật!"
+    },
+    {
+      "num": 331,
+      "title": "Giận dỗi"
+    },
+    {
+      "num": 332,
+      "title": "Chia tay (1)"
+    },
+    {
+      "num": 333,
+      "title": "Ly biệt (2)"
+    },
+    {
+      "num": 334,
+      "title": "Đợi áo đỏ (1)"
+    },
+    {
+      "num": 335,
+      "title": "Chờ áo đỏ (2)"
+    },
+    {
+      "num": 336,
+      "title": "Gió lớn rồi, lần này không chạy nữa"
+    },
+    {
+      "num": 337,
+      "title": "Hai chốn giang hồ (1)"
+    },
+    {
+      "num": 338,
+      "title": "Hai chốn giang hồ (2)"
+    },
+    {
+      "num": 339,
+      "title": "Nữ hiệp"
+    },
+    {
+      "num": 340,
+      "title": "Nhị tỷ (1)"
+    },
+    {
+      "num": 341,
+      "title": "Nhị tỷ (2)"
+    },
+    {
+      "num": 342,
+      "title": "Kẻ cùng đường cũng nhớ quê nhà (1)"
+    },
+    {
+      "num": 343,
+      "title": "Chó nhà có tang cũng biết nhớ quê (2)"
+    },
+    {
+      "num": 344,
+      "title": "Một bầu rượu, hai chiếc bát, nâng chén mượn kiếm một nghìn chín (1)"
+    },
+    {
+      "num": 345,
+      "title": "Một bầu hai chén, nâng chén mượn kiếm một nghìn chín (2)"
+    },
+    {
+      "num": 346,
+      "title": "Một bầu hai chén, nâng chén mượn kiếm một nghìn chín trăm thanh (3)"
+    },
+    {
+      "num": 347,
+      "title": "Người mới dắt lừa vào thành, người cũ ngự kiếm ra biển"
+    },
+    {
+      "num": 348,
+      "title": "Đặng Thái A khẽ búng tay, sáu đường kiếm khí (1)"
+    },
+    {
+      "num": 349,
+      "title": "Đặng Thái A khẽ búng tay, sáu thanh phi kiếm xuất vỏ (2)"
+    },
+    {
+      "num": 350,
+      "title": "Tiên nhân cưỡi hạc xuống Giang Nam (1)"
+    },
+    {
+      "num": 351,
+      "title": "Tiên nhân cưỡi hạc xuống Giang Nam (2)"
+    },
+    {
+      "num": 352,
+      "title": "Đăng tiên? (1)"
+    },
+    {
+      "num": 353,
+      "title": "Đăng Tiên? (2)"
+    },
+    {
+      "num": 354,
+      "title": "Lôi trì và đạo lý (1)"
+    },
+    {
+      "num": 355,
+      "title": "Lôi Trì Và Đạo Lý (2)"
+    },
+    {
+      "num": 356,
+      "title": "Đông Du Tây Quy (1)"
+    },
+    {
+      "num": 357,
+      "title": "Đông Du Tây Quy (2)"
+    },
+    {
+      "num": 358,
+      "title": "Phi thăng (1)"
+    },
+    {
+      "num": 359,
+      "title": "Phi thăng (2)"
+    },
+    {
+      "num": 360,
+      "title": "Phi thăng (3)"
+    },
+    {
+      "num": 361,
+      "title": "Ngắm thủy triều, ném kiếm (1)"
+    },
+    {
+      "num": 362,
+      "title": "Ngắm sóng, ném kiếm (2)"
+    },
+    {
+      "num": 363,
+      "title": "Ghìm đầu ngựa (1)"
+    },
+    {
+      "num": 364,
+      "title": "Ấn đầu ngựa (2)"
+    },
+    {
+      "num": 365,
+      "title": "Đến rồi thì vào bát, đi rồi cũng vào bát (1)"
+    },
+    {
+      "num": 366,
+      "title": "Vào bát ta, rồi lại vào bát ngươi (2)"
+    },
+    {
+      "num": 367,
+      "title": "Muốn dạy ngươi thế nào là cả thành treo đầy đao Bắc Lương (1)"
+    },
+    {
+      "num": 368,
+      "title": "Muốn dạy ngươi biết thế nào là cả thành treo đầy Bắc Lương đao (2)"
+    },
+    {
+      "num": 369,
+      "title": "Giang hồ này đã già"
+    },
+    {
+      "num": 370,
+      "title": "Một miếng thịt (1)"
+    },
+    {
+      "num": 371,
+      "title": "Một miếng thịt (2)"
+    },
+    {
+      "num": 372,
+      "title": "Người kể chuyện nhấp rượu, nhắm mắt kể chuyện"
+    },
+    {
+      "num": 373,
+      "title": "Giang hồ mới (1)"
+    },
+    {
+      "num": 374,
+      "title": "Giang hồ mới (2)"
+    },
+    {
+      "num": 375,
+      "title": "Đao và kẹo hồ lô (1)"
+    },
+    {
+      "num": 376,
+      "title": "Đao và kẹo hồ lô (2)"
+    },
+    {
+      "num": 377,
+      "title": "Điêu Phủ Ngạch (1)"
+    },
+    {
+      "num": 378,
+      "title": "Đai chồn trên trán (2)"
+    },
+    {
+      "num": 379,
+      "title": "Ba trăm trai đẹp (1)"
+    },
+    {
+      "num": 380,
+      "title": "Ba trăm nam sủng (2)"
+    },
+    {
+      "num": 381,
+      "title": "Tính tới tính lui (1)"
+    },
+    {
+      "num": 382,
+      "title": "Tính tới tính lui (2)"
+    },
+    {
+      "num": 383,
+      "title": "Giang hồ tệ nhất cũng là giang hồ đẹp nhất (1)"
+    },
+    {
+      "num": 384,
+      "title": "Giang hồ tệ nhất, cũng là giang hồ tốt nhất (2)"
+    },
+    {
+      "num": 385,
+      "title": "Nói chuyện phải trái với giang hồ (1)"
+    },
+    {
+      "num": 386,
+      "title": "Giảng đạo lý với giang hồ (2)"
+    },
+    {
+      "num": 387,
+      "title": "Cao thủ (1)"
+    },
+    {
+      "num": 388,
+      "title": "Cao thủ (2)"
+    },
+    {
+      "num": 389,
+      "title": "Cô nương có đi không (1)"
+    },
+    {
+      "num": 390,
+      "title": "Nàng có chịu đi không? (2)"
+    },
+    {
+      "num": 391,
+      "title": "Xuân Lôi chưa động, U Châu đã dậy sóng (1)"
+    },
+    {
+      "num": 392,
+      "title": "Xuân Lôi Bất Động U Châu Động (2)"
+    },
+    {
+      "num": 393,
+      "title": "Xuân Lôi không động, U Châu dậy sóng (3)"
+    },
+    {
+      "num": 394,
+      "title": "Chuyện trong nhà (1)"
+    },
+    {
+      "num": 395,
+      "title": "Giang Nam trẻ, Lương Mãng già (1)"
+    },
+    {
+      "num": 396,
+      "title": "Thiếu niên đừng đến Giang Nam, tuổi già chớ bước chân vào Lương Mãng (2)"
+    },
+    {
+      "num": 397,
+      "title": "Thanh mai chát (1)"
+    },
+    {
+      "num": 398,
+      "title": "Thanh mai chát (2)"
+    },
+    {
+      "num": 399,
+      "title": "Một hạt gạo nuôi trăm kiểu người giang hồ (1)"
+    },
+    {
+      "num": 400,
+      "title": "Cùng một đấu gạo, nuôi ra trăm kiểu người giang hồ (2)"
+    },
+    {
+      "num": 401,
+      "title": "Một đường Kim Cương ngự phi kiếm (1)"
+    },
+    {
+      "num": 402,
+      "title": "Một đường kiếm khí Kim Cương ngự phi kiếm (2)"
+    },
+    {
+      "num": 403,
+      "title": "Một đường tơ cảnh giới Kim Cương, ngự kiếm bay (3)"
+    },
+    {
+      "num": 404,
+      "title": "Một đường Kim Cương ngự phi kiếm (4)"
+    },
+    {
+      "num": 405,
+      "title": "Đông Tây Nam Bắc (1)"
+    },
+    {
+      "num": 406,
+      "title": "Đông Tây Nam Bắc (2)"
+    },
+    {
+      "num": 407,
+      "title": "Công công (1)"
+    },
+    {
+      "num": 408,
+      "title": "Thái giám (2)"
+    },
+    {
+      "num": 409,
+      "title": "Áo giáp tướng quân, áo bào Bắc Lương vương, cây tỳ bà (1)"
+    },
+    {
+      "num": 410,
+      "title": "Áo giáp tướng quân, áo bào Bắc Lương vương và cây tỳ bà (2)"
+    },
+    {
+      "num": 411,
+      "title": "Có tốt không"
+    },
+    {
+      "num": 412,
+      "title": "Cướp bí kíp cũng là cả một môn học (1)"
+    },
+    {
+      "num": 413,
+      "title": "Cướp bí kíp cũng là cả một môn học (2)"
+    },
+    {
+      "num": 414,
+      "title": "Tiền bối và hậu bối (1)"
+    },
+    {
+      "num": 415,
+      "title": "Tiền bối và hậu bối (2)"
+    },
+    {
+      "num": 416,
+      "title": "Không có chỗ cho các ngươi trong thiên hạ thập đại cao thủ (1)"
+    },
+    {
+      "num": 417,
+      "title": "Thiên hạ thập đại cao thủ không có tên các ngươi (2)"
+    },
+    {
+      "num": 418,
+      "title": "Mười người đứng đầu thiên hạ chẳng có phần các ngươi (3)"
+    },
+    {
+      "num": 419,
+      "title": "Có cô gái ngậm viên ngọc quý (1)"
+    },
+    {
+      "num": 420,
+      "title": "Có cô gái ngậm ngọc minh châu (2)"
+    },
+    {
+      "num": 421,
+      "title": "Có cô gái ngậm minh châu trong miệng (3)"
+    },
+    {
+      "num": 422,
+      "title": "Ma đầu (1)"
+    },
+    {
+      "num": 423,
+      "title": "Đại ma đầu (2)"
+    },
+    {
+      "num": 424,
+      "title": "Cùng Nam Nhạn trở về phương Bắc (1)"
+    },
+    {
+      "num": 425,
+      "title": "Cùng Nam Nhạn trở về phương Bắc (2)"
+    },
+    {
+      "num": 426,
+      "title": "Đem tình người thế thái đặt lên bàn cân (1)"
+    },
+    {
+      "num": 427,
+      "title": "Cân Đong Tình Người (2)"
+    },
+    {
+      "num": 428,
+      "title": "Trà và máu (1)"
+    },
+    {
+      "num": 429,
+      "title": "Trà Và Máu (2)"
+    },
+    {
+      "num": 430,
+      "title": "Để lửa bén tới Trường An (1)"
+    },
+    {
+      "num": 431,
+      "title": "Châm lửa, được bình an (2)"
+    },
+    {
+      "num": 432,
+      "title": "Đốt giấy khó, giết người dễ (1)"
+    },
+    {
+      "num": 433,
+      "title": "Đốt giấy tiền khó, lấy mạng người dễ (2)"
+    },
+    {
+      "num": 434,
+      "title": "Thanh minh rải tiền vàng (1)"
+    },
+    {
+      "num": 435,
+      "title": "Rải giấy vàng trong tiết Thanh Minh (2)"
+    },
+    {
+      "num": 436,
+      "title": "Rải giấy vàng trong tiết Thanh minh (3)"
+    },
+    {
+      "num": 437,
+      "title": "Ở Lại"
+    },
+    {
+      "num": 438,
+      "title": "Cho hay không cho (1)"
+    },
+    {
+      "num": 439,
+      "title": "Có cho hay không (2)"
+    },
+    {
+      "num": 440,
+      "title": "Màu xanh đầu vịt (1)"
+    },
+    {
+      "num": 441,
+      "title": "Màu xanh đầu vịt (2)"
+    },
+    {
+      "num": 442,
+      "title": "Khúc hát nhỏ giữa thời loạn (1)"
+    },
+    {
+      "num": 443,
+      "title": "Khúc hát nhỏ giữa thời loạn (2)"
+    },
+    {
+      "num": 444,
+      "title": "Cứ chết hết đi cho rồi (1)"
+    },
+    {
+      "num": 445,
+      "title": "Cứ chết hết đi (2)"
+    },
+    {
+      "num": 446,
+      "title": "Hai cái đầu, hai hàng nước mắt (1)"
+    },
+    {
+      "num": 447,
+      "title": "Hai cái đầu, hai hàng nước mắt (2)"
+    },
+    {
+      "num": 448,
+      "title": "Có quỳ hay không (1)"
+    },
+    {
+      "num": 449,
+      "title": "Có quỳ hay không (2)"
+    },
+    {
+      "num": 450,
+      "title": "Quỳ hay không quỳ (3)"
+    },
+    {
+      "num": 451,
+      "title": "Ai là chàng trai mang đao trong vỏ (1)"
+    },
+    {
+      "num": 452,
+      "title": "Nhà ai có chàng trai, đao vẫn nằm trong vỏ (2)"
+    },
+    {
+      "num": 453,
+      "title": "Món nhắm rượu (1)"
+    },
+    {
+      "num": 454,
+      "title": "Món nhắm rượu (2)"
+    },
+    {
+      "num": 455,
+      "title": "Bán kiếm vẽ tranh, ngủ thanh lâu (1)"
+    },
+    {
+      "num": 456,
+      "title": "Bán kiếm lấy tiền, vẽ tranh, ngủ thanh lâu (2)"
+    },
+    {
+      "num": 457,
+      "title": "Đừng chết nơi đất khách (1)"
+    },
+    {
+      "num": 458,
+      "title": "Đừng chết nơi đất khách (2)"
+    },
+    {
+      "num": 459,
+      "title": "Nơi nào chẳng khiến lòng người lạnh lẽo (1)"
+    },
+    {
+      "num": 460,
+      "title": "Nơi nào chẳng lạnh lòng (2)"
+    },
+    {
+      "num": 461,
+      "title": "Như Ý (1)"
+    },
+    {
+      "num": 462,
+      "title": "Như Ý (2)"
+    },
+    {
+      "num": 463,
+      "title": "Phía bắc Bắc Lương, sau khi Từ Kiêu qua đời (1)"
+    },
+    {
+      "num": 464,
+      "title": "Phía bắc Bắc Lương, sau khi Từ Kiêu qua đời (2)"
+    },
+    {
+      "num": 465,
+      "title": "Chim hay (1)"
+    },
+    {
+      "num": 466,
+      "title": "Chim khôn (2)"
+    },
+    {
+      "num": 467,
+      "title": "Chim tốt (3)"
+    },
+    {
+      "num": 468,
+      "title": "Nhíu mày (1)"
+    },
+    {
+      "num": 469,
+      "title": "Lông mày (2)"
+    },
+    {
+      "num": 470,
+      "title": "Cùng Bắc Lương vương bàn chuyện Bắc Lương (1)"
+    },
+    {
+      "num": 471,
+      "title": "Nói chuyện Bắc Lương với Bắc Lương vương (2)"
+    },
+    {
+      "num": 472,
+      "title": "Gió mưa kéo đến, phong lưu qua đi, kiếm khí gần kề (1)"
+    },
+    {
+      "num": 473,
+      "title": "Gió mưa kéo đến, phong lưu rồi tan, Kiếm Khí Cận (2)"
+    },
+    {
+      "num": 474,
+      "title": "Đổng béo (1)"
+    },
+    {
+      "num": 475,
+      "title": "Đổng béo (2)"
+    },
+    {
+      "num": 476,
+      "title": "Vua gặp vua (1)"
+    },
+    {
+      "num": 477,
+      "title": "Vua gặp vua (2)"
+    },
+    {
+      "num": 478,
+      "title": "Những kẻ phong lưu đều đã chết (1)"
+    },
+    {
+      "num": 479,
+      "title": "Những bậc phong lưu (2)"
+    },
+    {
+      "num": 480,
+      "title": "Những nhân vật kiệt xuất trong thiên hạ (3)"
+    },
+    {
+      "num": 481,
+      "title": "Những nhân vật phong lưu (4)"
+    },
+    {
+      "num": 482,
+      "title": "Khởi thế rung chuyển Côn Luân (1)"
+    },
+    {
+      "num": 483,
+      "title": "Ra tay rung chuyển Côn Luân (2)"
+    },
+    {
+      "num": 484,
+      "title": "Ngươi là Phật Đà, ta nhập Kim Cương (1)"
+    },
+    {
+      "num": 485,
+      "title": "Ngươi là Phật Đà, ta bước vào Kim Cương (2)"
+    },
+    {
+      "num": 486,
+      "title": "Đáng chết"
+    },
+    {
+      "num": 487,
+      "title": "Nỗi buồn trước mắt (1)"
+    },
+    {
+      "num": 488,
+      "title": "Nỗi ưu phiền lúc này (2)"
+    },
+    {
+      "num": 489,
+      "title": "Cô nương, xin hãy tự trọng (1)"
+    },
+    {
+      "num": 490,
+      "title": "Cô nương, xin hãy tự trọng (2)"
+    },
+    {
+      "num": 491,
+      "title": "Chim sẻ cưỡi đại bàng (1)"
+    },
+    {
+      "num": 492,
+      "title": "Chim sẻ cưỡi đại bàng (2)"
+    },
+    {
+      "num": 493,
+      "title": "Tiểu Thác Bạt (1)"
+    },
+    {
+      "num": 494,
+      "title": "Tiểu Thác Bạt (2)"
+    },
+    {
+      "num": 495,
+      "title": "Xuống ngựa (1)"
+    },
+    {
+      "num": 496,
+      "title": "Xuống ngựa (2)"
+    },
+    {
+      "num": 497,
+      "title": "Trò cười (1)"
+    },
+    {
+      "num": 498,
+      "title": "Chuyện cười (2)"
+    },
+    {
+      "num": 499,
+      "title": "Lấy tóc buộc tóc (1)"
+    },
+    {
+      "num": 500,
+      "title": "Lấy tóc buộc tóc (2)"
+    },
+    {
+      "num": 501,
+      "title": "Một Tay Áo Giấu Đao (1)"
+    },
+    {
+      "num": 502,
+      "title": "Một Tay Áo, Một Đường Đao (2)"
+    },
+    {
+      "num": 503,
+      "title": "Mượn khí thế ba nghìn, chém đầu người (1)"
+    },
+    {
+      "num": 504,
+      "title": "Mượn ba nghìn luồng khí, chém đầu ngươi (2)"
+    },
+    {
+      "num": 505,
+      "title": "Săn đuổi"
+    },
+    {
+      "num": 506,
+      "title": "Kẻ thích người ta chẳng biết xấu hổ (1)"
+    },
+    {
+      "num": 507,
+      "title": "Kẻ chẳng biết xấu hổ khi đem lòng yêu (2)"
+    },
+    {
+      "num": 508,
+      "title": "Một ngày tiến xa ngàn dặm (1)"
+    },
+    {
+      "num": 509,
+      "title": "Một ngày tiến ngàn dặm (2)"
+    },
+    {
+      "num": 510,
+      "title": "Tụ rồi tan (1)"
+    },
+    {
+      "num": 511,
+      "title": "Hợp tan (2)"
+    },
+    {
+      "num": 512,
+      "title": "Phong thái cao thủ (1)"
+    },
+    {
+      "num": 513,
+      "title": "Phong thái cao thủ (2)"
+    },
+    {
+      "num": 514,
+      "title": "Giang sơn đời nào cũng có người mới thay người cũ (1)"
+    },
+    {
+      "num": 515,
+      "title": "Giang sơn đời nào cũng có người mới thay người cũ (2)"
+    },
+    {
+      "num": 516,
+      "title": "Cơn mưa lớn tiết Cốc Vũ (1)"
+    },
+    {
+      "num": 517,
+      "title": "Mưa lớn ngày Cốc Vũ(2)"
+    },
+    {
+      "num": 518,
+      "title": "Muốn xách rượu trở về (1)"
+    },
+    {
+      "num": 519,
+      "title": "Muốn xách rượu ngon trở về (2)"
+    },
+    {
+      "num": 520,
+      "title": "Bài thơ vô danh (1)"
+    },
+    {
+      "num": 521,
+      "title": "Bài thơ vô danh (2)"
+    },
+    {
+      "num": 522,
+      "title": "Kim qua thiết mã vào giấc mộng (1)"
+    },
+    {
+      "num": 523,
+      "title": "Kim qua thiết mã vào giấc mộng (2)"
+    },
+    {
+      "num": 524,
+      "title": "Xem bói (1)"
+    },
+    {
+      "num": 525,
+      "title": "Xem bói (2)"
+    },
+    {
+      "num": 526,
+      "title": "Mưa lớn che ô nhỏ, Chỉ Huyền đối đầu Kim Cương (1)"
+    },
+    {
+      "num": 527,
+      "title": "Trời mưa như trút, Chỉ Huyền đấu Kim Cương (2)"
+    },
+    {
+      "num": 528,
+      "title": "Giết chóc trong ngõ nhỏ (1)"
+    },
+    {
+      "num": 529,
+      "title": "Chém giết lẫn nhau trong ngõ nhỏ (2)"
+    },
+    {
+      "num": 530,
+      "title": "Nữ quốc thủ khẽ gảy ngón tay, chém đứt trường sinh (1)"
+    },
+    {
+      "num": 531,
+      "title": "Nữ quốc thủ khảy ngón tay chém đứt đường trường sinh (2)"
+    },
+    {
+      "num": 532,
+      "title": "Mưa tạnh, thu lại Xuân Thu (1)"
+    },
+    {
+      "num": 533,
+      "title": "Mưa tạnh, thu lại thanh Xuân Thu (2)"
+    },
+    {
+      "num": 534,
+      "title": "Mở cửa, mở hộp kiếm (1)"
+    },
+    {
+      "num": 535,
+      "title": "Mở cửa, mở hộp kiếm (2)"
+    },
+    {
+      "num": 536,
+      "title": "Áo da cừu rời đi, mở núi khai đường (1)"
+    },
+    {
+      "num": 537,
+      "title": "Áo da dê ra đi, một kiếm mở núi (2)"
+    },
+    {
+      "num": 538,
+      "title": "Chỉ điểm giang sơn, thiếu đi một người (1)"
+    },
+    {
+      "num": 539,
+      "title": "Chỉ điểm giang sơn, người cũ lần lượt ra đi (2)"
+    },
+    {
+      "num": 540,
+      "title": "Thu chim sẻ, gom nước đã đổ (1)"
+    },
+    {
+      "num": 541,
+      "title": "Thu Tước Thu Phúc Thủy (2)"
+    },
+    {
+      "num": 542,
+      "title": "Cao đến thế (1)"
+    },
+    {
+      "num": 543,
+      "title": "Cao Đến Thế Sao (2)"
+    },
+    {
+      "num": 544,
+      "title": "Chém cờ, gạt kiếm mà đến (1)"
+    },
+    {
+      "num": 545,
+      "title": "Chém cờ, quát kiếm đến (2)"
+    },
+    {
+      "num": 546,
+      "title": "Sát khí (1)"
+    },
+    {
+      "num": 547,
+      "title": "Hung khí (2)"
+    },
+    {
+      "num": 548,
+      "title": "Một hơi giết sáu trăm giáp (1)"
+    },
+    {
+      "num": 549,
+      "title": "Một hơi giết sáu trăm thiết giáp (2)"
+    },
+    {
+      "num": 550,
+      "title": "Cha con và kẻ trung người nịnh (1)"
+    },
+    {
+      "num": 551,
+      "title": "Cha con và kẻ trung người nịnh (2)"
+    },
+    {
+      "num": 552,
+      "title": "Phong tình dâng đầy lồng ngực (1)"
+    },
+    {
+      "num": 553,
+      "title": "Ai đến viếng?"
+    },
+    {
+      "num": 554,
+      "title": "Người đẹp chủ động ngả vào lòng (1)"
+    },
+    {
+      "num": 555,
+      "title": "Tiểu nương tử tự tìm đến vòng tay (2)"
+    },
+    {
+      "num": 556,
+      "title": "Ghét nhau trong núi, vui vầy ngoài thành (1)"
+    },
+    {
+      "num": 557,
+      "title": "Chốn núi ghét nhau, ngoài thành vui vầy (2)"
+    },
+    {
+      "num": 558,
+      "title": "Ăn Hồng Thự (1)"
+    },
+    {
+      "num": 559,
+      "title": "Ăn Khoai Lang (2)"
+    },
+    {
+      "num": 560,
+      "title": "Một thân long bào, giống đến bảy tám phần (1)"
+    },
+    {
+      "num": 561,
+      "title": "Một bộ long bào giống đến bảy tám phần (2)"
+    },
+    {
+      "num": 562,
+      "title": "Nhà họ Ngô có chín thanh kiếm (1)"
+    },
+    {
+      "num": 563,
+      "title": "Chín thanh kiếm của nhà họ Ngô (2)"
+    },
+    {
+      "num": 564,
+      "title": "Lão hoạn quan và tiểu thái giám (1)"
+    },
+    {
+      "num": 565,
+      "title": "Tể tướng hoạn quan (2)"
+    },
+    {
+      "num": 566,
+      "title": "Cả thành đều là kẻ địch (1)"
+    },
+    {
+      "num": 567,
+      "title": "Cả thành đều là địch (2)"
+    },
+    {
+      "num": 568,
+      "title": "Một bước cũng không được vào (1)"
+    },
+    {
+      "num": 569,
+      "title": "Một bước cũng không được vào (2)"
+    },
+    {
+      "num": 570,
+      "title": "Có người mặc áo đẫm máu, kéo đao bước vào thành (1)"
+    },
+    {
+      "num": 571,
+      "title": "Có người mặc áo đẫm máu, kéo đao vào thành (2)"
+    },
+    {
+      "num": 572,
+      "title": "Máu đỏ chồng máu đỏ (1)"
+    },
+    {
+      "num": 573,
+      "title": "Máu đỏ chồng lên máu đỏ (2)"
+    },
+    {
+      "num": 574,
+      "title": "Cô Thành Bạc Đầu (1)"
+    },
+    {
+      "num": 575,
+      "title": "Thành cô độc, tóc bạc (2)"
+    },
+    {
+      "num": 576,
+      "title": "Ma đầu Lạc Dương (1)"
+    },
+    {
+      "num": 577,
+      "title": "Ma đầu Lạc Dương (2)"
+    },
+    {
+      "num": 578,
+      "title": "Ma đầu thứ tư đến trong mưa, kiếm tiên thứ ba xuất hiện khi mưa tạnh (1"
+    },
+    {
+      "num": 579,
+      "title": "Ma đầu thứ tư đến trong mưa, mưa tạnh kiếm tiên thứ ba hiện thân (2"
+    },
+    {
+      "num": 580,
+      "title": "Đại ma đầu thứ tư đến giữa mưa, kiếm tiên thứ ba xuất hiện khi mưa tạnh (3"
+    },
+    {
+      "num": 581,
+      "title": "Ma đầu thứ tư đến giữa cơn mưa, mưa tạnh, kiếm tiên thứ ba xuất hiện (4"
+    },
+    {
+      "num": 582,
+      "title": "Vút thẳng lên trời (1)"
+    },
+    {
+      "num": 583,
+      "title": "Vút thẳng lên trời (2)"
+    },
+    {
+      "num": 584,
+      "title": "Mua bí kíp tặng rượu vàng (1)"
+    },
+    {
+      "num": 585,
+      "title": "Mua bí kíp, tặng rượu vàng (2)"
+    },
+    {
+      "num": 586,
+      "title": "Tiên nhân xoa đầu ta (1)"
+    },
+    {
+      "num": 587,
+      "title": "Tiên nhân xoa đỉnh đầu (2)"
+    },
+    {
+      "num": 588,
+      "title": "Nàng gái trồng cây quế (1)"
+    },
+    {
+      "num": 589,
+      "title": "Nữ tử trồng quế(2)"
+    },
+    {
+      "num": 590,
+      "title": "Nữ tử chôn Quế (3)"
+    },
+    {
+      "num": 591,
+      "title": "Đau"
+    },
+    {
+      "num": 592,
+      "title": "Vẫy tay"
+    },
+    {
+      "num": 593,
+      "title": "Hai người cùng vào thành (1)"
+    },
+    {
+      "num": 594,
+      "title": "Hai người cùng vào thành (2)"
+    },
+    {
+      "num": 595,
+      "title": "Ma đầu ngồi trên tượng Phật (1)"
+    },
+    {
+      "num": 596,
+      "title": "Ma đầu ngồi trên lòng bàn tay Phật (2)"
+    },
+    {
+      "num": 597,
+      "title": "Hỏi đáp (1)"
+    },
+    {
+      "num": 598,
+      "title": "Hỏi đáp (2)"
+    },
+    {
+      "num": 599,
+      "title": "Lo lắng quá (1)"
+    },
+    {
+      "num": 600,
+      "title": "Lo quá đi mất"
+    },
+    {
+      "num": 601,
+      "title": "Hai người cũ mới (1)"
+    },
+    {
+      "num": 602,
+      "title": "Người cũ, người mới (2)"
+    },
+    {
+      "num": 603,
+      "title": "Câu cả một hồ (1)"
+    },
+    {
+      "num": 604,
+      "title": "Câu Lên Cả Mặt Hồ (2)"
+    },
+    {
+      "num": 605,
+      "title": "Áo trắng, nhà sư lướt qua như cầu vồng (1)"
+    },
+    {
+      "num": 606,
+      "title": "Tăng nhân áo trắng lướt qua cầu vồng trắng (2)"
+    },
+    {
+      "num": 607,
+      "title": "Con trai thứ hai của nhân đồ lại buộc tóc (1)"
+    },
+    {
+      "num": 608,
+      "title": "Con trai thứ hai của Nhân Đồ lại buộc tóc (2)"
+    },
+    {
+      "num": 609,
+      "title": "Đại Tuyết Long Kỵ xuất quân giữa mùa hè (1)"
+    },
+    {
+      "num": 610,
+      "title": "Đại Tuyết Long Kỵ xuất quân giữa mùa hè (2)"
+    },
+    {
+      "num": 611,
+      "title": "Chín câu hỏi (1)"
+    },
+    {
+      "num": 612,
+      "title": "Chín câu hỏi (2)"
+    },
+    {
+      "num": 613,
+      "title": "Chín câu hỏi (3)"
+    },
+    {
+      "num": 614,
+      "title": "Dùng đen trắng đổi lấy thái bình (1)"
+    },
+    {
+      "num": 615,
+      "title": "Dùng đen trắng đổi lấy thái bình (2)"
+    },
+    {
+      "num": 616,
+      "title": "Trên sông lớn, áo gấm chặn áo trắng (1)"
+    },
+    {
+      "num": 617,
+      "title": "Trên dòng sông lớn, áo màu chặn áo trắng (2)"
+    },
+    {
+      "num": 618,
+      "title": "Chắp tay trước ngực, nước sông Hoàng Hà chảy ngược (1)"
+    },
+    {
+      "num": 619,
+      "title": "Hai tay chắp lại, nước sông Hoàng Hà chảy ngược (2)"
+    },
+    {
+      "num": 620,
+      "title": "Gảy kiếm như gảy đàn (1)"
+    },
+    {
+      "num": 621,
+      "title": "Gảy kiếm như gảy đàn (2)"
+    },
+    {
+      "num": 622,
+      "title": "Phù trấn quốc của hoàng đế Đại Tần (1)"
+    },
+    {
+      "num": 623,
+      "title": "Lá bùa trấn quốc của hoàng đế Đại Tần (2)"
+    },
+    {
+      "num": 624,
+      "title": "Một kiếm xuyên tim (1)"
+    },
+    {
+      "num": 625,
+      "title": "Nhát kiếm xuyên tim (2)"
+    },
+    {
+      "num": 626,
+      "title": "Nàng đang cười (1)"
+    },
+    {
+      "num": 627,
+      "title": "Nàng đang cười (2)"
+    },
+    {
+      "num": 628,
+      "title": "Tiếng sách (1)"
+    },
+    {
+      "num": 629,
+      "title": "Tiếng đọc sách (2)"
+    },
+    {
+      "num": 630,
+      "title": "Tiếng sấm (1)"
+    },
+    {
+      "num": 631,
+      "title": "Tiếng sấm (2)"
+    },
+    {
+      "num": 632,
+      "title": "Tiếng sấm (3)"
+    },
+    {
+      "num": 633,
+      "title": "Tiếng cãi vã, tiếng tụng kinh (1)"
+    },
+    {
+      "num": 634,
+      "title": "Tiếng cãi vã, tiếng tụng kinh (2)"
+    },
+    {
+      "num": 635,
+      "title": "Bồ Tát qua sông"
+    },
+    {
+      "num": 636,
+      "title": "Sư phụ và đôi giày cỏ (1)"
+    },
+    {
+      "num": 637,
+      "title": "Sư phụ và đôi giày cỏ (2)"
+    },
+    {
+      "num": 638,
+      "title": "Không thấy khói báo động (1)"
+    },
+    {
+      "num": 639,
+      "title": "Không thấy khói báo động (2)"
+    },
+    {
+      "num": 640,
+      "title": "Không thấy khói lửa (3)"
+    },
+    {
+      "num": 641,
+      "title": "Tử chiến (1)"
+    },
+    {
+      "num": 642,
+      "title": "Trận chiến đến chết (2)"
+    },
+    {
+      "num": 643,
+      "title": "Đổi đao, đổi ngựa (1)"
+    },
+    {
+      "num": 644,
+      "title": "Đổi đao đổi ngựa (2)"
+    },
+    {
+      "num": 645,
+      "title": "Hai khúc cành liễu (1)"
+    },
+    {
+      "num": 646,
+      "title": "Hai nhánh liễu (2)"
+    },
+    {
+      "num": 647,
+      "title": "Thư sinh ngự kiếm, hiệp khách hành (1)"
+    },
+    {
+      "num": 648,
+      "title": "Thư sinh bay kiếm, hiệp khách tung hoành (2)"
+    },
+    {
+      "num": 649,
+      "title": "Một cái đầu lâu đáng giá (1)"
+    },
+    {
+      "num": 650,
+      "title": "Một cái đầu quý giá (2)"
+    },
+    {
+      "num": 651,
+      "title": "Về Nam, qua sông, kéo núi (1)"
+    },
+    {
+      "num": 652,
+      "title": "Nam về, qua sông, kéo núi (2)"
+    },
+    {
+      "num": 653,
+      "title": "Cha con (1)"
+    },
+    {
+      "num": 654,
+      "title": "Cha con (2)"
+    },
+    {
+      "num": 655,
+      "title": "Cha con (3)"
+    },
+    {
+      "num": 656,
+      "title": "Cha con (4)"
+    },
+    {
+      "num": 657,
+      "title": "Con bướm bên đèn lồng (1)"
+    },
+    {
+      "num": 658,
+      "title": "Một chiếc lồng đèn, mấy chục con bướm (2)"
+    },
+    {
+      "num": 659,
+      "title": "Một chiếc giày thêu xanh (1)"
+    },
+    {
+      "num": 660,
+      "title": "Một chiếc giày thêu màu xanh (2)"
+    },
+    {
+      "num": 661,
+      "title": "Một chiếc hộp tinh xảo (1)"
+    },
+    {
+      "num": 662,
+      "title": "Một chiếc hộp tinh xảo (2)"
+    },
+    {
+      "num": 663,
+      "title": "Nữ tử trong khoảnh khắc"
+    },
+    {
+      "num": 664,
+      "title": "Ngươi chém dòng suối, ta dưỡng ý (1)"
+    },
+    {
+      "num": 665,
+      "title": "Ngươi chém dòng suối, ta nuôi kiếm ý (2)"
+    },
+    {
+      "num": 666,
+      "title": "Đao vào vỏ, đao rời vỏ (1)"
+    },
+    {
+      "num": 667,
+      "title": "Đao tra vào vỏ, đao lại tuốt ra (2)"
+    },
+    {
+      "num": 668,
+      "title": "Đào mới thay bùa cũ, sáu năm đổi một đao (1)"
+    },
+    {
+      "num": 669,
+      "title": "Đào mới thay bùa cũ, sáu năm đổi lấy một đao (2)"
+    },
+    {
+      "num": 670,
+      "title": "Một phen tiếc thương, trọng nhau (1)"
+    },
+    {
+      "num": 671,
+      "title": "Một phen anh hùng tương tích thật đẹp (2)"
+    },
+    {
+      "num": 672,
+      "title": "Người trẻ tóc bạc điểm binh mười hai người (1)"
+    },
+    {
+      "num": 673,
+      "title": "Tuổi trẻ đầu bạc điểm binh mười hai thanh (2)"
+    },
+    {
+      "num": 674,
+      "title": "Quả hồng, quả quýt (1)"
+    },
+    {
+      "num": 675,
+      "title": "Hồng thị và quýt (2)"
+    },
+    {
+      "num": 676,
+      "title": "Ai là người đầu tiên thấy nàng bạc đầu (1)"
+    },
+    {
+      "num": 677,
+      "title": "Ai là người đầu tiên nhìn thấy mái đầu bạc trắng của hắn (2)"
+    },
+    {
+      "num": 678,
+      "title": "Thế chân vạc (1)"
+    },
+    {
+      "num": 679,
+      "title": "Thế chân vạc (2)"
+    },
+    {
+      "num": 680,
+      "title": "Canh một tiễn biệt, canh hai trở về (1)"
+    },
+    {
+      "num": 681,
+      "title": "Tạm biệt canh một, canh hai trở về (2)"
+    },
+    {
+      "num": 682,
+      "title": "Tiểu nương tử chẳng biết thẹn (1)"
+    },
+    {
+      "num": 683,
+      "title": "Tiểu nương tử chẳng biết ngượng (2)"
+    },
+    {
+      "num": 684,
+      "title": "Lên bàn (1)"
+    },
+    {
+      "num": 685,
+      "title": "Lên bàn (2)"
+    },
+    {
+      "num": 686,
+      "title": "Thư sinh và thư sinh (1)"
+    },
+    {
+      "num": 687,
+      "title": "Thư sinh và thư sinh (2)"
+    },
+    {
+      "num": 688,
+      "title": "Bắc Lương vương ngồi bàn bên cạnh (1)"
+    },
+    {
+      "num": 689,
+      "title": "Bắc Lương vương ở bàn bên cạnh (2)"
+    },
+    {
+      "num": 690,
+      "title": "Người này tên là Lý Nghĩa Sơn (1)"
+    },
+    {
+      "num": 691,
+      "title": "Người này tên là Lý Nghĩa Sơn (2)"
+    },
+    {
+      "num": 692,
+      "title": "Tiếng sấm mùa đông đến sớm, vang rền khắp núi (1)"
+    },
+    {
+      "num": 693,
+      "title": "Tiếng sấm mùa đông đến sớm, cuồn cuộn vang lên dưới núi (2)"
+    },
+    {
+      "num": 694,
+      "title": "Chặn giết, chặn giết, chặn giết (1)"
+    },
+    {
+      "num": 695,
+      "title": "Chặn giết, chặn giết, chặn giết (2)"
+    },
+    {
+      "num": 696,
+      "title": "Bắc Lương uống cạn hai chén Lục Nghĩ"
+    },
+    {
+      "num": 697,
+      "title": "Chén rượu mơ thứ ba của Nho Thánh (1)"
+    },
+    {
+      "num": 698,
+      "title": "Chén rượu mơ thứ ba của nho thánh (2)"
+    },
+    {
+      "num": 699,
+      "title": "Nửa đêm trong cung, Nhân Đồ khoác giáp (1)"
+    },
+    {
+      "num": 700,
+      "title": "Nửa đêm trong cung cấm, Nhân Đồ khoác giáp (2)"
+    },
+    {
+      "num": 701,
+      "title": "Hai đạo chiếu lệnh (1)"
+    },
+    {
+      "num": 702,
+      "title": "Hai đạo sắc lệnh (2)"
+    },
+    {
+      "num": 703,
+      "title": "Ta lấy Xuân Thu chém Xuân Thu, nút thắt chết phải dùng cái chết để tháo gỡ (1)"
+    },
+    {
+      "num": 704,
+      "title": "Ta lấy Xuân Thu chém Xuân Thu, nút thắt chết phải dùng cái chết để tháo gỡ (2)"
+    },
+    {
+      "num": 705,
+      "title": "Bồ Tát mọc tóc xanh (1)"
+    },
+    {
+      "num": 706,
+      "title": "Bồ Tát mọc tóc xanh (2)"
+    },
+    {
+      "num": 707,
+      "title": "Cùng Tào Trường Khanh ngồi luận chuyện thiên hạ (1)"
+    },
+    {
+      "num": 708,
+      "title": "Ngồi luận chuyện thiên hạ với Tào Trường Khanh (2)"
+    },
+    {
+      "num": 709,
+      "title": "Hoàng Tam Giáp sau chuyện (1)"
+    },
+    {
+      "num": 710,
+      "title": "Chuyện sau đó của Hoàng Tam Giáp (2)"
+    },
+    {
+      "num": 711,
+      "title": "Gió nổi, phượng bay, tiếng rao hoa bên liễu (1)"
+    },
+    {
+      "num": 712,
+      "title": "Gió nổi phượng bay, tiếng rao hoa bên rặng liễu (2)"
+    },
+    {
+      "num": 713,
+      "title": "Gió nổi phượng bay, tiếng rao hoa của Liễu Hoàn (3)"
+    },
+    {
+      "num": 714,
+      "title": "Gió nổi phượng bay, tiếng rao hoa bên cầu Liễu (4)"
+    },
+    {
+      "num": 715,
+      "title": "Vài câu trong đình, định đoạt giang hồ (1)"
+    },
+    {
+      "num": 716,
+      "title": "Ba câu đôi lời trong đình, định đoạt giang hồ (2)"
+    },
+    {
+      "num": 717,
+      "title": "Hôn ước từ thuở bé (1)"
+    },
+    {
+      "num": 718,
+      "title": "Chuyện hôn ước từ bé (2)"
+    },
+    {
+      "num": 719,
+      "title": "Sư muội chọc sư huynh tức chết (1)"
+    },
+    {
+      "num": 720,
+      "title": "Sư muội chọc tức sư huynh (2)"
+    },
+    {
+      "num": 721,
+      "title": "Sư muội chọc sư huynh tức chết (3)"
+    },
+    {
+      "num": 722,
+      "title": "Sư muội chọc sư huynh tức chết (4)"
+    },
+    {
+      "num": 723,
+      "title": "Một kiếm đâm chết ngươi (1)"
+    },
+    {
+      "num": 724,
+      "title": "Một kiếm đâm chết ngươi (2)"
+    },
+    {
+      "num": 725,
+      "title": "Rút đao, xé mặt (1)"
+    },
+    {
+      "num": 726,
+      "title": "Lột đao, xé mặt (2)"
+    },
+    {
+      "num": 727,
+      "title": "Tham kiến thế tử điện hạ (1)"
+    },
+    {
+      "num": 728,
+      "title": "Tham kiến thế tử điện hạ (2)"
+    },
+    {
+      "num": 729,
+      "title": "Hai kế sách, hai cái đầu, chúc mừng Tân Lương (1)"
+    },
+    {
+      "num": 730,
+      "title": "Hai mưu kế, hai cái đầu, mừng đón Tân Lương (2)"
+    },
+    {
+      "num": 731,
+      "title": "Rót rượu, bảy mươi mốt quân cờ"
+    },
+    {
+      "num": 732,
+      "title": "Lên xuống Thanh Lương Sơn (1)"
+    },
+    {
+      "num": 733,
+      "title": "Lên xuống Thanh Lương Sơn (2)"
+    },
+    {
+      "num": 734,
+      "title": "Món hàng lớn đến kinh người (1)"
+    },
+    {
+      "num": 735,
+      "title": "Món hàng lớn (2)"
+    },
+    {
+      "num": 736,
+      "title": "Sáu vị vương gia vào kinh (1)"
+    },
+    {
+      "num": 737,
+      "title": "Sáu phiên vương vào kinh (2)"
+    },
+    {
+      "num": 738,
+      "title": "Kiếm gỗ của Ôn Tiểu Nhị, cúi chào đáp lễ (1)"
+    },
+    {
+      "num": 739,
+      "title": "Kiếm gỗ Ôn Tiểu Nhị, cúi mình đáp lễ (2)"
+    },
+    {
+      "num": 740,
+      "title": "Sáu trăm tiếng tiễn đưa (1)"
+    },
+    {
+      "num": 741,
+      "title": "Sáu trăm tiếng tiễn đưa (2)"
+    },
+    {
+      "num": 742,
+      "title": "Trên cây hòe có một con ma (1)"
+    },
+    {
+      "num": 743,
+      "title": "Trên cây hòe có một con ma (2)"
+    },
+    {
+      "num": 744,
+      "title": "Hỏi kiếm đáp kiếm (1)"
+    },
+    {
+      "num": 745,
+      "title": "Hỏi kiếm đáp kiếm (2)"
+    },
+    {
+      "num": 746,
+      "title": "Hai điều ước của Lý Thuần Cương dành cho kiếm sĩ thiên hạ (1)"
+    },
+    {
+      "num": 747,
+      "title": "Hai điều ước của Lý Thuần Cương dành cho kiếm sĩ thiên hạ (2)"
+    },
+    {
+      "num": 748,
+      "title": "Đeo Lương đao vào triều (1)"
+    },
+    {
+      "num": 749,
+      "title": "Đeo Lương đao lên điện (2)"
+    },
+    {
+      "num": 750,
+      "title": "Trên thềm son nơi miếu đường, có bảy người không phải quỳ (1)"
+    },
+    {
+      "num": 751,
+      "title": "Trên thềm son chốn miếu đường, có bảy người không phải quỳ (2)"
+    },
+    {
+      "num": 752,
+      "title": "Chuột ăn lương (1)"
+    },
+    {
+      "num": 753,
+      "title": "Chuột ăn lương (2)"
+    },
+    {
+      "num": 754,
+      "title": "Vạn người chắn lối, một ngụm nước bọt (1)"
+    },
+    {
+      "num": 755,
+      "title": "Vạn người chắn lối, một bãi nước bọt (2)"
+    },
+    {
+      "num": 756,
+      "title": "Nào, mang một bầu rượu Bắc Lương tới đây (1)"
+    },
+    {
+      "num": 757,
+      "title": "Đến đây, uống một vò rượu Bắc Lương (2)"
+    },
+    {
+      "num": 758,
+      "title": "Một chữ Phúc, ba cách giải thích về Từ Phượng Niên (1)"
+    },
+    {
+      "num": 759,
+      "title": "Một chữ Phúc, ba lời về Từ Phượng Niên (2)"
+    },
+    {
+      "num": 760,
+      "title": "Một người muốn tặng kiếm Xuân Thu, một người bẻ kiếm rời giang hồ (1)"
+    },
+    {
+      "num": 761,
+      "title": "Một người muốn tặng kiếm cho giang hồ, một người bẻ kiếm rời khỏi giang hồ (2"
+    },
+    {
+      "num": 762,
+      "title": "Lão tổ tông ăn kiếm (1)"
+    },
+    {
+      "num": 763,
+      "title": "Lão tổ tông ăn kiếm (2)"
+    },
+    {
+      "num": 764,
+      "title": "Vẫy tay và cúi mình (1)"
+    },
+    {
+      "num": 765,
+      "title": "Vẫy tay và cúi đầu (2)"
+    },
+    {
+      "num": 766,
+      "title": "Dạy ngươi một kiếm (1)"
+    },
+    {
+      "num": 767,
+      "title": "Dạy ngươi một kiếm (2)"
+    },
+    {
+      "num": 768,
+      "title": "Dưới ráng chiều đỏ rực"
+    },
+    {
+      "num": 769,
+      "title": "Buộc dây váy (1)"
+    },
+    {
+      "num": 770,
+      "title": "Chó nhà họ Triệu, chó hoang họ Từ, mang họ Triệu thì đã sao? (1"
+    },
+    {
+      "num": 771,
+      "title": "Chó nhà họ Triệu, chó hoang họ Từ, mang họ Triệu thì đã sao? (2"
+    },
+    {
+      "num": 772,
+      "title": "Hai chữ hoàng đế trên bàn (1)"
+    },
+    {
+      "num": 773,
+      "title": "Hai chữ Hoàng đế trên mặt bàn (2)"
+    },
+    {
+      "num": 774,
+      "title": "Mưu sĩ mới và mưu sĩ cũ trong ngôi miếu mới và ngôi miếu cũ"
+    },
+    {
+      "num": 775,
+      "title": "Một kiếm xuyên thẳng mười tám cửa, Tây Sở đến Thái An Thành dự lễ (1"
+    },
+    {
+      "num": 776,
+      "title": "Một kiếm xuyên thẳng qua mười tám cửa thành, Tây Sở đến Thái An thành xem lễ (2"
+    },
+    {
+      "num": 777,
+      "title": "Năm ấy, Tây Sở mất nước"
+    },
+    {
+      "num": 778,
+      "title": "Đến thành Thái An đòi nợ, tay áo rộng tung bay (1)"
+    },
+    {
+      "num": 779,
+      "title": "Đến kinh thành Thái An đòi nợ, tay áo rộng tung bay (2)"
+    },
+    {
+      "num": 780,
+      "title": "Ngắm nhìn non sông tươi đẹp trên lưng lừa (1)"
+    },
+    {
+      "num": 781,
+      "title": "Non sông gấm vóc, cứ cưỡi lừa mà xem (2)"
+    },
+    {
+      "num": 782,
+      "title": "Người cũ đến rồi đi (1)"
+    },
+    {
+      "num": 783,
+      "title": "Cố nhân đến rồi lại đi (2)"
+    },
+    {
+      "num": 784,
+      "title": "Trước khi gặp Chân Võ, ta đã chém ác long"
+    },
+    {
+      "num": 785,
+      "title": "Chân Võ gặp ta (1)"
+    },
+    {
+      "num": 786,
+      "title": "Chân Võ gặp ta (2)"
+    },
+    {
+      "num": 787,
+      "title": "Mùa đông lắm chuyện (1)"
+    },
+    {
+      "num": 788,
+      "title": "Mùa đông lắm chuyện (2)"
+    },
+    {
+      "num": 789,
+      "title": "Nói được làm được (1)"
+    },
+    {
+      "num": 790,
+      "title": "Nói được làm được (2)"
+    },
+    {
+      "num": 791,
+      "title": "Ngựa chiến xuôi nam (1)"
+    },
+    {
+      "num": 792,
+      "title": "Vó ngựa xuôi Nam (2)"
+    },
+    {
+      "num": 793,
+      "title": "Thần tiên và người phàm (1)"
+    },
+    {
+      "num": 794,
+      "title": "Thần tiên và người phàm (2)"
+    },
+    {
+      "num": 795,
+      "title": "Ba trăm vạn kiếm tiên trên trời, gặp ta một thanh đao Bắc Lương (1)"
+    },
+    {
+      "num": 796,
+      "title": "Kiếm tiên trên trời có ba trăm vạn, gặp ta cũng phải cúi đầu trước một thanh đao Bắc Lương (2"
+    },
+    {
+      "num": 797,
+      "title": "Giang hồ lại dậy sóng, nghìn kiếm cùng kéo đến (1)"
+    },
+    {
+      "num": 798,
+      "title": "Giang hồ lại có ngàn vạn thanh kiếm cùng kéo đến (2)"
+    },
+    {
+      "num": 799,
+      "title": "Ta dùng kiếm đen giết tuyết trắng (1)"
+    },
+    {
+      "num": 800,
+      "title": "Ta dùng kiếm đen giết tuyết trắng (2)"
+    },
+    {
+      "num": 801,
+      "title": "Chân Trần (1)"
+    },
+    {
+      "num": 802,
+      "title": "Chân Trần (2)"
+    },
+    {
+      "num": 803,
+      "title": "Thế nào là thiên hạ đệ thập (1)"
+    },
+    {
+      "num": 804,
+      "title": "Thế nào là thiên hạ đệ thập (2)"
+    },
+    {
+      "num": 805,
+      "title": "Cơn lốc trong chén (1)"
+    },
+    {
+      "num": 806,
+      "title": "Cơn lốc xoáy trong chén rượu (2)"
+    },
+    {
+      "num": 807,
+      "title": "Ông cháu bán than, cô gái bán than (1)"
+    },
+    {
+      "num": 808,
+      "title": "Ông cháu bán than, cô gái bán than (2)"
+    },
+    {
+      "num": 809,
+      "title": "Một ngựa đi đầu, một người giữ ải"
+    },
+    {
+      "num": 810,
+      "title": "Áo Trắng Đánh Áo Đen, Đầu Bạc Giết Đầu Bạc (1)"
+    },
+    {
+      "num": 811,
+      "title": "Áo trắng đấu áo đen, đầu bạc giết đầu bạc (2)"
+    },
+    {
+      "num": 812,
+      "title": "Tuyết Trong (1)"
+    },
+    {
+      "num": 813,
+      "title": "Trong tuyết (2)"
+    },
+    {
+      "num": 814,
+      "title": "Tốt qua sông"
+    },
+    {
+      "num": 815,
+      "title": "Tuyết ngừng rơi, vẫn còn người nâng tuyết (1)"
+    },
+    {
+      "num": 816,
+      "title": "Tuyết ngừng, còn người nâng tuyết (2)"
+    },
+    {
+      "num": 817,
+      "title": "Sau khi đưa than sưởi ấm, cùng nhau cởi giáp (1)"
+    },
+    {
+      "num": 818,
+      "title": "Sau khi tiếp than, cùng nhau cởi giáp (2)"
+    },
+    {
+      "num": 819,
+      "title": "Ban ngày gặp ma (1)"
+    },
+    {
+      "num": 820,
+      "title": "Gặp ma giữa ban ngày (2)"
+    },
+    {
+      "num": 821,
+      "title": "Vội vã đi đầu thai (1)"
+    },
+    {
+      "num": 822,
+      "title": "Vội vã đi đầu thai (2)"
+    },
+    {
+      "num": 823,
+      "title": "Trong rượu có sát khí (1)"
+    },
+    {
+      "num": 824,
+      "title": "Sát khí trong rượu (2)"
+    },
+    {
+      "num": 825,
+      "title": "Hai nén bạc, mua một danh tướng thời Xuân Thu, tặng kèm một văn thần chính trực"
+    },
+    {
+      "num": 826,
+      "title": "Hai nén bạc, đổi lấy một danh tướng thời Xuân Thu và một vị văn thần chính trực"
+    },
+    {
+      "num": 827,
+      "title": "Ma cao một trượng (1)"
+    },
+    {
+      "num": 828,
+      "title": "Ma cao một trượng (2)"
+    },
+    {
+      "num": 829,
+      "title": "Miệng quạ đen"
+    },
+    {
+      "num": 830,
+      "title": "Kẻ xấu xí (1)"
+    },
+    {
+      "num": 831,
+      "title": "Kẻ xấu xí (2)"
+    },
+    {
+      "num": 832,
+      "title": "Phật phương Tây, Ma phương Đông, áo trắng đến núi Trục Lộc"
+    },
+    {
+      "num": 833,
+      "title": "Cuộc tranh chấp giữa hai nhà họ Cố (1)"
+    },
+    {
+      "num": 834,
+      "title": "Cuộc tranh chấp giữa hai họ Cố (2)"
+    },
+    {
+      "num": 835,
+      "title": "Cuộc tranh giành ngôi vị số một (1)"
+    },
+    {
+      "num": 836,
+      "title": "Tranh giành ngôi vị thứ chín (2)"
+    },
+    {
+      "num": 837,
+      "title": "Kiếm tiên đến muộn cả trăm năm"
+    },
+    {
+      "num": 838,
+      "title": "Hai bên đều không phụ lòng nhau (1)"
+    },
+    {
+      "num": 839,
+      "title": "Hai bên đều không phụ lòng nhau (2)"
+    },
+    {
+      "num": 840,
+      "title": "Trời về chiều, tuyết sắp rơi (1)"
+    },
+    {
+      "num": 841,
+      "title": "Chiều muộn, trời sắp đổ tuyết (2)"
+    },
+    {
+      "num": 842,
+      "title": "Ba chữ Nhân"
+    },
+    {
+      "num": 843,
+      "title": "Người trở về trong gió tuyết (1)"
+    },
+    {
+      "num": 844,
+      "title": "Người trở về trong gió tuyết (2)"
+    },
+    {
+      "num": 845,
+      "title": "Hay (1)"
+    },
+    {
+      "num": 846,
+      "title": "Được"
+    },
+    {
+      "num": 847,
+      "title": "Khẩu vị (1)"
+    },
+    {
+      "num": 848,
+      "title": "Khẩu vị (2)"
+    },
+    {
+      "num": 849,
+      "title": "Thuật dùng mưu (1)"
+    },
+    {
+      "num": 850,
+      "title": "Thuật dùng lời (2)"
+    },
+    {
+      "num": 851,
+      "title": "Miếu đường chưa loạn, giang hồ đã loạn (1)"
+    },
+    {
+      "num": 852,
+      "title": "Miếu đường chưa loạn, giang hồ đã loạn (2)"
+    },
+    {
+      "num": 853,
+      "title": "Giang hồ chẳng giữ nổi cảnh cô phòng (1)"
+    },
+    {
+      "num": 854,
+      "title": "Giang hồ có những góa phụ chẳng chịu nổi cảnh cô đơn (2)"
+    },
+    {
+      "num": 855,
+      "title": "Sương nổi (1)"
+    },
+    {
+      "num": 856,
+      "title": "Sương mù kéo đến (2)"
+    },
+    {
+      "num": 857,
+      "title": "Giết thế nào cho đơn giản nhất (1)"
+    },
+    {
+      "num": 858,
+      "title": "Giết thế nào cho đơn giản thì cứ thế mà giết (2)"
+    },
+    {
+      "num": 859,
+      "title": "Giết thế nào cho đơn giản thì cứ thế mà giết (3)"
+    },
+    {
+      "num": 860,
+      "title": "Giết thế nào cho đơn giản nhất (4)"
+    },
+    {
+      "num": 861,
+      "title": "Trên Đại Tuyết Bình còn nợ một thanh kiếm (1)"
+    },
+    {
+      "num": 862,
+      "title": "Món nợ kiếm trên Đại Tuyết Bình (2)"
+    },
+    {
+      "num": 863,
+      "title": "Thay trời hành đạo, một chữ ba lần mời (1)"
+    },
+    {
+      "num": 864,
+      "title": "Thay trời hành đạo, một chữ ba lần thỉnh cầu (2)"
+    },
+    {
+      "num": 865,
+      "title": "Ngươi mời thần tiên, ta mời Chân Võ (1)"
+    },
+    {
+      "num": 866,
+      "title": "Ngươi mời thần tiên, ta mời Chân Võ (2)"
+    },
+    {
+      "num": 867,
+      "title": "Khí phách thiếu niên, chết giữa giang hồ"
+    },
+    {
+      "num": 868,
+      "title": "Nơi đã định phải chết, người đã định phải chết (1)"
+    },
+    {
+      "num": 869,
+      "title": "Nơi nhất định phải chết, người nhất định phải chết (2)"
+    },
+    {
+      "num": 870,
+      "title": "Chiếc ô"
+    },
+    {
+      "num": 871,
+      "title": "Mèo chuột săn giết (1)"
+    },
+    {
+      "num": 872,
+      "title": "Mèo vờn chuột săn giết (2)"
+    },
+    {
+      "num": 873,
+      "title": "Sóng này chưa yên, sóng khác đã nổi (1)"
+    },
+    {
+      "num": 874,
+      "title": "Sóng trước chưa yên, sóng sau đã ập tới (2)"
+    },
+    {
+      "num": 875,
+      "title": "Lạc Dương trả kiếm (1)"
+    },
+    {
+      "num": 876,
+      "title": "Lạc Dương trả kiếm (2)"
+    },
+    {
+      "num": 877,
+      "title": "Nữ nhân sao lại có thể bá đạo đến thế (1)"
+    },
+    {
+      "num": 878,
+      "title": "Nữ nhân sao có thể bá đạo đến thế (2)"
+    },
+    {
+      "num": 879,
+      "title": "Một đường kiếm giữa trời đất"
+    },
+    {
+      "num": 880,
+      "title": "Chuyến giang hồ cuối cùng (1)"
+    },
+    {
+      "num": 881,
+      "title": "Chuyến giang hồ cuối cùng (2)"
+    },
+    {
+      "num": 882,
+      "title": "Đại vương (1)"
+    },
+    {
+      "num": 883,
+      "title": "Đại vương (2)"
+    },
+    {
+      "num": 884,
+      "title": "Vương Tiên Chi đến thu dọn tàn cuộc (1)"
+    },
+    {
+      "num": 885,
+      "title": "Vương Tiên Chi đến thu dọn tàn cuộc (2)"
+    },
+    {
+      "num": 886,
+      "title": "Thiên hạ danh kiếm cùng tôn làm chủ (1)"
+    },
+    {
+      "num": 887,
+      "title": "Cộng chủ của thiên hạ danh kiếm (2)"
+    },
+    {
+      "num": 888,
+      "title": "Đến Lạc Dương"
+    },
+    {
+      "num": 889,
+      "title": "Vương Tiên Chi lui về sau một nghìn trượng"
+    },
+    {
+      "num": 890,
+      "title": "Cỏ mục hóa đom đóm"
+    },
+    {
+      "num": 891,
+      "title": "Tiêu Dao Du"
+    },
+    {
+      "num": 892,
+      "title": "Rũ áo ra đi khi chuyện vẫn chưa xong (1)"
+    },
+    {
+      "num": 893,
+      "title": "Chuyện chưa xong, phủi áo ra đi (2)"
+    },
+    {
+      "num": 894,
+      "title": "Nữ hiệp và túi tiền (1)"
+    },
+    {
+      "num": 895,
+      "title": "Nữ hiệp và túi tiền (2)"
+    },
+    {
+      "num": 896,
+      "title": "Bạch Long Ngư Phục (1)"
+    },
+    {
+      "num": 897,
+      "title": "Bạch Long Ngư Phục (2)"
+    },
+    {
+      "num": 898,
+      "title": "Cá rồng ẩn mình (3)"
+    },
+    {
+      "num": 899,
+      "title": "Bạch Long Ngư Phục (4)"
+    },
+    {
+      "num": 900,
+      "title": "Giang hồ kiểu chó bơi (1)"
+    },
+    {
+      "num": 901,
+      "title": "Giang hồ kiểu chó bơi (2)"
+    },
+    {
+      "num": 902,
+      "title": "Anh hùng rồi cũng đến lúc xế chiều (1)"
+    },
+    {
+      "num": 903,
+      "title": "Anh hùng rồi cũng đến lúc xế chiều (2)"
+    },
+    {
+      "num": 904,
+      "title": "Đến đây một chuyến (1)"
+    },
+    {
+      "num": 905,
+      "title": "Đến đây dạo một chuyến (2)"
+    },
+    {
+      "num": 906,
+      "title": "Đèn lồng (1)"
+    },
+    {
+      "num": 907,
+      "title": "Đèn lồng (2)"
+    },
+    {
+      "num": 908,
+      "title": "Khí phách của thư sinh, bóng lưng của tiên sinh (1)"
+    },
+    {
+      "num": 909,
+      "title": "Khí phách của thư sinh, bóng lưng của tiên sinh (2)"
+    },
+    {
+      "num": 910,
+      "title": "Khí phách của thư sinh, bóng lưng của tiên sinh (3)"
+    },
+    {
+      "num": 911,
+      "title": "Khí phách của thư sinh, bóng lưng của tiên sinh (4)"
+    },
+    {
+      "num": 912,
+      "title": "Khí phách của thư sinh, bóng lưng của tiên sinh (5)"
+    },
+    {
+      "num": 913,
+      "title": "Khí phách của thư sinh, bóng lưng của tiên sinh (6)"
+    },
+    {
+      "num": 914,
+      "title": "Cha con cùng đi (1)"
+    },
+    {
+      "num": 915,
+      "title": "Cha con cùng đi (2)"
+    },
+    {
+      "num": 916,
+      "title": "Mấy trăm chiếc mũ da điêu (1)"
+    },
+    {
+      "num": 917,
+      "title": "Mấy trăm chiếc mũ lông chồn (2)"
+    },
+    {
+      "num": 918,
+      "title": "Muốn xin chức quan mà không được (1)"
+    },
+    {
+      "num": 919,
+      "title": "Muốn xin chức quan mà không được (2)"
+    },
+    {
+      "num": 920,
+      "title": "Gió lạnh mưa dầm (1)"
+    },
+    {
+      "num": 921,
+      "title": "Gió lạnh mưa dầm (2)"
+    },
+    {
+      "num": 922,
+      "title": "Chim tốt, thời thế tốt (1)"
+    },
+    {
+      "num": 923,
+      "title": "Chim tốt, thời thế tốt (2)"
+    },
+    {
+      "num": 924,
+      "title": "Bán quan bán tước (1)"
+    },
+    {
+      "num": 925,
+      "title": "Bán quan bán tước (2)"
+    },
+    {
+      "num": 926,
+      "title": "Bán quan bán tước (3)"
+    },
+    {
+      "num": 927,
+      "title": "Kẻ họ Từ (1)"
+    },
+    {
+      "num": 928,
+      "title": "Kẻ họ Từ (2)"
+    },
+    {
+      "num": 929,
+      "title": "Chim ưng lượn vòng (1)"
+    },
+    {
+      "num": 930,
+      "title": "Chim ưng lượn khắp (2)"
+    },
+    {
+      "num": 931,
+      "title": "Nghĩ đi nghĩ lại, rốt cuộc vẫn là tình (1)"
+    },
+    {
+      "num": 932,
+      "title": "Nghĩ đi nghĩ lại, rốt cuộc vẫn là tình (2)"
+    },
+    {
+      "num": 933,
+      "title": "Gảy đàn (1)"
+    },
+    {
+      "num": 934,
+      "title": "Chẻ đàn (2)"
+    },
+    {
+      "num": 935,
+      "title": "Chẻ đàn (3)"
+    },
+    {
+      "num": 936,
+      "title": "Chặt đàn (4)"
+    },
+    {
+      "num": 937,
+      "title": "Thu phục lòng người (1)"
+    },
+    {
+      "num": 938,
+      "title": "Thu phục (2)"
+    },
+    {
+      "num": 939,
+      "title": "Cá lọt lưới (1)"
+    },
+    {
+      "num": 940,
+      "title": "Giăng lưới bắt cá lọt lưới (2)"
+    },
+    {
+      "num": 941,
+      "title": "Gió nổi ở Ngô Đồng viện (1)"
+    },
+    {
+      "num": 942,
+      "title": "Gió nổi lên ở Ngô Đồng viện (2)"
+    },
+    {
+      "num": 943,
+      "title": "Đột nhiên giàu sang (1)"
+    },
+    {
+      "num": 944,
+      "title": "Bỗng chốc đổi đời (2)"
+    },
+    {
+      "num": 945,
+      "title": "Dòng nước ngầm (1)"
+    },
+    {
+      "num": 946,
+      "title": "Dòng nước ngầm (2)"
+    },
+    {
+      "num": 947,
+      "title": "Kẻ cướp nhà (1)"
+    },
+    {
+      "num": 948,
+      "title": "Kẻ nhà khó phòng (2)"
+    },
+    {
+      "num": 949,
+      "title": "Nghề Dệt Của Bắc Lương (1)"
+    },
+    {
+      "num": 950,
+      "title": "Bắc Lương Dệt Tạo (2)"
+    },
+    {
+      "num": 951,
+      "title": "Kẻ cô độc (1)"
+    },
+    {
+      "num": 952,
+      "title": "Kẻ cô độc (2)"
+    },
+    {
+      "num": 953,
+      "title": "Nhà họ Từ năm nào cũng dư dả (1)"
+    },
+    {
+      "num": 954,
+      "title": "Nhà họ Từ năm nào cũng dư dả (2)"
+    },
+    {
+      "num": 955,
+      "title": "Nhà họ Từ năm nào cũng sum vầy (3)"
+    },
+    {
+      "num": 956,
+      "title": "Đại gian đại ác Chử Lộc Sơn (1)"
+    },
+    {
+      "num": 957,
+      "title": "Đại gian đại ác Chử Lộc Sơn (2)"
+    },
+    {
+      "num": 958,
+      "title": "Mật thư gửi đến từ kinh thành (1)"
+    },
+    {
+      "num": 959,
+      "title": "Mật thư gửi đến từ kinh thành (2)"
+    },
+    {
+      "num": 960,
+      "title": "Mở cửa chẳng thấy núi (1)"
+    },
+    {
+      "num": 961,
+      "title": "Mở cửa chẳng thấy núi (2)"
+    },
+    {
+      "num": 962,
+      "title": "Thắng thua (1)"
+    },
+    {
+      "num": 963,
+      "title": "Thắng thua (2)"
+    },
+    {
+      "num": 964,
+      "title": "Đường lui (1)"
+    },
+    {
+      "num": 965,
+      "title": "Đường lui (2)"
+    },
+    {
+      "num": 966,
+      "title": "Vì Bắc Lương khoác giáp, vì thế tử cởi giáp (1)"
+    },
+    {
+      "num": 967,
+      "title": "Vì Bắc Lương khoác giáp, vì thế tử cởi giáp (2)"
+    },
+    {
+      "num": 968,
+      "title": "Vì Bắc Lương khoác giáp, vì thế tử cởi giáp (3)"
+    },
+    {
+      "num": 969,
+      "title": "Đổ thêm dầu vào lửa, họa vô đơn chí (1)"
+    },
+    {
+      "num": 970,
+      "title": "Đổ thêm dầu vào lửa, họa vô đơn chí (2)"
+    },
+    {
+      "num": 971,
+      "title": "Bức mật thư đã làm sáng tỏ mọi chuyện (2)"
+    },
+    {
+      "num": 972,
+      "title": "Thương con, sao chẳng phải bậc trượng phu (1)"
+    },
+    {
+      "num": 973,
+      "title": "Thương con thì đâu phải kẻ hèn (2)"
+    },
+    {
+      "num": 974,
+      "title": "Nói đôi lời với người (1)"
+    },
+    {
+      "num": 975,
+      "title": "Nói với người đôi ba điều (2)"
+    },
+    {
+      "num": 976,
+      "title": "Làm sao giết cao thủ nhất phẩm (1)"
+    },
+    {
+      "num": 977,
+      "title": "Làm thế nào để giết cao thủ nhất phẩm (2)"
+    },
+    {
+      "num": 978,
+      "title": "Vác đao vào Bắc Lương (1)"
+    },
+    {
+      "num": 979,
+      "title": "Vác đao vào Bắc Lương (2)"
+    },
+    {
+      "num": 980,
+      "title": "Kiếm thuật thượng thừa (1)"
+    },
+    {
+      "num": 981,
+      "title": "Qua sông (1)"
+    },
+    {
+      "num": 982,
+      "title": "Qua sông (2)"
+    },
+    {
+      "num": 983,
+      "title": "Bắc Lương đậu phụ (1)"
+    },
+    {
+      "num": 984,
+      "title": "Bắc Lương bằng đậu phụ (2)"
+    },
+    {
+      "num": 985,
+      "title": "Lột bỏ lớp da người (1)"
+    },
+    {
+      "num": 986,
+      "title": "Lột da người (2)"
+    },
+    {
+      "num": 987,
+      "title": "Ném qua sông (1)"
+    },
+    {
+      "num": 988,
+      "title": "Ném qua sông (2)"
+    },
+    {
+      "num": 989,
+      "title": "Bắc tiến, Nam xuống (1)"
+    },
+    {
+      "num": 990,
+      "title": "Bắc tiến, Nam hạ (2)"
+    },
+    {
+      "num": 991,
+      "title": "Yên Chi Bình Yên Chi (1)"
+    },
+    {
+      "num": 992,
+      "title": "Nhan sắc son phấn (2)"
+    },
+    {
+      "num": 993,
+      "title": "Hai trăm tuổi kể chuyện giang hồ trăm năm (1)"
+    },
+    {
+      "num": 994,
+      "title": "Hai trăm tuổi kể chuyện giang hồ trăm năm (2)"
+    },
+    {
+      "num": 995,
+      "title": "Thần tiên (1)"
+    },
+    {
+      "num": 996,
+      "title": "Thần tiên (2)"
+    },
+    {
+      "num": 997,
+      "title": "Phía Bắc (1)"
+    },
+    {
+      "num": 998,
+      "title": "Về phía Bắc (2)"
+    },
+    {
+      "num": 999,
+      "title": "Về phía nam (1)"
+    },
+    {
+      "num": 1000,
+      "title": "Phía Nam (2)"
+    },
+    {
+      "num": 1001,
+      "title": "Tiếng trống Bắc Lương vang lên (1)"
+    },
+    {
+      "num": 1002,
+      "title": "Tiếng trống Bắc Lương vang lên (2)"
+    },
+    {
+      "num": 1003,
+      "title": "Tiếng trống Bắc Lương vang lên (3)"
+    },
+    {
+      "num": 1004,
+      "title": "Đế vương gặp nhau giữa gió tuyết (1)"
+    },
+    {
+      "num": 1005,
+      "title": "Đế vương gặp nhau giữa gió tuyết (2)"
+    },
+    {
+      "num": 1006,
+      "title": "Ngủ rồi (1)"
+    },
+    {
+      "num": 1007,
+      "title": "Ngủ rồi (2)"
+    },
+    {
+      "num": 1008,
+      "title": "Ngủ một lát (3)"
+    },
+    {
+      "num": 1009,
+      "title": "Kinh Trập (1)"
+    },
+    {
+      "num": 1010,
+      "title": "Kinh Trập (2)"
+    },
+    {
+      "num": 1011,
+      "title": "Thái An Thành: Hai tiếng cười, hai bóng áo trắng (1)"
+    },
+    {
+      "num": 1012,
+      "title": "Hai nụ cười, hai bóng áo trắng ở Thái An Thành (2)"
+    },
+    {
+      "num": 1013,
+      "title": "Hai nụ cười, hai bóng áo trắng ở thành Thái An (3)"
+    },
+    {
+      "num": 1014,
+      "title": "Thằng rùa già khốn kiếp (1)"
+    },
+    {
+      "num": 1015,
+      "title": "Thằng ranh con, lão rùa già (2)"
+    },
+    {
+      "num": 1016,
+      "title": "Áo gai trắng như tuyết (1)"
+    },
+    {
+      "num": 1017,
+      "title": "Áo gai trắng như tuyết (2)"
+    },
+    {
+      "num": 1018,
+      "title": "Lễ tiếp khách (1)"
+    },
+    {
+      "num": 1019,
+      "title": "Lễ tiếp khách (2)"
+    },
+    {
+      "num": 1020,
+      "title": "Thần tiên đánh nhau"
+    },
+    {
+      "num": 1021,
+      "title": "Ngươi hát xong, ta lên sân khấu (1)"
+    },
+    {
+      "num": 1022,
+      "title": "Ngươi hát xong, ta lên sân (2)"
+    },
+    {
+      "num": 1023,
+      "title": "Đại vương và tiểu quỷ cùng xuất hiện (1)"
+    },
+    {
+      "num": 1024,
+      "title": "Đại vương, tiểu quỷ cùng xuất hiện (2)"
+    },
+    {
+      "num": 1025,
+      "title": "Ba nước (1)"
+    },
+    {
+      "num": 1026,
+      "title": "Tam quốc (2)"
+    },
+    {
+      "num": 1027,
+      "title": "Ba nước (3)"
+    },
+    {
+      "num": 1028,
+      "title": "Tây du (1)"
+    },
+    {
+      "num": 1029,
+      "title": "Tây Du (2)"
+    },
+    {
+      "num": 1030,
+      "title": "Hồng Lâu (1)"
+    },
+    {
+      "num": 1031,
+      "title": "Hồng Lâu (2)"
+    },
+    {
+      "num": 1032,
+      "title": "Thủy Hử (1)"
+    },
+    {
+      "num": 1033,
+      "title": "Thủy Hử (2)"
+    },
+    {
+      "num": 1034,
+      "title": "Trời cao mặc chim bay (1)"
+    },
+    {
+      "num": 1035,
+      "title": "Bắc Lương muốn nói chuyện phải trái với Bắc Mãng và Ly Dương (1)"
+    },
+    {
+      "num": 1036,
+      "title": "Bắc Lương muốn nói chuyện phải trái với Bắc Mãng và Ly Dương (2)"
+    },
+    {
+      "num": 1037,
+      "title": "Dưới chân là non sông (1)"
+    },
+    {
+      "num": 1038,
+      "title": "Dưới chân là non sông (2)"
+    },
+    {
+      "num": 1039,
+      "title": "Thiên hạ đại loạn (1)"
+    },
+    {
+      "num": 1040,
+      "title": "Thiên hạ đại loạn (2)"
+    },
+    {
+      "num": 1041,
+      "title": "Ước hẹn một đồng (1)"
+    },
+    {
+      "num": 1042,
+      "title": "Lời hẹn một đồng tiền (2)"
+    },
+    {
+      "num": 1043,
+      "title": "Lửa lò thuần thục (1)"
+    },
+    {
+      "num": 1044,
+      "title": "Lò lửa đã đến độ thuần thục (2)"
+    },
+    {
+      "num": 1045,
+      "title": "Xuân Thu là một thửa ruộng, bên ruộng có lão nông (1)"
+    },
+    {
+      "num": 1046,
+      "title": "Xuân Thu là một thửa ruộng, bên ruộng có lão nông (2)"
+    },
+    {
+      "num": 1047,
+      "title": "Mùa xuân Tường Phù, cái dũng của kẻ thất phu, phong thái của bậc quốc sĩ (1)"
+    },
+    {
+      "num": 1048,
+      "title": "Mùa xuân ở Tường Phù, sức mạnh của kẻ thất phu, phong thái bậc quốc sĩ (2)"
+    },
+    {
+      "num": 1049,
+      "title": "Trăm chân chi trùng, vợ chồng với nhau, nỏ mạnh hết đà (1)"
+    },
+    {
+      "num": 1050,
+      "title": "Con sâu trăm chân, chuyện vợ chồng, nỏ mạnh hết đà (2)"
+    },
+    {
+      "num": 1051,
+      "title": "Trăm chân trùng còn giãy giụa, chuyện vợ chồng, nỏ mạnh hết đà (3)"
+    },
+    {
+      "num": 1052,
+      "title": "Ngoảnh đầu nhìn lại và chợt tỉnh ngộ (1)"
+    },
+    {
+      "num": 1053,
+      "title": "Ngoảnh đầu nhìn lại và chợt tỉnh ngộ (2)"
+    },
+    {
+      "num": 1054,
+      "title": "Ngoảnh đầu nhìn lại và tỉnh thần (3)"
+    },
+    {
+      "num": 1055,
+      "title": "Đến xin thiên hạ bách tính một vò rượu (1)"
+    },
+    {
+      "num": 1056,
+      "title": "Đến xin thiên hạ bá tánh một bầu rượu (2)"
+    },
+    {
+      "num": 1057,
+      "title": "Đòi thiên hạ bách tính một bầu rượu (3)"
+    },
+    {
+      "num": 1058,
+      "title": "Phong Sơn Bốn Trăm Năm (1)"
+    },
+    {
+      "num": 1059,
+      "title": "Phong sơn bốn trăm năm (2)"
+    },
+    {
+      "num": 1060,
+      "title": "Ta đứng trên đất liền ngắm biển xanh (1)"
+    },
+    {
+      "num": 1061,
+      "title": "Ta ngắm biển xanh giữa đất liền (2)"
+    },
+    {
+      "num": 1062,
+      "title": "Trận chiến đến sớm (1)"
+    },
+    {
+      "num": 1063,
+      "title": "Trận chiến sớm hơn dự kiến (2)"
+    },
+    {
+      "num": 1064,
+      "title": "Trên tầng chín (1)"
+    },
+    {
+      "num": 1065,
+      "title": "Trên tầng chín (2)"
+    },
+    {
+      "num": 1066,
+      "title": "Thiên nhân tương kiến (1)"
+    },
+    {
+      "num": 1067,
+      "title": "Thiên nhân gặp nhau (2)"
+    },
+    {
+      "num": 1068,
+      "title": "Lão tốt (1)"
+    },
+    {
+      "num": 1069,
+      "title": "Lão tốt (2)"
+    },
+    {
+      "num": 1070,
+      "title": "Chuyện nhà, chuyện nước, chuyện thiên hạ (1)"
+    },
+    {
+      "num": 1071,
+      "title": "Chuyện nhà, chuyện nước, chuyện thiên hạ (2)"
+    },
+    {
+      "num": 1072,
+      "title": "Chuyện nhà, chuyện nước, chuyện thiên hạ (3)"
+    },
+    {
+      "num": 1073,
+      "title": "Tiếng gió, tiếng mưa, tiếng đọc sách (1)"
+    },
+    {
+      "num": 1074,
+      "title": "Tiếng gió, tiếng mưa, tiếng đọc sách (2)"
+    },
+    {
+      "num": 1075,
+      "title": "Thiên hạ phân hợp, ta có gì phải lo (1)"
+    },
+    {
+      "num": 1076,
+      "title": "Thiên hạ hợp tan, ta có gì phải lo (2)"
+    },
+    {
+      "num": 1077,
+      "title": "Thiên hạ đệ nhị, đệ tam (1)"
+    },
+    {
+      "num": 1078,
+      "title": "Thiên hạ đệ nhị, đệ tam (2)"
+    },
+    {
+      "num": 1079,
+      "title": "Đừng nhớ, đừng đợi (1)"
+    },
+    {
+      "num": 1080,
+      "title": "Đừng nhớ, đừng đợi (2)"
+    },
+    {
+      "num": 1081,
+      "title": "Thiên hạ mới, giang hồ mới (1)"
+    },
+    {
+      "num": 1082,
+      "title": "Thiên hạ mới, giang hồ mới (2)"
+    },
+    {
+      "num": 1083,
+      "title": "Chân tướng (1)"
+    },
+    {
+      "num": 1084,
+      "title": "Chân tướng (2)"
+    },
+    {
+      "num": 1085,
+      "title": "Cướp người (1)"
+    },
+    {
+      "num": 1086,
+      "title": "Cướp người (2)"
+    },
+    {
+      "num": 1087,
+      "title": "Biệt danh chiến mã, tiếng sắt rỉ leng keng (1)"
+    },
+    {
+      "num": 1088,
+      "title": "Biệt danh chiến mã, tiếng sắt gỉ leng keng (2)"
+    },
+    {
+      "num": 1089,
+      "title": "Biệt danh chiến mã, tiếng kiếm sắt gỉ leng keng (3)"
+    },
+    {
+      "num": 1090,
+      "title": "Biến cố (1)"
+    },
+    {
+      "num": 1091,
+      "title": "Biến cố (2)"
+    },
+    {
+      "num": 1092,
+      "title": "An lòng, cao thủ (1)"
+    },
+    {
+      "num": 1093,
+      "title": "An lòng, cao thủ (2)"
+    },
+    {
+      "num": 1094,
+      "title": "Yên lòng, cao thủ (3)"
+    },
+    {
+      "num": 1095,
+      "title": "Kẻ cầu chết giết người chờ chết (1)"
+    },
+    {
+      "num": 1096,
+      "title": "Kẻ cầu chết giết người chờ chết (2)"
+    },
+    {
+      "num": 1097,
+      "title": "Nơi đặt chân (1)"
+    },
+    {
+      "num": 1098,
+      "title": "Chốn dung thân (2)"
+    },
+    {
+      "num": 1099,
+      "title": "Thể phách của Cao Thụ Lộ (1)"
+    },
+    {
+      "num": 1100,
+      "title": "Thể phách của Cao Thụ Lộ (2)"
+    },
+    {
+      "num": 1101,
+      "title": "Thử sức một phen (1)"
+    },
+    {
+      "num": 1102,
+      "title": "Thử chút tài mọn (2)"
+    },
+    {
+      "num": 1103,
+      "title": "Di ngôn của Lữ Tổ (1)"
+    },
+    {
+      "num": 1104,
+      "title": "Lời trăn trối của Lữ Tổ (2)"
+    },
+    {
+      "num": 1105,
+      "title": "Đã hết vận số, vậy thì cứ nuốt trọn vạn dặm giang sơn (1)"
+    },
+    {
+      "num": 1106,
+      "title": "Đã hết vận số, vậy thì nuốt trọn vạn dặm non sông (2)"
+    },
+    {
+      "num": 1107,
+      "title": "Hòn đá chắn đường trên một đường thẳng Đông Tây (1)"
+    },
+    {
+      "num": 1108,
+      "title": "Hòn đá chắn đường trên một đường thẳng Đông Tây (2)"
+    },
+    {
+      "num": 1109,
+      "title": "Viên đá đầu tiên, áo tím chắn ngang sông (1)"
+    },
+    {
+      "num": 1110,
+      "title": "Viên đá đầu tiên, áo tím chặn sông (2)"
+    },
+    {
+      "num": 1111,
+      "title": "Viên đá đầu tiên, áo tím chặn sông (3)"
+    },
+    {
+      "num": 1112,
+      "title": "Một kiếm trước lúc lìa đời (1)"
+    },
+    {
+      "num": 1113,
+      "title": "Một kiếm trước lúc chết (2)"
+    },
+    {
+      "num": 1114,
+      "title": "Đạo sĩ xuống núi, chọn núi mà đánh (1)"
+    },
+    {
+      "num": 1115,
+      "title": "Đạo sĩ xuống núi, nhấc bổng ngọn núi (2)"
+    },
+    {
+      "num": 1116,
+      "title": "Một khúc sông chính là một thanh kiếm (1)"
+    },
+    {
+      "num": 1117,
+      "title": "Một khúc sông hóa thành một thanh kiếm (2)"
+    },
+    {
+      "num": 1118,
+      "title": "Người ở lại, kiếm trở về núi (1)"
+    },
+    {
+      "num": 1119,
+      "title": "Người ở lại, kiếm trở về núi (2)"
+    },
+    {
+      "num": 1120,
+      "title": "Một cọng lau vượt sông, thắp hương tiễn kiếm (1)"
+    },
+    {
+      "num": 1121,
+      "title": "Một nhành lau vượt sông, dâng hương hạ kiếm (2)"
+    },
+    {
+      "num": 1122,
+      "title": "Ha, một người giữ ải (1)"
+    },
+    {
+      "num": 1123,
+      "title": "Ha, một người trấn giữ cửa ải (2)"
+    },
+    {
+      "num": 1124,
+      "title": "Đi qua thời Xuân Thu, ngắm nhìn thời Xuân Thu (1)"
+    },
+    {
+      "num": 1125,
+      "title": "Đi qua Xuân Thu, ngắm nhìn Xuân Thu (2)"
+    },
+    {
+      "num": 1126,
+      "title": "Không có cuộc chia ly nào mà không có ngày gặp lại, chỉ có sinh ly tử biệt (1)"
+    },
+    {
+      "num": 1127,
+      "title": "Không có ngày chia tay, chỉ có phút biệt ly (2)"
+    },
+    {
+      "num": 1128,
+      "title": "Cuối thời Xuân Thu, bên cạnh manh chiếu rách (1)"
+    },
+    {
+      "num": 1129,
+      "title": "Cuối thời Xuân Thu, bên manh chiếu rách (2)"
+    },
+    {
+      "num": 1130,
+      "title": "Người trong sách, đến lúc phải chết thì cứ chết (1)"
+    },
+    {
+      "num": 1131,
+      "title": "Người trong sách, đến lúc phải chết thì cứ chết (2)"
+    },
+    {
+      "num": 1132,
+      "title": "Đã đến, cũng đến lúc phải chết (1)"
+    },
+    {
+      "num": 1133,
+      "title": "Đã đến, và ngươi cũng đến lúc phải chết (2)"
+    },
+    {
+      "num": 1134,
+      "title": "Khí tượng ngàn năm chưa từng có (1)"
+    },
+    {
+      "num": 1135,
+      "title": "Khí tượng nghìn năm chưa từng có (2)"
+    },
+    {
+      "num": 1136,
+      "title": "Gánh vác trời đất (1)"
+    },
+    {
+      "num": 1137,
+      "title": "Gánh lấy trời đất (2)"
+    },
+    {
+      "num": 1138,
+      "title": "Vỏ kiếm chính là mộ kiếm! Ai có thể địch nổi? (1)"
+    },
+    {
+      "num": 1139,
+      "title": "Kiếm ra là mộ! Ai có thể địch nổi? (2)"
+    },
+    {
+      "num": 1140,
+      "title": "Bước chân của lão già"
+    },
+    {
+      "num": 1141,
+      "title": "Tranh hơn kém một phần, người sắp chết (1)"
+    },
+    {
+      "num": 1142,
+      "title": "Cuộc tranh hơn kém từng phần mười, người sắp chết (2)"
+    },
+    {
+      "num": 1143,
+      "title": "Võ đạo không có kẻ thứ hai (1)"
+    },
+    {
+      "num": 1144,
+      "title": "Võ đạo không có kẻ thứ hai (2)"
+    },
+    {
+      "num": 1145,
+      "title": "Võ đạo không có kẻ thứ hai (3)"
+    },
+    {
+      "num": 1146,
+      "title": "Chẳng còn ngôi đầu, cũng chẳng nói nên lời"
+    },
+    {
+      "num": 1147,
+      "title": "Xuống Long Hổ, đến Huy Sơn (1)"
+    },
+    {
+      "num": 1148,
+      "title": "Xuống Long Hổ, xuống Huy Sơn (2)"
+    },
+    {
+      "num": 1149,
+      "title": "Tân Võ Đế (Thượng) (1)"
+    },
+    {
+      "num": 1150,
+      "title": "Tân Võ Đế (Thượng) (2)"
+    },
+    {
+      "num": 1151,
+      "title": "Tân vô địch (Trung) (1)"
+    },
+    {
+      "num": 1152,
+      "title": "Kẻ vô địch mới (Trung) (2)"
+    },
+    {
+      "num": 1153,
+      "title": "Tân vô địch (trung) (3)"
+    },
+    {
+      "num": 1154,
+      "title": "Tân vô địch (Trung) (4)"
+    },
+    {
+      "num": 1155,
+      "title": "Giọt sương trong màn sương (Hạ) (1)"
+    },
+    {
+      "num": 1156,
+      "title": "Giọt Sương Mù (Hạ) (2)"
+    },
+    {
+      "num": 1157,
+      "title": "Một tấm rèm, một chữ mời (1)"
+    },
+    {
+      "num": 1158,
+      "title": "Một tấm rèm, một chữ “Thỉnh” (2)"
+    },
+    {
+      "num": 1159,
+      "title": "Người đến, kiếm cũng đến (1)"
+    },
+    {
+      "num": 1160,
+      "title": "Người đến, kiếm cũng đến (2)"
+    },
+    {
+      "num": 1161,
+      "title": "Khí phách chín mươi năm, ép người không thở nổi (1)"
+    },
+    {
+      "num": 1162,
+      "title": "Khí phách chín mươi năm, ép người nghẹt thở (2)"
+    },
+    {
+      "num": 1163,
+      "title": "Khói lửa mới, ánh chiều tàn cũ (1)"
+    },
+    {
+      "num": 1164,
+      "title": "Khói lửa mới, ánh chiều tà cũ (2)"
+    },
+    {
+      "num": 1165,
+      "title": "Cá rồng lẫn lộn (1)"
+    },
+    {
+      "num": 1166,
+      "title": "Cá Rồng lẫn lộn (2)"
+    },
+    {
+      "num": 1167,
+      "title": "Ngồi bên ruộng ngay trước cửa nhà (1)"
+    },
+    {
+      "num": 1168,
+      "title": "Ngồi bên ruộng ngay trước cửa nhà (2)"
+    },
+    {
+      "num": 1169,
+      "title": "Hạt giống người đọc sách"
+    },
+    {
+      "num": 1170,
+      "title": "Gương mặt mới của võ lâm"
+    },
+    {
+      "num": 1171,
+      "title": "Võ lâm có lớp người mới (2)"
+    },
+    {
+      "num": 1172,
+      "title": "Ánh đèn (1)"
+    },
+    {
+      "num": 1173,
+      "title": "Ánh đèn (2)"
+    },
+    {
+      "num": 1174,
+      "title": "Lão già miếu đường, trai tráng Bắc Lương (1)"
+    },
+    {
+      "num": 1175,
+      "title": "Lão tướng nơi miếu đường, lớp trẻ Bắc Lương (2)"
+    },
+    {
+      "num": 1176,
+      "title": "Những con chiến mã Bắc Lương (1)"
+    },
+    {
+      "num": 1177,
+      "title": "Chiến mã Bắc Lương (2)"
+    },
+    {
+      "num": 1178,
+      "title": "Gió thu mưa thu (1)"
+    },
+    {
+      "num": 1179,
+      "title": "Gió thu mưa thu (2)"
+    },
+    {
+      "num": 1180,
+      "title": "Bức tranh tiên nhân chốn nhân gian (1)"
+    },
+    {
+      "num": 1181,
+      "title": "Bức tranh tiên nhân dưới trần gian (2)"
+    },
+    {
+      "num": 1182,
+      "title": "Ngồi ngắm mây trôi (1)"
+    },
+    {
+      "num": 1183,
+      "title": "Ngồi ngắm mây trôi (2)"
+    },
+    {
+      "num": 1184,
+      "title": "Nỗi sầu mùa thu giết người, càng khiến lòng người tan nát (1)"
+    },
+    {
+      "num": 1185,
+      "title": "Nỗi sầu mùa thu giết người, còn đáng sợ hơn cả giết chóc (2)"
+    },
+    {
+      "num": 1186,
+      "title": "Nỗi sầu mùa thu giết người (3)"
+    },
+    {
+      "num": 1187,
+      "title": "Kiêu binh kéo xuống phía Nam (1)"
+    },
+    {
+      "num": 1188,
+      "title": "Kiêu binh xuôi Nam (2)"
+    },
+    {
+      "num": 1189,
+      "title": "Tranh luận chuyện nặng nhẹ (1)"
+    },
+    {
+      "num": 1190,
+      "title": "Tranh luận giữa khinh kỵ và trọng kỵ (2)"
+    },
+    {
+      "num": 1191,
+      "title": "Phong Hầu Hổ (1)"
+    },
+    {
+      "num": 1192,
+      "title": "Hổ phong hầu (2)"
+    },
+    {
+      "num": 1193,
+      "title": "Nửa tấc lưỡi"
+    },
+    {
+      "num": 1194,
+      "title": "Nước mắt (1)"
+    },
+    {
+      "num": 1195,
+      "title": "Nước mắt (2)"
+    },
+    {
+      "num": 1196,
+      "title": "Sư đồ và sư đồ (1)"
+    },
+    {
+      "num": 1197,
+      "title": "Sư đồ và sư đồ (2)"
+    },
+    {
+      "num": 1198,
+      "title": "Đắc Đạo (1)"
+    },
+    {
+      "num": 1199,
+      "title": "Đắc Đạo (2)"
+    },
+    {
+      "num": 1200,
+      "title": "Bức tranh thế cục phương Bắc (1)"
+    },
+    {
+      "num": 1201,
+      "title": "Vẽ đường ranh phía Bắc (2)"
+    },
+    {
+      "num": 1202,
+      "title": "Giao Long đất Thục (1)"
+    },
+    {
+      "num": 1203,
+      "title": "Thục Giao (2)"
+    },
+    {
+      "num": 1204,
+      "title": "Giao long trong bát (1)"
+    },
+    {
+      "num": 1205,
+      "title": "Giao long trong bát (2)"
+    },
+    {
+      "num": 1206,
+      "title": "Kẻ đứng sau màn (1)"
+    },
+    {
+      "num": 1207,
+      "title": "Ẩn Tướng (2)"
+    },
+    {
+      "num": 1208,
+      "title": "Ẩn tướng (3)"
+    },
+    {
+      "num": 1209,
+      "title": "Bóng lưng (1)"
+    },
+    {
+      "num": 1210,
+      "title": "Bóng lưng (2)"
+    },
+    {
+      "num": 1211,
+      "title": "Kẻ mưu tính việc nước (1)"
+    },
+    {
+      "num": 1212,
+      "title": "Mưu sĩ trị nước (2)"
+    },
+    {
+      "num": 1213,
+      "title": "Chẳng qua cũng là chuyện thường tình (1)"
+    },
+    {
+      "num": 1214,
+      "title": "Chẳng qua cũng là tình người (2)"
+    },
+    {
+      "num": 1215,
+      "title": "Ba Mươi Vạn Tấm Bia (1)"
+    },
+    {
+      "num": 1216,
+      "title": "Ba Mươi Vạn Bia Mộ (2)"
+    },
+    {
+      "num": 1217,
+      "title": "Nhìn về phương Bắc (1)"
+    },
+    {
+      "num": 1218,
+      "title": "Nhìn về phương Bắc (2)"
+    },
+    {
+      "num": 1219,
+      "title": "Miếu đường cao vời (1)"
+    },
+    {
+      "num": 1220,
+      "title": "Miếu đường trên cao (2)"
+    },
+    {
+      "num": 1221,
+      "title": "Thông gia Bắc Lương (1)"
+    },
+    {
+      "num": 1222,
+      "title": "Thông gia Bắc Lương (2)"
+    },
+    {
+      "num": 1223,
+      "title": "Đánh gục (1)"
+    },
+    {
+      "num": 1224,
+      "title": "Đánh gục (2)"
+    },
+    {
+      "num": 1225,
+      "title": "Trăng dưới đáy giếng (1)"
+    },
+    {
+      "num": 1226,
+      "title": "Trăng Trong Giếng (2)"
+    },
+    {
+      "num": 1227,
+      "title": "Trăng Trong Giếng (3)"
+    },
+    {
+      "num": 1228,
+      "title": "Hai anh em, chiến hữu Bắc Lương (1)"
+    },
+    {
+      "num": 1229,
+      "title": "Hai anh em, chiến hữu Bắc Lương (2)"
+    },
+    {
+      "num": 1230,
+      "title": "Hai anh em, chiến hữu Bắc Lương (3)"
+    },
+    {
+      "num": 1231,
+      "title": "nhà họ Ngô trăm kỵ sĩ lên đường đến Lương Châu (1)"
+    },
+    {
+      "num": 1232,
+      "title": "Trăm kiếm sĩ nhà họ Ngô lên đường đến Lương Châu (2)"
+    },
+    {
+      "num": 1233,
+      "title": "Trăm kỵ binh nhà họ Ngô đến Lương Châu (3)"
+    },
+    {
+      "num": 1234,
+      "title": "Bắc Lương có thêm một cây thương (1)"
+    },
+    {
+      "num": 1235,
+      "title": "Bắc Lương có thêm một cây thương (2)"
+    },
+    {
+      "num": 1236,
+      "title": "Bắc Lương thêm thương (3)"
+    },
+    {
+      "num": 1237,
+      "title": "Bắc Lương Thiêm Thương (4)"
+    },
+    {
+      "num": 1238,
+      "title": "Bắc Lương có thêm một cây thương (5)"
+    },
+    {
+      "num": 1239,
+      "title": "Lá cây đã ngả đỏ (1)"
+    },
+    {
+      "num": 1240,
+      "title": "Lá cây đỏ rồi (2)"
+    },
+    {
+      "num": 1241,
+      "title": "Lá cây đã đỏ rồi (3)"
+    },
+    {
+      "num": 1242,
+      "title": "Tiếp đãi khách quý Tùy Tà Cốc (1)"
+    },
+    {
+      "num": 1243,
+      "title": "Tiếp đãi khách quý Tùy Tà Cốc (2)"
+    },
+    {
+      "num": 1244,
+      "title": "Tử kim thân, một kiếm trăm năm (1)"
+    },
+    {
+      "num": 1245,
+      "title": "Thân vàng tím, một kiếm trăm năm (2)"
+    },
+    {
+      "num": 1246,
+      "title": "Sương giết trăm cỏ (1)"
+    },
+    {
+      "num": 1247,
+      "title": "Sương phủ cỏ cây (1) (2)"
+    },
+    {
+      "num": 1248,
+      "title": "Sương phủ giết trăm cỏ (2) (1)"
+    },
+    {
+      "num": 1249,
+      "title": "Sương giá giết trăm cỏ (2)"
+    },
+    {
+      "num": 1250,
+      "title": "Sương giết trăm cỏ (3) (1)"
+    },
+    {
+      "num": 1251,
+      "title": "Sương giết trăm cỏ (3) (2)"
+    },
+    {
+      "num": 1252,
+      "title": "Sương giết trăm cỏ (bốn)"
+    },
+    {
+      "num": 1253,
+      "title": "Mưa thu giăng kín trời (4)"
+    },
+    {
+      "num": 1254,
+      "title": "Tây Thục, Nam Chiếu, Đông Tây Nam Bắc (1)"
+    },
+    {
+      "num": 1255,
+      "title": "Tây Thục, Nam Chiếu, Đông Tây Nam Bắc (2)"
+    },
+    {
+      "num": 1256,
+      "title": "Thiếu hiệp và ma đầu (1)"
+    },
+    {
+      "num": 1257,
+      "title": "Thiếu hiệp và ma đầu (2)"
+    },
+    {
+      "num": 1258,
+      "title": "Trần Chi Báo (1)"
+    },
+    {
+      "num": 1259,
+      "title": "Trần Chi Báo (2)"
+    },
+    {
+      "num": 1260,
+      "title": "Đèn xanh"
+    },
+    {
+      "num": 1261,
+      "title": "Ve sầu (1)"
+    },
+    {
+      "num": 1262,
+      "title": "Ve sầu (2)"
+    },
+    {
+      "num": 1263,
+      "title": "Mèo Trắng Lớn, Khoai Lang Nhỏ (1)"
+    },
+    {
+      "num": 1264,
+      "title": "Mèo Trắng Lớn, Khoai Lang Nhỏ (2)"
+    },
+    {
+      "num": 1265,
+      "title": "Mèo trắng lớn, Khoai Lang Nhỏ (3)"
+    },
+    {
+      "num": 1266,
+      "title": "Giang hồ lên cao (1)"
+    },
+    {
+      "num": 1267,
+      "title": "Giang hồ lên đỉnh (2)"
+    },
+    {
+      "num": 1268,
+      "title": "Giang hồ xa xôi (1)"
+    },
+    {
+      "num": 1269,
+      "title": "Giang hồ xa (2)"
+    },
+    {
+      "num": 1270,
+      "title": "Hỏi một đáp một (1)"
+    },
+    {
+      "num": 1271,
+      "title": "Hỏi một đáp (2)"
+    },
+    {
+      "num": 1272,
+      "title": "Đợi mãng bào (1)"
+    },
+    {
+      "num": 1273,
+      "title": "Đợi mãng bào (2)"
+    },
+    {
+      "num": 1274,
+      "title": "May áo cưới cho người khác (1)"
+    },
+    {
+      "num": 1275,
+      "title": "May áo cưới cho người khác (2)"
+    },
+    {
+      "num": 1276,
+      "title": "Đao và kiếm, cùng ra biên ải (1)"
+    },
+    {
+      "num": 1277,
+      "title": "Đao và kiếm, cùng ra biên ải (2)"
+    },
+    {
+      "num": 1278,
+      "title": "Đại vương tuần núi (1)"
+    },
+    {
+      "num": 1279,
+      "title": "Đại vương đi tuần núi (2)"
+    },
+    {
+      "num": 1280,
+      "title": "Đao biên quan chưa kịp rút, đao trong nhà đã hạ xuống (1)"
+    },
+    {
+      "num": 1281,
+      "title": "Đao nơi biên ải chưa rút, đao trong nhà đã xuống (2)"
+    },
+    {
+      "num": 1282,
+      "title": "Mùa đông đến, lẽ ra ai nấy đều phải mặc thêm áo (1)"
+    },
+    {
+      "num": 1283,
+      "title": "Mùa đông đến, vốn nên mặc thêm áo (2)"
+    },
+    {
+      "num": 1284,
+      "title": "Hoa nở vào mùa xuân năm sau (1)"
+    },
+    {
+      "num": 1285,
+      "title": "Mùa xuân năm sau, hoa lại nở (2)"
+    },
+    {
+      "num": 1286,
+      "title": "Đại quân lên đường và cuộc chạm trán nơi đường hẹp (1)"
+    },
+    {
+      "num": 1287,
+      "title": "Đại quân lên đường và cuộc chạm trán giữa đường (2)"
+    },
+    {
+      "num": 1288,
+      "title": "Món nợ cũ (1)"
+    },
+    {
+      "num": 1289,
+      "title": "Món nợ cũ (2)"
+    },
+    {
+      "num": 1290,
+      "title": "Giết lẫn nhau (1)"
+    },
+    {
+      "num": 1291,
+      "title": "Giết lẫn nhau (2)"
+    },
+    {
+      "num": 1292,
+      "title": "Ngày nam nhi chết sạch (1)"
+    },
+    {
+      "num": 1293,
+      "title": "Ngày nam nhi chết hết (2)"
+    },
+    {
+      "num": 1294,
+      "title": "Dưới bầu trời sao (1)"
+    },
+    {
+      "num": 1295,
+      "title": "Dưới bầu trời sao (2)"
+    },
+    {
+      "num": 1296,
+      "title": "Đại chiến cận kề (1)"
+    },
+    {
+      "num": 1297,
+      "title": "Đại chiến cận kề (2)"
+    },
+    {
+      "num": 1298,
+      "title": "Một trang sách"
+    },
+    {
+      "num": 1299,
+      "title": "Một trang sách (2)"
+    },
+    {
+      "num": 1300,
+      "title": "Không cần nói đạo lý (1)"
+    },
+    {
+      "num": 1301,
+      "title": "Không cần nói lý lẽ (2)"
+    },
+    {
+      "num": 1302,
+      "title": "Trời không tuyết (1)"
+    },
+    {
+      "num": 1303,
+      "title": "Trời không tuyết (2)"
+    },
+    {
+      "num": 1304,
+      "title": "Đao tuốt khỏi vỏ (1)"
+    },
+    {
+      "num": 1305,
+      "title": "Đao rời vỏ (2)"
+    },
+    {
+      "num": 1306,
+      "title": "Đất nhuộm máu (1)"
+    },
+    {
+      "num": 1307,
+      "title": "Đất phủ kín máu (2)"
+    },
+    {
+      "num": 1308,
+      "title": "Đất đẫm máu (3)"
+    },
+    {
+      "num": 1309,
+      "title": "Một cái chum (1)"
+    },
+    {
+      "num": 1310,
+      "title": "Một chiếc chum (2)"
+    },
+    {
+      "num": 1311,
+      "title": "Trời sáng (1)"
+    },
+    {
+      "num": 1312,
+      "title": "Trời sáng (2)"
+    },
+    {
+      "num": 1313,
+      "title": "Trời sáng (3)"
+    },
+    {
+      "num": 1314,
+      "title": "Ly Dương mất đi con hươu (Thượng) (1)"
+    },
+    {
+      "num": 1315,
+      "title": "Ly Dương Thất Kỳ Lộc (Thượng) (2)"
+    },
+    {
+      "num": 1316,
+      "title": "Ly Dương Mất Con Hươu (Trung) (1)"
+    },
+    {
+      "num": 1317,
+      "title": "Ly Dương thất kỳ lộc (trung) (2)"
+    },
+    {
+      "num": 1318,
+      "title": "Ly Dương thất kỳ lộc (Hạ) (1)"
+    },
+    {
+      "num": 1319,
+      "title": "Ly Dương Thất Kỳ Lộc (Hạ) (2)"
+    },
+    {
+      "num": 1320,
+      "title": "Đang đợi, đang nhớ (thượng)"
+    },
+    {
+      "num": 1321,
+      "title": "Đợi chờ và nhớ mong (Thượng) (2)"
+    },
+    {
+      "num": 1322,
+      "title": "Đang đợi, đang mong, xin được lắng nghe chuyện lạ (1)"
+    },
+    {
+      "num": 1323,
+      "title": "Đang đợi, đang mong, xin được nghe chuyện lạ (2)"
+    },
+    {
+      "num": 1324,
+      "title": "Đợi chờ, nhớ mong, nguyện được nghe hương Kỳ Nam (3)"
+    },
+    {
+      "num": 1325,
+      "title": "Ngồi đáy giếng nhìn trời (1)"
+    },
+    {
+      "num": 1326,
+      "title": "Ếch ngồi đáy giếng (2)"
+    },
+    {
+      "num": 1327,
+      "title": "Oan gia ngõ hẹp (1)"
+    },
+    {
+      "num": 1328,
+      "title": "Gặp nhau trên đường hẹp (2)"
+    },
+    {
+      "num": 1329,
+      "title": "Tử khí từ phương Đông"
+    },
+    {
+      "num": 1330,
+      "title": "Sấm xanh cuồn cuộn trên mặt đất"
+    },
+    {
+      "num": 1331,
+      "title": "Tiên nhân đặt quân"
+    },
+    {
+      "num": 1332,
+      "title": "Một kiếm sinh Phật (1)"
+    },
+    {
+      "num": 1333,
+      "title": "Một kiếm sinh Phật (2)"
+    },
+    {
+      "num": 1334,
+      "title": "Hàng trăm thanh phi kiếm chặn tử khí (1)"
+    },
+    {
+      "num": 1335,
+      "title": "Hàng trăm phi kiếm nỏ chặn tử khí (2)"
+    },
+    {
+      "num": 1336,
+      "title": "Trước trận đánh lớn còn có trận đánh lớn hơn"
+    },
+    {
+      "num": 1337,
+      "title": "Một vạn thanh Lương đao"
+    },
+    {
+      "num": 1338,
+      "title": "Rồng ngẩng đầu, mở thiên nhãn (1)"
+    },
+    {
+      "num": 1339,
+      "title": "Rồng ngẩng đầu, mở thiên nhãn (2)"
+    },
+    {
+      "num": 1340,
+      "title": "Tay mạnh nhất, đỡ thiên lôi (1)"
+    },
+    {
+      "num": 1341,
+      "title": "Chiêu mạnh nhất, gánh chịu thiên lôi (2)"
+    },
+    {
+      "num": 1342,
+      "title": "Sấm dậy tám phương"
+    },
+    {
+      "num": 1343,
+      "title": "Đại Chân Nhân Tề Huyền Trinh"
+    },
+    {
+      "num": 1344,
+      "title": "Có người nuôi rồng"
+    },
+    {
+      "num": 1345,
+      "title": "Chân Long (1)"
+    },
+    {
+      "num": 1346,
+      "title": "Chân Long (2)"
+    },
+    {
+      "num": 1347,
+      "title": "Chém Rồng (1)"
+    },
+    {
+      "num": 1348,
+      "title": "Chém Rồng (2)"
+    },
+    {
+      "num": 1349,
+      "title": "Mãng nuốt rồng (1)"
+    },
+    {
+      "num": 1350,
+      "title": "Mãng nuốt rồng (2)"
+    },
+    {
+      "num": 1351,
+      "title": "Huynh đệ (1)"
+    },
+    {
+      "num": 1352,
+      "title": "Huynh đệ (2)"
+    },
+    {
+      "num": 1353,
+      "title": "Động tĩnh thiên hạ (Thượng)"
+    },
+    {
+      "num": 1354,
+      "title": "Thiên hạ biến động (Thượng) (2)"
+    },
+    {
+      "num": 1355,
+      "title": "Thiên hạ biến động, đêm giao thừa (trung) (1)"
+    },
+    {
+      "num": 1356,
+      "title": "Động tĩnh thiên hạ, đêm giao thừa (trung) (2)"
+    },
+    {
+      "num": 1357,
+      "title": "Thiên hạ biến động, đêm giao thừa (trung) (3)"
+    },
+    {
+      "num": 1358,
+      "title": "Thế cuộc thiên hạ, đón năm mới (hạ) (1)"
+    },
+    {
+      "num": 1359,
+      "title": "Động tĩnh thiên hạ, đón năm mới (hạ) (2)"
+    },
+    {
+      "num": 1360,
+      "title": "Thiên hạ biến động, đón người mới (hạ) (3)"
+    },
+    {
+      "num": 1361,
+      "title": "Trước khi khói lửa nổi lên (1)"
+    },
+    {
+      "num": 1362,
+      "title": "Trước khi khói lửa nổi lên (2)"
+    },
+    {
+      "num": 1363,
+      "title": "Trước khi khói lửa nổi lên (3)"
+    },
+    {
+      "num": 1364,
+      "title": "Tây Bắc khói lửa nổi khắp nơi, kinh thành người người hưởng thái bình"
+    },
+    {
+      "num": 1365,
+      "title": "Tây Bắc khói lửa nổi khắp nơi, kinh thành người người được thái bình"
+    },
+    {
+      "num": 1366,
+      "title": "Tây Bắc khói lửa nổi khắp nơi, kinh thành người người hưởng thái bình ("
+    },
+    {
+      "num": 1367,
+      "title": "Khói lửa chiến tranh nổi lên khắp Tây Bắc, kinh thành vẫn thái bình"
+    },
+    {
+      "num": 1368,
+      "title": "Khói lửa nổi lên khắp Tây Bắc, kinh thành muôn nhà yên ổn("
+    },
+    {
+      "num": 1369,
+      "title": "Thiên hạ mang họ gì"
+    },
+    {
+      "num": 1370,
+      "title": "Ngày xưa có một ngọn núi (1)"
+    },
+    {
+      "num": 1371,
+      "title": "Ngày xưa có một ngọn núi (2)"
+    },
+    {
+      "num": 1372,
+      "title": "Trong núi không có hổ (1)"
+    },
+    {
+      "num": 1373,
+      "title": "Trong núi không có hổ (2)"
+    },
+    {
+      "num": 1374,
+      "title": "Trong núi không có hổ (3)"
+    },
+    {
+      "num": 1375,
+      "title": "Trong núi không có hổ (4)"
+    },
+    {
+      "num": 1376,
+      "title": "Mũi thương chỉ về đâu (1)"
+    },
+    {
+      "num": 1377,
+      "title": "Mũi thương chỉ về đâu (2)"
+    },
+    {
+      "num": 1378,
+      "title": "Mũi thương chỉ về đâu (3)"
+    },
+    {
+      "num": 1379,
+      "title": "Vinh quy về quê (1)"
+    },
+    {
+      "num": 1380,
+      "title": "Vinh quy về quê (2)"
+    },
+    {
+      "num": 1381,
+      "title": "Xuân Thu Thập Tam Giáp (1)"
+    },
+    {
+      "num": 1382,
+      "title": "Xuân Thu Thập Tam Giáp (2)"
+    },
+    {
+      "num": 1383,
+      "title": "Cả vườn nổi phong ba (1)"
+    },
+    {
+      "num": 1384,
+      "title": "Khắp vườn nổi gió sấm (2)"
+    },
+    {
+      "num": 1385,
+      "title": "Một chén tuyết, một cái đầu (1)"
+    },
+    {
+      "num": 1386,
+      "title": "Một chén tuyết, một cái đầu (2)"
+    },
+    {
+      "num": 1387,
+      "title": "Một chén rượu tiễn biệt, một cái đầu rơi xuống"
+    },
+    {
+      "num": 1388,
+      "title": "Một viện sáu người (1)"
+    },
+    {
+      "num": 1389,
+      "title": "Một viện sáu người (2)"
+    },
+    {
+      "num": 1390,
+      "title": "Một viện sáu người (3)"
+    },
+    {
+      "num": 1391,
+      "title": "Chết ở phương Nam hơn, chết ở phương Bắc hơn (1)"
+    },
+    {
+      "num": 1392,
+      "title": "Chết ở phương Nam xa hơn, chết nơi phương Bắc xa hơn (2)"
+    },
+    {
+      "num": 1393,
+      "title": "Chết ở phương Nam xa hơn, chết tại phương Bắc xa hơn (3)"
+    },
+    {
+      "num": 1394,
+      "title": "Chết ở phương Nam xa hơn, chết nơi phương Bắc xa hơn (4)"
+    },
+    {
+      "num": 1395,
+      "title": "Chết ở phương Nam xa hơn, chết ở phương Bắc xa hơn (5)"
+    },
+    {
+      "num": 1396,
+      "title": "Rắn bò để lại dấu, tro bay còn vết (1)"
+    },
+    {
+      "num": 1397,
+      "title": "Cỏ rắn đường tro (2)"
+    },
+    {
+      "num": 1398,
+      "title": "Dấu vết còn lưu lại (3)"
+    },
+    {
+      "num": 1399,
+      "title": "Nắm đất (1)"
+    },
+    {
+      "num": 1400,
+      "title": "Nắm Đất (2)"
+    },
+    {
+      "num": 1401,
+      "title": "Khúc ca xưa (1)"
+    },
+    {
+      "num": 1402,
+      "title": "Khúc ca xưa (2)"
+    },
+    {
+      "num": 1403,
+      "title": "Khúc ca xưa (3)"
+    },
+    {
+      "num": 1404,
+      "title": "Chết sạch, chết hết (1)"
+    },
+    {
+      "num": 1405,
+      "title": "Chết sạch, chết hết (2)"
+    },
+    {
+      "num": 1406,
+      "title": "Chết sạch, chết hết (3)"
+    },
+    {
+      "num": 1407,
+      "title": "Chết sạch, chết hết (4)"
+    },
+    {
+      "num": 1408,
+      "title": "Chết sạch, chết hết (5)"
+    },
+    {
+      "num": 1409,
+      "title": "Gió thổi qua thành Ngọa Cung (1)"
+    },
+    {
+      "num": 1410,
+      "title": "Gió lướt qua thành Ngọa Cung (2)"
+    },
+    {
+      "num": 1411,
+      "title": "Gió thổi qua thành Ngọa Cung (3)"
+    },
+    {
+      "num": 1412,
+      "title": "Ngay ở đó! (1)"
+    },
+    {
+      "num": 1413,
+      "title": "Ngay ở đó! (2)"
+    },
+    {
+      "num": 1414,
+      "title": "Ngay tại đó! (3)"
+    },
+    {
+      "num": 1415,
+      "title": "Chuyện bất bình trong thiên hạ, ắt có người rút đao (1)"
+    },
+    {
+      "num": 1416,
+      "title": "Chuyện bất bình trong thiên hạ, ắt có người rút đao ra tay (2)"
+    },
+    {
+      "num": 1417,
+      "title": "Chuyện bất bình trong thiên hạ, ắt có người rút đao (3)"
+    },
+    {
+      "num": 1418,
+      "title": "Chuyện bất bình trong thiên hạ, ắt có người rút đao ra tay (4)"
+    },
+    {
+      "num": 1419,
+      "title": "Khúc Ca Trấn Linh (1)"
+    },
+    {
+      "num": 1420,
+      "title": "Khúc ca trấn linh (2)"
+    },
+    {
+      "num": 1421,
+      "title": "Khúc Ca Trấn Linh (3)"
+    },
+    {
+      "num": 1422,
+      "title": "Khúc ca trấn linh (4)"
+    },
+    {
+      "num": 1423,
+      "title": "Chờ đợi và hy vọng (1)"
+    },
+    {
+      "num": 1424,
+      "title": "Chờ đợi và hy vọng (2)"
+    },
+    {
+      "num": 1425,
+      "title": "Ve sầu, bọ ngựa, chim sẻ và ná cao su (1)"
+    },
+    {
+      "num": 1426,
+      "title": "Ve sầu, bọ ngựa, chim sẻ, ná cao su (2)"
+    },
+    {
+      "num": 1427,
+      "title": "Ve sầu, bọ ngựa, chim sẻ, ná cao su (3)"
+    },
+    {
+      "num": 1428,
+      "title": "Ve sầu, bọ ngựa, chim sẻ vàng, ná cao su (4)"
+    },
+    {
+      "num": 1429,
+      "title": "Tro cốt (1)"
+    },
+    {
+      "num": 1430,
+      "title": "Tro cốt (2)"
+    },
+    {
+      "num": 1431,
+      "title": "Người đọc sách (1)"
+    },
+    {
+      "num": 1432,
+      "title": "Người đọc sách (2)"
+    },
+    {
+      "num": 1433,
+      "title": "Gió xuân lật qua từng trang sách (1)"
+    },
+    {
+      "num": 1434,
+      "title": "Gió xuân lật qua từng trang sách (2)"
+    },
+    {
+      "num": 1435,
+      "title": "Gió xuân lật qua từng trang sách (3)"
+    },
+    {
+      "num": 1436,
+      "title": "Gió xuân lật qua từng trang sách (4)"
+    },
+    {
+      "num": 1437,
+      "title": "Gió xuân lật qua từng trang sách (5)"
+    },
+    {
+      "num": 1438,
+      "title": "Gió xuân lật từng trang sách (6)"
+    },
+    {
+      "num": 1439,
+      "title": "Tâm tư của người phụ nữ (1)"
+    },
+    {
+      "num": 1440,
+      "title": "Tâm tư nữ nhân"
+    },
+    {
+      "num": 1441,
+      "title": "Tâm tư nữ nhân (3)"
+    },
+    {
+      "num": 1442,
+      "title": "Tâm tư nữ nhân (4)"
+    },
+    {
+      "num": 1443,
+      "title": "Rèm châu, thiết giáp (Thượng)"
+    },
+    {
+      "num": 1444,
+      "title": "Rèm châu, thiết giáp (Thượng) (2)"
+    },
+    {
+      "num": 1445,
+      "title": "Rèm châu, thiết giáp (Thượng)"
+    },
+    {
+      "num": 1446,
+      "title": "Rèm châu, thiết giáp (trung) (1)"
+    },
+    {
+      "num": 1447,
+      "title": "Rèm châu, thiết giáp (trung)"
+    },
+    {
+      "num": 1448,
+      "title": "Rèm châu, thiết giáp (Hạ) (1)"
+    },
+    {
+      "num": 1449,
+      "title": "Rèm châu, thiết giáp (hạ) (2)"
+    },
+    {
+      "num": 1450,
+      "title": "Xây Kinh Quan ở Hồ Lô Khẩu (1)"
+    },
+    {
+      "num": 1451,
+      "title": "Xây kinh quan ở cửa ải Hồ Lô (2)"
+    },
+    {
+      "num": 1452,
+      "title": "Có mấy người chẳng nhớ đến họ Từ (1)"
+    },
+    {
+      "num": 1453,
+      "title": "Mấy người không nhớ đến Từ (2)"
+    },
+    {
+      "num": 1454,
+      "title": "Vấn đề của Chử Lộc Sơn (1)"
+    },
+    {
+      "num": 1455,
+      "title": "Vấn đề của Chử Lộc Sơn (2)"
+    },
+    {
+      "num": 1456,
+      "title": "Năm nay tiết Thanh Minh không có mưa dầm (1)"
+    },
+    {
+      "num": 1457,
+      "title": "Năm nay tiết Thanh minh không có mưa dầm (2)"
+    },
+    {
+      "num": 1458,
+      "title": "Năm nay tiết Thanh Minh không có mưa dầm (3)"
+    },
+    {
+      "num": 1459,
+      "title": "Đêm Thanh Minh năm nay không có mưa buồn (4)"
+    },
+    {
+      "num": 1460,
+      "title": "Có thể uống một chén không? (1)"
+    },
+    {
+      "num": 1461,
+      "title": "Có thể uống một chén không (2)"
+    },
+    {
+      "num": 1462,
+      "title": "Thục Vương vào Bắc Lương, đạo sĩ lên núi, Lương vương xuống núi. ("
+    },
+    {
+      "num": 1463,
+      "title": "Thục Vương Nhập Lương, Đạo Sĩ Tiến Sơn, Lương Vương Xuất Sơn."
+    },
+    {
+      "num": 1464,
+      "title": "Thục Vương vào Bắc Lương, đạo sĩ lên núi, Lương vương xuống núi."
+    },
+    {
+      "num": 1465,
+      "title": "Thục Vương Nhập Lương, Đạo Sĩ Tiến Sơn, Lương Vương Xuất Sơn."
+    },
+    {
+      "num": 1466,
+      "title": "Ngang hàng ngồi cùng mâm, sói nhìn chằm chằm Trung Nguyên (1)"
+    },
+    {
+      "num": 1467,
+      "title": "Bình khởi bình tọa, sói nhìn Trung Nguyên (2)"
+    },
+    {
+      "num": 1468,
+      "title": "Uống một ngụm, nếm trọn phong tình trăm năm (1)"
+    },
+    {
+      "num": 1469,
+      "title": "Một ngụm uống cạn trăm năm phong lưu (2)"
+    },
+    {
+      "num": 1470,
+      "title": "Có muốn ngồi lên chiếc ghế ấy không (1)"
+    },
+    {
+      "num": 1471,
+      "title": "Muốn ngồi lên chiếc ghế ấy không? (2)"
+    },
+    {
+      "num": 1472,
+      "title": "Có muốn ngồi lên chiếc ghế ấy không (3)"
+    },
+    {
+      "num": 1473,
+      "title": "Con hổ Liêu Đông (1)"
+    },
+    {
+      "num": 1474,
+      "title": "Con hổ vùng Liêu Đông (2)"
+    },
+    {
+      "num": 1475,
+      "title": "Con hổ Liêu Đông (3)"
+    },
+    {
+      "num": 1476,
+      "title": "Sói Tây Bắc (1)"
+    },
+    {
+      "num": 1477,
+      "title": "Sói Tây Bắc (2)"
+    },
+    {
+      "num": 1478,
+      "title": "Sói Tây Bắc (3)"
+    },
+    {
+      "num": 1479,
+      "title": "Sói Tây Bắc (4)"
+    },
+    {
+      "num": 1480,
+      "title": "Sói Tây Bắc (5)"
+    },
+    {
+      "num": 1481,
+      "title": "Cuộc chiến giữa hai nước, cuộc chiến giữa hai người (Thượng) (1)"
+    },
+    {
+      "num": 1482,
+      "title": "Cuộc chiến giữa hai nước, cuộc chiến giữa hai người (Thượng) (2)"
+    },
+    {
+      "num": 1483,
+      "title": "Trận chiến giữa hai nước, cuộc đấu giữa hai người (Thượng) (3)"
+    },
+    {
+      "num": 1484,
+      "title": "Cuộc chiến giữa hai người, cuộc chiến giữa hai nước (Trung)"
+    },
+    {
+      "num": 1485,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (trung) (2)"
+    },
+    {
+      "num": 1486,
+      "title": "Trận chiến giữa hai người, trận chiến giữa hai nước (trung) (3)"
+    },
+    {
+      "num": 1487,
+      "title": "Cuộc chiến giữa hai người, cuộc chiến giữa hai nước (Trung)"
+    },
+    {
+      "num": 1488,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (trung) (5)"
+    },
+    {
+      "num": 1489,
+      "title": "Trận chiến giữa hai người, trận chiến giữa hai nước (trung) (6)"
+    },
+    {
+      "num": 1490,
+      "title": "Cuộc chiến giữa hai người, cuộc chiến giữa hai nước (3) (1)"
+    },
+    {
+      "num": 1491,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (3) (2)"
+    },
+    {
+      "num": 1492,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (4)"
+    },
+    {
+      "num": 1493,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (4) (2)"
+    },
+    {
+      "num": 1494,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (Năm) (1)"
+    },
+    {
+      "num": 1495,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (5) (2)"
+    },
+    {
+      "num": 1496,
+      "title": "Cuộc chiến giữa hai người, cuộc chiến giữa hai nước (năm) (3)"
+    },
+    {
+      "num": 1497,
+      "title": "Cuộc chiến giữa hai người, cuộc chiến giữa hai nước (6)"
+    },
+    {
+      "num": 1498,
+      "title": "Cuộc chiến giữa hai người, cuộc chiến giữa hai nước (6) (2)"
+    },
+    {
+      "num": 1499,
+      "title": "Cuộc chiến giữa hai người, cuộc chiến giữa hai nước (6) (3)"
+    },
+    {
+      "num": 1500,
+      "title": "Trận chiến giữa hai người, trận chiến giữa hai nước (bảy) (1)"
+    },
+    {
+      "num": 1501,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (bảy) (2)"
+    },
+    {
+      "num": 1502,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (7)"
+    },
+    {
+      "num": 1503,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (8) (1)"
+    },
+    {
+      "num": 1504,
+      "title": "Trận chiến giữa hai người, trận chiến giữa hai nước (Tám) (2)"
+    },
+    {
+      "num": 1505,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (9) (1)"
+    },
+    {
+      "num": 1506,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (chín) (2)"
+    },
+    {
+      "num": 1507,
+      "title": "Cuộc chiến giữa hai người, cuộc chiến giữa hai nước (mười) (1)"
+    },
+    {
+      "num": 1508,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (10) (2)"
+    },
+    {
+      "num": 1509,
+      "title": "Trận chiến giữa hai người, cuộc chiến giữa hai nước (10) (3)"
+    },
+    {
+      "num": 1510,
+      "title": "Cứ từ từ (1)"
+    },
+    {
+      "num": 1511,
+      "title": "Cứ từ từ (2)"
+    },
+    {
+      "num": 1512,
+      "title": "Cứ từ từ mà làm (3)"
+    },
+    {
+      "num": 1513,
+      "title": "Giang hồ cũ mới, hai bài thơ trước sau (1)"
+    },
+    {
+      "num": 1514,
+      "title": "Giang hồ mới cũ, hai bài thơ trước sau (2)"
+    },
+    {
+      "num": 1515,
+      "title": "Giang hồ mới cũ, hai bài thơ trước sau (3)"
+    },
+    {
+      "num": 1516,
+      "title": "Một vụ mua bán (1)"
+    },
+    {
+      "num": 1517,
+      "title": "Một vụ làm ăn (2)"
+    },
+    {
+      "num": 1518,
+      "title": "Một vụ mua bán (3)"
+    },
+    {
+      "num": 1519,
+      "title": "Một vụ làm ăn (4)"
+    },
+    {
+      "num": 1520,
+      "title": "Trung Nguyên chưa bao giờ thiếu hào khí (1)"
+    },
+    {
+      "num": 1521,
+      "title": "Trung Nguyên nào thiếu hào khí (2)"
+    },
+    {
+      "num": 1522,
+      "title": "Không gió cũng chẳng mưa(1)"
+    },
+    {
+      "num": 1523,
+      "title": "Không gió cũng chẳng mưa (2)"
+    },
+    {
+      "num": 1524,
+      "title": "Gió nổi trên vùng Lũng Thượng Tây Bắc (Thượng) (1)"
+    },
+    {
+      "num": 1525,
+      "title": "Gió nổi trên vùng đất Lũng Tây (Thượng)"
+    },
+    {
+      "num": 1526,
+      "title": "Gió nổi trên đất Lũng Tây (Hạ) (1)"
+    },
+    {
+      "num": 1527,
+      "title": "Gió nổi trên vùng đất Lũng Thượng phía Tây Bắc (hạ) (2)"
+    },
+    {
+      "num": 1528,
+      "title": "Gió nổi trên đất Lũng Tây Bắc (Hạ) (3)"
+    },
+    {
+      "num": 1529,
+      "title": "Sáu lạng ba (1)"
+    },
+    {
+      "num": 1530,
+      "title": "Sáu lượng ba (2)"
+    },
+    {
+      "num": 1531,
+      "title": "Sáu Lạng Ba (3)"
+    },
+    {
+      "num": 1532,
+      "title": "Gió lớn nổi lên, há có thể không lấy đầu người (Thượng)"
+    },
+    {
+      "num": 1533,
+      "title": "Khi gió lớn nổi lên, sao có thể không rơi đầu người (trung) (1)"
+    },
+    {
+      "num": 1534,
+      "title": "Khi gió lớn nổi lên, sao có thể không lấy đầu người (trung)"
+    },
+    {
+      "num": 1535,
+      "title": "Khi gió lớn nổi lên, sao có thể không rụng đầu người (trung)"
+    },
+    {
+      "num": 1536,
+      "title": "Khi gió lớn nổi lên, sao có thể không rơi đầu người (Hạ) (1)"
+    },
+    {
+      "num": 1537,
+      "title": "Gió lớn nổi lên, sao có thể không rơi đầu người (Hạ) (2)"
+    },
+    {
+      "num": 1538,
+      "title": "Khi gió lớn nổi lên, sao có thể không rơi đầu người (Hạ) (3)"
+    },
+    {
+      "num": 1539,
+      "title": "Giang hồ gặp lại, sa trường tương phùng (1)"
+    },
+    {
+      "num": 1540,
+      "title": "Hẹn gặp lại trên giang hồ, gặp nhau nơi sa trường (2)"
+    },
+    {
+      "num": 1541,
+      "title": "Gặp lại nơi giang hồ, tương phùng nơi chiến trường (3)"
+    },
+    {
+      "num": 1542,
+      "title": "Giang hồ gặp lại, chiến trường gặp lại (4)"
+    },
+    {
+      "num": 1543,
+      "title": "Gặp lại trên giang hồ, gặp nhau nơi chiến trường (5)"
+    },
+    {
+      "num": 1544,
+      "title": "Gặp lại nơi giang hồ, tương phùng chốn sa trường (6)"
+    },
+    {
+      "num": 1545,
+      "title": "Gặp lại giang hồ, gặp lại chiến trường (7)"
+    },
+    {
+      "num": 1546,
+      "title": "Giang hồ gặp lại, chiến trường tương phùng (8)"
+    },
+    {
+      "num": 1547,
+      "title": "Giang hồ gặp lại, sa trường gặp lại (9)"
+    },
+    {
+      "num": 1548,
+      "title": "Nam Bắc chia nhau thiên hạ (1)"
+    },
+    {
+      "num": 1549,
+      "title": "Nam Bắc cùng chia thiên hạ (2)"
+    },
+    {
+      "num": 1550,
+      "title": "Nam Bắc chia đôi thiên hạ (3)"
+    },
+    {
+      "num": 1551,
+      "title": "Lên núi xuống núi (1)"
+    },
+    {
+      "num": 1552,
+      "title": "Lên núi xuống núi (2)"
+    },
+    {
+      "num": 1553,
+      "title": "Lúc này lại thêm ưu tư (1)"
+    },
+    {
+      "num": 1554,
+      "title": "Lại thêm một nỗi ưu tư (2)"
+    },
+    {
+      "num": 1555,
+      "title": "Lúc này lại thấy u sầu (3)"
+    },
+    {
+      "num": 1556,
+      "title": "Nợ chẳng trả tiền, nói cùng quỷ núi nghe (1)"
+    },
+    {
+      "num": 1557,
+      "title": "Nợ tiền không trả, cứ kể với sơn quỷ mà nghe (2)"
+    },
+    {
+      "num": 1558,
+      "title": "Nợ nần không trả, hãy kể cho sơn quỷ nghe (3)"
+    },
+    {
+      "num": 1559,
+      "title": "Có bạn từ phương xa đến, há có thể thất lễ (1)"
+    },
+    {
+      "num": 1560,
+      "title": "Có bạn từ phương xa đến, sao có thể thất lễ (2)"
+    },
+    {
+      "num": 1561,
+      "title": "Có bạn từ phương xa đến, sao có thể thất lễ (3)"
+    },
+    {
+      "num": 1562,
+      "title": "Ta từ trong núi đến, gió núi lật trang sách của ta (1)"
+    },
+    {
+      "num": 1563,
+      "title": "Ta từ trong núi đến, gió núi lật trang sách của ta (2)"
+    },
+    {
+      "num": 1564,
+      "title": "Ta đến từ trong núi, gió núi lật trang sách của ta (3)"
+    },
+    {
+      "num": 1565,
+      "title": "Rút kiếm rồi tính tiếp (1)"
+    },
+    {
+      "num": 1566,
+      "title": "Rút kiếm rồi hãy nói (2)"
+    },
+    {
+      "num": 1567,
+      "title": "Các ngươi, một kiếm này (1)"
+    },
+    {
+      "num": 1568,
+      "title": "Các ngươi, một kiếm này"
+    },
+    {
+      "num": 1569,
+      "title": "Thiên hạ cùng nhìn một người (1)"
+    },
+    {
+      "num": 1570,
+      "title": "Thiên hạ cùng nhìn về một người (2)"
+    },
+    {
+      "num": 1571,
+      "title": "Nơi đây dựng nước Phật, nơi khác mưa lớn"
+    },
+    {
+      "num": 1572,
+      "title": "Nơi này dựng nên cõi Phật, nơi khác mưa lớn trút xuống (2)"
+    },
+    {
+      "num": 1573,
+      "title": "Phật quốc dựng lên nơi đây, mưa lớn trút xuống nơi khác (3)"
+    },
+    {
+      "num": 1574,
+      "title": "Phật quốc dựng lên nơi đây, mưa lớn trút xuống nơi khác (4)"
+    },
+    {
+      "num": 1575,
+      "title": "Hai lần, mỗi lần hai năm (1)"
+    },
+    {
+      "num": 1576,
+      "title": "Hai lần, mỗi lần hai năm (2)"
+    },
+    {
+      "num": 1577,
+      "title": "Hai lần, mỗi lần hai năm (3)"
+    },
+    {
+      "num": 1578,
+      "title": "Hai năm, hai lần (4)"
+    },
+    {
+      "num": 1579,
+      "title": "Nghe tiếng sấm giữa thinh không (1)"
+    },
+    {
+      "num": 1580,
+      "title": "Lắng nghe tiếng sấm giữa thinh không (2)"
+    },
+    {
+      "num": 1581,
+      "title": "Những điều ẩn dưới vẻ hào hùng ấy (Thượng)"
+    },
+    {
+      "num": 1582,
+      "title": "Những điều ẩn sau vẻ hào hùng ấy (Thượng) (2)"
+    },
+    {
+      "num": 1583,
+      "title": "Những điều ẩn dưới vẻ hào hùng ấy (trung)"
+    },
+    {
+      "num": 1584,
+      "title": "Những điều ẩn sau vẻ hào hùng ấy (Trung)"
+    },
+    {
+      "num": 1585,
+      "title": "Những điều khuất sau vẻ hào hùng ấy (Hạ) (1)"
+    },
+    {
+      "num": 1586,
+      "title": "Những điều hào hùng ẩn sau tất cả (Hạ)"
+    },
+    {
+      "num": 1587,
+      "title": "Bắc Lương bốn trận (1)"
+    },
+    {
+      "num": 1588,
+      "title": "Bắc Lương bốn trận (1) (2)"
+    },
+    {
+      "num": 1589,
+      "title": "Bắc Lương bốn trận (I) (3)"
+    },
+    {
+      "num": 1590,
+      "title": "Bắc Lương Tứ Chiến (Một) (4)"
+    },
+    {
+      "num": 1591,
+      "title": "Bắc Lương tứ chiến (2) (1)"
+    },
+    {
+      "num": 1592,
+      "title": "Bắc Lương Tứ Chiến (2)"
+    },
+    {
+      "num": 1593,
+      "title": "Bắc Lương bốn trận (3) (1)"
+    },
+    {
+      "num": 1594,
+      "title": "Bắc Lương Tứ Chiến (3) (2)"
+    },
+    {
+      "num": 1595,
+      "title": "Bắc Lương Tứ Chiến (Bốn)"
+    },
+    {
+      "num": 1596,
+      "title": "Bắc Lương bốn mặt chiến sự (4) (2)"
+    },
+    {
+      "num": 1597,
+      "title": "Bắc Lương Tứ Chiến (Năm) (1)"
+    },
+    {
+      "num": 1598,
+      "title": "Bắc Lương bốn trận (năm) (2)"
+    },
+    {
+      "num": 1599,
+      "title": "Bắc Lương bốn trận (sáu) (1)"
+    },
+    {
+      "num": 1600,
+      "title": "Bắc Lương Tứ Chiến (Sáu) (2)"
+    },
+    {
+      "num": 1601,
+      "title": "Bắc Lương Tứ Chiến (Tám) (1)"
+    },
+    {
+      "num": 1602,
+      "title": "Bắc Lương bốn chiến (Tám) (2)"
+    },
+    {
+      "num": 1603,
+      "title": "Những hạt châu lớn nhỏ rơi trên mâm ngọc (Thượng)(1)"
+    },
+    {
+      "num": 1604,
+      "title": "Những viên ngọc lớn nhỏ rơi trên mâm ngọc (Thượng) (2)"
+    },
+    {
+      "num": 1605,
+      "title": "Những viên ngọc lớn nhỏ rơi trên mâm ngọc (Thượng) (3)"
+    },
+    {
+      "num": 1606,
+      "title": "Những hạt châu lớn nhỏ rơi trên mâm ngọc (thượng) (4)"
+    },
+    {
+      "num": 1607,
+      "title": "Ngọc lớn ngọc nhỏ rơi trên mâm ngọc (Hạ) (1)"
+    },
+    {
+      "num": 1608,
+      "title": "Châu lớn châu nhỏ rơi xuống mâm ngọc (Hạ)"
+    },
+    {
+      "num": 1609,
+      "title": "Nhà họ Từ năm xưa, Bắc Lương ngày nay (1)"
+    },
+    {
+      "num": 1610,
+      "title": "Nhà họ Từ năm xưa, Bắc Lương ngày nay (2)"
+    },
+    {
+      "num": 1611,
+      "title": "Thật thống khoái (1)"
+    },
+    {
+      "num": 1612,
+      "title": "Thoải mái một phen (2)"
+    },
+    {
+      "num": 1613,
+      "title": "Bước ngoặt (1)"
+    },
+    {
+      "num": 1614,
+      "title": "Bước ngoặt (2)"
+    },
+    {
+      "num": 1615,
+      "title": "Hai tin tức (1)"
+    },
+    {
+      "num": 1616,
+      "title": "Hai tin tức"
+    },
+    {
+      "num": 1617,
+      "title": "Trăm điều vô dụng là... (Thượng)"
+    },
+    {
+      "num": 1618,
+      "title": "Trăm điều vô dụng, chỉ có thư sinh (Thượng) (2)"
+    },
+    {
+      "num": 1619,
+      "title": "Trăm điều vô dụng là (trung) (1)"
+    },
+    {
+      "num": 1620,
+      "title": "Trăm điều vô dụng là (trung) (2)"
+    },
+    {
+      "num": 1621,
+      "title": "Trăm thứ vô dụng là... (3) (1)"
+    },
+    {
+      "num": 1622,
+      "title": "Trăm điều vô dụng là (3) (2)"
+    },
+    {
+      "num": 1623,
+      "title": "Trăm điều vô dụng là (hạ) (1)"
+    },
+    {
+      "num": 1624,
+      "title": "Vô dụng đủ đường (hạ)"
+    },
+    {
+      "num": 1625,
+      "title": "Thánh chỉ lại đến, lại thấy thành Thái An (1)"
+    },
+    {
+      "num": 1626,
+      "title": "Lại có thánh chỉ truyền đến, lại thấy thành Thái An (2)"
+    },
+    {
+      "num": 1627,
+      "title": "Im thin thít như ve sầu mùa đông (Thượng) (1)"
+    },
+    {
+      "num": 1628,
+      "title": "Im thin thít như ve sầu mùa đông (Thượng) (2)"
+    },
+    {
+      "num": 1629,
+      "title": "Im thin thít như ve sầu mùa đông (trung) (1)"
+    },
+    {
+      "num": 1630,
+      "title": "Im lặng như ve sầu mùa đông (Trung)"
+    },
+    {
+      "num": 1631,
+      "title": "Im thin thít như ve sầu mùa đông (3) (1)"
+    },
+    {
+      "num": 1632,
+      "title": "Im thin thít như ve sầu mùa đông (3) (2)"
+    },
+    {
+      "num": 1633,
+      "title": "Im thin thít như ve sầu mùa đông (3)"
+    },
+    {
+      "num": 1634,
+      "title": "Im thin thít như ve sầu mùa đông (4)"
+    },
+    {
+      "num": 1635,
+      "title": "Im thin thít như ve sầu mùa đông (4) (2)"
+    },
+    {
+      "num": 1636,
+      "title": "Im lặng như ve sầu mùa đông (5) (1)"
+    },
+    {
+      "num": 1637,
+      "title": "Im thin thít như ve sầu mùa đông (Năm) (2)"
+    },
+    {
+      "num": 1638,
+      "title": "Im thin thít như ve sầu mùa đông (6) (1)"
+    },
+    {
+      "num": 1639,
+      "title": "Im phăng phắc như ve sầu mùa đông (6) (2)"
+    },
+    {
+      "num": 1640,
+      "title": "Im Lặng Như Ve Sầu Mùa Đông (Bảy) (1)"
+    },
+    {
+      "num": 1641,
+      "title": "Im thin thít như ve sầu mùa đông (7) (2)"
+    },
+    {
+      "num": 1642,
+      "title": "Im lặng như ve sầu mùa đông (8) (1)"
+    },
+    {
+      "num": 1643,
+      "title": "Im lặng như ve sầu mùa đông (8) (2)"
+    },
+    {
+      "num": 1644,
+      "title": "Im lặng như ve sầu mùa đông (9)"
+    },
+    {
+      "num": 1645,
+      "title": "Im thin thít như ve sầu mùa đông (Chín) (2)"
+    },
+    {
+      "num": 1646,
+      "title": "Im thin thít như ve sầu mùa đông (9) (3)"
+    },
+    {
+      "num": 1647,
+      "title": "Im lặng như ve sầu mùa đông (9)"
+    },
+    {
+      "num": 1648,
+      "title": "Im thin thít như ve sầu mùa đông (10) (1)"
+    },
+    {
+      "num": 1649,
+      "title": "Im thin thít như ve sầu mùa đông (mười) (2)"
+    },
+    {
+      "num": 1650,
+      "title": "Ba nghìn giáp sĩ nhà họ Triệu (1)"
+    },
+    {
+      "num": 1651,
+      "title": "Ba nghìn giáp sĩ nhà họ Triệu (2)"
+    },
+    {
+      "num": 1652,
+      "title": "Trước sau giữa cũ và mới (1)"
+    },
+    {
+      "num": 1653,
+      "title": "Trước sau giữa cũ và mới (2)"
+    },
+    {
+      "num": 1654,
+      "title": "Từng vị tiên nhân xuất hiện trước mắt (1)"
+    },
+    {
+      "num": 1655,
+      "title": "Từng vị tiên nhân xuất hiện phía trước (2)"
+    },
+    {
+      "num": 1656,
+      "title": "Thái An Thành lại đổ mưa (1)"
+    },
+    {
+      "num": 1657,
+      "title": "Thái An Thành lại đổ mưa (2)"
+    },
+    {
+      "num": 1658,
+      "title": "Đứng, ngồi, quỳ hay nằm (1)"
+    },
+    {
+      "num": 1659,
+      "title": "Đứng, ngồi, quỳ hay nằm (2)"
+    },
+    {
+      "num": 1660,
+      "title": "Đứng, ngồi, quỳ hay nằm (3): Nghiêm Trì Tập cuối cùng cũng lau nước mắt rồi đứng dậy."
+    },
+    {
+      "num": 1661,
+      "title": "Đứng, ngồi, quỳ hay nằm (4)"
+    },
+    {
+      "num": 1662,
+      "title": "Đứng, ngồi, quỳ hay nằm (5)"
+    },
+    {
+      "num": 1663,
+      "title": "Mặt trời mọc đằng Đông (1)"
+    },
+    {
+      "num": 1664,
+      "title": "Mặt trời mọc ở phương Đông (2)"
+    },
+    {
+      "num": 1665,
+      "title": "Nhập môn (1)"
+    },
+    {
+      "num": 1666,
+      "title": "Nhập môn (2)"
+    },
+    {
+      "num": 1667,
+      "title": "Nhập môn (3)"
+    },
+    {
+      "num": 1668,
+      "title": "Sợi dây dài treo lơ lửng (1)"
+    },
+    {
+      "num": 1669,
+      "title": "Dây thừng dài treo giữa không trung (2)"
+    },
+    {
+      "num": 1670,
+      "title": "Cứ yên tâm (1)"
+    },
+    {
+      "num": 1671,
+      "title": "Cứ yên tâm"
+    },
+    {
+      "num": 1672,
+      "title": "Chuyện đã xong, phủi áo ra đi (Thượng) (1)"
+    },
+    {
+      "num": 1673,
+      "title": "Xong việc phủi áo (thượng) (2)"
+    },
+    {
+      "num": 1674,
+      "title": "Chuyện đã xong, phủi áo ra đi (trung) (1)"
+    },
+    {
+      "num": 1675,
+      "title": "Chuyện đã xong, phủi áo ra đi (trung)"
+    },
+    {
+      "num": 1676,
+      "title": "Chuyện đã xong, phủi áo ra đi (trung) (3)"
+    },
+    {
+      "num": 1677,
+      "title": "Chuyện đã xong, phủi áo ra đi (trung) (4)"
+    },
+    {
+      "num": 1678,
+      "title": "Chuyện đã xong, phủi áo ra đi (3) (1)"
+    },
+    {
+      "num": 1679,
+      "title": "Chuyện đã xong, phủi áo ra đi (3) (2)"
+    },
+    {
+      "num": 1680,
+      "title": "Chuyện đã xong, phủi áo ra đi (Hạ) (1)"
+    },
+    {
+      "num": 1681,
+      "title": "Chuyện đã xong, phủi áo ra đi (hạ) (2)"
+    },
+    {
+      "num": 1682,
+      "title": "Chuyện đã xong, phủi áo ra đi (hạ) (3)"
+    },
+    {
+      "num": 1683,
+      "title": "Trở về Lương Châu (1)"
+    },
+    {
+      "num": 1684,
+      "title": "Trở về Lương Châu (2)"
+    },
+    {
+      "num": 1685,
+      "title": "Trở về Lương Châu (3)"
+    },
+    {
+      "num": 1686,
+      "title": "Có một anh chàng tiểu nhị (1)"
+    },
+    {
+      "num": 1687,
+      "title": "Có một anh bồi bàn (2)"
+    },
+    {
+      "num": 1688,
+      "title": "Đại Giang Nam, Đại Giang Bắc (1)"
+    },
+    {
+      "num": 1689,
+      "title": "Đại Giang Nam, Đại Giang Bắc (2)"
+    },
+    {
+      "num": 1690,
+      "title": "Hành Hiệp (Thượng) (1)"
+    },
+    {
+      "num": 1691,
+      "title": "Hiệp Khách Hành (Thượng) (2)"
+    },
+    {
+      "num": 1692,
+      "title": "Hiệp Khách Hành (Trung) (1)"
+    },
+    {
+      "num": 1693,
+      "title": "Hiệp Khách Hành (trung) (2)"
+    },
+    {
+      "num": 1694,
+      "title": "Hiệp Khách Hành (Ba) (1)"
+    },
+    {
+      "num": 1695,
+      "title": "Hiệp Khách Hành (III) (2)"
+    },
+    {
+      "num": 1696,
+      "title": "Hành Hiệp (Hạ) (1)"
+    },
+    {
+      "num": 1697,
+      "title": "Hiệp Khách Hành (Hạ) (2)"
+    },
+    {
+      "num": 1698,
+      "title": "Nhận lệnh"
+    },
+    {
+      "num": 1699,
+      "title": "Nắng ấm ngoài lầu (1)"
+    },
+    {
+      "num": 1700,
+      "title": "Nắng ấm ngoài lầu (2)"
+    },
+    {
+      "num": 1701,
+      "title": "Chỉ thấy người trước mắt, chẳng thấy người bên cạnh (1)"
+    },
+    {
+      "num": 1702,
+      "title": "Quân chỉ thấy, riêng quân chẳng thấy (2)"
+    },
+    {
+      "num": 1703,
+      "title": "Một người nghiêng nước, một người nghiêng thành (1)"
+    },
+    {
+      "num": 1704,
+      "title": "Một người nghiêng nước, một người nghiêng thành (2)"
+    },
+    {
+      "num": 1705,
+      "title": "Vị tướng và người đàn bà góa từng là đôi bạn thanh mai trúc mã (1)"
+    },
+    {
+      "num": 1706,
+      "title": "Thanh mai trúc mã, vị tướng quân và người góa phụ (2)"
+    },
+    {
+      "num": 1707,
+      "title": "Vị tướng quân và người đàn bà góa từng là đôi bạn thanh mai trúc mã (3)"
+    },
+    {
+      "num": 1708,
+      "title": "Vì thiên hạ mà đưa than sưởi ấm giữa ngày tuyết rơi (1)"
+    },
+    {
+      "num": 1709,
+      "title": "Vì thiên hạ đưa than sưởi ấm giữa ngày tuyết rơi (2)"
+    },
+    {
+      "num": 1710,
+      "title": "Đón giao thừa (1)"
+    },
+    {
+      "num": 1711,
+      "title": "Thức đêm đón năm mới (2)"
+    },
+    {
+      "num": 1712,
+      "title": "Đeo hai thanh đao bên hông, Tú Đông Xuân Lôi (1)"
+    },
+    {
+      "num": 1713,
+      "title": "Đeo hai thanh đao bên hông, Tú Đông và Xuân Lôi (2)"
+    },
+    {
+      "num": 1714,
+      "title": "Nút thắt không thể tháo gỡ và lý do (1)"
+    },
+    {
+      "num": 1715,
+      "title": "Nút thắt và lý do (2)"
+    },
+    {
+      "num": 1716,
+      "title": "Bắc Lương hết lần này đến lần khác nói không! (1)"
+    },
+    {
+      "num": 1717,
+      "title": "Bắc Lương hết người này đến người khác đồng thanh nói không đồng ý (2)"
+    },
+    {
+      "num": 1718,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (1)"
+    },
+    {
+      "num": 1719,
+      "title": "Thiết kỵ vượt gió tuyết xuôi về Giang Nam (1) (2)"
+    },
+    {
+      "num": 1720,
+      "title": "Thiết kỵ vượt gió tuyết xuôi xuống Giang Nam (1)"
+    },
+    {
+      "num": 1721,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (2) (1)"
+    },
+    {
+      "num": 1722,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (II) (2)"
+    },
+    {
+      "num": 1723,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (3) (1)"
+    },
+    {
+      "num": 1724,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (3) (2)"
+    },
+    {
+      "num": 1725,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (4) (1)"
+    },
+    {
+      "num": 1726,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (4) (2)"
+    },
+    {
+      "num": 1727,
+      "title": "Thiết kỵ giữa gió tuyết xuôi xuống Giang Nam (5) (1)"
+    },
+    {
+      "num": 1728,
+      "title": "Thiết kỵ trong gió tuyết xuôi xuống Giang Nam (5) (2)"
+    },
+    {
+      "num": 1729,
+      "title": "Kỵ binh sắt vượt gió tuyết xuống Giang Nam (6)"
+    },
+    {
+      "num": 1730,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (6) (2)"
+    },
+    {
+      "num": 1731,
+      "title": "Thiết kỵ vượt gió tuyết tiến xuống Giang Nam (7) (1)"
+    },
+    {
+      "num": 1732,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (7) (2)"
+    },
+    {
+      "num": 1733,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (8) (1)"
+    },
+    {
+      "num": 1734,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (8) (2)"
+    },
+    {
+      "num": 1735,
+      "title": "Kỵ binh sắt vượt gió tuyết xuống Giang Nam (chín) (1)"
+    },
+    {
+      "num": 1736,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (9) (2)"
+    },
+    {
+      "num": 1737,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (chín)"
+    },
+    {
+      "num": 1738,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (9) (4)"
+    },
+    {
+      "num": 1739,
+      "title": "Thiết Kỵ Vượt Gió Tuyết Xuống Giang Nam (9) (5)"
+    },
+    {
+      "num": 1740,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (mười) (1)"
+    },
+    {
+      "num": 1741,
+      "title": "Thiết kỵ vượt gió tuyết xuống Giang Nam (10) (2)"
+    },
+    {
+      "num": 1742,
+      "title": "Gió lớn trên trời (1)"
+    },
+    {
+      "num": 1743,
+      "title": "Gió lớn trên trời (2)"
+    },
+    {
+      "num": 1744,
+      "title": "Trung Nguyên và Bắc Lương (1)"
+    },
+    {
+      "num": 1745,
+      "title": "Trung Nguyên và Bắc Lương (2)"
+    },
+    {
+      "num": 1746,
+      "title": "Thời khắc xuôi Nam trở về Bắc (1)"
+    },
+    {
+      "num": 1747,
+      "title": "Ngày Nam Độ, Bắc Quy (2)"
+    },
+    {
+      "num": 1748,
+      "title": "Năm ấy, thuở thiếu niên vẫn còn là thiếu niên (1)"
+    },
+    {
+      "num": 1749,
+      "title": "Năm ấy, Tiểu Niên vẫn còn là thiếu niên (2)"
+    },
+    {
+      "num": 1750,
+      "title": "Khi ấy, Tiểu Niên vẫn còn là thiếu niên (3)"
+    },
+    {
+      "num": 1751,
+      "title": "Năm ấy, Tiểu Niên vẫn còn là thiếu niên (4)"
+    },
+    {
+      "num": 1752,
+      "title": "Ngươi ở nơi nào, ta ở nơi đó (1)"
+    },
+    {
+      "num": 1753,
+      "title": "Ngươi ở đâu, ta ở đây (2)"
+    },
+    {
+      "num": 1754,
+      "title": "Nơi nương thân chẳng có chỗ nào để an lòng (1)"
+    },
+    {
+      "num": 1755,
+      "title": "Nơi dung thân chẳng có chốn nào khiến lòng an ổn (2)"
+    },
+    {
+      "num": 1756,
+      "title": "Nơi dung thân chẳng có chốn yên lòng (3)"
+    },
+    {
+      "num": 1757,
+      "title": "Có ở đây không (1)"
+    },
+    {
+      "num": 1758,
+      "title": "Có ở đây không (2)"
+    },
+    {
+      "num": 1759,
+      "title": "Nơi ánh đèn dần thưa, một mình ngồi trên đầu thành (1)"
+    },
+    {
+      "num": 1760,
+      "title": "Nơi đèn hoa thưa thớt, người cô độc ngồi trên đầu thành (2)"
+    },
+    {
+      "num": 1761,
+      "title": "Ta, Từ Phượng Niên, vẫn còn ở đây (1)"
+    },
+    {
+      "num": 1762,
+      "title": "Ta, Từ Phượng Niên, có mặt (2)"
+    },
+    {
+      "num": 1763,
+      "title": "Đại long nhả châu, trên trời dưới đất (1)"
+    },
+    {
+      "num": 1764,
+      "title": "Rồng lớn nhả ngọc, trời cao nhân gian (2)"
+    },
+    {
+      "num": 1765,
+      "title": "Nhân gian, trời cao, thì ra là vậy (1)"
+    },
+    {
+      "num": 1766,
+      "title": "Nhân gian trên trời, thì ra là vậy (2)"
+    },
+    {
+      "num": 1767,
+      "title": "Bá Vương Tây Sở (Thượng)"
+    },
+    {
+      "num": 1768,
+      "title": "Tây Sở Bá Vương (Thượng) (2)"
+    },
+    {
+      "num": 1769,
+      "title": "Tây Sở Bá Vương (Trung) (1)"
+    },
+    {
+      "num": 1770,
+      "title": "Tây Sở Bá Vương (Trung) (2)"
+    },
+    {
+      "num": 1771,
+      "title": "Tây Sở Bá Vương (3)"
+    },
+    {
+      "num": 1772,
+      "title": "Tây Sở Bá Vương (3) (2)"
+    },
+    {
+      "num": 1773,
+      "title": "Tây Sở Bá Vương (3)"
+    },
+    {
+      "num": 1774,
+      "title": "Tây Sở Bá Vương (3) (4)"
+    },
+    {
+      "num": 1775,
+      "title": "Tây Sở Bá Vương (4)"
+    },
+    {
+      "num": 1776,
+      "title": "Tây Sở Bá Vương (4) (2)"
+    },
+    {
+      "num": 1777,
+      "title": "Bá Chủ Tây Sở (Năm) (1)"
+    },
+    {
+      "num": 1778,
+      "title": "Tây Sở Bá Vương (5) (2)"
+    },
+    {
+      "num": 1779,
+      "title": "Tây Sở Bá Vương (Năm) (3)"
+    },
+    {
+      "num": 1780,
+      "title": "Tây Sở Bá Vương (6)"
+    },
+    {
+      "num": 1781,
+      "title": "Bá Vương Tây Sở (6)"
+    },
+    {
+      "num": 1782,
+      "title": "Tây Sở Bá Vương (sáu) (3)"
+    },
+    {
+      "num": 1783,
+      "title": "Mưa xuân đã đến, gió thu sắp nổi (1)"
+    },
+    {
+      "num": 1784,
+      "title": "Mưa xuân đã về, gió thu sắp nổi (2)"
+    },
+    {
+      "num": 1785,
+      "title": "Hai người cùng nâng đỡ rồng (1)"
+    },
+    {
+      "num": 1786,
+      "title": "Hai người phò tá chân long (2)"
+    },
+    {
+      "num": 1787,
+      "title": "Kính một triệu chén rượu (1)"
+    },
+    {
+      "num": 1788,
+      "title": "Kính một triệu chén rượu (2)"
+    },
+    {
+      "num": 1789,
+      "title": "Hoa dại (1)"
+    },
+    {
+      "num": 1790,
+      "title": "Hoa dại (2)"
+    },
+    {
+      "num": 1791,
+      "title": "Cỏ dại (1)"
+    },
+    {
+      "num": 1792,
+      "title": "Cỏ dại (2)"
+    },
+    {
+      "num": 1793,
+      "title": "Quân tử (1)"
+    },
+    {
+      "num": 1794,
+      "title": "Quân tử (2)"
+    },
+    {
+      "num": 1795,
+      "title": "Lấy đầu từng người (1)"
+    },
+    {
+      "num": 1796,
+      "title": "Mỗi người lấy một cái đầu (2)"
+    },
+    {
+      "num": 1797,
+      "title": "Mỗi người lấy một cái đầu (3)"
+    },
+    {
+      "num": 1798,
+      "title": "Có đầu có cuối (1)"
+    },
+    {
+      "num": 1799,
+      "title": "Có đầu có cuối (2)"
+    },
+    {
+      "num": 1800,
+      "title": "Gió thu chưa nổi, người đã chết (1)"
+    },
+    {
+      "num": 1801,
+      "title": "Gió thu chưa nổi, người đã chết (2)"
+    },
+    {
+      "num": 1802,
+      "title": "Thu nhặt thi thể (1)"
+    },
+    {
+      "num": 1803,
+      "title": "Thu xác (2)"
+    },
+    {
+      "num": 1804,
+      "title": "Một mối hôn ước từ thuở nhỏ (1)"
+    },
+    {
+      "num": 1805,
+      "title": "Một mối hôn ước từ thuở ấu thơ (2)"
+    },
+    {
+      "num": 1806,
+      "title": "Chiến hữu"
+    },
+    {
+      "num": 1807,
+      "title": "Chiến hữu (2)"
+    },
+    {
+      "num": 1808,
+      "title": "Tông sư Trung Nguyên, kéo đến Quan Ngoại (1)"
+    },
+    {
+      "num": 1809,
+      "title": "Tông sư Trung Nguyên, kéo nhau đến ngoài ải (2)"
+    },
+    {
+      "num": 1810,
+      "title": "Tông sư Trung Nguyên, kéo đến hết thảy ngoài quan ải (3)"
+    },
+    {
+      "num": 1811,
+      "title": "Các vị tông sư Trung Nguyên đều kéo đến Quan Ngoại (4)"
+    },
+    {
+      "num": 1812,
+      "title": "Tông sư Trung Nguyên, cùng đến ngoài ải (5)"
+    },
+    {
+      "num": 1813,
+      "title": "Các tông sư Trung Nguyên đều đến Quan Ngoại (6)"
+    },
+    {
+      "num": 1814,
+      "title": "Các vị tông sư Trung Nguyên đều đến Quan Ngoại (7)"
+    },
+    {
+      "num": 1815,
+      "title": "Tông sư Trung Nguyên, kéo đến hết thảy ngoài quan ải (8)"
+    },
+    {
+      "num": 1816,
+      "title": "Tông sư Trung Nguyên, kéo đến ngoài quan ải (9)"
+    },
+    {
+      "num": 1817,
+      "title": "Cao thủ võ đạo Trung Nguyên, tề tựu ngoài biên ải (10)"
+    },
+    {
+      "num": 1818,
+      "title": "Cao thủ võ đạo Trung Nguyên, tề tựu ngoài quan ải (11)"
+    },
+    {
+      "num": 1819,
+      "title": "Doanh trại Mãn Giáp đã kín quân (1)"
+    },
+    {
+      "num": 1820,
+      "title": "Doanh Mãn Giáp nay đã kín giáp (2)"
+    },
+    {
+      "num": 1821,
+      "title": "Người gánh cờ Bắc Lương (1)"
+    },
+    {
+      "num": 1822,
+      "title": "Người gánh cờ Bắc Lương (2)"
+    },
+    {
+      "num": 1823,
+      "title": "Người gánh cờ Bắc Lương (3)"
+    },
+    {
+      "num": 1824,
+      "title": "Người gánh cờ Bắc Lương (4)"
+    },
+    {
+      "num": 1825,
+      "title": "Gặp lại vẫn như lần đầu (1)"
+    },
+    {
+      "num": 1826,
+      "title": "Gặp lại vẫn như lần đầu (2)"
+    },
+    {
+      "num": 1827,
+      "title": "Sau mười tám nhát đao (1)"
+    },
+    {
+      "num": 1828,
+      "title": "Sau mười tám nhịp đao (2)"
+    },
+    {
+      "num": 1829,
+      "title": "Ba người đều im lặng (1)"
+    },
+    {
+      "num": 1830,
+      "title": "Ba người đều im lặng (2)"
+    },
+    {
+      "num": 1831,
+      "title": "Một vò rượu Mai Tử, áo trắng trở về Bắc Lương (1)"
+    },
+    {
+      "num": 1832,
+      "title": "Một ngọn thương Mai Tử Tửu, áo trắng trở về Bắc Lương (2)"
+    },
+    {
+      "num": 1833,
+      "title": "Đầy sân hoa sen"
+    },
+    {
+      "num": 1834,
+      "title": "Không mang họ Từ, tên là Tri Báo (1)"
+    },
+    {
+      "num": 1835,
+      "title": "Không mang họ Từ, tên là Biết Ơn (2)"
+    },
+    {
+      "num": 1836,
+      "title": "Gió thu nâng đỡ gió xuân (1)"
+    },
+    {
+      "num": 1837,
+      "title": "Gió thu nâng đỡ gió xuân (2)"
+    },
+    {
+      "num": 1838,
+      "title": "Tướng già xế bóng (1)"
+    },
+    {
+      "num": 1839,
+      "title": "Tướng quân tuổi xế chiều (2)"
+    },
+    {
+      "num": 1840,
+      "title": "Tướng quân tuổi xế chiều (3)"
+    },
+    {
+      "num": 1841,
+      "title": "Loạn Trung Nguyên (1)"
+    },
+    {
+      "num": 1842,
+      "title": "Trung Nguyên loạn (2)"
+    },
+    {
+      "num": 1843,
+      "title": "Những người trẻ tuổi trong phủ thứ sử (1)"
+    },
+    {
+      "num": 1844,
+      "title": "Những người trẻ tuổi trong phủ thứ sử (2)"
+    },
+    {
+      "num": 1845,
+      "title": "Phong cảnh xưa vẫn còn in đậm trong ký ức"
+    },
+    {
+      "num": 1846,
+      "title": "Lấy một đổi năm trăm (1)"
+    },
+    {
+      "num": 1847,
+      "title": "Lấy một đổi năm trăm (2)"
+    },
+    {
+      "num": 1848,
+      "title": "Đao treo đầy giá (1)"
+    },
+    {
+      "num": 1849,
+      "title": "Giá đao treo đầy khung (2)"
+    },
+    {
+      "num": 1850,
+      "title": "Giá đao đầy sáu thanh (3)"
+    },
+    {
+      "num": 1851,
+      "title": "Trong ánh nắng mùa thu (1)"
+    },
+    {
+      "num": 1852,
+      "title": "Trong nắng thu (2)"
+    },
+    {
+      "num": 1853,
+      "title": "Các vị đại thần trong triều, cát vàng cuồn cuộn (Thượng) (1)"
+    },
+    {
+      "num": 1854,
+      "title": "Quan lớn đầy triều, cát vàng cuồn cuộn (Thượng) (2)"
+    },
+    {
+      "num": 1855,
+      "title": "Công khanh đầy triều, cát vàng cuồn cuộn (trung) (1)"
+    },
+    {
+      "num": 1856,
+      "title": "Công khanh nối nhau, cát vàng cuồn cuộn (Trung)"
+    },
+    {
+      "num": 1857,
+      "title": "Công khanh đông đúc, cát vàng cuồn cuộn (trung) (3)"
+    },
+    {
+      "num": 1858,
+      "title": "Các vị đại thần, cát vàng cuồn cuộn (trung) (4)"
+    },
+    {
+      "num": 1859,
+      "title": "Quan lớn chen vai, cát vàng cuồn cuộn (trung) (5)"
+    },
+    {
+      "num": 1860,
+      "title": "Các vị đại thần, cát vàng cuồn cuộn (3) (1)"
+    },
+    {
+      "num": 1861,
+      "title": "Quần thần đông đảo, cát vàng cuồn cuộn (3) (2)"
+    },
+    {
+      "num": 1862,
+      "title": "Quan lớn đông như mây, cát vàng cuồn cuộn (4) (1)"
+    },
+    {
+      "num": 1863,
+      "title": "Quan lớn đông đúc, cát vàng cuồn cuộn (bốn) (2)"
+    },
+    {
+      "num": 1864,
+      "title": "Quần thần đông đảo, cát vàng cuồn cuộn (năm) (1)"
+    },
+    {
+      "num": 1865,
+      "title": "Quan lớn đông đảo, cát vàng cuồn cuộn (năm)"
+    },
+    {
+      "num": 1866,
+      "title": "Quan lớn đầy triều, cát vàng cuồn cuộn (6) (1)"
+    },
+    {
+      "num": 1867,
+      "title": "Quan lớn đông như kiến, cát vàng cuồn cuộn (6) (2)"
+    },
+    {
+      "num": 1868,
+      "title": "Công khanh đông đảo, cát vàng cuồn cuộn (7)"
+    },
+    {
+      "num": 1869,
+      "title": "Quan lớn chen chúc, cát vàng cuồn cuộn (bảy) (2)"
+    },
+    {
+      "num": 1870,
+      "title": "Công khanh nối tiếp, cát vàng cuồn cuộn (8)"
+    },
+    {
+      "num": 1871,
+      "title": "Có người cùng tuổi với cả một đất nước (1)"
+    },
+    {
+      "num": 1872,
+      "title": "Có người cùng tuổi với cả một vương triều (2)"
+    },
+    {
+      "num": 1873,
+      "title": "Mưa gió mịt mù, nay đã gặp được người quân tử (1)"
+    },
+    {
+      "num": 1874,
+      "title": "Mưa gió mịt mù, đã gặp được người quân tử (2)"
+    },
+    {
+      "num": 1875,
+      "title": "Quay mặt về Bắc, lưng hướng về Nam (1)"
+    },
+    {
+      "num": 1876,
+      "title": "Mặt hướng Bắc, lưng quay về Nam (2)"
+    },
+    {
+      "num": 1877,
+      "title": "Chưa từng đổ mưa"
+    },
+    {
+      "num": 1878,
+      "title": "Một dòng sông Quảng Lăng (1)"
+    },
+    {
+      "num": 1879,
+      "title": "Một dòng sông Quảng Lăng (2)"
+    },
+    {
+      "num": 1880,
+      "title": "Bắc Lương, Bắc Lương (1)"
+    },
+    {
+      "num": 1881,
+      "title": "Bắc Lương, Bắc Lương (2)"
+    },
+    {
+      "num": 1882,
+      "title": "Công tử tuổi trẻ, giang hồ vẫn vậy (2)"
+    },
+    {
+      "num": 1883,
+      "title": "Công tử thuở thiếu thời, giang hồ vẫn như xưa (3)"
+    },
+    {
+      "num": 1884,
+      "title": "Cá rồng tụ hội (1)"
+    },
+    {
+      "num": 1885,
+      "title": "Cá Rồng Tề Tụ (2)"
+    },
+    {
+      "num": 1886,
+      "title": "Chén rượu mời, chén rượu phạt (1)"
+    },
+    {
+      "num": 1887,
+      "title": "Mời rượu hay phạt rượu (2)"
+    },
+    {
+      "num": 1888,
+      "title": "Có sát khí (1)"
+    },
+    {
+      "num": 1889,
+      "title": "Có sát khí (2)"
+    },
+    {
+      "num": 1890,
+      "title": "Chết đi vẫn có rượu, vẫn có nụ cười (1)"
+    },
+    {
+      "num": 1891,
+      "title": "Lúc chết vẫn có rượu, vẫn nở nụ cười (2)"
+    },
+    {
+      "num": 1892,
+      "title": "Uống rượu Kiến Lục cũng phải trả tiền (1)"
+    },
+    {
+      "num": 1893,
+      "title": "Uống Lục Nghĩ Tửu là phải trả tiền (2)"
+    },
+    {
+      "num": 1894,
+      "title": "Có kẻ muốn chết, có người muốn sống (1)"
+    },
+    {
+      "num": 1895,
+      "title": "Có kẻ muốn chết, có người muốn sống (2)"
+    },
+    {
+      "num": 1896,
+      "title": "Sự đẫm máu thật sự (1)"
+    },
+    {
+      "num": 1897,
+      "title": "Sự tàn khốc thật sự (2)"
+    },
+    {
+      "num": 1898,
+      "title": "Không muốn già nua giữa chốn giang hồ (1)"
+    },
+    {
+      "num": 1899,
+      "title": "Không muốn già đi giữa chốn giang hồ (2)"
+    },
+    {
+      "num": 1900,
+      "title": "Sát khí bủa vây khắp nơi (1)"
+    },
+    {
+      "num": 1901,
+      "title": "Sát khí khắp nơi (2)"
+    },
+    {
+      "num": 1902,
+      "title": "Cô nương, đao pháp khá lắm! (1)"
+    },
+    {
+      "num": 1903,
+      "title": "Cô nương, đao pháp khá lắm (2)"
+    },
+    {
+      "num": 1904,
+      "title": "Giang hồ ngày nay cũng có kẻ si tình"
+    },
+    {
+      "num": 1905,
+      "title": "Kiếm xé biển mây (1)"
+    },
+    {
+      "num": 1906,
+      "title": "Kiếm bổ biển mây (2)"
+    },
+    {
+      "num": 1907,
+      "title": "Kiếm khí tràn ngập Bắc Lương (1)"
+    },
+    {
+      "num": 1908,
+      "title": "Kiếm khí ngút trời khắp Bắc Lương (2)"
+    },
+    {
+      "num": 1909,
+      "title": "Như Hoa"
+    },
+    {
+      "num": 1910,
+      "title": "Mài đao"
+    },
+    {
+      "num": 1911,
+      "title": "Đứng tại chỗ thành Phật"
+    },
+    {
+      "num": 1912,
+      "title": "Giải quẻ (1)"
+    },
+    {
+      "num": 1913,
+      "title": "Giải thẻ (2)"
+    },
+    {
+      "num": 1914,
+      "title": "Bốn quẻ đều trúng (1)"
+    },
+    {
+      "num": 1915,
+      "title": "Bốn lần rút thẻ, cả bốn đều trúng"
+    },
+    {
+      "num": 1916,
+      "title": "Gió xuân đã đi xa (1)"
+    },
+    {
+      "num": 1917,
+      "title": "Gió xuân đã đi xa (2)"
+    },
+    {
+      "num": 1918,
+      "title": "Kẻ đến chẳng có ý tốt"
+    },
+    {
+      "num": 1919,
+      "title": "Kim Cang Bất Bại (1)"
+    },
+    {
+      "num": 1920,
+      "title": "Kim Cương Bất Bại (2)"
+    },
+    {
+      "num": 1921,
+      "title": "Nhất khí liền mạch (1)"
+    },
+    {
+      "num": 1922,
+      "title": "Một mạch liền mạch (2)"
+    },
+    {
+      "num": 1923,
+      "title": "Người đứng đầu danh sách (1)"
+    },
+    {
+      "num": 1924,
+      "title": "Thẻ xăm đầu tiên (2)"
+    },
+    {
+      "num": 1925,
+      "title": "Nho gia có thánh nhân"
+    },
+    {
+      "num": 1926,
+      "title": "Tử viết (1)"
+    },
+    {
+      "num": 1927,
+      "title": "Tử viết (2)"
+    },
+    {
+      "num": 1928,
+      "title": "Nho thánh đời đầu (1)"
+    },
+    {
+      "num": 1929,
+      "title": "Nho Thánh Đời Đầu (2)"
+    },
+    {
+      "num": 1930,
+      "title": "Tranh luận giữa văn và võ (1)"
+    },
+    {
+      "num": 1931,
+      "title": "Tranh đấu văn võ (2)"
+    },
+    {
+      "num": 1932,
+      "title": "Thiên môn rộng mở"
+    },
+    {
+      "num": 1933,
+      "title": "Giữa lằn ranh sinh tử, nhìn thấu sinh tử (1)"
+    },
+    {
+      "num": 1934,
+      "title": "Giữa lằn ranh sống chết, mới thấy rõ sống chết (2)"
+    },
+    {
+      "num": 1935,
+      "title": "Cả thiên hạ đều là kẻ địch"
+    },
+    {
+      "num": 1936,
+      "title": "Trên núi Võ Đang không có tông sư (1)"
+    },
+    {
+      "num": 1937,
+      "title": "Trên núi Võ Đang không có tông sư (2)"
+    },
+    {
+      "num": 1938,
+      "title": "Trên Võ Đang Sơn không có tông sư (3)"
+    },
+    {
+      "num": 1939,
+      "title": "Thiên hạ cùng chia phần nhà họ Từ (1)"
+    },
+    {
+      "num": 1940,
+      "title": "Nỗi bi thương của Bắc Lương (1)"
+    },
+    {
+      "num": 1941,
+      "title": "Bắc Lương bi thương (2)"
+    },
+    {
+      "num": 1942,
+      "title": "Xương sống của thiết kỵ Bắc Lương (1)"
+    },
+    {
+      "num": 1943,
+      "title": "Xương sống của kỵ binh Bắc Lương (2)"
+    },
+    {
+      "num": 1944,
+      "title": "Đại kích chắn ngang sông (1)"
+    },
+    {
+      "num": 1945,
+      "title": "Đại kích chắn ngang sông (2)"
+    },
+    {
+      "num": 1946,
+      "title": "Cha con nhà họ (1)"
+    },
+    {
+      "num": 1947,
+      "title": "Cha và con (2)"
+    },
+    {
+      "num": 1948,
+      "title": "Hai viên ngọc quý của Tây Sở (Thượng) (1)"
+    },
+    {
+      "num": 1949,
+      "title": "Hai viên ngọc quý của Tây Sở (Thượng) (2)"
+    },
+    {
+      "num": 1950,
+      "title": "Hai viên ngọc của Tây Sở (trung) (1)"
+    },
+    {
+      "num": 1951,
+      "title": "Hai viên ngọc sáng của Tây Sở (Trung) (2)"
+    },
+    {
+      "num": 1952,
+      "title": "Hai viên ngọc quý của Tây Sở (3) (1)"
+    },
+    {
+      "num": 1953,
+      "title": "Song bích Tây Sở (III) (2)"
+    },
+    {
+      "num": 1954,
+      "title": "Song Bích Tây Sở (Hạ) (1)"
+    },
+    {
+      "num": 1955,
+      "title": "Song Bích Tây Sở (Hạ) (2)"
+    },
+    {
+      "num": 1956,
+      "title": "Thiết kỵ Lưu Châu (1)"
+    },
+    {
+      "num": 1957,
+      "title": "Kỵ binh thiết giáp Lưu Châu (2)"
+    },
+    {
+      "num": 1958,
+      "title": "Một phen bàn binh pháp trên giấy thật hay (1)"
+    },
+    {
+      "num": 1959,
+      "title": "Một phen bàn chuyện binh đao trên giấy thật hay (2)"
+    },
+    {
+      "num": 1960,
+      "title": "Một cái đầu đáng giá (2)"
+    },
+    {
+      "num": 1961,
+      "title": "Lộc Cầu Nhi (1)"
+    },
+    {
+      "num": 1962,
+      "title": "Lộc Cầu Nhi (2)"
+    },
+    {
+      "num": 1963,
+      "title": "Người may mắn như ta (1)"
+    },
+    {
+      "num": 1964,
+      "title": "Người may mắn như ta (2)"
+    },
+    {
+      "num": 1965,
+      "title": "Điều khó nhất trong đời người là ra đi mà không còn điều gì nuối tiếc (1)"
+    },
+    {
+      "num": 1966,
+      "title": "Điều khó nhất trong đời người là chết mà không còn nuối tiếc (2)"
+    },
+    {
+      "num": 1967,
+      "title": "Bài ca giận dữ (1)"
+    },
+    {
+      "num": 1968,
+      "title": "Bài ca giận dữ (2)"
+    },
+    {
+      "num": 1969,
+      "title": "Dắt ngựa (1)"
+    },
+    {
+      "num": 1970,
+      "title": "Dắt ngựa (2)"
+    },
+    {
+      "num": 1971,
+      "title": "Lý Nghĩa Sơn (1)"
+    },
+    {
+      "num": 1972,
+      "title": "Lý Nghĩa Sơn (2)"
+    },
+    {
+      "num": 1973,
+      "title": "Tay không bắt sét, trở về nhân gian (1)"
+    },
+    {
+      "num": 1974,
+      "title": "Tay không bắt lấy thiên lôi, trở về nhân gian (2)"
+    },
+    {
+      "num": 1975,
+      "title": "Bắc Lương không có hào hùng (1)"
+    },
+    {
+      "num": 1976,
+      "title": "Bắc Lương Vô Kiêu Hùng (2)"
+    },
+    {
+      "num": 1977,
+      "title": "Đồ long và hàng giả (1)"
+    },
+    {
+      "num": 1978,
+      "title": "Giết rồng và hàng giả (2)"
+    },
+    {
+      "num": 1979,
+      "title": "Đồ long và hàng giả (3)"
+    },
+    {
+      "num": 1980,
+      "title": "Sảng khoái! Sảng khoái! (1)"
+    },
+    {
+      "num": 1981,
+      "title": "Vui thay, vui thay (2)"
+    },
+    {
+      "num": 1982,
+      "title": "Ôn Hoa không có kiếm gỗ (1)"
+    },
+    {
+      "num": 1983,
+      "title": "Ôn Hoa không còn kiếm gỗ (2)"
+    },
+    {
+      "num": 1984,
+      "title": "Ôn Hoa Không Có Kiếm Gỗ (3)"
+    },
+    {
+      "num": 1985,
+      "title": "Chỉ có tử chiến mà thôi"
+    },
+    {
+      "num": 1986,
+      "title": "Trận quyết chiến cuối cùng ở Lưu Châu (1)"
+    },
+    {
+      "num": 1987,
+      "title": "Trận quyết chiến cuối cùng ở Lưu Châu (2)"
+    },
+    {
+      "num": 1988,
+      "title": "Đại nhạn bay về phương Nam, vó ngựa sắt hướng về phương Bắc (1)"
+    },
+    {
+      "num": 1989,
+      "title": "Nhạn bay về nam, vó ngựa sắt hướng lên bắc (2)"
+    },
+    {
+      "num": 1990,
+      "title": "Chướng ngại vật (1)"
+    },
+    {
+      "num": 1991,
+      "title": "Chướng ngựa (2)"
+    },
+    {
+      "num": 1992,
+      "title": "Thiết kỵ đều tiến vào Lưu Châu (1)"
+    },
+    {
+      "num": 1993,
+      "title": "Thiết kỵ đều tiến vào Lưu Châu (2)"
+    },
+    {
+      "num": 1994,
+      "title": "Canh bạc lớn (1)"
+    },
+    {
+      "num": 1995,
+      "title": "Canh bạc lớn (2)"
+    },
+    {
+      "num": 1996,
+      "title": "Sấm sét mưa móc đều là ý trời (1)"
+    },
+    {
+      "num": 1997,
+      "title": "Sấm sét mưa móc đều là ý trời (2)"
+    },
+    {
+      "num": 1998,
+      "title": "Gió thoảng không tiếng, vó ngựa sắp về (1)"
+    },
+    {
+      "num": 1999,
+      "title": "Gió thoảng không tiếng, vó ngựa sắp về (2)"
+    },
+    {
+      "num": 2000,
+      "title": "Gió qua không tiếng, vó ngựa sắp tới (3)"
+    },
+    {
+      "num": 2001,
+      "title": "Gió thoảng lặng thầm, vó ngựa sắp đến (4)"
+    },
+    {
+      "num": 2002,
+      "title": "Không thể nói thành lời (1)"
+    },
+    {
+      "num": 2003,
+      "title": "Khó lòng nói thành lời (2)"
+    },
+    {
+      "num": 2004,
+      "title": "Khó nói thành lời (3)"
+    },
+    {
+      "num": 2005,
+      "title": "Bắc Mãng áp sát thành Cự Bắc (1)"
+    },
+    {
+      "num": 2006,
+      "title": "Bắc Mãng áp sát Cự Bắc thành (2)"
+    },
+    {
+      "num": 2007,
+      "title": "Bắc Mãng áp sát Cự Bắc thành (3)"
+    },
+    {
+      "num": 2008,
+      "title": "Bắc Mãng Áp Cảnh Cự Bắc Thành (4)"
+    },
+    {
+      "num": 2009,
+      "title": "Thiên nhân ngăn tiên nhân (1)"
+    },
+    {
+      "num": 2010,
+      "title": "Thiên Nhân Chặn Tiên Nhân (2)"
+    },
+    {
+      "num": 2011,
+      "title": "Thiên nhân chặn đường tiên nhân (3)"
+    },
+    {
+      "num": 2012,
+      "title": "Trích tiên rơi xuống như mưa (1)"
+    },
+    {
+      "num": 2013,
+      "title": "Trích tiên rơi xuống như mưa (2)"
+    },
+    {
+      "num": 2014,
+      "title": "Tiên nhân giáng trần như mưa (3)"
+    },
+    {
+      "num": 2015,
+      "title": "Trích tiên rơi xuống nhân gian như mưa (4)"
+    },
+    {
+      "num": 2016,
+      "title": "Bắc Lương không dám quyết chiến (1)"
+    },
+    {
+      "num": 2017,
+      "title": "Bắc Lương không dám đánh một trận (2)"
+    },
+    {
+      "num": 2018,
+      "title": "Bắc Lương không dám đánh một trận (3)"
+    },
+    {
+      "num": 2019,
+      "title": "Sóng lớn cuộn trào (1)"
+    },
+    {
+      "num": 2020,
+      "title": "Sóng gió cuộn trào (2)"
+    },
+    {
+      "num": 2021,
+      "title": "Sóng gió cuộn trào (3)"
+    },
+    {
+      "num": 2022,
+      "title": "Sóng gió cuồn cuộn (4)"
+    },
+    {
+      "num": 2023,
+      "title": "Thiên đạo trấn áp (1)"
+    },
+    {
+      "num": 2024,
+      "title": "Thiên đạo trấn áp (2)"
+    },
+    {
+      "num": 2025,
+      "title": "Thiên Đạo trấn áp (3)"
+    },
+    {
+      "num": 2026,
+      "title": "Xin lấy đầu ta đây!"
+    },
+    {
+      "num": 2027,
+      "title": "Bắc Mãng có lục địa thần tiên nào? (1)"
+    },
+    {
+      "num": 2028,
+      "title": "Bắc Mãng có lục địa thần tiên nào? (2)"
+    },
+    {
+      "num": 2029,
+      "title": "Mười hai vị thần tiên cùng xuất hiện (1)"
+    },
+    {
+      "num": 2030,
+      "title": "Mười Hai Vị Thần Tiên Cùng Xuất Hiện (2)"
+    },
+    {
+      "num": 2031,
+      "title": "Mười hai vị thần tiên cùng xuất hiện (3)"
+    },
+    {
+      "num": 2032,
+      "title": "Trời xanh chứng giám (1)"
+    },
+    {
+      "num": 2033,
+      "title": "Trời xanh chứng giám (2)"
+    },
+    {
+      "num": 2034,
+      "title": "Trời xanh chứng giám (3)"
+    },
+    {
+      "num": 2035,
+      "title": "Áo trắng như tuyết, Từ Phượng Niên (1)"
+    },
+    {
+      "num": 2036,
+      "title": "Áo trắng như tuyết, Từ Phượng Niên (2)"
+    },
+    {
+      "num": 2037,
+      "title": "Áo trắng như tuyết, Từ Phượng Niên (3)"
+    },
+    {
+      "num": 2038,
+      "title": "Ngựa phương Bắc phi nhanh, ngựa nào cũng ngạo nghễ (1)"
+    },
+    {
+      "num": 2039,
+      "title": "Ngựa phương Bắc phi đến, phần nhiều đều mang vẻ kiêu căng (2)"
+    },
+    {
+      "num": 2040,
+      "title": "Tông sư Trung Nguyên, hào sảng mà đến, khí phách hiên ngang mà chết! ("
+    },
+    {
+      "num": 2041,
+      "title": "Tông sư Trung Nguyên, hào sảng mà đến, hiên ngang mà chết!"
+    },
+    {
+      "num": 2042,
+      "title": "Đợi ta vươn vai một cái đã (1)"
+    },
+    {
+      "num": 2043,
+      "title": "Đợi ta vươn vai một chút (2)"
+    },
+    {
+      "num": 2044,
+      "title": "Đợi ta vươn vai một chút (3)"
+    },
+    {
+      "num": 2045,
+      "title": "Đợi ta vươn vai một cái (4)"
+    },
+    {
+      "num": 2046,
+      "title": "Khiến ngươi cuối cùng vẫn cầu mà không được (1)"
+    },
+    {
+      "num": 2047,
+      "title": "Để ngươi mãi mãi cầu mà không được (2)"
+    },
+    {
+      "num": 2048,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (3)"
+    },
+    {
+      "num": 2049,
+      "title": "Để ngươi mãi mãi cầu mà không được (4)"
+    },
+    {
+      "num": 2050,
+      "title": "Để ngươi rốt cuộc vẫn cầu mà không được (5)"
+    },
+    {
+      "num": 2051,
+      "title": "Để ngươi mãi mãi cầu mà không được (6)"
+    },
+    {
+      "num": 2052,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (7)"
+    },
+    {
+      "num": 2053,
+      "title": "Khiến ngươi cuối cùng vẫn cầu mà không được (8)"
+    },
+    {
+      "num": 2054,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (9)"
+    },
+    {
+      "num": 2055,
+      "title": "Để ngươi mãi mãi cầu mà không được (10)"
+    },
+    {
+      "num": 2056,
+      "title": "Để ngươi mãi mãi cầu mà không được (11)"
+    },
+    {
+      "num": 2057,
+      "title": "Để ngươi mãi mãi cầu mà không được (12)"
+    },
+    {
+      "num": 2058,
+      "title": "Khiến nàng mãi mãi cầu mà không được (13)"
+    },
+    {
+      "num": 2059,
+      "title": "Để nàng mãi mãi cầu mà không được (14)"
+    },
+    {
+      "num": 2060,
+      "title": "Để ngươi mãi mãi cầu mà không được (15)"
+    },
+    {
+      "num": 2061,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (16)"
+    },
+    {
+      "num": 2062,
+      "title": "Để ngươi mãi mãi cầu mà không được (17)"
+    },
+    {
+      "num": 2063,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (18)"
+    },
+    {
+      "num": 2064,
+      "title": "Để ngươi mãi mãi cầu mà không được (19)"
+    },
+    {
+      "num": 2065,
+      "title": "Cuối cùng vẫn khiến ngươi cầu mà không được (20)"
+    },
+    {
+      "num": 2066,
+      "title": "Để ngươi mãi mãi cầu mà không được (21)"
+    },
+    {
+      "num": 2067,
+      "title": "Cuối cùng vẫn không thể có được điều mình mong muốn (22)"
+    },
+    {
+      "num": 2068,
+      "title": "Để nàng mãi mãi cầu mà không được (23)"
+    },
+    {
+      "num": 2069,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (24)"
+    },
+    {
+      "num": 2070,
+      "title": "Khiến ngươi mãi mãi cầu mà không được (25)"
+    },
+    {
+      "num": 2071,
+      "title": "Để ngươi mãi mãi cầu mà không được (26)"
+    },
+    {
+      "num": 2072,
+      "title": "Để ngươi rốt cuộc vẫn cầu mà không được (27)"
+    },
+    {
+      "num": 2073,
+      "title": "Để ngươi mãi mãi cầu mà không được (28)"
+    },
+    {
+      "num": 2074,
+      "title": "Để ngươi cuối cùng vẫn cầu mà chẳng được (29)"
+    },
+    {
+      "num": 2075,
+      "title": "Để ngươi mãi chẳng thể có được điều mình mong muốn (30)"
+    },
+    {
+      "num": 2076,
+      "title": "Khiến ngươi cuối cùng vẫn cầu mà chẳng được (33)"
+    },
+    {
+      "num": 2077,
+      "title": "Cuối cùng vẫn cầu mà không được (35)"
+    },
+    {
+      "num": 2078,
+      "title": "Để ngươi mãi mãi cầu mà không được (36)"
+    },
+    {
+      "num": 2079,
+      "title": "Để ngươi mãi mãi cầu mà không được (37)"
+    },
+    {
+      "num": 2080,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (38)"
+    },
+    {
+      "num": 2081,
+      "title": "Để ngươi mãi mãi cầu mà không được (39)"
+    },
+    {
+      "num": 2082,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (40)"
+    },
+    {
+      "num": 2083,
+      "title": "Cuối cùng vẫn khiến ngươi cầu mà không được (41)"
+    },
+    {
+      "num": 2084,
+      "title": "Để ngươi mãi mãi cầu mà không được (42)"
+    },
+    {
+      "num": 2085,
+      "title": "Để ngươi cuối cùng vẫn cầu mà không được (43)"
+    }
+  ],
+  "slug": "tuyet_trung_han_dao_hanh",
+  "title": "Tuyết Trung Hãn Đao Hành",
+  "synopsis": "Bắc Lương Vương phủ uy nghi trên Thanh Lương Sơn, nơi Từ Kiêu — vị dị tính vương cuối cùng, nắm quyền sinh sát ba châu Tây Bắc — khiến cả triều đình lẫn giang hồ vừa kính vừa kỵ. Giữa vòng xoáy miếu đường, binh mã và những lời đồn “hoàng đế thứ hai”, thế tử Từ Phượng Niên lớn lên trong vương phủ quyền thế bậc nhất thiên hạ. Từ ân oán giang hồ đến tranh đoạt triều chính, con đường võ đạo của hắn gắn liền với vận mệnh Bắc Lương và cả vương triều. Đây là câu chuyện võ hiệp về đao, rượu, ngựa chiến và những con người tung hoành giữa giang hồ lẫn sa trường.",
+  "author": "Phong Hỏa Hí Chư Hầu",
+  "coverColor": "#6a7b8c"
+}
