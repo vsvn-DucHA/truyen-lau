@@ -1,0 +1,7066 @@
+{
+  "totalChapters": 1764,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Cao thủ bị xua đuổi"
+    },
+    {
+      "num": 2,
+      "title": "Khu C số 47"
+    },
+    {
+      "num": 3,
+      "title": "Chuyên trách ca đêm"
+    },
+    {
+      "num": 4,
+      "title": "Cao thủ thần bí"
+    },
+    {
+      "num": 5,
+      "title": "Phối hợp kỹ năng"
+    },
+    {
+      "num": 6,
+      "title": "Thiên Cơ Tán"
+    },
+    {
+      "num": 7,
+      "title": "Ám Dạ Miêu Yêu"
+    },
+    {
+      "num": 8,
+      "title": "Cá chết lưới rách"
+    },
+    {
+      "num": 9,
+      "title": "Đôi tay của Diệp Tu"
+    },
+    {
+      "num": 10,
+      "title": "Kẻ vô sỉ"
+    },
+    {
+      "num": 11,
+      "title": "Thiếu người, thêm một người"
+    },
+    {
+      "num": 12,
+      "title": "Tri Chu Động Huyệt (1)"
+    },
+    {
+      "num": 13,
+      "title": "Tri Chu Động Huyệt (2)"
+    },
+    {
+      "num": 14,
+      "title": "Tri Chu Động Huyệt (3)"
+    },
+    {
+      "num": 15,
+      "title": "Tri Chu Động Huyệt (4)"
+    },
+    {
+      "num": 16,
+      "title": "BOSS Lĩnh Chủ (1)"
+    },
+    {
+      "num": 17,
+      "title": "BOSS Lĩnh Chủ (2)"
+    },
+    {
+      "num": 18,
+      "title": "BOSS Lĩnh Chủ (3)"
+    },
+    {
+      "num": 19,
+      "title": "BOSS Lĩnh Chủ (4)"
+    },
+    {
+      "num": 20,
+      "title": "BOSS Lĩnh Chủ (5)"
+    },
+    {
+      "num": 21,
+      "title": "Trời cũng sáng rồi"
+    },
+    {
+      "num": 22,
+      "title": "Diệp Thu giải nghệ (phần đầu)"
+    },
+    {
+      "num": 23,
+      "title": "Diệp Thu giải nghệ (phần sau)"
+    },
+    {
+      "num": 24,
+      "title": "Kỷ lục phó bản"
+    },
+    {
+      "num": 25,
+      "title": "Có nghe tôi nói không"
+    },
+    {
+      "num": 26,
+      "title": "Quên xem hướng dẫn rồi"
+    },
+    {
+      "num": 27,
+      "title": "Hướng dẫn 24 đòn"
+    },
+    {
+      "num": 28,
+      "title": "Trình độ chuyên nghiệp"
+    },
+    {
+      "num": 29,
+      "title": "“Đội thủ sát”"
+    },
+    {
+      "num": 30,
+      "title": "Mở hai tài khoản cày BOSS ẩn"
+    },
+    {
+      "num": 31,
+      "title": "Đây đúng là một nhân tài"
+    },
+    {
+      "num": 32,
+      "title": "Mặc cả"
+    },
+    {
+      "num": 33,
+      "title": "Đến để gây cười à"
+    },
+    {
+      "num": 34,
+      "title": "Làm chút bạo lực đi"
+    },
+    {
+      "num": 35,
+      "title": "Một đợt (phần trên)"
+    },
+    {
+      "num": 36,
+      "title": "Một đợt quét sạch (Giữa)"
+    },
+    {
+      "num": 37,
+      "title": "Một đợt quét sạch (Cuối)"
+    },
+    {
+      "num": 38,
+      "title": "Sát thương là gì?"
+    },
+    {
+      "num": 39,
+      "title": "Băng Sương Tái Ân"
+    },
+    {
+      "num": 40,
+      "title": "Kỷ lục được làm mới"
+    },
+    {
+      "num": 41,
+      "title": "Rút lui dứt khoát"
+    },
+    {
+      "num": 42,
+      "title": "Chờ giá mà bán"
+    },
+    {
+      "num": 43,
+      "title": "Không cần mục sư"
+    },
+    {
+      "num": 44,
+      "title": "Các loại thu phí"
+    },
+    {
+      "num": 45,
+      "title": "Hướng dẫn nguyên tác"
+    },
+    {
+      "num": 46,
+      "title": "Vinh Quang đến quá dễ dàng"
+    },
+    {
+      "num": 47,
+      "title": "Tôi chơi tán nhân"
+    },
+    {
+      "num": 48,
+      "title": "Thiên biến vạn hóa"
+    },
+    {
+      "num": 49,
+      "title": "Thật sự không biết chơi"
+    },
+    {
+      "num": 50,
+      "title": "Đánh lại"
+    },
+    {
+      "num": 51,
+      "title": "Vũ khí không giấu nổi"
+    },
+    {
+      "num": 52,
+      "title": "Lựa chọn nghề nghiệp"
+    },
+    {
+      "num": 53,
+      "title": "Pháp sư chiến đấu"
+    },
+    {
+      "num": 54,
+      "title": "Chỉ điểm một chút"
+    },
+    {
+      "num": 55,
+      "title": "Vượt qua hướng dẫn"
+    },
+    {
+      "num": 56,
+      "title": "Cày cấp không dễ"
+    },
+    {
+      "num": 57,
+      "title": "Vùng đất Mai Cốt"
+    },
+    {
+      "num": 58,
+      "title": "Cướp quái"
+    },
+    {
+      "num": 59,
+      "title": "Dỗ trẻ con đấy à?"
+    },
+    {
+      "num": 60,
+      "title": "BOSS bản đồ dã ngoại"
+    },
+    {
+      "num": 61,
+      "title": "Săn giết Á Cát (Một)"
+    },
+    {
+      "num": 62,
+      "title": "Săn giết Á Cát (Hai)"
+    },
+    {
+      "num": 63,
+      "title": "Săn giết Á Cát (Ba)"
+    },
+    {
+      "num": 64,
+      "title": "Săn giết Á Cát (Bốn)"
+    },
+    {
+      "num": 65,
+      "title": "Săn giết Á Cát (Năm)"
+    },
+    {
+      "num": 66,
+      "title": "Quân đoàn vong linh"
+    },
+    {
+      "num": 67,
+      "title": "Tăng tốc"
+    },
+    {
+      "num": 68,
+      "title": "Thủ sát Huyết Thương Thủ"
+    },
+    {
+      "num": 69,
+      "title": "Còn đuổi nữa thì đừng trách"
+    },
+    {
+      "num": 70,
+      "title": "Nâng cấp bằng sao chép"
+    },
+    {
+      "num": 71,
+      "title": "Vũ khí và kỹ năng"
+    },
+    {
+      "num": 72,
+      "title": "Ăn khắp thiên hạ"
+    },
+    {
+      "num": 73,
+      "title": "Kỹ thuật Ném Cát"
+    },
+    {
+      "num": 74,
+      "title": "Nắm rõ dữ liệu"
+    },
+    {
+      "num": 75,
+      "title": "Giành quái thảm bại"
+    },
+    {
+      "num": 76,
+      "title": "Kiểm soát cách di chuyển của BOSS"
+    },
+    {
+      "num": 77,
+      "title": "Bay thẳng qua"
+    },
+    {
+      "num": 78,
+      "title": "Bị ép bất đắc dĩ"
+    },
+    {
+      "num": 79,
+      "title": "Xuân Dịch Lão"
+    },
+    {
+      "num": 80,
+      "title": "Nỗi khổ tâm của hội trưởng"
+    },
+    {
+      "num": 81,
+      "title": "Là phúc hay họa"
+    },
+    {
+      "num": 82,
+      "title": "Kỷ lục phó bản chập chờn"
+    },
+    {
+      "num": 83,
+      "title": "Gần như là cực hạn"
+    },
+    {
+      "num": 84,
+      "title": "Cần người"
+    },
+    {
+      "num": 85,
+      "title": "Bánh Bao Xâm Lấn"
+    },
+    {
+      "num": 86,
+      "title": "Chỉ dạy gà mờ"
+    },
+    {
+      "num": 87,
+      "title": "Ngủ cũng không ngủ nữa"
+    },
+    {
+      "num": 88,
+      "title": "Giải đấu Vinh Quang"
+    },
+    {
+      "num": 89,
+      "title": "Lợi thế sân nhà"
+    },
+    {
+      "num": 90,
+      "title": "Dấu chân mới là cái bẫy"
+    },
+    {
+      "num": 91,
+      "title": "Át chủ bài của Gia Thế"
+    },
+    {
+      "num": 92,
+      "title": "Một chấp ba"
+    },
+    {
+      "num": 93,
+      "title": "Đây không phải cố ý thua"
+    },
+    {
+      "num": 94,
+      "title": "Lúc then chốt lại rớt xích"
+    },
+    {
+      "num": 95,
+      "title": "Khách không mời mà đến"
+    },
+    {
+      "num": 96,
+      "title": "Vì anh làm sai việc"
+    },
+    {
+      "num": 97,
+      "title": "Gà mờ ngốc nghếch"
+    },
+    {
+      "num": 98,
+      "title": "Dạy dỗ điên cuồng"
+    },
+    {
+      "num": 99,
+      "title": "Duy trì cực hạn"
+    },
+    {
+      "num": 100,
+      "title": "Chỉ muốn làm vai phụ"
+    },
+    {
+      "num": 101,
+      "title": "Ba ngày"
+    },
+    {
+      "num": 102,
+      "title": "Nâng cấp toàn diện"
+    },
+    {
+      "num": 103,
+      "title": "Khoảng cách thật sự tồn tại"
+    },
+    {
+      "num": 104,
+      "title": "Thần kỹ Áp Thương"
+    },
+    {
+      "num": 105,
+      "title": "Một cú đánh lén"
+    },
+    {
+      "num": 106,
+      "title": "Rốt cuộc đang làm cái gì vậy"
+    },
+    {
+      "num": 107,
+      "title": "Nhân viên kiểm tra thử"
+    },
+    {
+      "num": 108,
+      "title": "Ly Hận Kiếm"
+    },
+    {
+      "num": 109,
+      "title": "Đạo diễn cục diện"
+    },
+    {
+      "num": 110,
+      "title": "Đang quan sát"
+    },
+    {
+      "num": 111,
+      "title": "Hai kiểu phối hợp"
+    },
+    {
+      "num": 112,
+      "title": "Sự ăn ý hoàn hảo"
+    },
+    {
+      "num": 113,
+      "title": "Cứ phá bừa vậy thôi"
+    },
+    {
+      "num": 114,
+      "title": "Quyền kiểm soát kỷ lục"
+    },
+    {
+      "num": 115,
+      "title": "Dốc toàn lực"
+    },
+    {
+      "num": 116,
+      "title": "Lối đánh hoàn toàn mới"
+    },
+    {
+      "num": 117,
+      "title": "Chơi hộ không chuyên nghiệp"
+    },
+    {
+      "num": 118,
+      "title": "Phối hợp phù không"
+    },
+    {
+      "num": 119,
+      "title": "Quên việc chính"
+    },
+    {
+      "num": 120,
+      "title": "Ngươi do ai dạy ra?"
+    },
+    {
+      "num": 121,
+      "title": "Thần kỳ khó lường"
+    },
+    {
+      "num": 122,
+      "title": "Lưu Hạo ra tay giúp đỡ"
+    },
+    {
+      "num": 123,
+      "title": "Tự nói tự nghe"
+    },
+    {
+      "num": 124,
+      "title": "Lối đánh quê mùa nhất"
+    },
+    {
+      "num": 125,
+      "title": "Kiệt Hy Đại Thần"
+    },
+    {
+      "num": 126,
+      "title": "Rốt cuộc muốn làm gì?"
+    },
+    {
+      "num": 127,
+      "title": "Năm nhân vật"
+    },
+    {
+      "num": 128,
+      "title": "Tay mơ chuyên nghiệp"
+    },
+    {
+      "num": 129,
+      "title": "Già Ảnh Bộ"
+    },
+    {
+      "num": 130,
+      "title": "Đối thủ rất lợi hại"
+    },
+    {
+      "num": 131,
+      "title": "Lối đánh che chắn"
+    },
+    {
+      "num": 132,
+      "title": "Diệt đoàn"
+    },
+    {
+      "num": 133,
+      "title": "Đo lường trình độ"
+    },
+    {
+      "num": 134,
+      "title": "Lập đoàn đi tham quan"
+    },
+    {
+      "num": 135,
+      "title": "Thế nào gọi là tán nhân"
+    },
+    {
+      "num": 136,
+      "title": "Tán nhân thật sự"
+    },
+    {
+      "num": 137,
+      "title": "Vây giết"
+    },
+    {
+      "num": 138,
+      "title": "Chiêu thoát game"
+    },
+    {
+      "num": 139,
+      "title": "Ai là bạn tập?"
+    },
+    {
+      "num": 140,
+      "title": "Sang phòng bên tìm tôi"
+    },
+    {
+      "num": 141,
+      "title": "Hành hạ trước, bị hành hạ sau"
+    },
+    {
+      "num": 142,
+      "title": "Ma Thuật Sư"
+    },
+    {
+      "num": 143,
+      "title": "Phát hiện bất ngờ"
+    },
+    {
+      "num": 144,
+      "title": "Ăn miếng trả miếng"
+    },
+    {
+      "num": 145,
+      "title": "Cần chút dũng khí"
+    },
+    {
+      "num": 146,
+      "title": "Lý trí quá mức"
+    },
+    {
+      "num": 147,
+      "title": "Quyết định khó khăn"
+    },
+    {
+      "num": 148,
+      "title": "Bốn món Xích Nguyệt Sáo"
+    },
+    {
+      "num": 149,
+      "title": "Cuộc đấu giá lớn"
+    },
+    {
+      "num": 150,
+      "title": "Căng thẳng thành gà mờ"
+    },
+    {
+      "num": 151,
+      "title": "Sốt ruột như lửa đốt"
+    },
+    {
+      "num": 152,
+      "title": "Vai phụ thành nhân vật mấu chốt"
+    },
+    {
+      "num": 153,
+      "title": "Chợ giao dịch"
+    },
+    {
+      "num": 154,
+      "title": "Nguyên liệu từ đâu ra"
+    },
+    {
+      "num": 155,
+      "title": "Bám theo cũng đụng hàng"
+    },
+    {
+      "num": 156,
+      "title": "Thế bao vây"
+    },
+    {
+      "num": 157,
+      "title": "Chạy bộ thăm dò"
+    },
+    {
+      "num": 158,
+      "title": "Quả nhiên giỏi cướp quái"
+    },
+    {
+      "num": 159,
+      "title": "Vị khách lông xù"
+    },
+    {
+      "num": 160,
+      "title": "Nhiều kỹ năng không sợ nặng thân"
+    },
+    {
+      "num": 161,
+      "title": "Cao thủ không dễ dàng"
+    },
+    {
+      "num": 162,
+      "title": "Một nửa màn hình"
+    },
+    {
+      "num": 163,
+      "title": "Nằm không cũng trúng đạn"
+    },
+    {
+      "num": 164,
+      "title": "Chia nhau cầu viện"
+    },
+    {
+      "num": 165,
+      "title": "Bắt kỷ lục làm con tin"
+    },
+    {
+      "num": 166,
+      "title": "Đôi lúc cũng cô đơn"
+    },
+    {
+      "num": 167,
+      "title": "Giành lại kỷ lục"
+    },
+    {
+      "num": 168,
+      "title": "Viêm Nữ Vu Tạp Tu"
+    },
+    {
+      "num": 169,
+      "title": "Ngắt kỹ năng"
+    },
+    {
+      "num": 170,
+      "title": "Thủ sát Viêm Nữ Vu"
+    },
+    {
+      "num": 171,
+      "title": "Giết được sao không giết"
+    },
+    {
+      "num": 172,
+      "title": "Mưu sâu tính xa"
+    },
+    {
+      "num": 173,
+      "title": "Đi phó bản hắn không được"
+    },
+    {
+      "num": 174,
+      "title": "Khiêu khích chẳng ai thèm để ý"
+    },
+    {
+      "num": 175,
+      "title": "Ba cơ hội chờ cậu"
+    },
+    {
+      "num": 176,
+      "title": "Vấn đề chi tiết"
+    },
+    {
+      "num": 177,
+      "title": "Nhị Quỷ Phách Trận"
+    },
+    {
+      "num": 178,
+      "title": "Được như ý nguyện"
+    },
+    {
+      "num": 179,
+      "title": "Bước ngoặt mong manh"
+    },
+    {
+      "num": 180,
+      "title": "Bậc thầy pháo súng nhanh nhất"
+    },
+    {
+      "num": 181,
+      "title": "Hạ gục trong nháy mắt"
+    },
+    {
+      "num": 182,
+      "title": "Hỏi ý một chút"
+    },
+    {
+      "num": 183,
+      "title": "Đội trưởng Lam Vũ"
+    },
+    {
+      "num": 184,
+      "title": "Thế này cũng tính là lợi thế?"
+    },
+    {
+      "num": 185,
+      "title": "Đáng tiếc là tay tàn"
+    },
+    {
+      "num": 186,
+      "title": "Ngụy liên của tán nhân"
+    },
+    {
+      "num": 187,
+      "title": "Không tìm thấy cơ hội"
+    },
+    {
+      "num": 188,
+      "title": "Khó nói"
+    },
+    {
+      "num": 189,
+      "title": "Ảnh Đao Khách A Hồng"
+    },
+    {
+      "num": 190,
+      "title": "Kiếm Ảnh Bộ của BOSS"
+    },
+    {
+      "num": 191,
+      "title": "Đang vội"
+    },
+    {
+      "num": 192,
+      "title": "Đạo cụ khiến người ta suy nghĩ"
+    },
+    {
+      "num": 193,
+      "title": "Hướng dẫn cho kẻ ngốc"
+    },
+    {
+      "num": 194,
+      "title": "Người mới không đơn giản"
+    },
+    {
+      "num": 195,
+      "title": "Truy sát khắp nơi"
+    },
+    {
+      "num": 196,
+      "title": "Hợp tác tạm thời"
+    },
+    {
+      "num": 197,
+      "title": "Hướng ngược lại"
+    },
+    {
+      "num": 198,
+      "title": "Người anh em dưới đáy giếng"
+    },
+    {
+      "num": 199,
+      "title": "Người dẫn đường Muội Quang"
+    },
+    {
+      "num": 200,
+      "title": "PKPKPKPKPK"
+    },
+    {
+      "num": 201,
+      "title": "Kết cục của rác rưởi"
+    },
+    {
+      "num": 202,
+      "title": "Cảm giác như tự mình trải nghiệm"
+    },
+    {
+      "num": 203,
+      "title": "Cuối cùng cũng có chiến thuật"
+    },
+    {
+      "num": 204,
+      "title": "Bắt nạt nghề mặc vải"
+    },
+    {
+      "num": 205,
+      "title": "Các người bị bao vây rồi"
+    },
+    {
+      "num": 206,
+      "title": "Nghề bá đạo"
+    },
+    {
+      "num": 207,
+      "title": "Hướng dẫn của cậu"
+    },
+    {
+      "num": 208,
+      "title": "Triệu hoán sư"
+    },
+    {
+      "num": 209,
+      "title": "Ai giết ít hơn thì thua"
+    },
+    {
+      "num": 210,
+      "title": "Hiểu lầm không tệ"
+    },
+    {
+      "num": 211,
+      "title": "Trường Giang sóng sau xô sóng trước"
+    },
+    {
+      "num": 212,
+      "title": "Ai chơi việc nấy"
+    },
+    {
+      "num": 213,
+      "title": "Trận đấu đã biết trước kết quả"
+    },
+    {
+      "num": 214,
+      "title": "Luyện tập giới hạn"
+    },
+    {
+      "num": 215,
+      "title": "Ăn miếng trả miếng"
+    },
+    {
+      "num": 216,
+      "title": "Đánh chết cũng không nói"
+    },
+    {
+      "num": 217,
+      "title": "Hư Không và Bách Hoa"
+    },
+    {
+      "num": 218,
+      "title": "Ái Tấu Nhiệt Náo"
+    },
+    {
+      "num": 219,
+      "title": "PVP càng đáng sợ hơn"
+    },
+    {
+      "num": 220,
+      "title": "Bình Phong Pháo"
+    },
+    {
+      "num": 221,
+      "title": "Khống chế thế trận mạnh mẽ"
+    },
+    {
+      "num": 222,
+      "title": "Tìm người trong mê cung"
+    },
+    {
+      "num": 223,
+      "title": "Phát hiện BOSS bản đồ"
+    },
+    {
+      "num": 224,
+      "title": "Tin giả"
+    },
+    {
+      "num": 225,
+      "title": "Cách nhau một bức tường"
+    },
+    {
+      "num": 226,
+      "title": "Chờ lúc nỏ mạnh hết đà"
+    },
+    {
+      "num": 227,
+      "title": "Sát thương mạnh nhất"
+    },
+    {
+      "num": 228,
+      "title": "Tổ đội với BOSS"
+    },
+    {
+      "num": 229,
+      "title": "Trong chớp mắt"
+    },
+    {
+      "num": 230,
+      "title": "Hôm nay khá sớm"
+    },
+    {
+      "num": 231,
+      "title": "Cầu viện"
+    },
+    {
+      "num": 232,
+      "title": "Vị trí đứng chính xác"
+    },
+    {
+      "num": 233,
+      "title": "Ngọn Lửa Thần Thánh"
+    },
+    {
+      "num": 234,
+      "title": "Hai cái bẫy"
+    },
+    {
+      "num": 235,
+      "title": "Cá cược"
+    },
+    {
+      "num": 236,
+      "title": "Hướng dẫn tưởng bở"
+    },
+    {
+      "num": 237,
+      "title": "Thiếu người"
+    },
+    {
+      "num": 238,
+      "title": "Chọn người ngẫu nhiên"
+    },
+    {
+      "num": 239,
+      "title": "Mục tiêu hàng đầu"
+    },
+    {
+      "num": 240,
+      "title": "Chiến thuật ngôi sao"
+    },
+    {
+      "num": 241,
+      "title": "Đùa quá trớn rồi"
+    },
+    {
+      "num": 242,
+      "title": "Sai lầm của tôi"
+    },
+    {
+      "num": 243,
+      "title": "Giải cứu Bao Tử"
+    },
+    {
+      "num": 244,
+      "title": "Dập tắt niềm tin"
+    },
+    {
+      "num": 245,
+      "title": "Nên làm mới rồi"
+    },
+    {
+      "num": 246,
+      "title": "Hình như không cần nữa"
+    },
+    {
+      "num": 247,
+      "title": "Bàn phím chuột"
+    },
+    {
+      "num": 248,
+      "title": "Chỉ điểm sơ qua"
+    },
+    {
+      "num": 249,
+      "title": "Thuận theo tự nhiên"
+    },
+    {
+      "num": 250,
+      "title": "Thế cục chưa rõ"
+    },
+    {
+      "num": 251,
+      "title": "Kỹ năng chặn phá"
+    },
+    {
+      "num": 252,
+      "title": "Tấn công giành thế"
+    },
+    {
+      "num": 253,
+      "title": "Lấy lùi làm tiến"
+    },
+    {
+      "num": 254,
+      "title": "Mượn tay người khác"
+    },
+    {
+      "num": 255,
+      "title": "Đã nhận được gì"
+    },
+    {
+      "num": 256,
+      "title": "Mục đích chơi game"
+    },
+    {
+      "num": 257,
+      "title": "Xử lý thỏa đáng"
+    },
+    {
+      "num": 258,
+      "title": "Easter egg trong hướng dẫn"
+    },
+    {
+      "num": 259,
+      "title": "Yên Vũ"
+    },
+    {
+      "num": 260,
+      "title": "Trở lại Lưu Ly Chi Địa"
+    },
+    {
+      "num": 261,
+      "title": "Phải có tình yêu với game!"
+    },
+    {
+      "num": 262,
+      "title": "Đổi sang mở trạm thu phí rồi"
+    },
+    {
+      "num": 263,
+      "title": "Hoạt động Giáng Sinh"
+    },
+    {
+      "num": 264,
+      "title": "Vận may rất quan trọng"
+    },
+    {
+      "num": 265,
+      "title": "Thành Tội Ác"
+    },
+    {
+      "num": 266,
+      "title": "Rời khỏi tầm nhìn để xóa thù hận"
+    },
+    {
+      "num": 267,
+      "title": "Bảng thợ săn Giáng Sinh"
+    },
+    {
+      "num": 268,
+      "title": "Kẻ cướp quái gian trá"
+    },
+    {
+      "num": 269,
+      "title": "Đều không đơn giản"
+    },
+    {
+      "num": 270,
+      "title": "Thứ hai là chương bảy mươi Đấu Giả Ý Chí"
+    },
+    {
+      "num": 271,
+      "title": "Đấu Giả Ý Chí giai đoạn thứ bảy"
+    },
+    {
+      "num": 272,
+      "title": "Lên xuống thất thường"
+    },
+    {
+      "num": 273,
+      "title": "Hàm lượng kỹ thuật của cao thủ"
+    },
+    {
+      "num": 274,
+      "title": "Chiến đến cuối cùng"
+    },
+    {
+      "num": 275,
+      "title": "Bảng xếp hạng không thể để mất"
+    },
+    {
+      "num": 276,
+      "title": "Quân Mạc Tiếu trong lưới"
+    },
+    {
+      "num": 277,
+      "title": "Bàn Ti Loa Toàn Trận"
+    },
+    {
+      "num": 278,
+      "title": "Phá trận! Đảo ngược thế chủ khách"
+    },
+    {
+      "num": 279,
+      "title": "Tôi cũng nói được vài lời đấy nhé"
+    },
+    {
+      "num": 280,
+      "title": "Gom quái"
+    },
+    {
+      "num": 281,
+      "title": "Mê hoặc"
+    },
+    {
+      "num": 282,
+      "title": "Ảm đạm"
+    },
+    {
+      "num": 283,
+      "title": "Từ trên cao nhìn xuống"
+    },
+    {
+      "num": 284,
+      "title": "Còn chút mong chờ"
+    },
+    {
+      "num": 285,
+      "title": "Tuyệt đối không thể lãng phí"
+    },
+    {
+      "num": 286,
+      "title": "Hại người nhiều hơn lợi mình"
+    },
+    {
+      "num": 287,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 288,
+      "title": "MT siêu mạnh"
+    },
+    {
+      "num": 289,
+      "title": "Một đêm không ngủ"
+    },
+    {
+      "num": 290,
+      "title": "Kiên trì chính là càng nhiều phần thưởng"
+    },
+    {
+      "num": 291,
+      "title": "Xin phiếu tháng thổi thành gió lạnh"
+    },
+    {
+      "num": 292,
+      "title": "Thu hoạch điên cuồng"
+    },
+    {
+      "num": 293,
+      "title": "Sau cơn điên cuồng"
+    },
+    {
+      "num": 294,
+      "title": "Hình thái mâu! Cấp 35"
+    },
+    {
+      "num": 295,
+      "title": "Chế tạo đao"
+    },
+    {
+      "num": 296,
+      "title": "Đấu văn"
+    },
+    {
+      "num": 297,
+      "title": "Có thể mua đứt"
+    },
+    {
+      "num": 298,
+      "title": "Từng có một bản hướng dẫn"
+    },
+    {
+      "num": 299,
+      "title": "Nghiên cứu hướng dẫn là sức sản xuất hàng đầu"
+    },
+    {
+      "num": 300,
+      "title": "Bán đắt hàng"
+    },
+    {
+      "num": 301,
+      "title": "Dọn nhà rồi!"
+    },
+    {
+      "num": 302,
+      "title": "Ba tấm vé"
+    },
+    {
+      "num": 303,
+      "title": "Màn trình diễn mở đầu"
+    },
+    {
+      "num": 304,
+      "title": "Giải thách đấu tân binh"
+    },
+    {
+      "num": 305,
+      "title": "Hết lòng hết dạ"
+    },
+    {
+      "num": 306,
+      "title": "Gánh vác tương lai của Vi Thảo"
+    },
+    {
+      "num": 307,
+      "title": "Bất ngờ ngoài dự kiến"
+    },
+    {
+      "num": 308,
+      "title": "Tự chuốc phiền não"
+    },
+    {
+      "num": 309,
+      "title": "Sân khấu rực rỡ"
+    },
+    {
+      "num": 310,
+      "title": "Cơ hội dành cho người có chuẩn bị"
+    },
+    {
+      "num": 311,
+      "title": "Kẻ dưới lật kẻ trên"
+    },
+    {
+      "num": 312,
+      "title": "Chấm dứt một lần cho xong"
+    },
+    {
+      "num": 313,
+      "title": "Cao trào sau màn dạo đầu"
+    },
+    {
+      "num": 314,
+      "title": "Còn non lắm"
+    },
+    {
+      "num": 315,
+      "title": "Họp báo"
+    },
+    {
+      "num": 316,
+      "title": "Hoãn buổi phỏng vấn Tam Giang"
+    },
+    {
+      "num": 317,
+      "title": "Thêm mười năm nữa cũng không chán"
+    },
+    {
+      "num": 318,
+      "title": "Ngày thứ hai của hoạt động"
+    },
+    {
+      "num": 319,
+      "title": "Chạy vượt rào"
+    },
+    {
+      "num": 320,
+      "title": "Phần thứ hai"
+    },
+    {
+      "num": 321,
+      "title": "Được gặp thần tượng"
+    },
+    {
+      "num": 322,
+      "title": "Hại người chẳng lợi mình"
+    },
+    {
+      "num": 323,
+      "title": "Nâng đỡ lẫn nhau"
+    },
+    {
+      "num": 324,
+      "title": "Sau pháo hoa"
+    },
+    {
+      "num": 325,
+      "title": "Thao túng ngầm"
+    },
+    {
+      "num": 326,
+      "title": "Hoàn toàn là lối đánh của người mới"
+    },
+    {
+      "num": 327,
+      "title": ""
+    },
+    {
+      "num": 328,
+      "title": "Loạn rồi, loạn hết cả rồi"
+    },
+    {
+      "num": 329,
+      "title": "Không chịu dừng lại"
+    },
+    {
+      "num": 330,
+      "title": "Là một cao thủ"
+    },
+    {
+      "num": 331,
+      "title": "Không thể phản kích"
+    },
+    {
+      "num": 332,
+      "title": "Long Đài Đầu"
+    },
+    {
+      "num": 333,
+      "title": "Lặng lẽ rời đi"
+    },
+    {
+      "num": 334,
+      "title": "Như người chẳng có việc gì"
+    },
+    {
+      "num": 335,
+      "title": "Quá khứ mất mặt"
+    },
+    {
+      "num": 336,
+      "title": "Đêm không ngủ được"
+    },
+    {
+      "num": 337,
+      "title": "Ngày thứ ba"
+    },
+    {
+      "num": 338,
+      "title": "Hai mươi bốn người All-Star (thượng)"
+    },
+    {
+      "num": 339,
+      "title": "All-Star hai mươi bốn (phần dưới)"
+    },
+    {
+      "num": 340,
+      "title": "Trận đấu All-Star"
+    },
+    {
+      "num": 341,
+      "title": "Biết người biết ta"
+    },
+    {
+      "num": 342,
+      "title": "Mỗi người đều có điểm yếu"
+    },
+    {
+      "num": 343,
+      "title": "Đại thần cùng bùng nổ"
+    },
+    {
+      "num": 344,
+      "title": "Mãnh Hổ Loạn Vũ"
+    },
+    {
+      "num": 345,
+      "title": "Những cô gái bạo lực"
+    },
+    {
+      "num": 346,
+      "title": "Kết thúc viên mãn"
+    },
+    {
+      "num": 347,
+      "title": "Quyết tâm của Trần Quả"
+    },
+    {
+      "num": 348,
+      "title": "Phát pháo đầu tiên cho sự phát triển"
+    },
+    {
+      "num": 349,
+      "title": "Đầu tắt mặt tối"
+    },
+    {
+      "num": 350,
+      "title": "Công hội thành lập"
+    },
+    {
+      "num": 351,
+      "title": "Toàn là người mới"
+    },
+    {
+      "num": 352,
+      "title": "Phát triển thần tốc"
+    },
+    {
+      "num": 353,
+      "title": "Nhân vật cấp cao"
+    },
+    {
+      "num": 354,
+      "title": "Nhân vật đầy nghi vấn"
+    },
+    {
+      "num": 355,
+      "title": "Ai cũng có ý đồ riêng"
+    },
+    {
+      "num": 356,
+      "title": "Muốn chết cũng không chết nổi"
+    },
+    {
+      "num": 357,
+      "title": "Kiên quyết dứt khoát"
+    },
+    {
+      "num": 358,
+      "title": "Ai rút? Ai ở lại?"
+    },
+    {
+      "num": 359,
+      "title": "Cảm ơn đã giúp đỡ"
+    },
+    {
+      "num": 360,
+      "title": "Một mình khó chống đỡ"
+    },
+    {
+      "num": 361,
+      "title": "Nói thẳng ra cho rõ ràng"
+    },
+    {
+      "num": 362,
+      "title": "Bảo mẫu Lam Hà"
+    },
+    {
+      "num": 363,
+      "title": "Phát triển vững chắc"
+    },
+    {
+      "num": 364,
+      "title": "Những thứ đã đánh mất"
+    },
+    {
+      "num": 365,
+      "title": "Thiếu nhân vật"
+    },
+    {
+      "num": 366,
+      "title": "Còn có đại chiêu này nữa"
+    },
+    {
+      "num": 367,
+      "title": "Thêm một người nữa"
+    },
+    {
+      "num": 368,
+      "title": "Giai đoạn tiếp theo"
+    },
+    {
+      "num": 369,
+      "title": "Kẹt ở giữa, bên nào cũng không xong"
+    },
+    {
+      "num": 370,
+      "title": "Chờ mai phục"
+    },
+    {
+      "num": 371,
+      "title": "Từng Đóa Sóng Nước"
+    },
+    {
+      "num": 372,
+      "title": "Chết đuối cả một đám"
+    },
+    {
+      "num": 373,
+      "title": "Tiến thoái đều khó"
+    },
+    {
+      "num": 374,
+      "title": "Hơi ít"
+    },
+    {
+      "num": 375,
+      "title": "Chẳng có kết quả gì"
+    },
+    {
+      "num": 376,
+      "title": "Lại diệt một đội"
+    },
+    {
+      "num": 377,
+      "title": "Phân tích của Lam Hà"
+    },
+    {
+      "num": 378,
+      "title": "Đứng bên bờ xem lửa cháy"
+    },
+    {
+      "num": 379,
+      "title": "Cắt đất hay bồi thường?"
+    },
+    {
+      "num": 380,
+      "title": "Tính cảnh giác quá kém"
+    },
+    {
+      "num": 381,
+      "title": "Hết lần này đến lần khác"
+    },
+    {
+      "num": 382,
+      "title": "Chia nhau ra tay"
+    },
+    {
+      "num": 383,
+      "title": "Hai kiểu uy hiếp"
+    },
+    {
+      "num": 384,
+      "title": "Điểm mấu chốt"
+    },
+    {
+      "num": 385,
+      "title": "Chỉ huy từ xa"
+    },
+    {
+      "num": 386,
+      "title": "Đổi chiến trường"
+    },
+    {
+      "num": 387,
+      "title": "Mượn cớ làm to chuyện"
+    },
+    {
+      "num": 388,
+      "title": "Treo máy cũng đáng sợ"
+    },
+    {
+      "num": 389,
+      "title": "Nhân cơ hội chiếm lợi"
+    },
+    {
+      "num": 390,
+      "title": "Lợi dụng"
+    },
+    {
+      "num": 391,
+      "title": "Còn chạy!"
+    },
+    {
+      "num": 392,
+      "title": "Bê đá đập chân mình"
+    },
+    {
+      "num": 393,
+      "title": "Ba lựa chọn"
+    },
+    {
+      "num": 394,
+      "title": "Nhận đầu hàng"
+    },
+    {
+      "num": 395,
+      "title": "Sóng yên gió lặng"
+    },
+    {
+      "num": 396,
+      "title": "Gia Thế có gì hay mà xem!"
+    },
+    {
+      "num": 397,
+      "title": "Lơ đãng"
+    },
+    {
+      "num": 398,
+      "title": "Đối đầu"
+    },
+    {
+      "num": 399,
+      "title": "Cân bằng nguy hiểm"
+    },
+    {
+      "num": 400,
+      "title": "Nước quyết định thắng bại"
+    },
+    {
+      "num": 401,
+      "title": "Dòng chữ lâu rồi chưa thấy"
+    },
+    {
+      "num": 402,
+      "title": "Yên tĩnh đến khó tin"
+    },
+    {
+      "num": 403,
+      "title": "Tết Nguyên Đán sắp đến"
+    },
+    {
+      "num": 404,
+      "title": "Tôi mới là Diệp Thu"
+    },
+    {
+      "num": 405,
+      "title": "Khách tạm trú"
+    },
+    {
+      "num": 406,
+      "title": "Trải nghiệm cuộc sống"
+    },
+    {
+      "num": 407,
+      "title": "Chúc mừng năm mới"
+    },
+    {
+      "num": 408,
+      "title": "Diệp Thu rời đi"
+    },
+    {
+      "num": 409,
+      "title": "Hoạt động Tết hài hòa"
+    },
+    {
+      "num": 410,
+      "title": "Đêm giao thừa"
+    },
+    {
+      "num": 411,
+      "title": "Kỳ nghỉ Tết dài"
+    },
+    {
+      "num": 412,
+      "title": "Sự thay đổi của Tô Mộc Tranh"
+    },
+    {
+      "num": 413,
+      "title": "Gia Thế, cứ vậy thôi"
+    },
+    {
+      "num": 414,
+      "title": "Thử thách Thần Chi Lĩnh Vực, bắt đầu!"
+    },
+    {
+      "num": 415,
+      "title": "Đại thần chuyên nghiệp thật sự"
+    },
+    {
+      "num": 416,
+      "title": "Bí mật chiến đội"
+    },
+    {
+      "num": 417,
+      "title": "Người vây xem"
+    },
+    {
+      "num": 418,
+      "title": "Tất cả đều chập mạch rồi"
+    },
+    {
+      "num": 419,
+      "title": "Gây chấn động"
+    },
+    {
+      "num": 420,
+      "title": "Nhắm vào đại công thần"
+    },
+    {
+      "num": 421,
+      "title": "Trăn trở ở cấp 50"
+    },
+    {
+      "num": 422,
+      "title": "Mới bước vào Thần Chi Lĩnh Vực"
+    },
+    {
+      "num": 423,
+      "title": "Không đơn giản như vậy"
+    },
+    {
+      "num": 424,
+      "title": "Tôi là bà chủ của anh ấy"
+    },
+    {
+      "num": 425,
+      "title": "Kẻ địch mạnh đáng ngờ"
+    },
+    {
+      "num": 426,
+      "title": "Ở lại chiến đấu"
+    },
+    {
+      "num": 427,
+      "title": "Anh tưởng tôi là ai"
+    },
+    {
+      "num": 428,
+      "title": "Trục Yên Hà bí ẩn"
+    },
+    {
+      "num": 429,
+      "title": "Khởi đầu gian nan"
+    },
+    {
+      "num": 430,
+      "title": "Tự dán mình lên"
+    },
+    {
+      "num": 431,
+      "title": "Không dám manh động"
+    },
+    {
+      "num": 432,
+      "title": "Đá quán"
+    },
+    {
+      "num": 433,
+      "title": "Nghênh chiến"
+    },
+    {
+      "num": 434,
+      "title": "Thắng áp đảo"
+    },
+    {
+      "num": 435,
+      "title": "Dò thám"
+    },
+    {
+      "num": 436,
+      "title": "Cao thủ sau màn"
+    },
+    {
+      "num": 437,
+      "title": "Lời nhờ vả khó mở miệng"
+    },
+    {
+      "num": 438,
+      "title": "Nhân vật biến mất"
+    },
+    {
+      "num": 439,
+      "title": "Ai ra tay trước người đó thua"
+    },
+    {
+      "num": 440,
+      "title": "Ngọn núi cao không thể vòng qua"
+    },
+    {
+      "num": 441,
+      "title": "Đánh nghề nào trước?"
+    },
+    {
+      "num": 442,
+      "title": "Đối thủ quá mạnh"
+    },
+    {
+      "num": 443,
+      "title": "Hai kẻ mạnh liên thủ"
+    },
+    {
+      "num": 444,
+      "title": "Đặc sắc của chiến đội"
+    },
+    {
+      "num": 445,
+      "title": "Lộ diện"
+    },
+    {
+      "num": 446,
+      "title": "Trảm Lâu Lan đáng thương"
+    },
+    {
+      "num": 447,
+      "title": "Cuồng bạo 20 giây"
+    },
+    {
+      "num": 448,
+      "title": "Đánh luân phiên"
+    },
+    {
+      "num": 449,
+      "title": "Tài năng thật, bản lĩnh thật"
+    },
+    {
+      "num": 450,
+      "title": "Giết chết tế bào não"
+    },
+    {
+      "num": 451,
+      "title": "Liên chiêu của tán nhân"
+    },
+    {
+      "num": 452,
+      "title": "Có nghe thấy không"
+    },
+    {
+      "num": 453,
+      "title": "Mỗi người một suy nghĩ"
+    },
+    {
+      "num": 454,
+      "title": "Xin phiếu, thay đổi số mệnh!"
+    },
+    {
+      "num": 455,
+      "title": "Để tâm"
+    },
+    {
+      "num": 456,
+      "title": "Người đàn ông như một bí ẩn"
+    },
+    {
+      "num": 457,
+      "title": "Dùng sự thật để phản kích"
+    },
+    {
+      "num": 458,
+      "title": "Không mở nổi miệng"
+    },
+    {
+      "num": 459,
+      "title": "Chuyện bé xé ra to"
+    },
+    {
+      "num": 460,
+      "title": "Kẻ nhặt đồ"
+    },
+    {
+      "num": 461,
+      "title": "Chỗ ẩn nấp không tồi"
+    },
+    {
+      "num": 462,
+      "title": "Nhặt rác cũng chuyên nghiệp"
+    },
+    {
+      "num": 463,
+      "title": "Tinh tế đến cực điểm"
+    },
+    {
+      "num": 464,
+      "title": "Tận cùng của thất thủ"
+    },
+    {
+      "num": 465,
+      "title": "Thiết lập cao cấp"
+    },
+    {
+      "num": 466,
+      "title": "Bóng ma tâm lý"
+    },
+    {
+      "num": 467,
+      "title": "Bắt giặc bắt vua trước"
+    },
+    {
+      "num": 468,
+      "title": ""
+    },
+    {
+      "num": 469,
+      "title": "Hủy Nhân Bất Quyện"
+    },
+    {
+      "num": 470,
+      "title": "Truy kích"
+    },
+    {
+      "num": 471,
+      "title": "Thủ đoạn không theo lẽ thường"
+    },
+    {
+      "num": 472,
+      "title": "Đây là một cơ hội"
+    },
+    {
+      "num": 473,
+      "title": "Bị phớt lờ không thể nhịn"
+    },
+    {
+      "num": 474,
+      "title": "Lối thoát"
+    },
+    {
+      "num": 475,
+      "title": "Liều mạng nhặt rác"
+    },
+    {
+      "num": 476,
+      "title": "Mỗi người một ngả"
+    },
+    {
+      "num": 477,
+      "title": "Nhẫn pháp? Độn Thân Chi Thuật"
+    },
+    {
+      "num": 478,
+      "title": "Lối thoát khó tìm"
+    },
+    {
+      "num": 479,
+      "title": "Nhẫn pháp Ảnh Vũ"
+    },
+    {
+      "num": 480,
+      "title": "Có thù với bậc thầy pháo súng à?"
+    },
+    {
+      "num": 481,
+      "title": "Nỗi oán hận của Trần Quả"
+    },
+    {
+      "num": 482,
+      "title": "Chênh lệch"
+    },
+    {
+      "num": 483,
+      "title": "Dạy cho một bài học ra trò"
+    },
+    {
+      "num": 484,
+      "title": "Tự vệ phản kích, bắt đầu!"
+    },
+    {
+      "num": 485,
+      "title": "Phản kích một phút"
+    },
+    {
+      "num": 486,
+      "title": "Lại gặp Kim Hương"
+    },
+    {
+      "num": 487,
+      "title": "Tá Giáp Thủ Pháo"
+    },
+    {
+      "num": 488,
+      "title": "Bên này có khoảng trống"
+    },
+    {
+      "num": 489,
+      "title": "Mỗi bên đều có sắp xếp"
+    },
+    {
+      "num": 490,
+      "title": "Thế công như lửa"
+    },
+    {
+      "num": 491,
+      "title": "Không một ai được chạy thoát"
+    },
+    {
+      "num": 492,
+      "title": "Chuyện gì thế này"
+    },
+    {
+      "num": 493,
+      "title": "Dụ địch vào sâu"
+    },
+    {
+      "num": 494,
+      "title": "Cảm ơn lời chúc của mọi người"
+    },
+    {
+      "num": 495,
+      "title": "Địch tiến ta lùi"
+    },
+    {
+      "num": 496,
+      "title": "Đội chủ lực Gia Thế"
+    },
+    {
+      "num": 497,
+      "title": "Kẻ địch mạnh!"
+    },
+    {
+      "num": 498,
+      "title": "Long Đài Đầu của Tôn Tường"
+    },
+    {
+      "num": 499,
+      "title": "Bài học phản diện có giá trị nhất"
+    },
+    {
+      "num": 500,
+      "title": "Che chắn đánh lén"
+    },
+    {
+      "num": 501,
+      "title": "Mai phục ngoài cửa sổ"
+    },
+    {
+      "num": 502,
+      "title": "Vây đánh"
+    },
+    {
+      "num": 503,
+      "title": "Người đông bắt nạt người ít"
+    },
+    {
+      "num": 504,
+      "title": "Kỹ năng gân gà"
+    },
+    {
+      "num": 505,
+      "title": "Thời cơ không thể bỏ lỡ"
+    },
+    {
+      "num": 506,
+      "title": "Vinh Quang không hợp với cậu"
+    },
+    {
+      "num": 507,
+      "title": "Tráng sĩ tự chặt cổ tay"
+    },
+    {
+      "num": 508,
+      "title": "Treo thưởng"
+    },
+    {
+      "num": 509,
+      "title": "Người hợp tác"
+    },
+    {
+      "num": 510,
+      "title": "Tin tức liên tục"
+    },
+    {
+      "num": 511,
+      "title": "Xông thẳng tới suất bị loại"
+    },
+    {
+      "num": 512,
+      "title": "Tiểu Cường Chế Tác"
+    },
+    {
+      "num": 513,
+      "title": "Dàn xếp cho êm chuyện"
+    },
+    {
+      "num": 514,
+      "title": "Ngoài dự liệu"
+    },
+    {
+      "num": 515,
+      "title": "Đều không phải thứ tôi muốn"
+    },
+    {
+      "num": 516,
+      "title": "Vừa lên mạng đã bị phục kích"
+    },
+    {
+      "num": 517,
+      "title": "Cao thủ chỉ huy"
+    },
+    {
+      "num": 518,
+      "title": "Đại thần viễn cổ"
+    },
+    {
+      "num": 519,
+      "title": "Đằng sau có người"
+    },
+    {
+      "num": 520,
+      "title": "Cậu đã chuẩn bị sẵn sàng rồi!"
+    },
+    {
+      "num": 521,
+      "title": "Đây mới là đại chiêu"
+    },
+    {
+      "num": 522,
+      "title": "Truy đuổi không tha"
+    },
+    {
+      "num": 523,
+      "title": "Tử Vong Chi Thủ"
+    },
+    {
+      "num": 524,
+      "title": "Lão Ngụy"
+    },
+    {
+      "num": 525,
+      "title": "Cho cậu một lý do"
+    },
+    {
+      "num": 526,
+      "title": "Giải tuyển chọn"
+    },
+    {
+      "num": 527,
+      "title": "Giấc mơ bắt đầu"
+    },
+    {
+      "num": 528,
+      "title": "Trăm mối cảm xúc đan xen"
+    },
+    {
+      "num": 529,
+      "title": "Chế độ kho công hội"
+    },
+    {
+      "num": 530,
+      "title": "Ý đồ thật sự"
+    },
+    {
+      "num": 531,
+      "title": "Rối tung rối mù"
+    },
+    {
+      "num": 532,
+      "title": "Chống không nổi BOSS"
+    },
+    {
+      "num": 533,
+      "title": "Đánh chết giữa trận loạn"
+    },
+    {
+      "num": 534,
+      "title": "Bảo vật trấn kho"
+    },
+    {
+      "num": 535,
+      "title": "Đã có quy mô ban đầu"
+    },
+    {
+      "num": 536,
+      "title": "Đóng góp của nội gián"
+    },
+    {
+      "num": 537,
+      "title": "Thiên Cơ Tán cấp 50"
+    },
+    {
+      "num": 538,
+      "title": "Rốt cuộc đến làm gì"
+    },
+    {
+      "num": 539,
+      "title": "Cách thức hòa bình"
+    },
+    {
+      "num": 540,
+      "title": "Không có cơ hội cũng phải tạo ra cơ hội"
+    },
+    {
+      "num": 541,
+      "title": "Ruồi độc bám thân"
+    },
+    {
+      "num": 542,
+      "title": "Con bọ ngựa hung mãnh"
+    },
+    {
+      "num": 543,
+      "title": "Tất cả không được động đậy!"
+    },
+    {
+      "num": 544,
+      "title": "Những kẻ ẩn nấp"
+    },
+    {
+      "num": 545,
+      "title": "Ai đã giết tôi?"
+    },
+    {
+      "num": 546,
+      "title": "Cuộc săn kết thúc"
+    },
+    {
+      "num": 547,
+      "title": "Chém đẹp không có giới hạn"
+    },
+    {
+      "num": 548,
+      "title": "Bí mật không truyền ra ngoài"
+    },
+    {
+      "num": 549,
+      "title": "Hai diễn biến tiếp theo"
+    },
+    {
+      "num": 550,
+      "title": "Nằm vùng cả một đoàn"
+    },
+    {
+      "num": 551,
+      "title": "Tiếp theo còn ba bài"
+    },
+    {
+      "num": 552,
+      "title": "Giải cứu"
+    },
+    {
+      "num": 553,
+      "title": "Phá vây"
+    },
+    {
+      "num": 554,
+      "title": "Người có tiền uy vũ bá khí"
+    },
+    {
+      "num": 555,
+      "title": "Vô Địch Tối Tuấn Lãng"
+    },
+    {
+      "num": 556,
+      "title": "Tôi là MT"
+    },
+    {
+      "num": 557,
+      "title": "Cậu cứ lướt nước đi"
+    },
+    {
+      "num": 558,
+      "title": "Chứng minh thực lực"
+    },
+    {
+      "num": 559,
+      "title": "Sát thương kiểm soát thù hận"
+    },
+    {
+      "num": 560,
+      "title": "Tranh đua sát thương"
+    },
+    {
+      "num": 561,
+      "title": "Cốt Long Lạp Nhĩ Đốn"
+    },
+    {
+      "num": 562,
+      "title": "Tinh thần kỵ sĩ"
+    },
+    {
+      "num": 563,
+      "title": "Hi Sinh Hống Khiếu"
+    },
+    {
+      "num": 564,
+      "title": "Thiếu niên bị vả mặt đã ngạo kiều rồi"
+    },
+    {
+      "num": 565,
+      "title": "Thăm dò"
+    },
+    {
+      "num": 566,
+      "title": "Phân hội bốn của Bá Khí Hùng Đồ"
+    },
+    {
+      "num": 567,
+      "title": "Đoàn phó bản trăm người"
+    },
+    {
+      "num": 568,
+      "title": "Không nhớ rõ lắm"
+    },
+    {
+      "num": 569,
+      "title": "Cùng nhau làm T"
+    },
+    {
+      "num": 570,
+      "title": "Anh em, chậm chút đã"
+    },
+    {
+      "num": 571,
+      "title": "Chống đỡ được!"
+    },
+    {
+      "num": 572,
+      "title": "MT khiến người ta khó xử"
+    },
+    {
+      "num": 573,
+      "title": "Không để các ngươi phải dựa vào nhân phẩm"
+    },
+    {
+      "num": 574,
+      "title": "Chiến đấu dưới nước? Biết sơ sơ"
+    },
+    {
+      "num": 575,
+      "title": "Đây mới là MT mạnh mẽ"
+    },
+    {
+      "num": 576,
+      "title": "Ba nhát xẻng của BOSS"
+    },
+    {
+      "num": 577,
+      "title": "Đối thủ truyền kiếp"
+    },
+    {
+      "num": 578,
+      "title": "Qua ải, hay diệt đoàn?"
+    },
+    {
+      "num": 579,
+      "title": "Người này là ai?"
+    },
+    {
+      "num": 580,
+      "title": "Kỵ sĩ bẩm sinh"
+    },
+    {
+      "num": 581,
+      "title": "Hai đấu hai"
+    },
+    {
+      "num": 582,
+      "title": "Phối hợp thô bạo"
+    },
+    {
+      "num": 583,
+      "title": "PK kiểu đứng cọc"
+    },
+    {
+      "num": 584,
+      "title": "Sao chép chiến thắng"
+    },
+    {
+      "num": 585,
+      "title": "Người của Bá Khí Hùng Đồ"
+    },
+    {
+      "num": 586,
+      "title": "Vừa đến đã được cất nhắc"
+    },
+    {
+      "num": 587,
+      "title": "Ngang hàng ngang vế"
+    },
+    {
+      "num": 588,
+      "title": "Kỵ sĩ mau trộm"
+    },
+    {
+      "num": 589,
+      "title": "Bốn bề gặp địch"
+    },
+    {
+      "num": 590,
+      "title": "Nhìn lại năm 2011"
+    },
+    {
+      "num": 591,
+      "title": "Rất hoa lệ, nhưng không đánh trúng"
+    },
+    {
+      "num": 592,
+      "title": "Tạo môi trường"
+    },
+    {
+      "num": 593,
+      "title": "Nơi khởi đầu đầu tiên"
+    },
+    {
+      "num": 594,
+      "title": "Tiếp sức khiêu khích"
+    },
+    {
+      "num": 595,
+      "title": "Thành Thực Đích Phong Bạo Phản Kích"
+    },
+    {
+      "num": 596,
+      "title": "Thập Tự Quân Thẩm Phán"
+    },
+    {
+      "num": 597,
+      "title": "Lần lượt bại lui"
+    },
+    {
+      "num": 598,
+      "title": "Rốt cuộc là mục đích gì"
+    },
+    {
+      "num": 599,
+      "title": "Cu li của công hội"
+    },
+    {
+      "num": 600,
+      "title": "Chia sẻ cu li"
+    },
+    {
+      "num": 601,
+      "title": "Thời gian quyết định thù hận"
+    },
+    {
+      "num": 602,
+      "title": "Bị giành mất nước đi trước"
+    },
+    {
+      "num": 603,
+      "title": "Cứ thế xông lên"
+    },
+    {
+      "num": 604,
+      "title": "Mục sư lén lẻn tới"
+    },
+    {
+      "num": 605,
+      "title": "Có việc, đi trước đây"
+    },
+    {
+      "num": 606,
+      "title": "Trái tim quán quân"
+    },
+    {
+      "num": 607,
+      "title": "Hành sự cẩn thận"
+    },
+    {
+      "num": 608,
+      "title": "Tiếp xúc ban đầu"
+    },
+    {
+      "num": 609,
+      "title": "Nhiều vấn đề"
+    },
+    {
+      "num": 610,
+      "title": "Luôn có một cách hợp với cậu"
+    },
+    {
+      "num": 611,
+      "title": "Nhóm chiến đội"
+    },
+    {
+      "num": 612,
+      "title": "Tạm chốt sáu người"
+    },
+    {
+      "num": 613,
+      "title": "Nay đã khác xưa"
+    },
+    {
+      "num": 614,
+      "title": "Đang tập hợp"
+    },
+    {
+      "num": 615,
+      "title": "Một ngày có chút đặc biệt"
+    },
+    {
+      "num": 616,
+      "title": "Chuyện khó tin"
+    },
+    {
+      "num": 617,
+      "title": "Không ngờ lại ở đây"
+    },
+    {
+      "num": 618,
+      "title": "Tác giả ra ngoài chúc Tết, tạm ngừng đăng một ngày"
+    },
+    {
+      "num": 619,
+      "title": "Ngụy Sâm đến"
+    },
+    {
+      "num": 620,
+      "title": "Khởi đầu thật sự"
+    },
+    {
+      "num": 621,
+      "title": "Thua trận không thua người"
+    },
+    {
+      "num": 622,
+      "title": "Đồng đội"
+    },
+    {
+      "num": 623,
+      "title": "So tài"
+    },
+    {
+      "num": 624,
+      "title": "Tiết Thanh Minh"
+    },
+    {
+      "num": 625,
+      "title": "Tô Mộc Thu"
+    },
+    {
+      "num": 626,
+      "title": "Mọi người cùng cố gắng"
+    },
+    {
+      "num": 627,
+      "title": "Phòng huấn luyện"
+    },
+    {
+      "num": 628,
+      "title": "Thật sự không thẹn với lòng sao?"
+    },
+    {
+      "num": 629,
+      "title": "Gia Thế bị loại"
+    },
+    {
+      "num": 630,
+      "title": "Áp lực của Hưng Hân"
+    },
+    {
+      "num": 631,
+      "title": "Sự ủng hộ của ông chủ"
+    },
+    {
+      "num": 632,
+      "title": "Nguyên tắc cơ bản"
+    },
+    {
+      "num": 633,
+      "title": "Giới hạn của nghiên cứu"
+    },
+    {
+      "num": 634,
+      "title": "Quan tâm quá hóa loạn"
+    },
+    {
+      "num": 635,
+      "title": "Nhân vật đứng đầu về điểm kỹ năng"
+    },
+    {
+      "num": 636,
+      "title": "Dây chuyền sản xuất"
+    },
+    {
+      "num": 637,
+      "title": "Hướng suy nghĩ đúng đắn"
+    },
+    {
+      "num": 638,
+      "title": "Sao phải mua chứ"
+    },
+    {
+      "num": 639,
+      "title": "Mục tiêu mới"
+    },
+    {
+      "num": 640,
+      "title": "Đến thăm Luân Hồi"
+    },
+    {
+      "num": 641,
+      "title": "Chiến đội một người"
+    },
+    {
+      "num": 642,
+      "title": "Giằng co"
+    },
+    {
+      "num": 643,
+      "title": "Kiểm chứng cuối cùng"
+    },
+    {
+      "num": 644,
+      "title": "2000 vạn"
+    },
+    {
+      "num": 645,
+      "title": "Thức trắng đêm chốt xong"
+    },
+    {
+      "num": 646,
+      "title": "Thu nhập khổng lồ"
+    },
+    {
+      "num": 647,
+      "title": "Để phòng bất trắc"
+    },
+    {
+      "num": 648,
+      "title": "Vòng play-off"
+    },
+    {
+      "num": 649,
+      "title": "Được lên bìa rồi"
+    },
+    {
+      "num": 650,
+      "title": "Cái này cũng nhìn ra được sao!"
+    },
+    {
+      "num": 651,
+      "title": "Đã đến lúc đưa ra một số thay đổi rồi"
+    },
+    {
+      "num": 652,
+      "title": "Bốn đội mạnh nhất"
+    },
+    {
+      "num": 653,
+      "title": "Con đường quy chuẩn"
+    },
+    {
+      "num": 654,
+      "title": "Trận chung kết đến rồi"
+    },
+    {
+      "num": 655,
+      "title": "Tiến bộ quá đà"
+    },
+    {
+      "num": 656,
+      "title": "Cướp một BOSS trước đã"
+    },
+    {
+      "num": 657,
+      "title": "Đến nhận cái chết à?"
+    },
+    {
+      "num": 658,
+      "title": "BOSS thật làm mới"
+    },
+    {
+      "num": 659,
+      "title": "Trước thềm chung kết"
+    },
+    {
+      "num": 660,
+      "title": "Một lòng hai việc"
+    },
+    {
+      "num": 661,
+      "title": "Sự phối hợp của Luân Hồi"
+    },
+    {
+      "num": 662,
+      "title": "Chiến thuật của Lam Vũ"
+    },
+    {
+      "num": 663,
+      "title": "Cực hạn đối cực hạn"
+    },
+    {
+      "num": 664,
+      "title": "Át chủ bài đối đầu át chủ bài"
+    },
+    {
+      "num": 665,
+      "title": "Đổi quân"
+    },
+    {
+      "num": 666,
+      "title": "Liều mạng"
+    },
+    {
+      "num": 667,
+      "title": "Biển cả chiến tranh"
+    },
+    {
+      "num": 668,
+      "title": "Trận chiến ở Ám Hắc Điện Đường"
+    },
+    {
+      "num": 669,
+      "title": "Ai cướp của ai"
+    },
+    {
+      "num": 670,
+      "title": "Coi chừng thoát chiến"
+    },
+    {
+      "num": 671,
+      "title": "Chạy nhanh ghê"
+    },
+    {
+      "num": 672,
+      "title": "Tâm của Ảnh Vũ"
+    },
+    {
+      "num": 673,
+      "title": "Không thể bỏ qua"
+    },
+    {
+      "num": 674,
+      "title": "Hơi nịnh bợ"
+    },
+    {
+      "num": 675,
+      "title": "Trang bị còn xa mới đủ"
+    },
+    {
+      "num": 676,
+      "title": "Đại chiêu vô dụng"
+    },
+    {
+      "num": 677,
+      "title": "Vừa đánh vừa nói"
+    },
+    {
+      "num": 678,
+      "title": "Điểm hồi sinh"
+    },
+    {
+      "num": 679,
+      "title": "Trọng tâm công việc thời gian gần đây"
+    },
+    {
+      "num": 680,
+      "title": "Hoàn toàn khai hoang"
+    },
+    {
+      "num": 681,
+      "title": "Chừng mực khi cướp BOSS"
+    },
+    {
+      "num": 682,
+      "title": "Sự ung dung của đội yếu"
+    },
+    {
+      "num": 683,
+      "title": "Có hiểu lầm gì trong đó sao?"
+    },
+    {
+      "num": 684,
+      "title": "Tình hình này không đúng!"
+    },
+    {
+      "num": 685,
+      "title": "Cùng hợp tác đi!"
+    },
+    {
+      "num": 686,
+      "title": "Đội mũi nhọn"
+    },
+    {
+      "num": 687,
+      "title": "Giết nhiều hơn là được"
+    },
+    {
+      "num": 688,
+      "title": "Đỏ rực khắp tầm mắt"
+    },
+    {
+      "num": 689,
+      "title": "Chỉ là BOSS bản đồ dã ngoại cấp 60 mà thôi"
+    },
+    {
+      "num": 690,
+      "title": "Thật sự là đang hỗ trợ"
+    },
+    {
+      "num": 691,
+      "title": "Một ngày bội thu"
+    },
+    {
+      "num": 692,
+      "title": "Bố trí đội hình"
+    },
+    {
+      "num": 693,
+      "title": "Hủy diệt"
+    },
+    {
+      "num": 694,
+      "title": "Nhà vô địch mới"
+    },
+    {
+      "num": 695,
+      "title": "Kỷ niệm kinh điển"
+    },
+    {
+      "num": 696,
+      "title": "Đau mà vui"
+    },
+    {
+      "num": 697,
+      "title": "Kẻ nhặt rác khuân vác"
+    },
+    {
+      "num": 698,
+      "title": "Đến rồi lại biến mất"
+    },
+    {
+      "num": 699,
+      "title": "Cũng là đến đánh lén"
+    },
+    {
+      "num": 700,
+      "title": "Có nghị lực hay không"
+    },
+    {
+      "num": 701,
+      "title": "Không ai nhặt rác kiểu này"
+    },
+    {
+      "num": 702,
+      "title": "Dọa các cậu rồi à?"
+    },
+    {
+      "num": 703,
+      "title": "Tổng kết các giải thưởng"
+    },
+    {
+      "num": 704,
+      "title": "Vụ chuyển nhượng đầu tiên của mùa hè"
+    },
+    {
+      "num": 705,
+      "title": "Đoàn đại diện bốn người"
+    },
+    {
+      "num": 706,
+      "title": "Đặc sắc của công hội"
+    },
+    {
+      "num": 707,
+      "title": "Tân binh xuất sắc nhất"
+    },
+    {
+      "num": 708,
+      "title": "Đến trận"
+    },
+    {
+      "num": 709,
+      "title": "Lát nữa sống lại"
+    },
+    {
+      "num": 710,
+      "title": "Tập trung chú ý"
+    },
+    {
+      "num": 711,
+      "title": "Pháp sư nguyên tố xông trận"
+    },
+    {
+      "num": 712,
+      "title": "Chỉ có nhà này thôi sao?"
+    },
+    {
+      "num": 713,
+      "title": "Các bên tiếp ứng"
+    },
+    {
+      "num": 714,
+      "title": "Mười người không sợ"
+    },
+    {
+      "num": 715,
+      "title": "Nhiều đại chiêu thế này"
+    },
+    {
+      "num": 716,
+      "title": "Còn muốn đánh tiếp nữa"
+    },
+    {
+      "num": 717,
+      "title": "Không liên quan đến BOSS"
+    },
+    {
+      "num": 718,
+      "title": "Thiên Sứ Chi Dực"
+    },
+    {
+      "num": 719,
+      "title": "Có chút bất đồng"
+    },
+    {
+      "num": 720,
+      "title": "Mời quân vào chum"
+    },
+    {
+      "num": 721,
+      "title": "Toàn quân bị diệt"
+    },
+    {
+      "num": 722,
+      "title": "Phiền não của liên minh"
+    },
+    {
+      "num": 723,
+      "title": "Gia Thế thay máu"
+    },
+    {
+      "num": 724,
+      "title": "Chuyển nhượng trao đổi"
+    },
+    {
+      "num": 725,
+      "title": "Anh đang gặp may mắn"
+    },
+    {
+      "num": 726,
+      "title": "Tiếu Thời Khâm, giá lâm"
+    },
+    {
+      "num": 727,
+      "title": "Có người vui có người buồn"
+    },
+    {
+      "num": 728,
+      "title": "Thế hệ vàng"
+    },
+    {
+      "num": 729,
+      "title": "Đến tận nơi thăm hỏi"
+    },
+    {
+      "num": 730,
+      "title": "Chương phụ sau bao lâu chưa mở chương phụ"
+    },
+    {
+      "num": 731,
+      "title": "Ý không ở rượu"
+    },
+    {
+      "num": 732,
+      "title": "Chào các tiền bối"
+    },
+    {
+      "num": 733,
+      "title": "Kẻ mờ nhạt thuở nào"
+    },
+    {
+      "num": 734,
+      "title": "Nâng cấp ở giai đoạn sau"
+    },
+    {
+      "num": 735,
+      "title": "Nâng cấp hoàn hảo"
+    },
+    {
+      "num": 736,
+      "title": "Hai BOSS cùng lúc làm mới"
+    },
+    {
+      "num": 737,
+      "title": "Thiên tài mới của Lam Vũ"
+    },
+    {
+      "num": 738,
+      "title": "Bị tập kích"
+    },
+    {
+      "num": 739,
+      "title": "Thật sự rất khó đối phó"
+    },
+    {
+      "num": 740,
+      "title": "Cuộc đối đầu đỉnh cao"
+    },
+    {
+      "num": 741,
+      "title": "Đội cảm tử của Lam Hà"
+    },
+    {
+      "num": 742,
+      "title": "Ý đồ không phải đột phá"
+    },
+    {
+      "num": 743,
+      "title": "Đại thần giao đấu"
+    },
+    {
+      "num": 744,
+      "title": "Tăng cường sát thương"
+    },
+    {
+      "num": 745,
+      "title": "Kích hoạt thù hận cuồng bạo"
+    },
+    {
+      "num": 746,
+      "title": "Lại giết trở về"
+    },
+    {
+      "num": 747,
+      "title": "Bom người"
+    },
+    {
+      "num": 748,
+      "title": "Thăm dò tình hình địch"
+    },
+    {
+      "num": 749,
+      "title": "Thiên Cơ Tán, nâng cấp!"
+    },
+    {
+      "num": 750,
+      "title": "Giúp một tay đi"
+    },
+    {
+      "num": 751,
+      "title": "Đến trước giết trước"
+    },
+    {
+      "num": 752,
+      "title": "Hai đường đánh tới"
+    },
+    {
+      "num": 753,
+      "title": "Đường trái, đường phải"
+    },
+    {
+      "num": 754,
+      "title": "Phòng thủ hoàn toàn"
+    },
+    {
+      "num": 755,
+      "title": "Ba đối thủ"
+    },
+    {
+      "num": 756,
+      "title": "Đối xử khác biệt"
+    },
+    {
+      "num": 757,
+      "title": "Phạt cậu rời sân"
+    },
+    {
+      "num": 758,
+      "title": "Hoàn thành trọn vẹn"
+    },
+    {
+      "num": 759,
+      "title": "Tình báo khó nắm bắt"
+    },
+    {
+      "num": 760,
+      "title": "Bao la vạn tượng"
+    },
+    {
+      "num": 761,
+      "title": "Vì chức vô địch"
+    },
+    {
+      "num": 762,
+      "title": "Tân binh Lâm Kính Ngôn"
+    },
+    {
+      "num": 763,
+      "title": "Chuyển nhượng phá kỷ lục"
+    },
+    {
+      "num": 764,
+      "title": "Nỗ lực phấn đấu"
+    },
+    {
+      "num": 765,
+      "title": "\"Chuyển nhượng\" quan trọng nhất của Lam Vũ"
+    },
+    {
+      "num": 766,
+      "title": "Tân binh đáng nể"
+    },
+    {
+      "num": 767,
+      "title": "Những người trẻ giao chiến kịch liệt"
+    },
+    {
+      "num": 768,
+      "title": "Người thứ bảy dự bị cho át chủ bài"
+    },
+    {
+      "num": 769,
+      "title": "Vụ chuyển nhượng không thể tin nổi"
+    },
+    {
+      "num": 770,
+      "title": "Một ngày u ám của Bách Hoa"
+    },
+    {
+      "num": 771,
+      "title": "Vị thế hạt nhân"
+    },
+    {
+      "num": 772,
+      "title": "Có tiếp tục, có rời đi"
+    },
+    {
+      "num": 773,
+      "title": "Trả thù"
+    },
+    {
+      "num": 774,
+      "title": "Hóa ra là cùng một bọn"
+    },
+    {
+      "num": 775,
+      "title": "Vẫn chẳng hứng thú"
+    },
+    {
+      "num": 776,
+      "title": "Không việc gì để làm"
+    },
+    {
+      "num": 777,
+      "title": "Bạn học La Tập"
+    },
+    {
+      "num": 778,
+      "title": "Tụ họp (thượng)"
+    },
+    {
+      "num": 779,
+      "title": "Tụ họp (phần dưới)"
+    },
+    {
+      "num": 780,
+      "title": "Kiểm kê"
+    },
+    {
+      "num": 781,
+      "title": "Bảng huấn luyện"
+    },
+    {
+      "num": 782,
+      "title": "Đăng ký chính thức"
+    },
+    {
+      "num": 783,
+      "title": "Trùng tên"
+    },
+    {
+      "num": 784,
+      "title": "Bái kiến đại thần"
+    },
+    {
+      "num": 785,
+      "title": "Không ai thấu hiểu"
+    },
+    {
+      "num": 786,
+      "title": "Vì sao thi đấu"
+    },
+    {
+      "num": 787,
+      "title": "Không nghiêm túc nổi"
+    },
+    {
+      "num": 788,
+      "title": "Trực tiếp thách thức"
+    },
+    {
+      "num": 789,
+      "title": "Hoạt động khó hiểu"
+    },
+    {
+      "num": 790,
+      "title": "Ai đến vả mặt"
+    },
+    {
+      "num": 791,
+      "title": "Tìm à tìm à tìm cao thủ"
+    },
+    {
+      "num": 792,
+      "title": "Tiêu Sái Ca"
+    },
+    {
+      "num": 793,
+      "title": "Một mình mất mặt không bằng cả đám cùng mất mặt"
+    },
+    {
+      "num": 794,
+      "title": "Trình độ chưa đủ"
+    },
+    {
+      "num": 795,
+      "title": "Độ cao mới"
+    },
+    {
+      "num": 796,
+      "title": "Không phải Diệp Thu"
+    },
+    {
+      "num": 797,
+      "title": "Khép lại trong trầm lặng"
+    },
+    {
+      "num": 798,
+      "title": "Loanh quanh"
+    },
+    {
+      "num": 799,
+      "title": "Thiếu niên Gia Thế"
+    },
+    {
+      "num": 800,
+      "title": "Cơ Hội Trời Cho"
+    },
+    {
+      "num": 801,
+      "title": "Chút tâm tư"
+    },
+    {
+      "num": 802,
+      "title": "Áp lực tự đặt cho mình"
+    },
+    {
+      "num": 803,
+      "title": "Nghĩ nhiều quá rồi"
+    },
+    {
+      "num": 804,
+      "title": "Đổi người rồi"
+    },
+    {
+      "num": 805,
+      "title": "Cũng đổi người rồi"
+    },
+    {
+      "num": 806,
+      "title": "Niềm tin bấy lâu nay"
+    },
+    {
+      "num": 807,
+      "title": "Nội chiến của pháp sư chiến đấu"
+    },
+    {
+      "num": 808,
+      "title": "Trận chỉ đạo"
+    },
+    {
+      "num": 809,
+      "title": "Thua đi thua lại"
+    },
+    {
+      "num": 810,
+      "title": "Nói nhảm"
+    },
+    {
+      "num": 811,
+      "title": "Khó mà truy cứu"
+    },
+    {
+      "num": 812,
+      "title": "Mùa giải mới"
+    },
+    {
+      "num": 813,
+      "title": "Giải khiêu chiến hợp"
+    },
+    {
+      "num": 814,
+      "title": "Trận khai mạc"
+    },
+    {
+      "num": 815,
+      "title": "Vô số đề tài"
+    },
+    {
+      "num": 816,
+      "title": "Có chút không đứng đắn"
+    },
+    {
+      "num": 817,
+      "title": "Trang bị chốt trước đã"
+    },
+    {
+      "num": 818,
+      "title": "Chiến đội Vô Cực"
+    },
+    {
+      "num": 819,
+      "title": "Cảm giác ưu việt của đội chuyên nghiệp"
+    },
+    {
+      "num": 820,
+      "title": "Lâm Giang Thủy Lang"
+    },
+    {
+      "num": 821,
+      "title": "Một chiêu quyết thắng bại"
+    },
+    {
+      "num": 822,
+      "title": "Ưu thế nhân vật"
+    },
+    {
+      "num": 823,
+      "title": "Trò cười chọn bản đồ"
+    },
+    {
+      "num": 824,
+      "title": "Phong thái chuyên nghiệp"
+    },
+    {
+      "num": 825,
+      "title": "Vô Cực Át Chủ Bài"
+    },
+    {
+      "num": 826,
+      "title": "Hà An thận trọng"
+    },
+    {
+      "num": 827,
+      "title": "Quá ngây thơ rồi"
+    },
+    {
+      "num": 828,
+      "title": "Lối đánh chưa từng thấy"
+    },
+    {
+      "num": 829,
+      "title": "Máu đỏ rồi!"
+    },
+    {
+      "num": 830,
+      "title": "Sĩ khí sa sút"
+    },
+    {
+      "num": 831,
+      "title": "Lại còn dẫn trước"
+    },
+    {
+      "num": 832,
+      "title": "Đặc điểm địa hình"
+    },
+    {
+      "num": 833,
+      "title": "Cần hỗ trợ"
+    },
+    {
+      "num": 834,
+      "title": "Viện Trợ Chiến Pháp"
+    },
+    {
+      "num": 835,
+      "title": "Mạnh đến thế sao?"
+    },
+    {
+      "num": 836,
+      "title": "Trạm phỏng vấn ở thành phố H"
+    },
+    {
+      "num": 837,
+      "title": "Phỏng vấn Hưng Hân"
+    },
+    {
+      "num": 838,
+      "title": "Ai nấy đều có lai lịch"
+    },
+    {
+      "num": 839,
+      "title": "Có một người bạn"
+    },
+    {
+      "num": 840,
+      "title": "Như vậy là đủ rồi"
+    },
+    {
+      "num": 841,
+      "title": "Tạm thời chưa đăng"
+    },
+    {
+      "num": 842,
+      "title": "Tường tân binh"
+    },
+    {
+      "num": 843,
+      "title": "Liên minh hỗn loạn"
+    },
+    {
+      "num": 844,
+      "title": "Khả năng khống chế"
+    },
+    {
+      "num": 845,
+      "title": "Rèn luyện"
+    },
+    {
+      "num": 846,
+      "title": "Bó tay không cách nào"
+    },
+    {
+      "num": 847,
+      "title": "Còn phải luyện"
+    },
+    {
+      "num": 848,
+      "title": "Trong thế chiếm ưu thế"
+    },
+    {
+      "num": 849,
+      "title": "Không cần phải xin lỗi"
+    },
+    {
+      "num": 850,
+      "title": "Dẫn sói vào nhà"
+    },
+    {
+      "num": 851,
+      "title": "Điểm yếu của Quân Mạc Tiếu"
+    },
+    {
+      "num": 852,
+      "title": "Tiêu hao pháp lực"
+    },
+    {
+      "num": 853,
+      "title": "Pháp lực sắp hết rồi"
+    },
+    {
+      "num": 854,
+      "title": "Thay trang bị phản kích"
+    },
+    {
+      "num": 855,
+      "title": "Cuối cùng cũng lên báo"
+    },
+    {
+      "num": 856,
+      "title": "Chênh lệch khoảng cách thi pháp 1.4 ô thân vị"
+    },
+    {
+      "num": 857,
+      "title": "Đi nhân lúc cháy nhà mà hôi của"
+    },
+    {
+      "num": 858,
+      "title": "Cái mâm cũng chẳng nhỏ"
+    },
+    {
+      "num": 859,
+      "title": "Không ai đoái hoài"
+    },
+    {
+      "num": 860,
+      "title": "Hợp tác không giấu giếm"
+    },
+    {
+      "num": 861,
+      "title": "Anh có muốn rời khỏi Vinh Quang không?"
+    },
+    {
+      "num": 862,
+      "title": "Tiếp tục cố lên nhé"
+    },
+    {
+      "num": 863,
+      "title": "Cùng nhau trở nên mạnh mẽ hơn"
+    },
+    {
+      "num": 864,
+      "title": "Việc thừa thãi"
+    },
+    {
+      "num": 865,
+      "title": "Hai tháng rưỡi"
+    },
+    {
+      "num": 866,
+      "title": "Tin tức quan trọng"
+    },
+    {
+      "num": 867,
+      "title": "Đón nhận thay đổi"
+    },
+    {
+      "num": 868,
+      "title": "Âm thầm tích thế"
+    },
+    {
+      "num": 869,
+      "title": "Ấn Sơn Tặc Trại"
+    },
+    {
+      "num": 870,
+      "title": "Chuỗi thù hận"
+    },
+    {
+      "num": 871,
+      "title": "Tiên phong Quý Lang"
+    },
+    {
+      "num": 872,
+      "title": "Tính toán rõ ràng"
+    },
+    {
+      "num": 873,
+      "title": "Thủ sát!"
+    },
+    {
+      "num": 874,
+      "title": "Bảng sát thương"
+    },
+    {
+      "num": 875,
+      "title": "Hộ Trại Thống Lĩnh Sa Báo"
+    },
+    {
+      "num": 876,
+      "title": "Quân sư Lãnh Ưng"
+    },
+    {
+      "num": 877,
+      "title": "Đội mai phục cuối cùng"
+    },
+    {
+      "num": 878,
+      "title": "Cắt đứt liên hệ"
+    },
+    {
+      "num": 879,
+      "title": "Giết liên tiếp"
+    },
+    {
+      "num": 880,
+      "title": "Trại chủ Ấn Sơn Hổ"
+    },
+    {
+      "num": 881,
+      "title": "Hợp thể"
+    },
+    {
+      "num": 882,
+      "title": "Phần thưởng thủ sát (phần trên)"
+    },
+    {
+      "num": 883,
+      "title": "Phần thưởng thủ sát (phần dưới)"
+    },
+    {
+      "num": 884,
+      "title": "Ưu Uất Tiểu Miêu Miêu"
+    },
+    {
+      "num": 885,
+      "title": "Chỉ có hai thủ sát"
+    },
+    {
+      "num": 886,
+      "title": "Nghiên cứu sát thương"
+    },
+    {
+      "num": 887,
+      "title": "Phát hiện vấn đề"
+    },
+    {
+      "num": 888,
+      "title": "Phó bản đoàn 20 người, ai đi đánh 1"
+    },
+    {
+      "num": 889,
+      "title": "Đoàn 20 người, bắt đầu lập đội"
+    },
+    {
+      "num": 890,
+      "title": "Phối hợp đồng đội"
+    },
+    {
+      "num": 891,
+      "title": "Mãi Chẳng Chịu Vào"
+    },
+    {
+      "num": 892,
+      "title": "Tự học thành tài"
+    },
+    {
+      "num": 893,
+      "title": "Phần thưởng phó bản đoàn 20 người"
+    },
+    {
+      "num": 894,
+      "title": "Thủ sát kết thúc"
+    },
+    {
+      "num": 895,
+      "title": "Ngày tái xuất"
+    },
+    {
+      "num": 896,
+      "title": "Gánh nặng tinh thần"
+    },
+    {
+      "num": 897,
+      "title": "Tiến thêm một bước"
+    },
+    {
+      "num": 898,
+      "title": "Hướng dẫn"
+    },
+    {
+      "num": 899,
+      "title": "Quét sạch"
+    },
+    {
+      "num": 900,
+      "title": "Không thể nhịn được nữa"
+    },
+    {
+      "num": 901,
+      "title": "Chỗ then chốt"
+    },
+    {
+      "num": 902,
+      "title": "Không ngừng gây phiền phức"
+    },
+    {
+      "num": 903,
+      "title": "Không cần phải như vậy"
+    },
+    {
+      "num": 904,
+      "title": "Chuyện nhỏ"
+    },
+    {
+      "num": 905,
+      "title": "Cơ hội mới"
+    },
+    {
+      "num": 906,
+      "title": "Quan sát suốt một đêm"
+    },
+    {
+      "num": 907,
+      "title": "Đội nhỏ hai người"
+    },
+    {
+      "num": 908,
+      "title": "Gió lớn quá, nghe không rõ"
+    },
+    {
+      "num": 909,
+      "title": "Cướp tất"
+    },
+    {
+      "num": 910,
+      "title": "Ra tay sau, chế ngự người trước"
+    },
+    {
+      "num": 911,
+      "title": "Đại Mãn Quán"
+    },
+    {
+      "num": 912,
+      "title": "Bảng trung bình"
+    },
+    {
+      "num": 913,
+      "title": "Còn vòng ba nữa"
+    },
+    {
+      "num": 914,
+      "title": "Anh đã lỗi thời từ lâu rồi"
+    },
+    {
+      "num": 915,
+      "title": "Bất ngờ gặp nhau"
+    },
+    {
+      "num": 916,
+      "title": "Thế này dễ hơn một chút"
+    },
+    {
+      "num": 917,
+      "title": "Trong tuyết có hố"
+    },
+    {
+      "num": 918,
+      "title": "Giết trong hố"
+    },
+    {
+      "num": 919,
+      "title": "Ngồi xem hổ đấu"
+    },
+    {
+      "num": 920,
+      "title": "Cơ Giới Truy Tung"
+    },
+    {
+      "num": 921,
+      "title": "Như vậy mới yên tâm"
+    },
+    {
+      "num": 922,
+      "title": "Rất có gan"
+    },
+    {
+      "num": 923,
+      "title": "Không vội bỏ chạy"
+    },
+    {
+      "num": 924,
+      "title": "Đuổi hay không đuổi"
+    },
+    {
+      "num": 925,
+      "title": "Ta là ve, ngươi là vỏ"
+    },
+    {
+      "num": 926,
+      "title": "Một cao thủ"
+    },
+    {
+      "num": 927,
+      "title": "Mai phục"
+    },
+    {
+      "num": 928,
+      "title": "Kết thúc"
+    },
+    {
+      "num": 929,
+      "title": "Giải khiêu chiến hợp"
+    },
+    {
+      "num": 930,
+      "title": "Khoảng cách"
+    },
+    {
+      "num": 931,
+      "title": "All-Star mới"
+    },
+    {
+      "num": 932,
+      "title": "Bốn gương mặt mới"
+    },
+    {
+      "num": 933,
+      "title": "Hoàn toàn đổi mới"
+    },
+    {
+      "num": 934,
+      "title": "Mục tiêu của Lưu Tiểu Biệt"
+    },
+    {
+      "num": 935,
+      "title": "Uể oải"
+    },
+    {
+      "num": 936,
+      "title": "Làm gì có lần sau"
+    },
+    {
+      "num": 937,
+      "title": "Nghĩa Trảm đội năm người"
+    },
+    {
+      "num": 938,
+      "title": "Bạn xấu của Nghĩa Trảm"
+    },
+    {
+      "num": 939,
+      "title": "Đối thủ không đơn giản"
+    },
+    {
+      "num": 940,
+      "title": "Trao đổi kỹ năng điên cuồng"
+    },
+    {
+      "num": 941,
+      "title": "Tính toán vô ích"
+    },
+    {
+      "num": 942,
+      "title": "Đại thần bị thương"
+    },
+    {
+      "num": 943,
+      "title": "Vì chiến thắng"
+    },
+    {
+      "num": 944,
+      "title": "Tiệc rượu"
+    },
+    {
+      "num": 945,
+      "title": "Tốc độ tay"
+    },
+    {
+      "num": 946,
+      "title": "Khiến anh phải bận lòng rồi"
+    },
+    {
+      "num": 947,
+      "title": "Thu dọn tàn cuộc"
+    },
+    {
+      "num": 948,
+      "title": "Vui vẻ là được"
+    },
+    {
+      "num": 949,
+      "title": "Giải đấu offline"
+    },
+    {
+      "num": 950,
+      "title": "Bốc thăm"
+    },
+    {
+      "num": 951,
+      "title": "Lại một năm"
+    },
+    {
+      "num": 952,
+      "title": "Cuộc đua trang bị"
+    },
+    {
+      "num": 953,
+      "title": "Điền Sâm của Hoàng Phong"
+    },
+    {
+      "num": 954,
+      "title": "Chỉ thiếu một đòn"
+    },
+    {
+      "num": 955,
+      "title": "Tập huấn"
+    },
+    {
+      "num": 956,
+      "title": "Có chút tàn bạo"
+    },
+    {
+      "num": 957,
+      "title": "Nghiêm túc chút"
+    },
+    {
+      "num": 958,
+      "title": "Hỗn chiến"
+    },
+    {
+      "num": 959,
+      "title": "Tôi muốn làm nòng cốt"
+    },
+    {
+      "num": 960,
+      "title": "Phồn Hoa Huyết Cảnh"
+    },
+    {
+      "num": 961,
+      "title": "Gặp lại Phồn Hoa Huyết Cảnh"
+    },
+    {
+      "num": 962,
+      "title": "Cơ hội"
+    },
+    {
+      "num": 963,
+      "title": "Cục diện hỗn loạn khó hiểu"
+    },
+    {
+      "num": 964,
+      "title": "Thấy tốt thì dừng lại"
+    },
+    {
+      "num": 965,
+      "title": "Sai sót bùng phát"
+    },
+    {
+      "num": 966,
+      "title": "Ngồi lại bàn một chút"
+    },
+    {
+      "num": 967,
+      "title": "Chuyên người chuyên việc"
+    },
+    {
+      "num": 968,
+      "title": "Ảnh hưởng tới giải đấu"
+    },
+    {
+      "num": 969,
+      "title": "Tích cực chuẩn bị"
+    },
+    {
+      "num": 970,
+      "title": "Chuẩn bị sẵn sàng"
+    },
+    {
+      "num": 971,
+      "title": "Đãi ngộ của đội mạnh"
+    },
+    {
+      "num": 972,
+      "title": "Phóng viên theo đội"
+    },
+    {
+      "num": 973,
+      "title": "Thân phận thật giả"
+    },
+    {
+      "num": 974,
+      "title": "Hãy để bão tố đến dữ dội hơn đi"
+    },
+    {
+      "num": 975,
+      "title": "Mượn thế"
+    },
+    {
+      "num": 976,
+      "title": "Luận chiến"
+    },
+    {
+      "num": 977,
+      "title": "Lần đầu lên sân khấu"
+    },
+    {
+      "num": 978,
+      "title": "Lật thuyền"
+    },
+    {
+      "num": 979,
+      "title": "Vấn đề"
+    },
+    {
+      "num": 980,
+      "title": "Huấn luyện viên của Huyền Kỳ"
+    },
+    {
+      "num": 981,
+      "title": "Thời khắc gian nan"
+    },
+    {
+      "num": 982,
+      "title": "Đại thần ra trận"
+    },
+    {
+      "num": 983,
+      "title": "Tương phản mãnh liệt"
+    },
+    {
+      "num": 984,
+      "title": "Tố chất của kẻ nhặt đồ"
+    },
+    {
+      "num": 985,
+      "title": "Bị dồn vào thế bí"
+    },
+    {
+      "num": 986,
+      "title": "Thương Thể Thuật"
+    },
+    {
+      "num": 987,
+      "title": "Già Ảnh Bộ của Bao Tử"
+    },
+    {
+      "num": 988,
+      "title": "Mục tiêu trọng điểm"
+    },
+    {
+      "num": 989,
+      "title": "Chiến thuật đơn bạc"
+    },
+    {
+      "num": 990,
+      "title": "Điểm yếu lớn nhất"
+    },
+    {
+      "num": 991,
+      "title": "Thể thức thi đấu mới nhất"
+    },
+    {
+      "num": 992,
+      "title": "Giai đoạn mới và chặng hạ màn"
+    },
+    {
+      "num": 993,
+      "title": "Sự ổn định của chiến đội Tru Tiên"
+    },
+    {
+      "num": 994,
+      "title": "Đoàn người hâm mộ của Hưng Hân"
+    },
+    {
+      "num": 995,
+      "title": "Ông chủ Tru Tiên"
+    },
+    {
+      "num": 996,
+      "title": "Giấu tài không lộ"
+    },
+    {
+      "num": 997,
+      "title": "Điểm sáng"
+    },
+    {
+      "num": 998,
+      "title": "Lỗi của ai"
+    },
+    {
+      "num": 999,
+      "title": "Quỷ Thần Thịnh Yến"
+    },
+    {
+      "num": 1000,
+      "title": "Kiều Nhất Phàm thận trọng"
+    },
+    {
+      "num": 1001,
+      "title": "Pháp lực còn lại"
+    },
+    {
+      "num": 1002,
+      "title": "Gừng càng già càng cay"
+    },
+    {
+      "num": 1003,
+      "title": "Tiếng la ó của chiến thắng"
+    },
+    {
+      "num": 1004,
+      "title": "Một phần tư ngày cuối của đợt nhân đôi"
+    },
+    {
+      "num": 1005,
+      "title": "Ván quyết định"
+    },
+    {
+      "num": 1006,
+      "title": "Giờ thì hắn chết rồi"
+    },
+    {
+      "num": 1007,
+      "title": "Cuộc sống không phải tiểu thuyết"
+    },
+    {
+      "num": 1008,
+      "title": "Gây sự vô cớ"
+    },
+    {
+      "num": 1009,
+      "title": "Phỏng vấn riêng Gia Thế"
+    },
+    {
+      "num": 1010,
+      "title": "Gió mưa sắp kéo đến"
+    },
+    {
+      "num": 1011,
+      "title": "Khởi động làm quen sân bãi"
+    },
+    {
+      "num": 1012,
+      "title": "Bố trí lấy ba đấu một"
+    },
+    {
+      "num": 1013,
+      "title": "Đừng khinh địch"
+    },
+    {
+      "num": 1014,
+      "title": "Sớm nở tối tàn"
+    },
+    {
+      "num": 1015,
+      "title": "Vinh Quang thật khó"
+    },
+    {
+      "num": 1016,
+      "title": "Nhẫn pháp và cơ giới"
+    },
+    {
+      "num": 1017,
+      "title": "Bỏ lỡ cơ hội tốt"
+    },
+    {
+      "num": 1018,
+      "title": "Tâm lý ngược"
+    },
+    {
+      "num": 1019,
+      "title": "Chi tiết cục bộ"
+    },
+    {
+      "num": 1020,
+      "title": "Lối đánh nhắm vào đối thủ"
+    },
+    {
+      "num": 1021,
+      "title": "Kỹ sư cơ giới thực thụ"
+    },
+    {
+      "num": 1022,
+      "title": "Tân binh của Gia Thế"
+    },
+    {
+      "num": 1023,
+      "title": "Cuộc đối đầu sau một năm"
+    },
+    {
+      "num": 1024,
+      "title": "Kỹ năng mới"
+    },
+    {
+      "num": 1025,
+      "title": "Thêm một đòn nữa"
+    },
+    {
+      "num": 1026,
+      "title": "Không nhìn ra được"
+    },
+    {
+      "num": 1027,
+      "title": "Dốc hết toàn lực"
+    },
+    {
+      "num": 1028,
+      "title": "Đoán không ra anh"
+    },
+    {
+      "num": 1029,
+      "title": "Không lơ là đến thế"
+    },
+    {
+      "num": 1030,
+      "title": "Ngang tài ngang sức"
+    },
+    {
+      "num": 1031,
+      "title": "Vết thương"
+    },
+    {
+      "num": 1032,
+      "title": "Tuyệt đối không phải như vậy"
+    },
+    {
+      "num": 1033,
+      "title": "Lật tay thành mây"
+    },
+    {
+      "num": 1034,
+      "title": "Thịt lăn dao"
+    },
+    {
+      "num": 1035,
+      "title": "0.03% giết chết kinh điển"
+    },
+    {
+      "num": 1036,
+      "title": "Thế này cũng tính là một chọi ba?"
+    },
+    {
+      "num": 1037,
+      "title": "Ngoài dự liệu"
+    },
+    {
+      "num": 1038,
+      "title": "Cứng đối cứng"
+    },
+    {
+      "num": 1039,
+      "title": "Dùng trận đấu để uy hiếp"
+    },
+    {
+      "num": 1040,
+      "title": "Đến đây là hết rồi"
+    },
+    {
+      "num": 1041,
+      "title": "Tuyển thủ ra sân"
+    },
+    {
+      "num": 1042,
+      "title": "Quấy rối kiểu trẻ con?"
+    },
+    {
+      "num": 1043,
+      "title": "Đối thủ như thế nào!"
+    },
+    {
+      "num": 1044,
+      "title": "Ý đồ trao đổi"
+    },
+    {
+      "num": 1045,
+      "title": "Biết núi có hổ vẫn cứ đi"
+    },
+    {
+      "num": 1046,
+      "title": "Một chấp hai"
+    },
+    {
+      "num": 1047,
+      "title": "Khiến đối thủ tách khỏi đội"
+    },
+    {
+      "num": 1048,
+      "title": "Chia dòng"
+    },
+    {
+      "num": 1049,
+      "title": "Không cứu ra nổi"
+    },
+    {
+      "num": 1050,
+      "title": "Thay người khẩn cấp"
+    },
+    {
+      "num": 1051,
+      "title": "Lối đánh bóng"
+    },
+    {
+      "num": 1052,
+      "title": "Lại giở chiêu này"
+    },
+    {
+      "num": 1053,
+      "title": "Hết cảnh quen thuộc này đến cảnh khác"
+    },
+    {
+      "num": 1054,
+      "title": "Chiến thuật BOX"
+    },
+    {
+      "num": 1055,
+      "title": "Coi như cỏ rác"
+    },
+    {
+      "num": 1056,
+      "title": "Giọt máu cuối cùng"
+    },
+    {
+      "num": 1057,
+      "title": "Từng vòng móc chặt"
+    },
+    {
+      "num": 1058,
+      "title": "Nhịp điệu của Bao Tử"
+    },
+    {
+      "num": 1059,
+      "title": "Không thèm để ý"
+    },
+    {
+      "num": 1060,
+      "title": "Trông vào các cậu đấy"
+    },
+    {
+      "num": 1061,
+      "title": "Nỗi phiền vì ít máu"
+    },
+    {
+      "num": 1062,
+      "title": "Cướp giết"
+    },
+    {
+      "num": 1063,
+      "title": "Không phải trò chơi của một người"
+    },
+    {
+      "num": 1064,
+      "title": "Chúng ta là quán quân"
+    },
+    {
+      "num": 1065,
+      "title": "Nhắc lại chuyện cũ"
+    },
+    {
+      "num": 1066,
+      "title": "Kết cục của đại thần"
+    },
+    {
+      "num": 1067,
+      "title": "Sự im lặng của Gia Thế"
+    },
+    {
+      "num": 1068,
+      "title": "Ít nhất đều vẫn còn ở đây"
+    },
+    {
+      "num": 1069,
+      "title": "Giải đấu khép lại"
+    },
+    {
+      "num": 1070,
+      "title": "Buổi ra mắt đội mới"
+    },
+    {
+      "num": 1071,
+      "title": "Gia Thế là gì"
+    },
+    {
+      "num": 1072,
+      "title": "Không thể hiểu nổi"
+    },
+    {
+      "num": 1073,
+      "title": "Tôi đã trở lại"
+    },
+    {
+      "num": 1074,
+      "title": "Thắng tiếp giữa tiếng la ó"
+    },
+    {
+      "num": 1075,
+      "title": "Tứ cường"
+    },
+    {
+      "num": 1076,
+      "title": "Gia Thế tiêu điều"
+    },
+    {
+      "num": 1077,
+      "title": "Sẽ không bao giờ quay lại nữa"
+    },
+    {
+      "num": 1078,
+      "title": "Phải chính quy"
+    },
+    {
+      "num": 1079,
+      "title": "Tài trợ thi đấu"
+    },
+    {
+      "num": 1080,
+      "title": "Tài trợ của Minh Càn Lục"
+    },
+    {
+      "num": 1081,
+      "title": "Hạ Trọng Thiên"
+    },
+    {
+      "num": 1082,
+      "title": "Ra quân không thuận"
+    },
+    {
+      "num": 1083,
+      "title": "Tân binh của Bá Đồ"
+    },
+    {
+      "num": 1084,
+      "title": "Thần trị liệu"
+    },
+    {
+      "num": 1085,
+      "title": "Lão tướng và người mới"
+    },
+    {
+      "num": 1086,
+      "title": "Nhịp độ của Bá Đồ"
+    },
+    {
+      "num": 1087,
+      "title": "Không thể xem nhẹ Luân Hồi"
+    },
+    {
+      "num": 1088,
+      "title": "Khuyết điểm của Luân Hồi"
+    },
+    {
+      "num": 1089,
+      "title": "Nguy cơ của Bá Đồ"
+    },
+    {
+      "num": 1090,
+      "title": "Vẫn như mọi khi"
+    },
+    {
+      "num": 1091,
+      "title": "Hưng Hân, vô địch?"
+    },
+    {
+      "num": 1092,
+      "title": "Chia tiền thưởng"
+    },
+    {
+      "num": 1093,
+      "title": "Chuyển nhượng 28 triệu"
+    },
+    {
+      "num": 1094,
+      "title": "Chuyển nhượng của những người mang nhãn Gia Thế"
+    },
+    {
+      "num": 1095,
+      "title": "Gia Thế vẫn chưa sụp đổ"
+    },
+    {
+      "num": 1096,
+      "title": "Thay đổi"
+    },
+    {
+      "num": 1097,
+      "title": "Người mới không nghe lời"
+    },
+    {
+      "num": 1098,
+      "title": "Tập trung tấn công"
+    },
+    {
+      "num": 1099,
+      "title": "Đánh lạc hướng"
+    },
+    {
+      "num": 1100,
+      "title": "Khoảng cách"
+    },
+    {
+      "num": 1101,
+      "title": "Dịch Tủy Long Tích"
+    },
+    {
+      "num": 1102,
+      "title": "Mùa hè không thể phớt lờ"
+    },
+    {
+      "num": 1103,
+      "title": "Nhân lúc hắn chưa tới"
+    },
+    {
+      "num": 1104,
+      "title": "Muôn vàn chiêu trò"
+    },
+    {
+      "num": 1105,
+      "title": "Dương đông kích tây"
+    },
+    {
+      "num": 1106,
+      "title": "Không ngại hợp tác"
+    },
+    {
+      "num": 1107,
+      "title": "Thần tiên đánh nhau"
+    },
+    {
+      "num": 1108,
+      "title": "Bách Quỷ Dạ Hành"
+    },
+    {
+      "num": 1109,
+      "title": "Cạnh tranh khốc liệt"
+    },
+    {
+      "num": 1110,
+      "title": "Quái tảo nước"
+    },
+    {
+      "num": 1111,
+      "title": "Vọt lên hạng nhất"
+    },
+    {
+      "num": 1112,
+      "title": "Nuôi dưỡng"
+    },
+    {
+      "num": 1113,
+      "title": "Điểm hồi sinh"
+    },
+    {
+      "num": 1114,
+      "title": "Nuôi dưỡng của nhà ai"
+    },
+    {
+      "num": 1115,
+      "title": "Nhân vật nhà nào"
+    },
+    {
+      "num": 1116,
+      "title": "Độc chiếm bảng xếp hạng"
+    },
+    {
+      "num": 1117,
+      "title": "Sách giáo khoa toàn diện"
+    },
+    {
+      "num": 1118,
+      "title": "Phần thưởng ẩn của hoạt động"
+    },
+    {
+      "num": 1119,
+      "title": "Bách Quỷ Sào Huyệt"
+    },
+    {
+      "num": 1120,
+      "title": "Quỷ Vương Mật Thất Toái Phiến"
+    },
+    {
+      "num": 1121,
+      "title": "Hai bên đều một đấu bốn"
+    },
+    {
+      "num": 1122,
+      "title": "Dồn sức hạ Đường Tam Đả"
+    },
+    {
+      "num": 1123,
+      "title": "Hô Khiếu lục đục nội bộ"
+    },
+    {
+      "num": 1124,
+      "title": "Xung đột về quan niệm phong cách"
+    },
+    {
+      "num": 1125,
+      "title": "Kẻ đưa mảnh vỡ"
+    },
+    {
+      "num": 1126,
+      "title": "Suýt nữa bị chơi xỏ"
+    },
+    {
+      "num": 1127,
+      "title": "Đây là đội hình gì vậy"
+    },
+    {
+      "num": 1128,
+      "title": "Tận dụng triệt để"
+    },
+    {
+      "num": 1129,
+      "title": "Vây bắt Lâm Ám Thảo Kinh"
+    },
+    {
+      "num": 1130,
+      "title": "Chia quân hai đường"
+    },
+    {
+      "num": 1131,
+      "title": "Đuổi sát tới"
+    },
+    {
+      "num": 1132,
+      "title": "Đổi tài khoản"
+    },
+    {
+      "num": 1133,
+      "title": "Lâm Kính Ngôn khốn đốn"
+    },
+    {
+      "num": 1134,
+      "title": "Một người giữ ải"
+    },
+    {
+      "num": 1135,
+      "title": "Lưu manh và đạo tặc"
+    },
+    {
+      "num": 1136,
+      "title": "Đại chiến trên Weibo"
+    },
+    {
+      "num": 1137,
+      "title": "Xác nhận"
+    },
+    {
+      "num": 1138,
+      "title": "Hải Vô Lượng"
+    },
+    {
+      "num": 1139,
+      "title": "Thí nghiệm của Quan Dung Phi"
+    },
+    {
+      "num": 1140,
+      "title": "Đồng đội năm xưa"
+    },
+    {
+      "num": 1141,
+      "title": "Sư nhiều cháo ít"
+    },
+    {
+      "num": 1142,
+      "title": "Nhân tuyển"
+    },
+    {
+      "num": 1143,
+      "title": "Thuyết phục"
+    },
+    {
+      "num": 1144,
+      "title": "Chuyển nghề để đồng bộ nhịp điệu đi!"
+    },
+    {
+      "num": 1145,
+      "title": "Ngày đầu tiên của Phương Duệ ở Hưng Hân"
+    },
+    {
+      "num": 1146,
+      "title": "Sự bất an của Phương Duệ"
+    },
+    {
+      "num": 1147,
+      "title": "Một tương lai hoàn toàn mới"
+    },
+    {
+      "num": 1148,
+      "title": "Chuyển nhượng đình đám"
+    },
+    {
+      "num": 1149,
+      "title": "Hưng Hân bỗng chốc thành ngựa ô"
+    },
+    {
+      "num": 1150,
+      "title": "Trên cơ sở giữ suất, phấn đấu giành chức vô địch"
+    },
+    {
+      "num": 1151,
+      "title": "Tay hơi lạ"
+    },
+    {
+      "num": 1152,
+      "title": "Lượt đầu"
+    },
+    {
+      "num": 1153,
+      "title": "Hai trận đấu, rốt cuộc nên xem trận nào mới tốt đây?"
+    },
+    {
+      "num": 1154,
+      "title": "Người mới căng thẳng"
+    },
+    {
+      "num": 1155,
+      "title": "Lão tướng bình thường"
+    },
+    {
+      "num": 1156,
+      "title": "Hạt nhân vội vã"
+    },
+    {
+      "num": 1157,
+      "title": "Pháo súng và đạn dược (phần trên)"
+    },
+    {
+      "num": 1158,
+      "title": "Pháo súng và đạn dược (phần sau)"
+    },
+    {
+      "num": 1159,
+      "title": "Khí công và thích khách (phần trên)"
+    },
+    {
+      "num": 1160,
+      "title": "Khí công và thích khách (giữa)"
+    },
+    {
+      "num": 1161,
+      "title": "Năm mới sắp đến"
+    },
+    {
+      "num": 1162,
+      "title": "Khí công và thích khách (phần dưới)"
+    },
+    {
+      "num": 1163,
+      "title": "Hoa Tàn Hoa Nở"
+    },
+    {
+      "num": 1164,
+      "title": "Cho tôi một trạng thái"
+    },
+    {
+      "num": 1165,
+      "title": "Quy tắc"
+    },
+    {
+      "num": 1166,
+      "title": "Một bước cũng không thể lùi"
+    },
+    {
+      "num": 1167,
+      "title": "Ván quyết định trận lôi đài"
+    },
+    {
+      "num": 1168,
+      "title": "Phá vỡ đội hình triệu hồi"
+    },
+    {
+      "num": 1169,
+      "title": "Trận đoàn đội, chuẩn bị!"
+    },
+    {
+      "num": 1170,
+      "title": "Trước hay sau"
+    },
+    {
+      "num": 1171,
+      "title": "Giáp kích"
+    },
+    {
+      "num": 1172,
+      "title": "Điều không nên xuất hiện"
+    },
+    {
+      "num": 1173,
+      "title": "Đoạn Hà chảy xiết"
+    },
+    {
+      "num": 1174,
+      "title": "Tận cùng"
+    },
+    {
+      "num": 1175,
+      "title": "Ký ức tưởng đúng mà sai"
+    },
+    {
+      "num": 1176,
+      "title": "Bắn văng ra ngoài đi!"
+    },
+    {
+      "num": 1177,
+      "title": "Đội mới mạnh nhất trong lịch sử"
+    },
+    {
+      "num": 1178,
+      "title": "Bảng sát thương"
+    },
+    {
+      "num": 1179,
+      "title": "Chấm điểm và nhận xét ngắn"
+    },
+    {
+      "num": 1180,
+      "title": "Phần xem lại trận đấu của Bao Tử"
+    },
+    {
+      "num": 1181,
+      "title": "Lựa chọn tốt nhất"
+    },
+    {
+      "num": 1182,
+      "title": "Vòng ba"
+    },
+    {
+      "num": 1183,
+      "title": "Lời thề"
+    },
+    {
+      "num": 1184,
+      "title": "Bá Đồ của mùa giải mới"
+    },
+    {
+      "num": 1185,
+      "title": "Vấn đề phối hợp ăn ý của Hưng Hân"
+    },
+    {
+      "num": 1186,
+      "title": "Huấn luyện cường độ cao"
+    },
+    {
+      "num": 1187,
+      "title": "Ghé qua chào hỏi"
+    },
+    {
+      "num": 1188,
+      "title": "Đoàn người hâm mộ Bá Đồ"
+    },
+    {
+      "num": 1189,
+      "title": "Đã hơi đuối rồi"
+    },
+    {
+      "num": 1190,
+      "title": "Sợ rồi chứ"
+    },
+    {
+      "num": 1191,
+      "title": "Lễ tiết bình thường"
+    },
+    {
+      "num": 1192,
+      "title": "Cao thủ chọn vị trí"
+    },
+    {
+      "num": 1193,
+      "title": "Cách làm ngốc nghếch"
+    },
+    {
+      "num": 1194,
+      "title": "Hành trình ma quỷ của nhà vô địch"
+    },
+    {
+      "num": 1195,
+      "title": "Vòng năm, vòng sáu"
+    },
+    {
+      "num": 1196,
+      "title": "Cảm giác quen thuộc"
+    },
+    {
+      "num": 1197,
+      "title": "Trải nghiệm tệ hại cùng quay về"
+    },
+    {
+      "num": 1198,
+      "title": "Đối thủ bị nắm thấu"
+    },
+    {
+      "num": 1199,
+      "title": "Chưa từng xảy ra"
+    },
+    {
+      "num": 1200,
+      "title": "Tài năng rèn giũa qua muôn vàn thử thách"
+    },
+    {
+      "num": 1201,
+      "title": "Mài ra một chiến thắng"
+    },
+    {
+      "num": 1202,
+      "title": "Quỷ Liên Hoàn"
+    },
+    {
+      "num": 1203,
+      "title": "Quỷ Kiếm đổi mới"
+    },
+    {
+      "num": 1204,
+      "title": "Tốc độ tay lao vun vút"
+    },
+    {
+      "num": 1205,
+      "title": "Đối thủ giả tưởng"
+    },
+    {
+      "num": 1206,
+      "title": "Đáng sợ là khí thế"
+    },
+    {
+      "num": 1207,
+      "title": "Tôi không đồng ý"
+    },
+    {
+      "num": 1208,
+      "title": "Người sau điên hơn người trước"
+    },
+    {
+      "num": 1209,
+      "title": "Điều thách thức nhất"
+    },
+    {
+      "num": 1210,
+      "title": "Ảnh hưởng"
+    },
+    {
+      "num": 1211,
+      "title": "Giai đoạn dò xét đã kết thúc"
+    },
+    {
+      "num": 1212,
+      "title": "Kẻ bị Thần Kỳ chiến đội bỏ rơi"
+    },
+    {
+      "num": 1213,
+      "title": "Tử Vong Chi Môn mở toang ngay trước mặt"
+    },
+    {
+      "num": 1214,
+      "title": "Chiêu sát thủ chẳng ngầu chút nào"
+    },
+    {
+      "num": 1215,
+      "title": "Nhịp điệu quen thuộc"
+    },
+    {
+      "num": 1216,
+      "title": "Quán rượu ở Võ Xuyên Đạo"
+    },
+    {
+      "num": 1217,
+      "title": "Phương Duệ đã bị bắt bài"
+    },
+    {
+      "num": 1218,
+      "title": "Cơn đau trong giai đoạn chuyển đổi"
+    },
+    {
+      "num": 1219,
+      "title": "Đạo tặc khí công sư"
+    },
+    {
+      "num": 1220,
+      "title": "Ninja lao về phía trước"
+    },
+    {
+      "num": 1221,
+      "title": "Vấn đề giao tiếp"
+    },
+    {
+      "num": 1222,
+      "title": "Rốt cuộc ai mới chịu áp lực"
+    },
+    {
+      "num": 1223,
+      "title": "Toàn thắng"
+    },
+    {
+      "num": 1224,
+      "title": "Thể hiện mạnh mẽ"
+    },
+    {
+      "num": 1225,
+      "title": "Ninja số một"
+    },
+    {
+      "num": 1226,
+      "title": "Kỷ lục không ngừng được sửa lại"
+    },
+    {
+      "num": 1227,
+      "title": "Quan sát viên Ngụy Sâm"
+    },
+    {
+      "num": 1228,
+      "title": "Sự chèn ép của địa hình và kỹ năng"
+    },
+    {
+      "num": 1229,
+      "title": "Lâm Ám Thảo Kinh leo vách đá"
+    },
+    {
+      "num": 1230,
+      "title": "Quy tắc giọng nói"
+    },
+    {
+      "num": 1231,
+      "title": "Bảng phiếu bầu All-Star"
+    },
+    {
+      "num": 1232,
+      "title": "Khắc tinh của Quân Mạc Tiếu"
+    },
+    {
+      "num": 1233,
+      "title": "Cập nhật thứ mười, xin phiếu tháng!"
+    },
+    {
+      "num": 1234,
+      "title": "Hai cây Thiên Cơ Tán"
+    },
+    {
+      "num": 1235,
+      "title": "Bao Tử may mắn"
+    },
+    {
+      "num": 1236,
+      "title": "Nhất kích tất sát"
+    },
+    {
+      "num": 1237,
+      "title": "Cách giành chiến thắng của lão tướng"
+    },
+    {
+      "num": 1238,
+      "title": "Hư Không song quỷ"
+    },
+    {
+      "num": 1239,
+      "title": "Bóng tối và ánh sáng"
+    },
+    {
+      "num": 1240,
+      "title": "Thua cũng đặc sắc"
+    },
+    {
+      "num": 1241,
+      "title": "Tranh giành hai tháp canh"
+    },
+    {
+      "num": 1242,
+      "title": "Ra chiêu mạo hiểm"
+    },
+    {
+      "num": 1243,
+      "title": "Bậc thầy pháo súng của Hư Không"
+    },
+    {
+      "num": 1244,
+      "title": "Sự thận trọng cuối cùng"
+    },
+    {
+      "num": 1245,
+      "title": "Vòng mười bốn kết thúc"
+    },
+    {
+      "num": 1246,
+      "title": "Vòng thứ mười lăm"
+    },
+    {
+      "num": 1247,
+      "title": "Vũ khí bí mật của Lôi Đình"
+    },
+    {
+      "num": 1248,
+      "title": "Hạng mục đấu đơn bình lặng"
+    },
+    {
+      "num": 1249,
+      "title": "Đợt cường công của Lôi Đình"
+    },
+    {
+      "num": 1250,
+      "title": "Cách Lôi Đình nhắm vào đối thủ"
+    },
+    {
+      "num": 1251,
+      "title": "Biểu tượng trị liệu"
+    },
+    {
+      "num": 1252,
+      "title": "Lấy cách của người trả lại cho người"
+    },
+    {
+      "num": 1253,
+      "title": "Có khổ cũng không nói được"
+    },
+    {
+      "num": 1254,
+      "title": "Tiếp tục cố gắng"
+    },
+    {
+      "num": 1255,
+      "title": "Quà Giáng Sinh"
+    },
+    {
+      "num": 1256,
+      "title": "Tập tranh chữ ký"
+    },
+    {
+      "num": 1257,
+      "title": "All-Star"
+    },
+    {
+      "num": 1258,
+      "title": "May mắn, tiếc nuối"
+    },
+    {
+      "num": 1259,
+      "title": "Không có người thứ hai"
+    },
+    {
+      "num": 1260,
+      "title": "Xin tiền bối chỉ giáo"
+    },
+    {
+      "num": 1261,
+      "title": "Chưa hết nổi"
+    },
+    {
+      "num": 1262,
+      "title": "Cùng lên đi"
+    },
+    {
+      "num": 1263,
+      "title": "Sự phối hợp của tân binh"
+    },
+    {
+      "num": 1264,
+      "title": "Nói là làm"
+    },
+    {
+      "num": 1265,
+      "title": "Bóng né nhiệt huyết"
+    },
+    {
+      "num": 1266,
+      "title": "Trong game phân thắng bại"
+    },
+    {
+      "num": 1267,
+      "title": "Túi cát trên không"
+    },
+    {
+      "num": 1268,
+      "title": "Ra tay ở cự ly bằng không"
+    },
+    {
+      "num": 1269,
+      "title": "Đội hình thích hợp để ném túi cát"
+    },
+    {
+      "num": 1270,
+      "title": "Vật đổi sao dời"
+    },
+    {
+      "num": 1271,
+      "title": "Phân nhóm All-Star"
+    },
+    {
+      "num": 1272,
+      "title": "Một thành viên của đội mạnh nhất"
+    },
+    {
+      "num": 1273,
+      "title": "Muốn thắng lại không thắng nổi"
+    },
+    {
+      "num": 1274,
+      "title": "Bị ép hòa"
+    },
+    {
+      "num": 1275,
+      "title": "Tản"
+    },
+    {
+      "num": 1276,
+      "title": "Chi tiết nhỏ, thủ đoạn nhỏ"
+    },
+    {
+      "num": 1277,
+      "title": "Không ngừng lựa chọn"
+    },
+    {
+      "num": 1278,
+      "title": "Cái gọi là Ma Thuật Sư"
+    },
+    {
+      "num": 1279,
+      "title": "Thích khách thực thụ"
+    },
+    {
+      "num": 1280,
+      "title": "Hai tân binh của mùa giải thứ bảy"
+    },
+    {
+      "num": 1281,
+      "title": "Đây không phải sở trường của cậu"
+    },
+    {
+      "num": 1282,
+      "title": "Ân oán riêng"
+    },
+    {
+      "num": 1283,
+      "title": "Tuyển thủ giàu kinh nghiệm nhất"
+    },
+    {
+      "num": 1284,
+      "title": "Binh Khí Phổ"
+    },
+    {
+      "num": 1285,
+      "title": "Cứng đối cứng"
+    },
+    {
+      "num": 1286,
+      "title": "Áp chế triệt để"
+    },
+    {
+      "num": 1287,
+      "title": "Người quen thuộc"
+    },
+    {
+      "num": 1288,
+      "title": "Đạo tặc chiến đấu"
+    },
+    {
+      "num": 1289,
+      "title": "Ở sau lưng cậu"
+    },
+    {
+      "num": 1290,
+      "title": "Ưu thế lớn nhất trong lịch sử"
+    },
+    {
+      "num": 1291,
+      "title": "Hô Khiếu trong giờ nghỉ giữa trận"
+    },
+    {
+      "num": 1292,
+      "title": "Tôm chân mềm"
+    },
+    {
+      "num": 1293,
+      "title": "Chưa đủ tập trung"
+    },
+    {
+      "num": 1294,
+      "title": "Mất phương hướng"
+    },
+    {
+      "num": 1295,
+      "title": "Sau vòng thứ mười tám"
+    },
+    {
+      "num": 1296,
+      "title": "Kim thân bị phá vỡ"
+    },
+    {
+      "num": 1297,
+      "title": "Sự từ bỏ bị lãng quên"
+    },
+    {
+      "num": 1298,
+      "title": "Cường hóa mục sư"
+    },
+    {
+      "num": 1299,
+      "title": "Trị liệu hại người"
+    },
+    {
+      "num": 1300,
+      "title": "Ý tưởng rẻ tiền"
+    },
+    {
+      "num": 1301,
+      "title": "Bất ngờ lớn"
+    },
+    {
+      "num": 1302,
+      "title": "Nửa sau mùa giải"
+    },
+    {
+      "num": 1303,
+      "title": "Ai khắc ai"
+    },
+    {
+      "num": 1304,
+      "title": "Tuyến hỏa lực"
+    },
+    {
+      "num": 1305,
+      "title": "Sự trầm ổn của Luân Hồi"
+    },
+    {
+      "num": 1306,
+      "title": "Trình độ quá cao cũng thành sơ hở"
+    },
+    {
+      "num": 1307,
+      "title": "Tư duy lạc vào lối mòn"
+    },
+    {
+      "num": 1308,
+      "title": "Tôn Tường biết nhẫn nhịn"
+    },
+    {
+      "num": 1309,
+      "title": ""
+    },
+    {
+      "num": 1310,
+      "title": "Đặc điểm của Mạc Phàm"
+    },
+    {
+      "num": 1311,
+      "title": "Không mất bình tĩnh"
+    },
+    {
+      "num": 1312,
+      "title": "Đột phá giới hạn"
+    },
+    {
+      "num": 1313,
+      "title": "Nguồn xa dòng dài"
+    },
+    {
+      "num": 1314,
+      "title": "Sai lầm vượt trình độ và phát huy vượt trình độ"
+    },
+    {
+      "num": 1315,
+      "title": "Giành được sự kỳ vọng"
+    },
+    {
+      "num": 1316,
+      "title": "Mục sư của Hưng Hân"
+    },
+    {
+      "num": 1317,
+      "title": "Kẻ thách thức"
+    },
+    {
+      "num": 1318,
+      "title": "Cảnh tượng mong đợi đã lâu"
+    },
+    {
+      "num": 1319,
+      "title": "Có chỗ đặc biệt gì"
+    },
+    {
+      "num": 1320,
+      "title": "Hòa thượng từ nơi khác đến"
+    },
+    {
+      "num": 1321,
+      "title": "Sân nhà Bá Đồ"
+    },
+    {
+      "num": 1322,
+      "title": "Ai mới là người chịu áp lực"
+    },
+    {
+      "num": 1323,
+      "title": "Khéo quá hóa vụng"
+    },
+    {
+      "num": 1324,
+      "title": "Còn chỗ để cải thiện"
+    },
+    {
+      "num": 1325,
+      "title": "Lại một người nữa cần nghiên cứu"
+    },
+    {
+      "num": 1326,
+      "title": "Đúng lúc"
+    },
+    {
+      "num": 1327,
+      "title": "MVP trận đoàn đội"
+    },
+    {
+      "num": 1328,
+      "title": "Tuyệt vọng và nỗi kinh hoàng"
+    },
+    {
+      "num": 1329,
+      "title": "Bị ép đến mức bất đắc dĩ"
+    },
+    {
+      "num": 1330,
+      "title": "Hành động vô nghĩa"
+    },
+    {
+      "num": 1331,
+      "title": "Điểm đáng xem tập trung"
+    },
+    {
+      "num": 1332,
+      "title": "Chỉ có chiến thắng"
+    },
+    {
+      "num": 1333,
+      "title": "Các bạn thi đại học cố lên!"
+    },
+    {
+      "num": 1334,
+      "title": "Thắng bại"
+    },
+    {
+      "num": 1335,
+      "title": "Điểm để chê mới"
+    },
+    {
+      "num": 1336,
+      "title": "Lách qua tấm khiên ấy"
+    },
+    {
+      "num": 1337,
+      "title": "Lần đầu tiên cùng nhau trên sân"
+    },
+    {
+      "num": 1338,
+      "title": "Hương vị chiến thắng không thể sẻ chia"
+    },
+    {
+      "num": 1339,
+      "title": "Đổi máu"
+    },
+    {
+      "num": 1340,
+      "title": "APM nhảy vọt"
+    },
+    {
+      "num": 1341,
+      "title": "Bay về phía trước"
+    },
+    {
+      "num": 1342,
+      "title": "Tính hợp lý"
+    },
+    {
+      "num": 1343,
+      "title": "Bậc thang của đấu trường"
+    },
+    {
+      "num": 1344,
+      "title": "Mục tiêu tấn công chính của Hưng Hân"
+    },
+    {
+      "num": 1345,
+      "title": "Hợp kích"
+    },
+    {
+      "num": 1346,
+      "title": "Cứng rắn"
+    },
+    {
+      "num": 1347,
+      "title": "Chào buổi sáng mọi người! Đi làm nhớ bỏ phiếu nhé!"
+    },
+    {
+      "num": 1348,
+      "title": "Tương lai mới"
+    },
+    {
+      "num": 1349,
+      "title": "Quỷ Trận liên hoàn"
+    },
+    {
+      "num": 1350,
+      "title": "Tính quyết định"
+    },
+    {
+      "num": 1351,
+      "title": "Đừng để ý chi tiết"
+    },
+    {
+      "num": 1352,
+      "title": "Lựa chọn tùy ý"
+    },
+    {
+      "num": 1353,
+      "title": "Kẻ bị bắt nạt?"
+    },
+    {
+      "num": 1354,
+      "title": "Tôi cũng làm được"
+    },
+    {
+      "num": 1355,
+      "title": "Viết cho mình một bản hướng dẫn"
+    },
+    {
+      "num": 1356,
+      "title": "Lối đánh mới của Hô Khiếu"
+    },
+    {
+      "num": 1357,
+      "title": "Một vòng đấu nhạt nhòa"
+    },
+    {
+      "num": 1358,
+      "title": "Nói về khắc tinh?"
+    },
+    {
+      "num": 1359,
+      "title": "Tay súng thần đích thực"
+    },
+    {
+      "num": 1360,
+      "title": "Không có nếu như"
+    },
+    {
+      "num": 1361,
+      "title": "Đó chỉ là quá khứ"
+    },
+    {
+      "num": 1362,
+      "title": "Khoảnh khắc cướp hết hào quang"
+    },
+    {
+      "num": 1363,
+      "title": "Nhịp độ nước rút"
+    },
+    {
+      "num": 1364,
+      "title": "Sự bất đắc dĩ của Yên Vũ"
+    },
+    {
+      "num": 1365,
+      "title": "Đoàn đội"
+    },
+    {
+      "num": 1366,
+      "title": "Tranh đấu chưa ngừng"
+    },
+    {
+      "num": 1367,
+      "title": "Sáu vòng tàn khốc"
+    },
+    {
+      "num": 1368,
+      "title": "Bản đồ thích hợp cho trận quỷ"
+    },
+    {
+      "num": 1369,
+      "title": "Cuộc đối đầu bằng ý thức"
+    },
+    {
+      "num": 1370,
+      "title": "Chi tiết quyết định"
+    },
+    {
+      "num": 1371,
+      "title": "Cuộc đối đầu của hệ Ám Dạ"
+    },
+    {
+      "num": 1372,
+      "title": "Chọc bừa một cái"
+    },
+    {
+      "num": 1373,
+      "title": "Tiễn Hư Không ra đi"
+    },
+    {
+      "num": 1374,
+      "title": "Lỡ tay"
+    },
+    {
+      "num": 1375,
+      "title": "Triều Tịch và Hứa Bân"
+    },
+    {
+      "num": 1376,
+      "title": "Hưng Hân không hề dao động"
+    },
+    {
+      "num": 1377,
+      "title": "Gia Thế trở về"
+    },
+    {
+      "num": 1378,
+      "title": "Chỉ còn hai vòng"
+    },
+    {
+      "num": 1379,
+      "title": "Vẫn luôn là như vậy"
+    },
+    {
+      "num": 1380,
+      "title": "Bách Hoa bên bờ vực thẳm"
+    },
+    {
+      "num": 1381,
+      "title": "Tôi đang được đề cử lớn nhé!"
+    },
+    {
+      "num": 1382,
+      "title": "Trận đoàn đội với áp lực đè nặng"
+    },
+    {
+      "num": 1383,
+      "title": "Tay mơ bị xem thường"
+    },
+    {
+      "num": 1384,
+      "title": "Triệu hoán sư cực hạn"
+    },
+    {
+      "num": 1385,
+      "title": "Hô Khiếu cần đánh như một thể thống nhất"
+    },
+    {
+      "num": 1386,
+      "title": "Đều là một kéo hai"
+    },
+    {
+      "num": 1387,
+      "title": "Ai là người xuất sắc nhất trận này"
+    },
+    {
+      "num": 1388,
+      "title": "Đánh không tệ"
+    },
+    {
+      "num": 1389,
+      "title": "Chuẩn bị cho trận khép màn"
+    },
+    {
+      "num": 1390,
+      "title": "Đánh quá chính trực"
+    },
+    {
+      "num": 1391,
+      "title": "Trình độ đỉnh cao"
+    },
+    {
+      "num": 1392,
+      "title": "37 trận thắng liên tiếp"
+    },
+    {
+      "num": 1393,
+      "title": "Theo đuổi chiến thắng"
+    },
+    {
+      "num": 1394,
+      "title": "Cái gọi là tài năng"
+    },
+    {
+      "num": 1395,
+      "title": "Nắm quyền chủ động"
+    },
+    {
+      "num": 1396,
+      "title": "Kinh nghiệm vòng play-off"
+    },
+    {
+      "num": 1397,
+      "title": "Không còn lựa chọn khác"
+    },
+    {
+      "num": 1398,
+      "title": "Hiệu ứng trùng lặp"
+    },
+    {
+      "num": 1399,
+      "title": "Đến đây là hết sao?"
+    },
+    {
+      "num": 1400,
+      "title": "Bốn chương cuối cùng cũng xong, treo một chương đơn!"
+    },
+    {
+      "num": 1401,
+      "title": "Tất cả đã kết thúc"
+    },
+    {
+      "num": 1402,
+      "title": "Giải thưởng vòng đấu thường quy"
+    },
+    {
+      "num": 1403,
+      "title": "Quen thân quá mức"
+    },
+    {
+      "num": 1404,
+      "title": "Số đặc biệt vòng play-off"
+    },
+    {
+      "num": 1405,
+      "title": "Cái gọi là bù trừ cho nhau"
+    },
+    {
+      "num": 1406,
+      "title": "Trận đầu"
+    },
+    {
+      "num": 1407,
+      "title": "Ai nấy đều chuẩn bị"
+    },
+    {
+      "num": 1408,
+      "title": "Cách mỗi người chuẩn bị cho trận đấu"
+    },
+    {
+      "num": 1409,
+      "title": "Sự bảo vệ của đội"
+    },
+    {
+      "num": 1410,
+      "title": "Cấp 80!"
+    },
+    {
+      "num": 1411,
+      "title": "Phản kích"
+    },
+    {
+      "num": 1412,
+      "title": "Hoa cả mắt"
+    },
+    {
+      "num": 1413,
+      "title": "Cách nhỏ, cách lớn"
+    },
+    {
+      "num": 1414,
+      "title": "Vẫn còn chênh lệch"
+    },
+    {
+      "num": 1415,
+      "title": "Nhịp độ lắm lời"
+    },
+    {
+      "num": 1416,
+      "title": "Đại thần của Lam Vũ"
+    },
+    {
+      "num": 1417,
+      "title": "Cảm giác này"
+    },
+    {
+      "num": 1418,
+      "title": "Nanh vuốt cắn ngược"
+    },
+    {
+      "num": 1419,
+      "title": "Tính toán của Mạc Phàm"
+    },
+    {
+      "num": 1420,
+      "title": "Hành động nơi điểm mù"
+    },
+    {
+      "num": 1421,
+      "title": "Trận chiến trên cây"
+    },
+    {
+      "num": 1422,
+      "title": "Chênh lệch"
+    },
+    {
+      "num": 1423,
+      "title": "Kỹ thuật ra tay"
+    },
+    {
+      "num": 1424,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 1425,
+      "title": "Hạn chế"
+    },
+    {
+      "num": 1426,
+      "title": "Nhặt lấy sinh mệnh của ngươi"
+    },
+    {
+      "num": 1427,
+      "title": "Cảnh giới cuộc đời"
+    },
+    {
+      "num": 1428,
+      "title": "Áp lực như núi"
+    },
+    {
+      "num": 1429,
+      "title": "Sự cân bằng chao đảo"
+    },
+    {
+      "num": 1430,
+      "title": "Khảo sát bản đồ"
+    },
+    {
+      "num": 1431,
+      "title": "Trinh sát kiềm chế"
+    },
+    {
+      "num": 1432,
+      "title": "Truy kích"
+    },
+    {
+      "num": 1433,
+      "title": "Mồi hai mặt"
+    },
+    {
+      "num": 1434,
+      "title": "Một bước một kiếm một sát"
+    },
+    {
+      "num": 1435,
+      "title": "Viện trợ"
+    },
+    {
+      "num": 1436,
+      "title": "Vồ lên phản công"
+    },
+    {
+      "num": 1437,
+      "title": "Sách Khắc Tát Nhĩ quen thuộc"
+    },
+    {
+      "num": 1438,
+      "title": "Nỗ lực bằng mọi cách"
+    },
+    {
+      "num": 1439,
+      "title": "Giá trị của sự liều mạng"
+    },
+    {
+      "num": 1440,
+      "title": "Ý đồ ai cũng biết"
+    },
+    {
+      "num": 1441,
+      "title": "Cục diện đảo ngược"
+    },
+    {
+      "num": 1442,
+      "title": "Đổi quân tranh tiên"
+    },
+    {
+      "num": 1443,
+      "title": "Trị liệu ở hai đầu"
+    },
+    {
+      "num": 1444,
+      "title": "Chênh lệch thời gian trong tính toán"
+    },
+    {
+      "num": 1445,
+      "title": "Chiến thuật phát kẹo"
+    },
+    {
+      "num": 1446,
+      "title": "Đếm ngược"
+    },
+    {
+      "num": 1447,
+      "title": "Chiến thắng"
+    },
+    {
+      "num": 1448,
+      "title": "Hai đội bị loại"
+    },
+    {
+      "num": 1449,
+      "title": "Người ra sân đầu tiên của Lam Vũ"
+    },
+    {
+      "num": 1450,
+      "title": "Tùng Lâm Mê Vụ"
+    },
+    {
+      "num": 1451,
+      "title": "Trận chiến đầy hàm ý"
+    },
+    {
+      "num": 1452,
+      "title": "Cho chúng tôi xem cái này thôi à?"
+    },
+    {
+      "num": 1453,
+      "title": "Có một cái bẫy"
+    },
+    {
+      "num": 1454,
+      "title": "Bước ngoặt thần thánh không tài nào hiểu nổi"
+    },
+    {
+      "num": 1455,
+      "title": "Bào mòn"
+    },
+    {
+      "num": 1456,
+      "title": "Không thể chiều theo ý cậu"
+    },
+    {
+      "num": 1457,
+      "title": "Cao thủ chuyên nghiệp chơi lười"
+    },
+    {
+      "num": 1458,
+      "title": "Thật không dễ dàng"
+    },
+    {
+      "num": 1459,
+      "title": "Thập Lục Diệp"
+    },
+    {
+      "num": 1460,
+      "title": "Lối đánh kiểu pháo hoa"
+    },
+    {
+      "num": 1461,
+      "title": "Triệu hoán sư bày trận"
+    },
+    {
+      "num": 1462,
+      "title": "Lấy tĩnh chế động"
+    },
+    {
+      "num": 1463,
+      "title": "Xông phá vòng vây"
+    },
+    {
+      "num": 1464,
+      "title": "Gần như perfect"
+    },
+    {
+      "num": 1465,
+      "title": "Tính toán vị trí"
+    },
+    {
+      "num": 1466,
+      "title": "Kỳ tài Phương Duệ"
+    },
+    {
+      "num": 1467,
+      "title": "Mắt tôi rất tốt"
+    },
+    {
+      "num": 1468,
+      "title": "Khắc chế đánh lén"
+    },
+    {
+      "num": 1469,
+      "title": "Thái độ bỉ ổi"
+    },
+    {
+      "num": 1470,
+      "title": "Chẳng đánh nổi chiến thuật"
+    },
+    {
+      "num": 1471,
+      "title": "Cao minh hơn"
+    },
+    {
+      "num": 1472,
+      "title": "Sơ hở"
+    },
+    {
+      "num": 1473,
+      "title": "Phiền phức"
+    },
+    {
+      "num": 1474,
+      "title": "Phong sát"
+    },
+    {
+      "num": 1475,
+      "title": "Một tuyển thủ như thế nào"
+    },
+    {
+      "num": 1476,
+      "title": "Tô Mộc Tranh cứng rắn"
+    },
+    {
+      "num": 1477,
+      "title": "Cụ Phong Pháo"
+    },
+    {
+      "num": 1478,
+      "title": "Cơ hội hung hiểm"
+    },
+    {
+      "num": 1479,
+      "title": "Dũng cảm tiến về phía trước"
+    },
+    {
+      "num": 1480,
+      "title": "Lục Dã Phong Tung"
+    },
+    {
+      "num": 1481,
+      "title": "Thế công thuận gió"
+    },
+    {
+      "num": 1482,
+      "title": "Không đơn giản như vậy"
+    },
+    {
+      "num": 1483,
+      "title": "Chuyên gia gỡ bom"
+    },
+    {
+      "num": 1484,
+      "title": "Trục tâm tấn công"
+    },
+    {
+      "num": 1485,
+      "title": "Khí công trong gió"
+    },
+    {
+      "num": 1486,
+      "title": "Đánh vỡ"
+    },
+    {
+      "num": 1487,
+      "title": "Bóng chồng"
+    },
+    {
+      "num": 1488,
+      "title": "Đây chính là chiến thuật"
+    },
+    {
+      "num": 1489,
+      "title": "Chất thảo mãng của Hưng Hân"
+    },
+    {
+      "num": 1490,
+      "title": "Bất cứ lúc nào cũng không thể xem nhẹ"
+    },
+    {
+      "num": 1491,
+      "title": "Tổ hợp lưu manh mới"
+    },
+    {
+      "num": 1492,
+      "title": "Học theo"
+    },
+    {
+      "num": 1493,
+      "title": "Không thể dao động"
+    },
+    {
+      "num": 1494,
+      "title": "Giữ vững"
+    },
+    {
+      "num": 1495,
+      "title": "Hộ tống bảo vệ"
+    },
+    {
+      "num": 1496,
+      "title": "Không thể phá vỡ"
+    },
+    {
+      "num": 1497,
+      "title": "Cương Cân Thiết Cốt"
+    },
+    {
+      "num": 1498,
+      "title": "Bộ quần áo mới của hoàng đế"
+    },
+    {
+      "num": 1499,
+      "title": "Thông tin"
+    },
+    {
+      "num": 1500,
+      "title": "Trận đấu tâm điểm"
+    },
+    {
+      "num": 1501,
+      "title": "Nhượng bộ"
+    },
+    {
+      "num": 1502,
+      "title": "Trò trốn tìm trình độ cao"
+    },
+    {
+      "num": 1503,
+      "title": "Chọn vị trí nhanh hơn"
+    },
+    {
+      "num": 1504,
+      "title": "Muốn đỡ việc"
+    },
+    {
+      "num": 1505,
+      "title": "Theo đuổi của một người"
+    },
+    {
+      "num": 1506,
+      "title": "Chân Bách Hoa"
+    },
+    {
+      "num": 1507,
+      "title": "Mượn lực"
+    },
+    {
+      "num": 1508,
+      "title": "Bách Hoa điên cuồng"
+    },
+    {
+      "num": 1509,
+      "title": "Chạy trốn không phải mục đích"
+    },
+    {
+      "num": 1510,
+      "title": "Vân Thể Phong Thân"
+    },
+    {
+      "num": 1511,
+      "title": "Đồng điệu"
+    },
+    {
+      "num": 1512,
+      "title": "Trọng tài cũng thành trợ lực"
+    },
+    {
+      "num": 1513,
+      "title": "Anh hùng từ tuổi trẻ mà ra"
+    },
+    {
+      "num": 1514,
+      "title": "Hào sảng đầy cẩn thận"
+    },
+    {
+      "num": 1515,
+      "title": "Đánh mù"
+    },
+    {
+      "num": 1516,
+      "title": "Đội trưởng mười năm"
+    },
+    {
+      "num": 1517,
+      "title": "Phá dỡ"
+    },
+    {
+      "num": 1518,
+      "title": "Bản đồ bị phá hủy"
+    },
+    {
+      "num": 1519,
+      "title": "Nhất định phải hoàn thành"
+    },
+    {
+      "num": 1520,
+      "title": "Diễn xuất bỉ ổi"
+    },
+    {
+      "num": 1521,
+      "title": "Đối thủ mười năm lại gặp nhau"
+    },
+    {
+      "num": 1522,
+      "title": "Sự chuyển dịch của phong cách và khí chất"
+    },
+    {
+      "num": 1523,
+      "title": "Có rất nhiều thứ quen thuộc"
+    },
+    {
+      "num": 1524,
+      "title": "Cứ thế đứng bên vòng mai phục"
+    },
+    {
+      "num": 1525,
+      "title": "Luôn có khả năng mắc sai lầm"
+    },
+    {
+      "num": 1526,
+      "title": "Bước chân không ai chịu bước ra"
+    },
+    {
+      "num": 1527,
+      "title": "Một khoảnh khắc nối tiếp một khoảnh khắc"
+    },
+    {
+      "num": 1528,
+      "title": "Chỉ thiếu một bước mà mọi công sức đổ sông đổ bể"
+    },
+    {
+      "num": 1529,
+      "title": "Những kẻ cứng đầu đều không chịu thay đổi"
+    },
+    {
+      "num": 1530,
+      "title": "13 phút 32 giây mới bắt đầu ra tay"
+    },
+    {
+      "num": 1531,
+      "title": "Cảm giác áp bức đáng sợ và tính toán chính xác"
+    },
+    {
+      "num": 1532,
+      "title": "Sự kiên quyết của cả hai bên"
+    },
+    {
+      "num": 1533,
+      "title": "Địa hình khá có lợi"
+    },
+    {
+      "num": 1534,
+      "title": "Sự sụp đổ không thể tin nổi"
+    },
+    {
+      "num": 1535,
+      "title": "Tùy tiện cũng làm được"
+    },
+    {
+      "num": 1536,
+      "title": "Vòng tiếp theo"
+    },
+    {
+      "num": 1537,
+      "title": "Người bình thường đuổi theo bước chân thiên tài"
+    },
+    {
+      "num": 1538,
+      "title": "Lâm Kính Ngôn không thông minh"
+    },
+    {
+      "num": 1539,
+      "title": "Sự tiêu hao không thể né tránh"
+    },
+    {
+      "num": 1540,
+      "title": "Cách nhau một bước"
+    },
+    {
+      "num": 1541,
+      "title": "Tuyến hỏa lực bông tuyết"
+    },
+    {
+      "num": 1542,
+      "title": "Hai giây giết chết trận đấu"
+    },
+    {
+      "num": 1543,
+      "title": "Lúc trọng tài đưa ra phán quyết"
+    },
+    {
+      "num": 1544,
+      "title": "Cuộc đối đầu với chủ đề không đổi"
+    },
+    {
+      "num": 1545,
+      "title": "Rốt cuộc vẫn phải đối công phân thắng bại"
+    },
+    {
+      "num": 1546,
+      "title": "Lạc Nhật Sa Khâu"
+    },
+    {
+      "num": 1547,
+      "title": "Cồn cát di động"
+    },
+    {
+      "num": 1548,
+      "title": "Quen thuộc, trái lại càng khó đối phó"
+    },
+    {
+      "num": 1549,
+      "title": "Ứng đối, sơ suất"
+    },
+    {
+      "num": 1550,
+      "title": "Tính toán chắc chắn"
+    },
+    {
+      "num": 1551,
+      "title": "Những điều nếu như sau trận đấu"
+    },
+    {
+      "num": 1552,
+      "title": "Video mà ai cũng có"
+    },
+    {
+      "num": 1553,
+      "title": "Sự chuyển giao của thời đại"
+    },
+    {
+      "num": 1554,
+      "title": "Đoạn kết cho cuộc đối đầu mười năm"
+    },
+    {
+      "num": 1555,
+      "title": "Không có cơ hội nắm bắt"
+    },
+    {
+      "num": 1556,
+      "title": "Lấy một điểm phá toàn cục"
+    },
+    {
+      "num": 1557,
+      "title": "Dung nham nóng bỏng"
+    },
+    {
+      "num": 1558,
+      "title": "Ba mươi tuổi rồi!"
+    },
+    {
+      "num": 1559,
+      "title": "Dưới dung nham"
+    },
+    {
+      "num": 1560,
+      "title": "Không cần an ủi"
+    },
+    {
+      "num": 1561,
+      "title": "Cậu thắng rồi"
+    },
+    {
+      "num": 1562,
+      "title": "Cách thức và phương pháp"
+    },
+    {
+      "num": 1563,
+      "title": "Muộn rồi"
+    },
+    {
+      "num": 1564,
+      "title": "Ổn Định Pháo Giá"
+    },
+    {
+      "num": 1565,
+      "title": "Khoảng cách"
+    },
+    {
+      "num": 1566,
+      "title": "Củng cố lợi thế"
+    },
+    {
+      "num": 1567,
+      "title": "Giao tranh giữa kỹ năng và thao tác"
+    },
+    {
+      "num": 1568,
+      "title": "Cách di chuyển hoàn toàn không thể dự đoán"
+    },
+    {
+      "num": 1569,
+      "title": "Ai đã tài trợ sách tranh thì mau điền địa chỉ nhận hàng!"
+    },
+    {
+      "num": 1570,
+      "title": "Lối đánh cày xác suất"
+    },
+    {
+      "num": 1571,
+      "title": "Hy vọng cuối cùng"
+    },
+    {
+      "num": 1572,
+      "title": "Sự nhắm tới ngoài dự đoán"
+    },
+    {
+      "num": 1573,
+      "title": "Giằng co bên bờ dung nham"
+    },
+    {
+      "num": 1574,
+      "title": "Như lá cờ phấp phới"
+    },
+    {
+      "num": 1575,
+      "title": "Làm mới ngẫu nhiên"
+    },
+    {
+      "num": 1576,
+      "title": "Cuộc gặp tình cờ không ai ngờ tới"
+    },
+    {
+      "num": 1577,
+      "title": "Xin nghỉ một hôm"
+    },
+    {
+      "num": 1578,
+      "title": "Lựu đạn như nụ hoa sắp nở"
+    },
+    {
+      "num": 1579,
+      "title": "Bảo vệ tốt chính mình"
+    },
+    {
+      "num": 1580,
+      "title": "Món khai vị"
+    },
+    {
+      "num": 1581,
+      "title": "Dẫn dắt nhịp độ"
+    },
+    {
+      "num": 1582,
+      "title": "Thống kê thông tin kênh"
+    },
+    {
+      "num": 1583,
+      "title": "Bá Đồ mưu sâu tính kỹ"
+    },
+    {
+      "num": 1584,
+      "title": "Ánh hào quang ngày xưa"
+    },
+    {
+      "num": 1585,
+      "title": "Sự thẩm phán của mục sư"
+    },
+    {
+      "num": 1586,
+      "title": "Từ Trường Tuyến Quyển"
+    },
+    {
+      "num": 1587,
+      "title": "Không nên biểu hiện như vậy"
+    },
+    {
+      "num": 1588,
+      "title": "Cuộc phục kích bất lực"
+    },
+    {
+      "num": 1589,
+      "title": "Đẩy và lui"
+    },
+    {
+      "num": 1590,
+      "title": "Đổi vị"
+    },
+    {
+      "num": 1591,
+      "title": "Xả Mệnh Nhất Kích"
+    },
+    {
+      "num": 1592,
+      "title": "Lấy công thay thủ"
+    },
+    {
+      "num": 1593,
+      "title": "Ai sẽ phá vỡ thế bế tắc"
+    },
+    {
+      "num": 1594,
+      "title": "Như giấc mộng"
+    },
+    {
+      "num": 1595,
+      "title": "Con đường của mỗi người"
+    },
+    {
+      "num": 1596,
+      "title": "Phân tích thực tế"
+    },
+    {
+      "num": 1597,
+      "title": "Tạm biệt, Lâm Kính Ngôn"
+    },
+    {
+      "num": 1598,
+      "title": "Sóng gió khép lại"
+    },
+    {
+      "num": 1599,
+      "title": "Đại chiến thế giới có thể xảy ra"
+    },
+    {
+      "num": 1600,
+      "title": "Kẻ nhỏ lẻn vào sân"
+    },
+    {
+      "num": 1601,
+      "title": "Khát khao trong lòng"
+    },
+    {
+      "num": 1602,
+      "title": "Định thức thắng liên tiếp"
+    },
+    {
+      "num": 1603,
+      "title": "Ba phút trùng hợp"
+    },
+    {
+      "num": 1604,
+      "title": "Mạng lưới dệt thành từ cách chọn vị trí"
+    },
+    {
+      "num": 1605,
+      "title": "Dạng khiên nhợt nhạt"
+    },
+    {
+      "num": 1606,
+      "title": "Tiếng súng"
+    },
+    {
+      "num": 1607,
+      "title": "Lần nhân đôi cuối cùng"
+    },
+    {
+      "num": 1608,
+      "title": "Tuyệt vọng và hy vọng"
+    },
+    {
+      "num": 1609,
+      "title": "Mười năm Luân Hồi"
+    },
+    {
+      "num": 1610,
+      "title": "Người mạnh nhất Vinh Quang"
+    },
+    {
+      "num": 1611,
+      "title": "Sự giản dị hoa lệ"
+    },
+    {
+      "num": 1612,
+      "title": "Trao đổi"
+    },
+    {
+      "num": 1613,
+      "title": "Tấn công giành thế, tấn công mạnh"
+    },
+    {
+      "num": 1614,
+      "title": "Nắm giữ ưu thế"
+    },
+    {
+      "num": 1615,
+      "title": "Kẻ hồi máu"
+    },
+    {
+      "num": 1616,
+      "title": "Sự đáng sợ của tiền bối"
+    },
+    {
+      "num": 1617,
+      "title": "2014, chúc mừng năm mới!"
+    },
+    {
+      "num": 1618,
+      "title": "Sự trưởng thành của tuổi trẻ"
+    },
+    {
+      "num": 1619,
+      "title": "Tôi lấy chương lẻ cho đủ số"
+    },
+    {
+      "num": 1620,
+      "title": "Sự đáng sợ lặng lẽ không lộ vẻ"
+    },
+    {
+      "num": 1621,
+      "title": "Bài ca đội phó"
+    },
+    {
+      "num": 1622,
+      "title": "Thế trận tốt, thế trận không thể duy trì"
+    },
+    {
+      "num": 1623,
+      "title": "Còn một con mắt nữa"
+    },
+    {
+      "num": 1624,
+      "title": "Xa nhất và gần nhất"
+    },
+    {
+      "num": 1625,
+      "title": "Ăn thua bằng thao tác"
+    },
+    {
+      "num": 1626,
+      "title": "Mạnh mẽ thật sự"
+    },
+    {
+      "num": 1627,
+      "title": "Chiến thắng hoàn toàn xứng đáng"
+    },
+    {
+      "num": 1628,
+      "title": "Đi ngủ, treo chương riêng!"
+    },
+    {
+      "num": 1629,
+      "title": "Tin vào sức mạnh của tình yêu"
+    },
+    {
+      "num": 1630,
+      "title": "Đỗ Minh thi đấu vượt trình độ"
+    },
+    {
+      "num": 1631,
+      "title": "Mức lương không tương xứng"
+    },
+    {
+      "num": 1632,
+      "title": "Lần giới thiệu trang bìa thứ tư, đăng chương riêng trước đã"
+    },
+    {
+      "num": 1633,
+      "title": "Không nên chơi bỉ ổi trước mặt ta"
+    },
+    {
+      "num": 1634,
+      "title": "Chiêu nào cũng trúng"
+    },
+    {
+      "num": 1635,
+      "title": "Ngày cuối cùng nhân đôi!"
+    },
+    {
+      "num": 1636,
+      "title": "Tôi đã thấy bảng phiếu tháng"
+    },
+    {
+      "num": 1637,
+      "title": "Nhịp điệu quá thẳng thắn"
+    },
+    {
+      "num": 1638,
+      "title": "Bỏ qua thẳng thừng"
+    },
+    {
+      "num": 1639,
+      "title": "Cho tôi xem cái này thôi à?"
+    },
+    {
+      "num": 1640,
+      "title": "Không thể đánh bỉ ổi"
+    },
+    {
+      "num": 1641,
+      "title": "Rạng sáng, hoặc đã là buổi sáng rồi"
+    },
+    {
+      "num": 1642,
+      "title": "Bao cát một giây"
+    },
+    {
+      "num": 1643,
+      "title": "Sự bỉ ổi vĩnh hằng"
+    },
+    {
+      "num": 1644,
+      "title": "Trận đoàn đội mang tính lịch sử"
+    },
+    {
+      "num": 1645,
+      "title": "Điểm cao"
+    },
+    {
+      "num": 1646,
+      "title": "Nhà kho"
+    },
+    {
+      "num": 1647,
+      "title": "Dẫn trước rồi!"
+    },
+    {
+      "num": 1648,
+      "title": "Lấy một địch ba"
+    },
+    {
+      "num": 1649,
+      "title": "Màn kìm chân không thể tin nổi"
+    },
+    {
+      "num": 1650,
+      "title": "Cơ hội ngàn năm có một"
+    },
+    {
+      "num": 1651,
+      "title": "Tiến thoái đều khó"
+    },
+    {
+      "num": 1652,
+      "title": "Ngầu một chút thì chết à"
+    },
+    {
+      "num": 1653,
+      "title": "Tốc độ tay tàn nhẫn"
+    },
+    {
+      "num": 1654,
+      "title": "Bỏ sót người nghiêm trọng"
+    },
+    {
+      "num": 1655,
+      "title": "Không còn một mình nữa"
+    },
+    {
+      "num": 1656,
+      "title": "Không phải đỉnh nhất, nhưng là cực hạn"
+    },
+    {
+      "num": 1657,
+      "title": "Tồn tại vượt ngoài thường thức"
+    },
+    {
+      "num": 1658,
+      "title": "Khoảnh khắc đặt cược tất cả"
+    },
+    {
+      "num": 1659,
+      "title": "Trận chiến đan xen"
+    },
+    {
+      "num": 1660,
+      "title": "Điểm quyết định ngoài thế cân bằng"
+    },
+    {
+      "num": 1661,
+      "title": "Giữ chặt trị liệu kia"
+    },
+    {
+      "num": 1662,
+      "title": "Kiên trì tạo dựng cơ hội thắng"
+    },
+    {
+      "num": 1663,
+      "title": "Rào chắn không thể xuyên phá"
+    },
+    {
+      "num": 1664,
+      "title": "Màn trình diễn như thần và cách làm vụng về"
+    },
+    {
+      "num": 1665,
+      "title": "Vinh Quang thuộc về mọi người!"
+    },
+    {
+      "num": 1666,
+      "title": "Thắng cũng vui vẻ, thua cũng điềm tĩnh"
+    },
+    {
+      "num": 1667,
+      "title": "Chuyển hình, lại phong thần"
+    },
+    {
+      "num": 1668,
+      "title": "Xem lại trận đấu"
+    },
+    {
+      "num": 1669,
+      "title": "Nếu đời người rất dài"
+    },
+    {
+      "num": 1670,
+      "title": "Chúc mừng năm mới!"
+    },
+    {
+      "num": 1671,
+      "title": "Chức vô địch là của chúng ta"
+    },
+    {
+      "num": 1672,
+      "title": "Trận chiến cuối cùng"
+    },
+    {
+      "num": 1673,
+      "title": "Hiệp Lộ Tương Phùng"
+    },
+    {
+      "num": 1674,
+      "title": "Không thao tác, thì không có sơ hở"
+    },
+    {
+      "num": 1675,
+      "title": "Mưa núi thật sự ập tới, bỏ chạy thôi"
+    },
+    {
+      "num": 1676,
+      "title": "Quyền chủ động thật sự"
+    },
+    {
+      "num": 1677,
+      "title": "Lựa chọn cuối cùng"
+    },
+    {
+      "num": 1678,
+      "title": "Tư thế mạnh nhất của Nhất Diệp Chi Thu"
+    },
+    {
+      "num": 1679,
+      "title": "Ý thứ một nghìn sáu trăm bốn mươi sáu, rốt cuộc có ý đồ gì"
+    },
+    {
+      "num": 1680,
+      "title": "Cấp độ cao không thể lĩnh hội được"
+    },
+    {
+      "num": 1681,
+      "title": "Khoảng cách không thể vượt qua"
+    },
+    {
+      "num": 1682,
+      "title": "Sát khí tử chiến không đường lui"
+    },
+    {
+      "num": 1683,
+      "title": "Thắng thua trong mười giây"
+    },
+    {
+      "num": 1684,
+      "title": "Lựa chọn khó khăn về người ra sân"
+    },
+    {
+      "num": 1685,
+      "title": "Mọi người ngày lễ vui vẻ, tôi nghỉ một ngày"
+    },
+    {
+      "num": 1686,
+      "title": "Không còn đường lui"
+    },
+    {
+      "num": 1687,
+      "title": "Chiến thắng đáng sợ"
+    },
+    {
+      "num": 1688,
+      "title": "Kể cả vận may cũng không ở bên này"
+    },
+    {
+      "num": 1689,
+      "title": "Chướng ngại làm bia đỡ đạn"
+    },
+    {
+      "num": 1690,
+      "title": "Cố ý hay sai lầm"
+    },
+    {
+      "num": 1691,
+      "title": "Tư duy thật sự"
+    },
+    {
+      "num": 1692,
+      "title": "Năng lực kiểm soát cục diện"
+    },
+    {
+      "num": 1693,
+      "title": "Mới về nhà"
+    },
+    {
+      "num": 1694,
+      "title": "Vỏ bọc"
+    },
+    {
+      "num": 1695,
+      "title": "Tận dụng triệt để"
+    },
+    {
+      "num": 1696,
+      "title": "Quá thuận lợi cũng không phải chuyện tốt"
+    },
+    {
+      "num": 1697,
+      "title": "Tranh nhau lên sân trước"
+    },
+    {
+      "num": 1698,
+      "title": "3, ba phần trăm"
+    },
+    {
+      "num": 1699,
+      "title": "Đến đây là hết"
+    },
+    {
+      "num": 1700,
+      "title": "Vì chiến thắng"
+    },
+    {
+      "num": 1701,
+      "title": "Lữ Bạc Viễn đừng khóc"
+    },
+    {
+      "num": 1702,
+      "title": "Ai mạnh hơn"
+    },
+    {
+      "num": 1703,
+      "title": "Tất cả đều là bước đệm"
+    },
+    {
+      "num": 1704,
+      "title": "Tiếng la ó trên sân nhà"
+    },
+    {
+      "num": 1705,
+      "title": "Đầu trận không vội không chậm"
+    },
+    {
+      "num": 1706,
+      "title": "Thời cơ phản kích"
+    },
+    {
+      "num": 1707,
+      "title": "Tân binh ở đỉnh cao"
+    },
+    {
+      "num": 1708,
+      "title": "May mà không còn người tiếp theo"
+    },
+    {
+      "num": 1709,
+      "title": "Đội hình trận đoàn đội xông tới chức vô địch"
+    },
+    {
+      "num": 1710,
+      "title": "Là chúng ta"
+    },
+    {
+      "num": 1711,
+      "title": "Đến rồi, rút lui"
+    },
+    {
+      "num": 1712,
+      "title": "Gõ núi dọa hổ"
+    },
+    {
+      "num": 1713,
+      "title": "Cách dùng từ khi chỉ huy"
+    },
+    {
+      "num": 1714,
+      "title": "Ngắt Chiêu"
+    },
+    {
+      "num": 1715,
+      "title": "Cảm giác chênh lệch và tính bất ngờ"
+    },
+    {
+      "num": 1716,
+      "title": "Cách ứng phó đỉnh cao cấp chuyên nghiệp"
+    },
+    {
+      "num": 1717,
+      "title": "Tâm điểm của sự tàn khốc"
+    },
+    {
+      "num": 1718,
+      "title": "Ý đồ của Hưng Hân"
+    },
+    {
+      "num": 1719,
+      "title": "Vừa về nhà, nghỉ ngơi một chút"
+    },
+    {
+      "num": 1720,
+      "title": "Chương 1723:"
+    },
+    {
+      "num": 1721,
+      "title": "BOX-1 đích thực"
+    },
+    {
+      "num": 1722,
+      "title": "Người kém nhất"
+    },
+    {
+      "num": 1723,
+      "title": "Phản kích của kẻ yếu"
+    },
+    {
+      "num": 1724,
+      "title": "Anh Dũng Khiêu Dược"
+    },
+    {
+      "num": 1725,
+      "title": "Thay đổi thế cục"
+    },
+    {
+      "num": 1726,
+      "title": "Ánh sáng chiến sĩ như sao băng"
+    },
+    {
+      "num": 1727,
+      "title": "Khả năng cơ động"
+    },
+    {
+      "num": 1728,
+      "title": "Nổ súng cũng chưa chắc trúng"
+    },
+    {
+      "num": 1729,
+      "title": "Song Thương cùng phát"
+    },
+    {
+      "num": 1730,
+      "title": "Sự ngăn trở của trận quỷ"
+    },
+    {
+      "num": 1731,
+      "title": "Kỹ xảo cuối cùng sẽ tỏa sáng"
+    },
+    {
+      "num": 1732,
+      "title": "Ngã xuống trước một bước"
+    },
+    {
+      "num": 1733,
+      "title": "Chi tiết đơn giản"
+    },
+    {
+      "num": 1734,
+      "title": "Ném Cát của Bao Tử"
+    },
+    {
+      "num": 1735,
+      "title": "Lưu manh đến mức này"
+    },
+    {
+      "num": 1736,
+      "title": "Đỏ đen đan xen"
+    },
+    {
+      "num": 1737,
+      "title": "Sự ăn ý vô thức"
+    },
+    {
+      "num": 1738,
+      "title": "Biến hóa của chiêu thức cơ bản"
+    },
+    {
+      "num": 1739,
+      "title": "Trận quỷ trở về"
+    },
+    {
+      "num": 1740,
+      "title": "Kẻ ám sát"
+    },
+    {
+      "num": 1741,
+      "title": "Kéo một sợi tóc mà động cả thân thể"
+    },
+    {
+      "num": 1742,
+      "title": "Bài toán sinh tử"
+    },
+    {
+      "num": 1743,
+      "title": "Lần hỗ trợ cuối cùng"
+    },
+    {
+      "num": 1744,
+      "title": "Phần thưởng cho sự kiên trì"
+    },
+    {
+      "num": 1745,
+      "title": "Chủ động"
+    },
+    {
+      "num": 1746,
+      "title": "Bởi vì gần"
+    },
+    {
+      "num": 1747,
+      "title": "Cơ hội trong tấm sắt"
+    },
+    {
+      "num": 1748,
+      "title": "Đánh cả hai cùng lúc"
+    },
+    {
+      "num": 1749,
+      "title": "Tìm đường thất bại"
+    },
+    {
+      "num": 1750,
+      "title": "Máu ít chẳng đáng kể"
+    },
+    {
+      "num": 1751,
+      "title": "Mục tiêu càng nhiều, sát thương càng cao"
+    },
+    {
+      "num": 1752,
+      "title": "Kết quả không tốt lắm"
+    },
+    {
+      "num": 1753,
+      "title": "Đột phá"
+    },
+    {
+      "num": 1754,
+      "title": "Phối hợp khiên mù"
+    },
+    {
+      "num": 1755,
+      "title": "Thả diều theo đội"
+    },
+    {
+      "num": 1756,
+      "title": "Phối hợp kiểu giật dây"
+    },
+    {
+      "num": 1757,
+      "title": "Kiếm Ảnh Bộ không phân biệt nổi"
+    },
+    {
+      "num": 1758,
+      "title": "Trông cậy vào cậu đấy, cứ giao cho tôi"
+    },
+    {
+      "num": 1759,
+      "title": "Từng bước tiến lên"
+    },
+    {
+      "num": 1760,
+      "title": "Bổ đao siêu thần"
+    },
+    {
+      "num": 1761,
+      "title": "Họ là nhà vô địch"
+    },
+    {
+      "num": 1762,
+      "title": "May mắn gặp được anh"
+    },
+    {
+      "num": 1763,
+      "title": "Đối thủ mạnh nhất, người bạn tốt nhất"
+    },
+    {
+      "num": 1764,
+      "title": "Tôi là tuyển thủ chuyên nghiệp đấy"
+    }
+  ],
+  "slug": "toan_chuc_cao_thu",
+  "title": "Toàn Chức Cao Thủ",
+  "synopsis": "Diệp Tu từng là linh hồn của chiến đội Gia Thế, nhưng lại bị câu lạc bộ lạnh lùng xua đuổi và tước mất nhân vật Nhất Diệp Chi Thu từng gắn bó với mình. Không cam tâm rời bỏ Vinh Quang, anh bắt đầu lại từ con số không, tự tay xây dựng đội Hưng Hân và chiêu mộ những đồng đội tưởng như chẳng ai để ý. Từ những trận đấu trong game online đến sân khấu chuyên nghiệp khắc nghiệt, Diệp Tu dùng kinh nghiệm, chiến thuật và đôi tay vẫn chưa hề chậm lại để chứng minh mình chưa từng hết thời. Đây là hành trình trở lại đỉnh cao của một cao thủ toàn năng, vừa nhiệt huyết, hài hước, vừa đầy sức cuốn hút của thế giới eSports.",
+  "author": "Hồ Điệp Lam",
+  "coverColor": "#2f7a8c"
+}
