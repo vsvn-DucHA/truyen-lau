@@ -1,0 +1,3682 @@
+{
+  "totalChapters": 918,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Giàn thiêu rực lửa"
+    },
+    {
+      "num": 2,
+      "title": "Theo mình mà đến"
+    },
+    {
+      "num": 3,
+      "title": "Đêm khuya"
+    },
+    {
+      "num": 4,
+      "title": "Đôi mắt màu đỏ"
+    },
+    {
+      "num": 5,
+      "title": "Đột biến"
+    },
+    {
+      "num": 6,
+      "title": "Bất ngờ"
+    },
+    {
+      "num": 7,
+      "title": "Thu hoạch và cám dỗ"
+    },
+    {
+      "num": 8,
+      "title": "Alto"
+    },
+    {
+      "num": 9,
+      "title": "Khởi đầu gian nan"
+    },
+    {
+      "num": 10,
+      "title": "Hiệp hội nhạc sĩ"
+    },
+    {
+      "num": 11,
+      "title": "Phát hiện"
+    },
+    {
+      "num": 12,
+      "title": "Thùng vàng đầu tiên"
+    },
+    {
+      "num": 13,
+      "title": "Cuộc tập kích bất ngờ"
+    },
+    {
+      "num": 14,
+      "title": "Quyết tâm"
+    },
+    {
+      "num": 15,
+      "title": "Vì chính nghĩa"
+    },
+    {
+      "num": 16,
+      "title": "Trên phố"
+    },
+    {
+      "num": 17,
+      "title": "Chua chát"
+    },
+    {
+      "num": 18,
+      "title": "Người quen"
+    },
+    {
+      "num": 19,
+      "title": "Ép mình ghi nhớ"
+    },
+    {
+      "num": 20,
+      "title": "Thử giải đọc"
+    },
+    {
+      "num": 21,
+      "title": "Đàn clavecin"
+    },
+    {
+      "num": 22,
+      "title": "Quà cảm ơn"
+    },
+    {
+      "num": 23,
+      "title": "Bút ký của nữ phù thủy"
+    },
+    {
+      "num": 24,
+      "title": "Học đồ ma pháp"
+    },
+    {
+      "num": 25,
+      "title": "Ma pháp đầu tiên"
+    },
+    {
+      "num": 26,
+      "title": "Khởi đầu của cuộc sống “mới”"
+    },
+    {
+      "num": 27,
+      "title": "Công việc mới"
+    },
+    {
+      "num": 28,
+      "title": "Cống ngầm yên tĩnh"
+    },
+    {
+      "num": 29,
+      "title": "Thi thể quen thuộc"
+    },
+    {
+      "num": 30,
+      "title": "Ác ý phía sau"
+    },
+    {
+      "num": 31,
+      "title": "Biến đổi không tốt"
+    },
+    {
+      "num": 32,
+      "title": "Thủy quỷ đáng sợ"
+    },
+    {
+      "num": 33,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 34,
+      "title": "Phân tích chiếc nhẫn"
+    },
+    {
+      "num": 35,
+      "title": "Quát hỏi"
+    },
+    {
+      "num": 36,
+      "title": "Pielu"
+    },
+    {
+      "num": 37,
+      "title": "Lựa chọn nhạc cụ"
+    },
+    {
+      "num": 38,
+      "title": "Kỹ thuật ngón tay piano hiện đại"
+    },
+    {
+      "num": 39,
+      "title": "“Vị khách” ban đêm"
+    },
+    {
+      "num": 40,
+      "title": "Kẻ gõ cửa đêm khuya"
+    },
+    {
+      "num": 41,
+      "title": "Giới học đồ ma pháp"
+    },
+    {
+      "num": 42,
+      "title": "Cuộc tụ họp bí mật"
+    },
+    {
+      "num": 43,
+      "title": "\"Giáo sư\" đúng nghĩa"
+    },
+    {
+      "num": 44,
+      "title": "Kiến thức chính là tiền bạc"
+    },
+    {
+      "num": 45,
+      "title": "Phòng thí nghiệm ma pháp của Lucien"
+    },
+    {
+      "num": 46,
+      "title": "Sylvia"
+    },
+    {
+      "num": 47,
+      "title": "Victor đang nôn nóng"
+    },
+    {
+      "num": 48,
+      "title": "Hai tay chuẩn bị"
+    },
+    {
+      "num": 49,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 50,
+      "title": "Soạn nhạc"
+    },
+    {
+      "num": 51,
+      "title": "Tin tức"
+    },
+    {
+      "num": 52,
+      "title": "Tiếng thét của dơi"
+    },
+    {
+      "num": 53,
+      "title": "Bàn Tay Cộng Hưởng Của Giáo Sư"
+    },
+    {
+      "num": 54,
+      "title": "Hạ sát trong bình tĩnh"
+    },
+    {
+      "num": 55,
+      "title": "Tiếng nổ lớn giữa đêm khuya"
+    },
+    {
+      "num": 56,
+      "title": "Người gác đêm"
+    },
+    {
+      "num": 57,
+      "title": "Bóp chặt cổ họng của số phận"
+    },
+    {
+      "num": 58,
+      "title": "Đây là số phận"
+    },
+    {
+      "num": 59,
+      "title": "Xác định"
+    },
+    {
+      "num": 60,
+      "title": "Lucien mặc trang phục chỉnh tề"
+    },
+    {
+      "num": 61,
+      "title": "Tra xét"
+    },
+    {
+      "num": 62,
+      "title": "Rửa sạch hiềm nghi"
+    },
+    {
+      "num": 63,
+      "title": "Đại Sảnh Thánh Vịnh"
+    },
+    {
+      "num": 64,
+      "title": "Những đại nhân vật"
+    },
+    {
+      "num": 65,
+      "title": "Buổi hòa nhạc"
+    },
+    {
+      "num": 66,
+      "title": "Tiến dần"
+    },
+    {
+      "num": 67,
+      "title": "Người làm thay đổi âm nhạc"
+    },
+    {
+      "num": 68,
+      "title": "Ăn mừng và thu hoạch bất ngờ"
+    },
+    {
+      "num": 69,
+      "title": "Triệu hồi oán linh"
+    },
+    {
+      "num": 70,
+      "title": "Bình luận"
+    },
+    {
+      "num": 71,
+      "title": "Chuyện kỳ quái"
+    },
+    {
+      "num": 72,
+      "title": "Thư"
+    },
+    {
+      "num": 73,
+      "title": "Thông tin bất ngờ"
+    },
+    {
+      "num": 74,
+      "title": "Yêu cầu của Felice"
+    },
+    {
+      "num": 75,
+      "title": "Kết quả thăm dò"
+    },
+    {
+      "num": 76,
+      "title": "Từng chút một bộc lộ"
+    },
+    {
+      "num": 77,
+      "title": "Cung Latasha"
+    },
+    {
+      "num": 78,
+      "title": "Mạo hiểm"
+    },
+    {
+      "num": 79,
+      "title": "Linh Hồn Khóc Than"
+    },
+    {
+      "num": 80,
+      "title": "Ánh Trăng Và Ký Hiệu"
+    },
+    {
+      "num": 81,
+      "title": "Xác nhận"
+    },
+    {
+      "num": 82,
+      "title": "Thành thật"
+    },
+    {
+      "num": 83,
+      "title": "Đêm vũ hội"
+    },
+    {
+      "num": 84,
+      "title": "Hỗn loạn"
+    },
+    {
+      "num": 85,
+      "title": "Đột nhập"
+    },
+    {
+      "num": 86,
+      "title": "Cơ hội"
+    },
+    {
+      "num": 87,
+      "title": "Giết"
+    },
+    {
+      "num": 88,
+      "title": "Kết cục của kẻ phản bội"
+    },
+    {
+      "num": 89,
+      "title": "Cơn giận của người gác đêm"
+    },
+    {
+      "num": 90,
+      "title": "Ai cũng thích đi dạo ngắm trăng"
+    },
+    {
+      "num": 91,
+      "title": "An toàn"
+    },
+    {
+      "num": 92,
+      "title": "Lời tiên tri"
+    },
+    {
+      "num": 93,
+      "title": "Chuyển soạn"
+    },
+    {
+      "num": 94,
+      "title": "Trường kiếm kỵ sĩ"
+    },
+    {
+      "num": 95,
+      "title": "Tiệc sinh nhật của Felice"
+    },
+    {
+      "num": 96,
+      "title": "Dạ khúc nhỏ"
+    },
+    {
+      "num": 97,
+      "title": "Điệu G trưởng"
+    },
+    {
+      "num": 98,
+      "title": "Sức hút của màn trình diễn piano"
+    },
+    {
+      "num": 99,
+      "title": "Yêu cầu của Natasha"
+    },
+    {
+      "num": 100,
+      "title": "Lịch sử và văn tự"
+    },
+    {
+      "num": 101,
+      "title": "Chức nghiệp truyền kỳ"
+    },
+    {
+      "num": 102,
+      "title": "Cha của Sylvia"
+    },
+    {
+      "num": 103,
+      "title": "\"Nhà sử học\" Lucien"
+    },
+    {
+      "num": 104,
+      "title": "Vị khách ngơ ngác"
+    },
+    {
+      "num": 105,
+      "title": "Mê tỏa ma pháp"
+    },
+    {
+      "num": 106,
+      "title": "Giấc mơ âm nhạc"
+    },
+    {
+      "num": 107,
+      "title": "Danh sách tiết mục"
+    },
+    {
+      "num": 108,
+      "title": "Khởi động cho lễ hội âm nhạc"
+    },
+    {
+      "num": 109,
+      "title": "Khúc dạo đầu"
+    },
+    {
+      "num": 110,
+      "title": "Quá khứ và tương lai"
+    },
+    {
+      "num": 111,
+      "title": "Bắt đầu"
+    },
+    {
+      "num": 112,
+      "title": "Nghệ thuật chỉ huy"
+    },
+    {
+      "num": 113,
+      "title": "Độc tấu piano"
+    },
+    {
+      "num": 114,
+      "title": "Bi thương của mỗi người"
+    },
+    {
+      "num": 115,
+      "title": "Hạ màn"
+    },
+    {
+      "num": 116,
+      "title": "Lời chia tay sớm"
+    },
+    {
+      "num": 117,
+      "title": "Nghị viện Ma pháp"
+    },
+    {
+      "num": 118,
+      "title": "Kết thúc và bắt đầu"
+    },
+    {
+      "num": 119,
+      "title": "Mê tỏa mở ra"
+    },
+    {
+      "num": 120,
+      "title": "Tĩnh lặng"
+    },
+    {
+      "num": 121,
+      "title": "Vườn ma pháp"
+    },
+    {
+      "num": 122,
+      "title": "Vương Miện Mặt Trời"
+    },
+    {
+      "num": 123,
+      "title": "Xây dựng"
+    },
+    {
+      "num": 124,
+      "title": "Pháp sư Lucien"
+    },
+    {
+      "num": 125,
+      "title": "Mai phục"
+    },
+    {
+      "num": 126,
+      "title": "Ép buộc và dụ dỗ"
+    },
+    {
+      "num": 127,
+      "title": "Chính diện"
+    },
+    {
+      "num": 128,
+      "title": "Xuyên thấu"
+    },
+    {
+      "num": 129,
+      "title": "Phá vây"
+    },
+    {
+      "num": 130,
+      "title": "Tifftidis"
+    },
+    {
+      "num": 131,
+      "title": "Hợp sức"
+    },
+    {
+      "num": 132,
+      "title": "Bàn bạc và chuẩn bị"
+    },
+    {
+      "num": 133,
+      "title": "Chạm mặt"
+    },
+    {
+      "num": 134,
+      "title": "Nhẫn"
+    },
+    {
+      "num": 135,
+      "title": "Cuộc sống không nên chỉ có ma pháp (hết)"
+    },
+    {
+      "num": 136,
+      "title": "Quán Rượu Nanh Rồng"
+    },
+    {
+      "num": 137,
+      "title": "Những người lạ đồng hành"
+    },
+    {
+      "num": 138,
+      "title": "Trò hề trong đêm"
+    },
+    {
+      "num": 139,
+      "title": "Thư mời"
+    },
+    {
+      "num": 140,
+      "title": "Thị Trấn Sương Xám"
+    },
+    {
+      "num": 141,
+      "title": "Nam tước Habero"
+    },
+    {
+      "num": 142,
+      "title": "Quả quyết"
+    },
+    {
+      "num": 143,
+      "title": "Quái vật"
+    },
+    {
+      "num": 144,
+      "title": "Nghĩa địa đang cháy"
+    },
+    {
+      "num": 145,
+      "title": "Thí nghiệm của Hunt"
+    },
+    {
+      "num": 146,
+      "title": "Hậu quả cần thu dọn"
+    },
+    {
+      "num": 147,
+      "title": "Cổ bảo âm u"
+    },
+    {
+      "num": 148,
+      "title": "Giáo hội xác minh"
+    },
+    {
+      "num": 149,
+      "title": "Báo chí"
+    },
+    {
+      "num": 150,
+      "title": "Thư"
+    },
+    {
+      "num": 151,
+      "title": "Khúc dạo đầu của thịnh yến"
+    },
+    {
+      "num": 152,
+      "title": "Felipe nguy hiểm"
+    },
+    {
+      "num": 153,
+      "title": "Bàn Tay Tái Nhợt"
+    },
+    {
+      "num": 154,
+      "title": "Bữa tiệc chết chóc"
+    },
+    {
+      "num": 155,
+      "title": "Chiêu mộ"
+    },
+    {
+      "num": 156,
+      "title": "Mạnh mẽ"
+    },
+    {
+      "num": 157,
+      "title": "Học thuyết nhân thể sinh mệnh lực học"
+    },
+    {
+      "num": 158,
+      "title": "Tổng hợp nhân tạo"
+    },
+    {
+      "num": 159,
+      "title": "Sản vật"
+    },
+    {
+      "num": 160,
+      "title": "Thoát hiểm"
+    },
+    {
+      "num": 161,
+      "title": "Viên ngọc trên biển"
+    },
+    {
+      "num": 162,
+      "title": "Cơn ác mộng của Grace"
+    },
+    {
+      "num": 163,
+      "title": "Điều kiện"
+    },
+    {
+      "num": 164,
+      "title": "Thăm dò"
+    },
+    {
+      "num": 165,
+      "title": "Dụ đi"
+    },
+    {
+      "num": 166,
+      "title": "Sự u ám dưới vụ nổ"
+    },
+    {
+      "num": 167,
+      "title": "Tự tìm đường chết"
+    },
+    {
+      "num": 168,
+      "title": "Hoàn thành"
+    },
+    {
+      "num": 169,
+      "title": "Astar"
+    },
+    {
+      "num": 170,
+      "title": "Các học đồ"
+    },
+    {
+      "num": 171,
+      "title": "Chỉ dạy"
+    },
+    {
+      "num": 172,
+      "title": "Học tập mang lại tiến bộ"
+    },
+    {
+      "num": 173,
+      "title": "Các đại áo sư"
+    },
+    {
+      "num": 174,
+      "title": "Lên thuyền"
+    },
+    {
+      "num": 175,
+      "title": "Xuất phát"
+    },
+    {
+      "num": 176,
+      "title": "Trong cơn bão"
+    },
+    {
+      "num": 177,
+      "title": "Đá Sóng Biển"
+    },
+    {
+      "num": 178,
+      "title": "Pháp sư người cá"
+    },
+    {
+      "num": 179,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 180,
+      "title": "Sự cám dỗ của “ma quỷ”"
+    },
+    {
+      "num": 181,
+      "title": "Trang mới (Hết)"
+    },
+    {
+      "num": 182,
+      "title": "Lời hứa của Lazar"
+    },
+    {
+      "num": 183,
+      "title": "Dự định"
+    },
+    {
+      "num": 184,
+      "title": "Allinge"
+    },
+    {
+      "num": 185,
+      "title": "Ban Khảo Thí Học Đồ"
+    },
+    {
+      "num": 186,
+      "title": "Huy hiệu ma pháp"
+    },
+    {
+      "num": 187,
+      "title": "Chế tác luận văn"
+    },
+    {
+      "num": 188,
+      "title": "Kết quả thẩm định"
+    },
+    {
+      "num": 189,
+      "title": "Lựa chọn tạp chí"
+    },
+    {
+      "num": 190,
+      "title": "Xác định"
+    },
+    {
+      "num": 191,
+      "title": "Trường học ma pháp"
+    },
+    {
+      "num": 192,
+      "title": "Nhiệm vụ"
+    },
+    {
+      "num": 193,
+      "title": "Những cuốn sách đắt đỏ"
+    },
+    {
+      "num": 194,
+      "title": "Thế giới tốt đẹp"
+    },
+    {
+      "num": 195,
+      "title": "Răn đe"
+    },
+    {
+      "num": 196,
+      "title": "Gặp lại"
+    },
+    {
+      "num": 197,
+      "title": "Lần đầu gặp mặt"
+    },
+    {
+      "num": 198,
+      "title": "Nhị hoàn"
+    },
+    {
+      "num": 199,
+      "title": "Dòng chảy ngầm cuộn trào"
+    },
+    {
+      "num": 200,
+      "title": "Cảnh giác"
+    },
+    {
+      "num": 201,
+      "title": "Nhận Ra"
+    },
+    {
+      "num": 202,
+      "title": "Nhận thức bản thân"
+    },
+    {
+      "num": 203,
+      "title": "Nộp"
+    },
+    {
+      "num": 204,
+      "title": "Đánh giá"
+    },
+    {
+      "num": 205,
+      "title": "Chạy đôn chạy đáo"
+    },
+    {
+      "num": 206,
+      "title": "Kiên trì"
+    },
+    {
+      "num": 207,
+      "title": "Lời chia sẻ khi được quảng bá lớn"
+    },
+    {
+      "num": 208,
+      "title": "Lời mời"
+    },
+    {
+      "num": 209,
+      "title": "Hiểu lầm"
+    },
+    {
+      "num": 210,
+      "title": "Kinh tâm"
+    },
+    {
+      "num": 211,
+      "title": "Ai là Lucien?Evans?X"
+    },
+    {
+      "num": 212,
+      "title": "Khởi đầu mới của lĩnh vực ma pháp nguyên tố"
+    },
+    {
+      "num": 213,
+      "title": "Đánh giá lại"
+    },
+    {
+      "num": 214,
+      "title": "Tranh luận"
+    },
+    {
+      "num": 215,
+      "title": "Trẻ nhất trong lịch sử"
+    },
+    {
+      "num": 216,
+      "title": "Nhẫn Vương Miện Holm"
+    },
+    {
+      "num": 217,
+      "title": "Nhiệm vụ tiếp theo"
+    },
+    {
+      "num": 218,
+      "title": "Tình cờ gặp"
+    },
+    {
+      "num": 219,
+      "title": "Kho bán vị diện"
+    },
+    {
+      "num": 220,
+      "title": "Nhóm thí nghiệm của Lucien"
+    },
+    {
+      "num": 221,
+      "title": "Mỗi người một toan tính"
+    },
+    {
+      "num": 222,
+      "title": "Ngáng chân lẫn nhau"
+    },
+    {
+      "num": 223,
+      "title": "Nguyện vọng của Lucien"
+    },
+    {
+      "num": 224,
+      "title": "Biến hóa đột ngột"
+    },
+    {
+      "num": 225,
+      "title": "Đánh bừa lại trúng đích"
+    },
+    {
+      "num": 226,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 227,
+      "title": "Phản ứng"
+    },
+    {
+      "num": 228,
+      "title": "Sóng nước"
+    },
+    {
+      "num": 229,
+      "title": "Sóng Lớn"
+    },
+    {
+      "num": 230,
+      "title": "Chấn động"
+    },
+    {
+      "num": 231,
+      "title": "Mật đàm"
+    },
+    {
+      "num": 232,
+      "title": "Mở màn"
+    },
+    {
+      "num": 233,
+      "title": "Tại sao"
+    },
+    {
+      "num": 234,
+      "title": "Ma quỷ, ma quỷ thật sự!"
+    },
+    {
+      "num": 235,
+      "title": "Hành động"
+    },
+    {
+      "num": 236,
+      "title": "Cú sốc"
+    },
+    {
+      "num": 237,
+      "title": "Ma pháp mới của Lucien"
+    },
+    {
+      "num": 238,
+      "title": "Hai Bên Đại Lục"
+    },
+    {
+      "num": 239,
+      "title": "Đối tác"
+    },
+    {
+      "num": 240,
+      "title": "Tinh linh lại đến thăm"
+    },
+    {
+      "num": 241,
+      "title": "Thiện cảm của tinh linh"
+    },
+    {
+      "num": 242,
+      "title": "Miễn cưỡng"
+    },
+    {
+      "num": 243,
+      "title": "Người Bạn Của Thiên Nhiên Lucien"
+    },
+    {
+      "num": 244,
+      "title": "Bay lượn"
+    },
+    {
+      "num": 245,
+      "title": "Nhiệm vụ đơn giản"
+    },
+    {
+      "num": 246,
+      "title": "Ngài Evans"
+    },
+    {
+      "num": 247,
+      "title": "Lâu Đài Bertrand"
+    },
+    {
+      "num": 248,
+      "title": "Sảnh học đồ"
+    },
+    {
+      "num": 249,
+      "title": "Vặn vẹo"
+    },
+    {
+      "num": 250,
+      "title": "Nghi thức cổ xưa"
+    },
+    {
+      "num": 251,
+      "title": "Chậu lửa"
+    },
+    {
+      "num": 252,
+      "title": "Phá hủy gian nan"
+    },
+    {
+      "num": 253,
+      "title": "Căm hận"
+    },
+    {
+      "num": 254,
+      "title": "Sau lưng"
+    },
+    {
+      "num": 255,
+      "title": "Khảo chứng"
+    },
+    {
+      "num": 256,
+      "title": "Hành trình lần nữa (hết)"
+    },
+    {
+      "num": 257,
+      "title": "Vùng Đất Lưu Vong Phương Đông"
+    },
+    {
+      "num": 258,
+      "title": "Giới thiệu “tốt”"
+    },
+    {
+      "num": 259,
+      "title": "Thiếu gia Warren"
+    },
+    {
+      "num": 260,
+      "title": "Đề nghị của Leo"
+    },
+    {
+      "num": 261,
+      "title": "Thân phận mới"
+    },
+    {
+      "num": 262,
+      "title": "Diệt khẩu"
+    },
+    {
+      "num": 263,
+      "title": "“Thu dọn tàn cuộc”"
+    },
+    {
+      "num": 264,
+      "title": "Trừ bỏ hậu họa"
+    },
+    {
+      "num": 265,
+      "title": "Tiến vào"
+    },
+    {
+      "num": 266,
+      "title": "Nhà giàu mới nổi"
+    },
+    {
+      "num": 267,
+      "title": "Cuộc săn mùa đông"
+    },
+    {
+      "num": 268,
+      "title": "Phát triển"
+    },
+    {
+      "num": 269,
+      "title": "Phát hiện của Leo"
+    },
+    {
+      "num": 270,
+      "title": "Mưu tính"
+    },
+    {
+      "num": 271,
+      "title": "Kế hoạch không theo kịp biến hóa"
+    },
+    {
+      "num": 272,
+      "title": "Bá tước Witt già yếu"
+    },
+    {
+      "num": 273,
+      "title": "Dưới màn đêm"
+    },
+    {
+      "num": 274,
+      "title": "“Giết” trong chớp mắt"
+    },
+    {
+      "num": 275,
+      "title": "Ai cũng là “diễn viên” giỏi"
+    },
+    {
+      "num": 276,
+      "title": "Vết nứt"
+    },
+    {
+      "num": 277,
+      "title": "Cuộc gặp gỡ “bất ngờ”"
+    },
+    {
+      "num": 278,
+      "title": "Lời dặn dò của Rhine"
+    },
+    {
+      "num": 279,
+      "title": "Tăng lên"
+    },
+    {
+      "num": 280,
+      "title": "Gặp gỡ bất ngờ"
+    },
+    {
+      "num": 281,
+      "title": "Phát hiện"
+    },
+    {
+      "num": 282,
+      "title": "Lễ hội âm nhạc bị bỏ lỡ"
+    },
+    {
+      "num": 283,
+      "title": "Alto đã lâu không gặp"
+    },
+    {
+      "num": 284,
+      "title": "Chào mừng trở về"
+    },
+    {
+      "num": 285,
+      "title": "Nhạc sĩ thiên tài lại xuất hiện"
+    },
+    {
+      "num": 286,
+      "title": "Sự thay đổi địa vị"
+    },
+    {
+      "num": 287,
+      "title": "Một người hâm mộ"
+    },
+    {
+      "num": 288,
+      "title": "Gặp mặt"
+    },
+    {
+      "num": 289,
+      "title": "Thử dò xét"
+    },
+    {
+      "num": 290,
+      "title": "Mượn thế mà đi"
+    },
+    {
+      "num": 291,
+      "title": "Sắp hoàn thành"
+    },
+    {
+      "num": 292,
+      "title": "Muôn người dõi theo"
+    },
+    {
+      "num": 293,
+      "title": "Ánh trăng chiếu lên trái tim"
+    },
+    {
+      "num": 294,
+      "title": "Trình diễn piano cấp bậc đại sư"
+    },
+    {
+      "num": 295,
+      "title": "Nhớ nhung"
+    },
+    {
+      "num": 296,
+      "title": "Tiếng vang và mong đợi"
+    },
+    {
+      "num": 297,
+      "title": "Huy hoàng"
+    },
+    {
+      "num": 298,
+      "title": "Dẫn dụ"
+    },
+    {
+      "num": 299,
+      "title": "Gã hề phẫn nộ"
+    },
+    {
+      "num": 300,
+      "title": "Người dẫn đường thứ bốn mươi bốn"
+    },
+    {
+      "num": 301,
+      "title": "Hành động của Thằng Hề"
+    },
+    {
+      "num": 302,
+      "title": "Nụ cười cuối cùng"
+    },
+    {
+      "num": 303,
+      "title": "Công chúa “đau buồn”"
+    },
+    {
+      "num": 304,
+      "title": "Hắn"
+    },
+    {
+      "num": 305,
+      "title": "Khúc bi ca của người gác đêm"
+    },
+    {
+      "num": 306,
+      "title": "Một mục đích khác"
+    },
+    {
+      "num": 307,
+      "title": "Cáo phó"
+    },
+    {
+      "num": 308,
+      "title": "Nỗi buồn của một thành phố"
+    },
+    {
+      "num": 309,
+      "title": "Tang lễ của nhạc sĩ"
+    },
+    {
+      "num": 310,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 311,
+      "title": "Lucien không tự nhiên"
+    },
+    {
+      "num": 312,
+      "title": "Dãy Núi Hắc Ám"
+    },
+    {
+      "num": 313,
+      "title": "Cầm tù"
+    },
+    {
+      "num": 314,
+      "title": "Thử nghiệm"
+    },
+    {
+      "num": 315,
+      "title": "Mạo hiểm giả"
+    },
+    {
+      "num": 316,
+      "title": "Quy luật ngày thí nghiệm"
+    },
+    {
+      "num": 317,
+      "title": "Dựng hình tượng"
+    },
+    {
+      "num": 318,
+      "title": "Hành động"
+    },
+    {
+      "num": 319,
+      "title": "Tàn nhẫn"
+    },
+    {
+      "num": 320,
+      "title": "Phòng năng lượng"
+    },
+    {
+      "num": 321,
+      "title": "Pháp sư hiện đại đối đầu ma tượng cổ đại"
+    },
+    {
+      "num": 322,
+      "title": "Mụ phù thủy già"
+    },
+    {
+      "num": 323,
+      "title": "Tự làm tự chịu"
+    },
+    {
+      "num": 324,
+      "title": "Thay đổi đáng kinh ngạc"
+    },
+    {
+      "num": 325,
+      "title": "Nguyên do (Hết phần này)"
+    },
+    {
+      "num": 326,
+      "title": "Quyết định"
+    },
+    {
+      "num": 327,
+      "title": "“Nghi thức” đơn giản"
+    },
+    {
+      "num": 328,
+      "title": "Các bạn học"
+    },
+    {
+      "num": 329,
+      "title": "Phương hướng"
+    },
+    {
+      "num": 330,
+      "title": "Câu hỏi của Fernando"
+    },
+    {
+      "num": 331,
+      "title": "Cảm ơn"
+    },
+    {
+      "num": 332,
+      "title": "Phe khai minh"
+    },
+    {
+      "num": 333,
+      "title": "Lừa kinh phí"
+    },
+    {
+      "num": 334,
+      "title": "Thuyết phục"
+    },
+    {
+      "num": 335,
+      "title": "Trợ thủ"
+    },
+    {
+      "num": 336,
+      "title": "Đánh giá luận văn"
+    },
+    {
+      "num": 337,
+      "title": "Cuộc ghé thăm của Drummond"
+    },
+    {
+      "num": 338,
+      "title": "Thí nghiệm đi sâu"
+    },
+    {
+      "num": 339,
+      "title": "Kịch liệt"
+    },
+    {
+      "num": 340,
+      "title": "Khởi đầu"
+    },
+    {
+      "num": 341,
+      "title": "Vòng nguyệt quế và thế giới"
+    },
+    {
+      "num": 342,
+      "title": "Giả thiết"
+    },
+    {
+      "num": 343,
+      "title": "Phê duyệt"
+    },
+    {
+      "num": 344,
+      "title": "《Áo Thuật》 kỳ mới"
+    },
+    {
+      "num": 345,
+      "title": "Sắp xếp"
+    },
+    {
+      "num": 346,
+      "title": "Cú sốc"
+    },
+    {
+      "num": 347,
+      "title": "Lờ đi"
+    },
+    {
+      "num": 348,
+      "title": "Quy định"
+    },
+    {
+      "num": 349,
+      "title": "Mọi thứ đã sẵn sàng"
+    },
+    {
+      "num": 350,
+      "title": "Một loại hạt mới"
+    },
+    {
+      "num": 351,
+      "title": "Phạm vi nhỏ"
+    },
+    {
+      "num": 352,
+      "title": "Ngài ủy viên"
+    },
+    {
+      "num": 353,
+      "title": "Chân lý"
+    },
+    {
+      "num": 354,
+      "title": "Xung đột"
+    },
+    {
+      "num": 355,
+      "title": "Lời nhắn"
+    },
+    {
+      "num": 356,
+      "title": "Lời đề từ"
+    },
+    {
+      "num": 357,
+      "title": "Hai văn kiện và hai huy hiệu"
+    },
+    {
+      "num": 358,
+      "title": "“Xếp hạng”"
+    },
+    {
+      "num": 359,
+      "title": "Sự việc bắt đầu"
+    },
+    {
+      "num": 360,
+      "title": "Điều tra"
+    },
+    {
+      "num": 361,
+      "title": "Ma pháp mới"
+    },
+    {
+      "num": 362,
+      "title": "Bảo vệ"
+    },
+    {
+      "num": 363,
+      "title": "Biến hóa"
+    },
+    {
+      "num": 364,
+      "title": "Liên hoàn"
+    },
+    {
+      "num": 365,
+      "title": "Rượu đắng tự ủ"
+    },
+    {
+      "num": 366,
+      "title": "Sóng gió"
+    },
+    {
+      "num": 367,
+      "title": "Những quý tộc phiền não"
+    },
+    {
+      "num": 368,
+      "title": "Mưu tính của Lucien"
+    },
+    {
+      "num": 369,
+      "title": "Chiếc nhẫn mạnh mẽ"
+    },
+    {
+      "num": 370,
+      "title": "Khẩn cấp"
+    },
+    {
+      "num": 371,
+      "title": "Kế hoạch của Rhine"
+    },
+    {
+      "num": 372,
+      "title": "Tin tốt"
+    },
+    {
+      "num": 373,
+      "title": "Lời chúc của nữ yêu"
+    },
+    {
+      "num": 374,
+      "title": "Kẻ vô tích"
+    },
+    {
+      "num": 375,
+      "title": "Bí mật"
+    },
+    {
+      "num": 376,
+      "title": "Huân chương"
+    },
+    {
+      "num": 377,
+      "title": "Bi phẫn"
+    },
+    {
+      "num": 378,
+      "title": "Văn minh thất lạc"
+    },
+    {
+      "num": 379,
+      "title": "Cao Nguyên Hắc Dạ"
+    },
+    {
+      "num": 380,
+      "title": "“Giáng lâm”"
+    },
+    {
+      "num": 381,
+      "title": "“Thần Hơi Nước”"
+    },
+    {
+      "num": 382,
+      "title": "Mộng ảo"
+    },
+    {
+      "num": 383,
+      "title": "Bá tước Vlad"
+    },
+    {
+      "num": 384,
+      "title": "Kỳ chiêu"
+    },
+    {
+      "num": 385,
+      "title": "Mặt nạ biến hình"
+    },
+    {
+      "num": 386,
+      "title": "Hội trưởng lão huyết tộc"
+    },
+    {
+      "num": 387,
+      "title": "Thận trọng từng bước"
+    },
+    {
+      "num": 388,
+      "title": "Cánh Cổng Thánh Giả"
+    },
+    {
+      "num": 389,
+      "title": "Áp lực khủng khiếp"
+    },
+    {
+      "num": 390,
+      "title": "Finks"
+    },
+    {
+      "num": 391,
+      "title": "Khế ước ma quỷ"
+    },
+    {
+      "num": 392,
+      "title": "Tham lam"
+    },
+    {
+      "num": 393,
+      "title": "Borak “tái sinh”"
+    },
+    {
+      "num": 394,
+      "title": "Những nhân vật muôn hình muôn vẻ"
+    },
+    {
+      "num": 395,
+      "title": "Mỗi người một tính toán"
+    },
+    {
+      "num": 396,
+      "title": "Tề tụ"
+    },
+    {
+      "num": 397,
+      "title": "Bước vào"
+    },
+    {
+      "num": 398,
+      "title": "Biến hóa kỳ dị"
+    },
+    {
+      "num": 399,
+      "title": "Sự thay đổi của Sophia"
+    },
+    {
+      "num": 400,
+      "title": "Chỉ trích"
+    },
+    {
+      "num": 401,
+      "title": "Biến hóa liên tiếp"
+    },
+    {
+      "num": 402,
+      "title": "“Nguyên nhân”"
+    },
+    {
+      "num": 403,
+      "title": "Ba tiếng thở dài"
+    },
+    {
+      "num": 404,
+      "title": "Kinh ngạc"
+    },
+    {
+      "num": 405,
+      "title": "Sophia lòng dạ độc ác, ra tay tàn nhẫn"
+    },
+    {
+      "num": 406,
+      "title": "Chỗ dựa sụp đổ"
+    },
+    {
+      "num": 407,
+      "title": "Cơ hội chỉ dành cho người có chuẩn bị"
+    },
+    {
+      "num": 408,
+      "title": "“Bí mật” của Thanos"
+    },
+    {
+      "num": 409,
+      "title": "“Trợ thủ” thí nghiệm"
+    },
+    {
+      "num": 410,
+      "title": "Rudolf II"
+    },
+    {
+      "num": 411,
+      "title": "Dư âm còn lại"
+    },
+    {
+      "num": 412,
+      "title": "Tập kích bất ngờ"
+    },
+    {
+      "num": 413,
+      "title": "Mê cung kỳ quái"
+    },
+    {
+      "num": 414,
+      "title": "Người có thể tin cậy"
+    },
+    {
+      "num": 415,
+      "title": "Lâu đài cổ đèn đuốc huy hoàng"
+    },
+    {
+      "num": 416,
+      "title": "Trăng đỏ thẫm"
+    },
+    {
+      "num": 417,
+      "title": "Cuộc tìm kiếm sắp trở nên điên cuồng"
+    },
+    {
+      "num": 418,
+      "title": "Kết quả vừa tốt vừa xấu"
+    },
+    {
+      "num": 419,
+      "title": "Tiếng gầm của Fernando"
+    },
+    {
+      "num": 420,
+      "title": "Phân kỳ"
+    },
+    {
+      "num": 421,
+      "title": "“Dùng điện an toàn”"
+    },
+    {
+      "num": 422,
+      "title": "Sự kiên trì và kỳ vọng của Levsky"
+    },
+    {
+      "num": 423,
+      "title": "Lời nhận xét thẩm định đầu tiên do Lucien viết"
+    },
+    {
+      "num": 424,
+      "title": "Cảm ơn ngài"
+    },
+    {
+      "num": 425,
+      "title": "Lucien gầm thét"
+    },
+    {
+      "num": 426,
+      "title": "Sự khẳng định đến muộn"
+    },
+    {
+      "num": 427,
+      "title": "Tạp chí mới"
+    },
+    {
+      "num": 428,
+      "title": "Lời khen hiếm hoi"
+    },
+    {
+      "num": 429,
+      "title": "《Tự nhiên》 phát hành"
+    },
+    {
+      "num": 430,
+      "title": "Cảm giác của người thầy"
+    },
+    {
+      "num": 431,
+      "title": "Tranh cãi gay gắt"
+    },
+    {
+      "num": 432,
+      "title": "Chương 432"
+    },
+    {
+      "num": 433,
+      "title": "Phản ứng các phía"
+    },
+    {
+      "num": 434,
+      "title": "Thay đổi và kế hoạch"
+    },
+    {
+      "num": 435,
+      "title": "Kế hoạch trọn gói của Lucien"
+    },
+    {
+      "num": 436,
+      "title": "Khởi đầu cuộc chiến tranh luận"
+    },
+    {
+      "num": 437,
+      "title": "Thai nghén"
+    },
+    {
+      "num": 438,
+      "title": "Dòng chảy ngầm"
+    },
+    {
+      "num": 439,
+      "title": "Phần treo thưởng thứ hai"
+    },
+    {
+      "num": 440,
+      "title": "Quan điểm gợi mở"
+    },
+    {
+      "num": 441,
+      "title": "Thẩm hạch và bị thẩm hạch"
+    },
+    {
+      "num": 442,
+      "title": "Sóng gió"
+    },
+    {
+      "num": 443,
+      "title": "Phòng vệ quá khích"
+    },
+    {
+      "num": 444,
+      "title": "Đồng hương gặp đồng hương"
+    },
+    {
+      "num": 445,
+      "title": "Tránh hại tìm lợi"
+    },
+    {
+      "num": 446,
+      "title": "Truyền kỳ"
+    },
+    {
+      "num": 447,
+      "title": "Kết quả thẩm vấn"
+    },
+    {
+      "num": 448,
+      "title": "Âm Thanh Áo Bí"
+    },
+    {
+      "num": 449,
+      "title": "Sự Thật Của Thế Giới"
+    },
+    {
+      "num": 450,
+      "title": "Allinge điểm tin một tuần"
+    },
+    {
+      "num": 451,
+      "title": "Thí nghiệm của mỗi người"
+    },
+    {
+      "num": 452,
+      "title": "Thay đổi bản chất"
+    },
+    {
+      "num": 453,
+      "title": "Hai thế hệ trước sau"
+    },
+    {
+      "num": 454,
+      "title": "Cú sốc"
+    },
+    {
+      "num": 455,
+      "title": "Hả hê trước tai họa của người khác"
+    },
+    {
+      "num": 456,
+      "title": "Tạo vật và hủy diệt"
+    },
+    {
+      "num": 457,
+      "title": "“Chó điên”"
+    },
+    {
+      "num": 458,
+      "title": "Trái tim tín ngưỡng"
+    },
+    {
+      "num": 459,
+      "title": "Sự khác thường của giáo hoàng"
+    },
+    {
+      "num": 460,
+      "title": "Hỗn loạn bắt đầu"
+    },
+    {
+      "num": 461,
+      "title": "Tháp ma pháp của Lucien"
+    },
+    {
+      "num": 462,
+      "title": "Ký sự ra khỏi Cao Nguyên Hắc Dạ"
+    },
+    {
+      "num": 463,
+      "title": "Sao Mai"
+    },
+    {
+      "num": 464,
+      "title": "Đại ma vương Lucien"
+    },
+    {
+      "num": 465,
+      "title": "Thế giới mới"
+    },
+    {
+      "num": 466,
+      "title": "Sau màn"
+    },
+    {
+      "num": 467,
+      "title": "Hội Cầu Nguyện Bí Mật"
+    },
+    {
+      "num": 468,
+      "title": "Khách đến"
+    },
+    {
+      "num": 469,
+      "title": "“Triết gia” thần bí"
+    },
+    {
+      "num": 470,
+      "title": "“Tranh luận thần học”"
+    },
+    {
+      "num": 471,
+      "title": "Thật sao? Đấu khẩu vô song"
+    },
+    {
+      "num": 472,
+      "title": "“Hôm nay mới biết ta không phải ta”"
+    },
+    {
+      "num": 473,
+      "title": "Phỏng đoán và “thí nghiệm”"
+    },
+    {
+      "num": 474,
+      "title": "Kẻ tung người hứng"
+    },
+    {
+      "num": 475,
+      "title": "Năng lực huyết mạch"
+    },
+    {
+      "num": 476,
+      "title": "“Trời và người cảm ứng nhau”"
+    },
+    {
+      "num": 477,
+      "title": "Hạt giống linh tính"
+    },
+    {
+      "num": 478,
+      "title": "Thánh huy của Lucien"
+    },
+    {
+      "num": 479,
+      "title": "Gặp mặt mà chẳng nhận ra nhau"
+    },
+    {
+      "num": 480,
+      "title": "Nơi tốt"
+    },
+    {
+      "num": 481,
+      "title": "“Việc tốt” lắm gian nan"
+    },
+    {
+      "num": 482,
+      "title": "Cuộc gặp gỡ kỳ lạ"
+    },
+    {
+      "num": 483,
+      "title": "Chuyển sáng thành tối"
+    },
+    {
+      "num": 484,
+      "title": "Ai đứng sau lưng"
+    },
+    {
+      "num": 485,
+      "title": "Biến cố đêm khuya"
+    },
+    {
+      "num": 486,
+      "title": "Bị cuốn vào"
+    },
+    {
+      "num": 487,
+      "title": "Chủ động"
+    },
+    {
+      "num": 488,
+      "title": "Lên xuống thất thường"
+    },
+    {
+      "num": 489,
+      "title": "Lên xuống thất thường"
+    },
+    {
+      "num": 490,
+      "title": "Chưa yên"
+    },
+    {
+      "num": 491,
+      "title": "Gặp phải"
+    },
+    {
+      "num": 492,
+      "title": "Kẻ điên"
+    },
+    {
+      "num": 493,
+      "title": "Người tiên phong"
+    },
+    {
+      "num": 494,
+      "title": "Đại hiền giả"
+    },
+    {
+      "num": 495,
+      "title": "Hiểm"
+    },
+    {
+      "num": 496,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 497,
+      "title": "Nhẫn Congus"
+    },
+    {
+      "num": 498,
+      "title": "Thời không"
+    },
+    {
+      "num": 499,
+      "title": "Hình mẫu sơ khai của ma pháp"
+    },
+    {
+      "num": 500,
+      "title": "“Muốn gì được nấy”"
+    },
+    {
+      "num": 501,
+      "title": "“Nhẹ nhàng”"
+    },
+    {
+      "num": 502,
+      "title": "Lằn ranh sinh tử"
+    },
+    {
+      "num": 503,
+      "title": "Lên sân khấu"
+    },
+    {
+      "num": 504,
+      "title": "“Thợ săn”"
+    },
+    {
+      "num": 505,
+      "title": "Mặt trời mọc"
+    },
+    {
+      "num": 506,
+      "title": "Gầm gừ"
+    },
+    {
+      "num": 507,
+      "title": "Cách tìm người kiểu mới"
+    },
+    {
+      "num": 508,
+      "title": "Biến động tháng nóng"
+    },
+    {
+      "num": 509,
+      "title": "Nhân tuyển"
+    },
+    {
+      "num": 510,
+      "title": "Kết quả"
+    },
+    {
+      "num": 511,
+      "title": "Nghi thức"
+    },
+    {
+      "num": 512,
+      "title": "Phát hiện"
+    },
+    {
+      "num": 513,
+      "title": "Những tâm tư khác nhau của học trò"
+    },
+    {
+      "num": 514,
+      "title": "Trong nhà ngoài nhà"
+    },
+    {
+      "num": 515,
+      "title": "Biến động trong đêm đen"
+    },
+    {
+      "num": 516,
+      "title": "Lời xin lỗi của Sard"
+    },
+    {
+      "num": 517,
+      "title": "Trợ lực"
+    },
+    {
+      "num": 518,
+      "title": "Mỗi người một phía"
+    },
+    {
+      "num": 519,
+      "title": "Quà sinh nhật"
+    },
+    {
+      "num": 520,
+      "title": "Nhịp điệu của kỵ sĩ"
+    },
+    {
+      "num": 521,
+      "title": "Thời gian hiền giả"
+    },
+    {
+      "num": 522,
+      "title": "Nghịch lý"
+    },
+    {
+      "num": 523,
+      "title": "Hôm nay chỉ có hai chương, nhân tiện trò chuyện đôi chút về tình tiết gần đây"
+    },
+    {
+      "num": 524,
+      "title": "Suy nghĩ về con đường tương lai"
+    },
+    {
+      "num": 525,
+      "title": "Bảo vệ"
+    },
+    {
+      "num": 526,
+      "title": "Quát hỏi"
+    },
+    {
+      "num": 527,
+      "title": "Ám sát"
+    },
+    {
+      "num": 528,
+      "title": "“Vị tiên tri vĩ đại”"
+    },
+    {
+      "num": 529,
+      "title": "“Vua Thiên Sứ”"
+    },
+    {
+      "num": 530,
+      "title": "Thể hiện của địa vị"
+    },
+    {
+      "num": 531,
+      "title": "Lucien bận rộn"
+    },
+    {
+      "num": 532,
+      "title": "Đề nghị của Rock"
+    },
+    {
+      "num": 533,
+      "title": "Cơn sốt"
+    },
+    {
+      "num": 534,
+      "title": "Lời mời"
+    },
+    {
+      "num": 535,
+      "title": "Đột biến"
+    },
+    {
+      "num": 536,
+      "title": "“Ác Ma Nọc Độc”"
+    },
+    {
+      "num": 537,
+      "title": "Sự tàn nhẫn của Lucien"
+    },
+    {
+      "num": 538,
+      "title": "Lần theo manh mối"
+    },
+    {
+      "num": 539,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 540,
+      "title": "Kế hoạch của Sard"
+    },
+    {
+      "num": 541,
+      "title": "Ketonia"
+    },
+    {
+      "num": 542,
+      "title": "Nữ hoàng uy nghiêm"
+    },
+    {
+      "num": 543,
+      "title": "Sự kinh ngạc của Felipe"
+    },
+    {
+      "num": 544,
+      "title": "Điều kiện hợp tác"
+    },
+    {
+      "num": 545,
+      "title": "Sàng lọc"
+    },
+    {
+      "num": 546,
+      "title": "Violin"
+    },
+    {
+      "num": 547,
+      "title": "Dàn nhạc giao hưởng của một người"
+    },
+    {
+      "num": 548,
+      "title": "Nhà hát hủy diệt"
+    },
+    {
+      "num": 549,
+      "title": "Douglas không dễ lừa gạt"
+    },
+    {
+      "num": 550,
+      "title": "Tiếng xấu vang xa"
+    },
+    {
+      "num": 551,
+      "title": "Đánh giá"
+    },
+    {
+      "num": 552,
+      "title": "Vui buồn"
+    },
+    {
+      "num": 553,
+      "title": "Dòng lũ thời đại"
+    },
+    {
+      "num": 554,
+      "title": "Khúc dạo đầu"
+    },
+    {
+      "num": 555,
+      "title": "Thuận lợi"
+    },
+    {
+      "num": 556,
+      "title": "Sự Bảo Hộ của Thần"
+    },
+    {
+      "num": 557,
+      "title": "“Thiên quốc trên mặt đất”"
+    },
+    {
+      "num": 558,
+      "title": "Mục tiêu"
+    },
+    {
+      "num": 559,
+      "title": "Nói thừa sao?"
+    },
+    {
+      "num": 560,
+      "title": "Hợp tung liên hoành"
+    },
+    {
+      "num": 561,
+      "title": "Giằng co"
+    },
+    {
+      "num": 562,
+      "title": "“Phát sóng trực tiếp”"
+    },
+    {
+      "num": 563,
+      "title": "Thủ đoạn vô sỉ của pháp sư"
+    },
+    {
+      "num": 564,
+      "title": "Hồi kèn của thời đại mới"
+    },
+    {
+      "num": 565,
+      "title": "Làn sóng cuồn cuộn của thời đại mới"
+    },
+    {
+      "num": 566,
+      "title": "Thần ân"
+    },
+    {
+      "num": 567,
+      "title": "Dư ba sau chiến tranh"
+    },
+    {
+      "num": 568,
+      "title": "Thánh danh"
+    },
+    {
+      "num": 569,
+      "title": "Mục tiêu của Benedict III"
+    },
+    {
+      "num": 570,
+      "title": "Bầu trời sao trên đỉnh đầu"
+    },
+    {
+      "num": 571,
+      "title": "Tâm địa hiểm độc"
+    },
+    {
+      "num": 572,
+      "title": "Thiên tượng biến hóa"
+    },
+    {
+      "num": 573,
+      "title": "Biến hóa không ngừng"
+    },
+    {
+      "num": 574,
+      "title": "“Cảm ơn”"
+    },
+    {
+      "num": 575,
+      "title": "Ánh rạng đông của hệ tinh tướng"
+    },
+    {
+      "num": 576,
+      "title": "Giá trị"
+    },
+    {
+      "num": 577,
+      "title": "Phần thưởng của nghị hội"
+    },
+    {
+      "num": 578,
+      "title": "Vật phẩm truyền kỳ"
+    },
+    {
+      "num": 579,
+      "title": "Ý nghĩ bất chợt"
+    },
+    {
+      "num": 580,
+      "title": "Nghi thức"
+    },
+    {
+      "num": 581,
+      "title": "Bán vị diện"
+    },
+    {
+      "num": 582,
+      "title": "Hội Đồng Tối Cao"
+    },
+    {
+      "num": 583,
+      "title": "Lucien đầy hoài bão lớn"
+    },
+    {
+      "num": 584,
+      "title": "Sự thay đổi thân phận"
+    },
+    {
+      "num": 585,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 586,
+      "title": "Tạo phúc cho xã hội"
+    },
+    {
+      "num": 587,
+      "title": "Tham quan Allinge trong một ngày"
+    },
+    {
+      "num": 588,
+      "title": "Mưu tính"
+    },
+    {
+      "num": 589,
+      "title": "“Yêu Quái Thanos”"
+    },
+    {
+      "num": 590,
+      "title": "Số đặc biệt"
+    },
+    {
+      "num": 591,
+      "title": "Cuộc sống ma pháp hóa"
+    },
+    {
+      "num": 592,
+      "title": "Ước vọng của quý tộc bình thường"
+    },
+    {
+      "num": 593,
+      "title": "“Quái vật” bị thả ra trước thời hạn"
+    },
+    {
+      "num": 594,
+      "title": "Chờ đợi"
+    },
+    {
+      "num": 595,
+      "title": "Một góc tấm màn"
+    },
+    {
+      "num": 596,
+      "title": "Sự quan tâm"
+    },
+    {
+      "num": 597,
+      "title": "Cuộc tranh luận bất ngờ"
+    },
+    {
+      "num": 598,
+      "title": "Chương mười bảy, mười tám: Phong cảnh độc đáo"
+    },
+    {
+      "num": 599,
+      "title": "Thế giới vượt xa tưởng tượng"
+    },
+    {
+      "num": 600,
+      "title": "Mô hình giảng dạy mới"
+    },
+    {
+      "num": 601,
+      "title": "Lò Sưởi Linh Hồn"
+    },
+    {
+      "num": 602,
+      "title": "Đêm tối trước bình minh"
+    },
+    {
+      "num": 603,
+      "title": "Ảo thính lần nữa"
+    },
+    {
+      "num": 604,
+      "title": "Bàn tay bất định"
+    },
+    {
+      "num": 605,
+      "title": "Nhịp điệu gấp gáp"
+    },
+    {
+      "num": 606,
+      "title": "Tinh hạch"
+    },
+    {
+      "num": 607,
+      "title": "“Quà cưới”"
+    },
+    {
+      "num": 608,
+      "title": "Hôn lễ"
+    },
+    {
+      "num": 609,
+      "title": "Một loạt ma pháp ồ ạt"
+    },
+    {
+      "num": 610,
+      "title": "Hoa hồng đẫm máu"
+    },
+    {
+      "num": 611,
+      "title": "Quả quyết"
+    },
+    {
+      "num": 612,
+      "title": "Vợ chồng"
+    },
+    {
+      "num": 613,
+      "title": "Kế hoạch thăm dò"
+    },
+    {
+      "num": 614,
+      "title": "Thay đổi từng ngày"
+    },
+    {
+      "num": 615,
+      "title": "Người dân nhỏ bé trong thời đại lớn"
+    },
+    {
+      "num": 616,
+      "title": "Trông quen mặt"
+    },
+    {
+      "num": 617,
+      "title": "Phỏng đoán"
+    },
+    {
+      "num": 618,
+      "title": "Quan tài"
+    },
+    {
+      "num": 619,
+      "title": "Biến hóa"
+    },
+    {
+      "num": 620,
+      "title": "Cách chơi của “đại gia”"
+    },
+    {
+      "num": 621,
+      "title": "Phòng ngự biến thái"
+    },
+    {
+      "num": 622,
+      "title": "Nụ cười châm chọc"
+    },
+    {
+      "num": 623,
+      "title": "Gương mặt quen thuộc"
+    },
+    {
+      "num": 624,
+      "title": "Hai lối hành lang"
+    },
+    {
+      "num": 625,
+      "title": "“Thế Giới Cánh Cổng”"
+    },
+    {
+      "num": 626,
+      "title": "Thời gian phủ bụi"
+    },
+    {
+      "num": 627,
+      "title": "Con quái vật toát vẻ kỳ dị"
+    },
+    {
+      "num": 628,
+      "title": "Hai bộ phận con rối"
+    },
+    {
+      "num": 629,
+      "title": "Câu hỏi của Lucien"
+    },
+    {
+      "num": 630,
+      "title": "Khúc Tán Dương Của Đêm"
+    },
+    {
+      "num": 631,
+      "title": "Nghi thức Trở Về Nguồn Sống"
+    },
+    {
+      "num": 632,
+      "title": "Gương Vận Mệnh"
+    },
+    {
+      "num": 633,
+      "title": "Bút ký"
+    },
+    {
+      "num": 634,
+      "title": "Chơi lớn rồi"
+    },
+    {
+      "num": 635,
+      "title": "Tù và thiên quốc"
+    },
+    {
+      "num": 636,
+      "title": "Biểu cảm méo mó"
+    },
+    {
+      "num": 637,
+      "title": "“Luyện chế”"
+    },
+    {
+      "num": 638,
+      "title": "Dọa lui"
+    },
+    {
+      "num": 639,
+      "title": "Đời người nơi đâu chẳng gặp lại"
+    },
+    {
+      "num": 640,
+      "title": "Trận ma pháp kỳ lạ"
+    },
+    {
+      "num": 641,
+      "title": "Sự thật chỉ có một"
+    },
+    {
+      "num": 642,
+      "title": "Sức mạnh thật sự của quái vật"
+    },
+    {
+      "num": 643,
+      "title": "Ngươi hát xong, ta lên sân khấu"
+    },
+    {
+      "num": 644,
+      "title": "Chuyển đổi trạng thái"
+    },
+    {
+      "num": 645,
+      "title": "Hành Lang Bất Hủ"
+    },
+    {
+      "num": 646,
+      "title": "Bí mật bất hủ?"
+    },
+    {
+      "num": 647,
+      "title": "Chương thứ sáu mươi bảy, sáu mươi tám: Trở về"
+    },
+    {
+      "num": 648,
+      "title": "Dự án nghiên cứu mới “cao cấp, sang chảnh”"
+    },
+    {
+      "num": 649,
+      "title": "Một góc của thời đại"
+    },
+    {
+      "num": 650,
+      "title": "Vấn đề"
+    },
+    {
+      "num": 651,
+      "title": "Dự cảm"
+    },
+    {
+      "num": 652,
+      "title": "Được hoan nghênh rộng rãi"
+    },
+    {
+      "num": 653,
+      "title": "“Thuốc độc” quang minh chính đại"
+    },
+    {
+      "num": 654,
+      "title": "Sự giằng xé của Atlant"
+    },
+    {
+      "num": 655,
+      "title": "Thuyết quyết định"
+    },
+    {
+      "num": 656,
+      "title": "Xúc xắc"
+    },
+    {
+      "num": 657,
+      "title": "Mới và cũ"
+    },
+    {
+      "num": 658,
+      "title": "Những thái độ khác nhau"
+    },
+    {
+      "num": 659,
+      "title": "Không hoàn bị"
+    },
+    {
+      "num": 660,
+      "title": "Thời gian trôi nhanh"
+    },
+    {
+      "num": 661,
+      "title": "Bệnh viện"
+    },
+    {
+      "num": 662,
+      "title": "Triệu hoán"
+    },
+    {
+      "num": 663,
+      "title": "Chim Báo Tử"
+    },
+    {
+      "num": 664,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 665,
+      "title": "Tiết học công khai"
+    },
+    {
+      "num": 666,
+      "title": "Quan sát thay đổi thế giới?"
+    },
+    {
+      "num": 667,
+      "title": "Diễn giải"
+    },
+    {
+      "num": 668,
+      "title": "Thái độ áo thuật đúng đắn"
+    },
+    {
+      "num": 669,
+      "title": "Thời đại hoàng kim (hết)"
+    },
+    {
+      "num": 670,
+      "title": "Lá thư đến từ khu rừng"
+    },
+    {
+      "num": 671,
+      "title": "Đoàn viếng thăm"
+    },
+    {
+      "num": 672,
+      "title": "Nơi Cư Trú Tự Nhiên"
+    },
+    {
+      "num": 673,
+      "title": "Trái Tim Tự Nhiên"
+    },
+    {
+      "num": 674,
+      "title": "Cuộc sống thường ngày của tinh linh"
+    },
+    {
+      "num": 675,
+      "title": "Mỗi tinh linh đều là một cái cây"
+    },
+    {
+      "num": 676,
+      "title": "Lập uy"
+    },
+    {
+      "num": 677,
+      "title": "“Dung hợp”"
+    },
+    {
+      "num": 678,
+      "title": "Lời nhắc của Lucien"
+    },
+    {
+      "num": 679,
+      "title": "Vũ điệu báo thù"
+    },
+    {
+      "num": 680,
+      "title": "“Manh mối”"
+    },
+    {
+      "num": 681,
+      "title": "Tiến triển"
+    },
+    {
+      "num": 682,
+      "title": "Kẻ tình nghi"
+    },
+    {
+      "num": 683,
+      "title": "Kế hoạch “thuận lợi” tiến hành"
+    },
+    {
+      "num": 684,
+      "title": "\"Thất bại\" mong muốn"
+    },
+    {
+      "num": 685,
+      "title": "Xuất hiện"
+    },
+    {
+      "num": 686,
+      "title": "Thời đại tranh giành lớn"
+    },
+    {
+      "num": 687,
+      "title": "Mũi tên tự nhiên"
+    },
+    {
+      "num": 688,
+      "title": "“Hoàng Tử Ác Ma”"
+    },
+    {
+      "num": 689,
+      "title": "Thái độ của Aglaea"
+    },
+    {
+      "num": 690,
+      "title": "Bốn lựa chọn"
+    },
+    {
+      "num": 691,
+      "title": "Nguồn năng lượng dự phòng"
+    },
+    {
+      "num": 692,
+      "title": "Một vụ tai nạn thí nghiệm “nhỏ”"
+    },
+    {
+      "num": 693,
+      "title": "Thần Thợ Thủ Công"
+    },
+    {
+      "num": 694,
+      "title": "Thần thuật"
+    },
+    {
+      "num": 695,
+      "title": "“Thánh danh” của Thần Hơi Nước"
+    },
+    {
+      "num": 696,
+      "title": "“Sách ác ma”"
+    },
+    {
+      "num": 697,
+      "title": "Thử nghiệm"
+    },
+    {
+      "num": 698,
+      "title": "Tác dụng của “trí tuệ nhân tạo”"
+    },
+    {
+      "num": 699,
+      "title": "“Món Quà Tự Nhiên”"
+    },
+    {
+      "num": 700,
+      "title": "Ta xem trọng ngươi"
+    },
+    {
+      "num": 701,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 702,
+      "title": "Mục tiêu thật sự?"
+    },
+    {
+      "num": 703,
+      "title": "Kế hoạch của Lucien"
+    },
+    {
+      "num": 704,
+      "title": "Gặp nhau trên đường hẹp"
+    },
+    {
+      "num": 705,
+      "title": "Metatron quá cậy mạnh?"
+    },
+    {
+      "num": 706,
+      "title": "Rắn Dữ Hỗn Loạn"
+    },
+    {
+      "num": 707,
+      "title": "Hủy diệt khủng khiếp"
+    },
+    {
+      "num": 708,
+      "title": "Thành Kalkat"
+    },
+    {
+      "num": 709,
+      "title": "Học trò của kỵ sĩ sử thi"
+    },
+    {
+      "num": 710,
+      "title": "Sự kiện kỳ lạ"
+    },
+    {
+      "num": 711,
+      "title": "Cuộc gặp gỡ bất ngờ"
+    },
+    {
+      "num": 712,
+      "title": "Kẻ theo dõi"
+    },
+    {
+      "num": 713,
+      "title": "Nghi thức sùng bái ác ma"
+    },
+    {
+      "num": 714,
+      "title": "Ma pháp khiến người ta hoa mắt"
+    },
+    {
+      "num": 715,
+      "title": "Đánh nhỏ lại kéo lão tới"
+    },
+    {
+      "num": 716,
+      "title": "Tạm biệt"
+    },
+    {
+      "num": 717,
+      "title": "Biển lớn trạng thái năng lượng âm"
+    },
+    {
+      "num": 718,
+      "title": "“Đi dạo” trước bữa tối"
+    },
+    {
+      "num": 719,
+      "title": "Chuyến dạo chơi Alto một ngày đầy hồi ức"
+    },
+    {
+      "num": 720,
+      "title": "Anh nhận nhầm người rồi"
+    },
+    {
+      "num": 721,
+      "title": "Mô hình"
+    },
+    {
+      "num": 722,
+      "title": "Kỳ vọng của Brook"
+    },
+    {
+      "num": 723,
+      "title": "Trực tiếp"
+    },
+    {
+      "num": 724,
+      "title": "Bước nhảy vọt từ “thính giả” đến “khán giả”"
+    },
+    {
+      "num": 725,
+      "title": "Nỗi hoảng sợ của người gác đêm"
+    },
+    {
+      "num": 726,
+      "title": "Diễn viên opera đắt nhất trong lịch sử"
+    },
+    {
+      "num": 727,
+      "title": "Mộ bia của anh hùng"
+    },
+    {
+      "num": 728,
+      "title": "Những lựa chọn khác nhau trong thời đại lớn"
+    },
+    {
+      "num": 729,
+      "title": "Suy nghĩ của Giáo hội"
+    },
+    {
+      "num": 730,
+      "title": "Sau lưng"
+    },
+    {
+      "num": 731,
+      "title": "“Phương tiện bay”"
+    },
+    {
+      "num": 732,
+      "title": "“Người khảo sát”"
+    },
+    {
+      "num": 733,
+      "title": "Cuộc gặp gỡ ở Rentato của Nasdel"
+    },
+    {
+      "num": 734,
+      "title": "Nhà dột lại gặp mưa suốt đêm"
+    },
+    {
+      "num": 735,
+      "title": "Rentato thật nguy hiểm"
+    },
+    {
+      "num": 736,
+      "title": "Sự phát giác của giáo hoàng"
+    },
+    {
+      "num": 737,
+      "title": "Hỗn loạn giáng lâm"
+    },
+    {
+      "num": 738,
+      "title": "Mưa sao băng"
+    },
+    {
+      "num": 739,
+      "title": "Sự trừng phạt của thần"
+    },
+    {
+      "num": 740,
+      "title": "Uổng công vô ích"
+    },
+    {
+      "num": 741,
+      "title": "Tiền đồ tươi sáng"
+    },
+    {
+      "num": 742,
+      "title": "Cuộc họp Hồng y đoàn khi ấy"
+    },
+    {
+      "num": 743,
+      "title": "Phương pháp rèn luyện huyết mạch"
+    },
+    {
+      "num": 744,
+      "title": "Lucien nói năng chính trực đanh thép"
+    },
+    {
+      "num": 745,
+      "title": "Cám dỗ khó lòng cưỡng lại"
+    },
+    {
+      "num": 746,
+      "title": "“Kẻ phản diện tiêu chuẩn”"
+    },
+    {
+      "num": 747,
+      "title": "Hiệu quả nhanh"
+    },
+    {
+      "num": 748,
+      "title": "Thí nghiệm thần bí của Lucien"
+    },
+    {
+      "num": 749,
+      "title": "Sự lãng mạn của nghiên cứu áo thuật"
+    },
+    {
+      "num": 750,
+      "title": "Sự trỗi dậy của việc khám phá bầu trời sao"
+    },
+    {
+      "num": 751,
+      "title": "Càng bản chất càng đơn giản?"
+    },
+    {
+      "num": 752,
+      "title": "Phần thưởng đặc biệt"
+    },
+    {
+      "num": 753,
+      "title": "Lời tiên đoán về hạt mới"
+    },
+    {
+      "num": 754,
+      "title": "Cuộc truy tìm ngàn năm"
+    },
+    {
+      "num": 755,
+      "title": "Thành Phố Bầu Trời trong thư"
+    },
+    {
+      "num": 756,
+      "title": "Cánh Cửa Xanh Thẳm"
+    },
+    {
+      "num": 757,
+      "title": "Tiếng hát của người cá"
+    },
+    {
+      "num": 758,
+      "title": "Trận chiến nửa tháng trước"
+    },
+    {
+      "num": 759,
+      "title": "Dưới đáy biển"
+    },
+    {
+      "num": 760,
+      "title": "Chúa Tể Lòng Đất"
+    },
+    {
+      "num": 761,
+      "title": "Hoàng Đế Biển Cả"
+    },
+    {
+      "num": 762,
+      "title": "Tham lam là nguyên tội"
+    },
+    {
+      "num": 763,
+      "title": "“Môi giới thi pháp”"
+    },
+    {
+      "num": 764,
+      "title": "Xảo quyệt"
+    },
+    {
+      "num": 765,
+      "title": "Vĩnh hằng là lợi ích"
+    },
+    {
+      "num": 766,
+      "title": "Chuẩn bị kiểm chứng"
+    },
+    {
+      "num": 767,
+      "title": "Mô hình chân không mới"
+    },
+    {
+      "num": 768,
+      "title": "Phát hiện"
+    },
+    {
+      "num": 769,
+      "title": "Trời có hai mặt trời"
+    },
+    {
+      "num": 770,
+      "title": "Quyết định của Douglas"
+    },
+    {
+      "num": 771,
+      "title": "Sự ra đời của một phong tục"
+    },
+    {
+      "num": 772,
+      "title": "Trở lại chốn cũ"
+    },
+    {
+      "num": 773,
+      "title": "“Thường ngày” ở Dãy Núi Hắc Ám"
+    },
+    {
+      "num": 774,
+      "title": "Đọ khí thế"
+    },
+    {
+      "num": 775,
+      "title": "Lời mời kỳ lạ"
+    },
+    {
+      "num": 776,
+      "title": "“Ác ma tai họa”"
+    },
+    {
+      "num": 777,
+      "title": "Người đầu tiên"
+    },
+    {
+      "num": 778,
+      "title": "Đoàn điều tra"
+    },
+    {
+      "num": 779,
+      "title": "Rừng Rậm Ác Ma"
+    },
+    {
+      "num": 780,
+      "title": "Dao găm đã lộ"
+    },
+    {
+      "num": 781,
+      "title": "Dao găm đã lộ"
+    },
+    {
+      "num": 782,
+      "title": "Tuyên bố của Ngân Nguyệt"
+    },
+    {
+      "num": 783,
+      "title": "“Cung tiễn”"
+    },
+    {
+      "num": 784,
+      "title": "Thời đại thần thoại"
+    },
+    {
+      "num": 785,
+      "title": "Một năm sau"
+    },
+    {
+      "num": 786,
+      "title": "Khởi đầu cuộc cách mạng năng lượng và thông tin"
+    },
+    {
+      "num": 787,
+      "title": "Phong cảnh xa xôi"
+    },
+    {
+      "num": 788,
+      "title": "Chuyến du hành khám phá"
+    },
+    {
+      "num": 789,
+      "title": "Dồn dập kéo đến"
+    },
+    {
+      "num": 790,
+      "title": "Phó thác và mưu tính"
+    },
+    {
+      "num": 791,
+      "title": "Phát hiện"
+    },
+    {
+      "num": 792,
+      "title": "Dòm ngó"
+    },
+    {
+      "num": 793,
+      "title": "Kẻ cản trở"
+    },
+    {
+      "num": 794,
+      "title": "Trời tối"
+    },
+    {
+      "num": 795,
+      "title": "Bên này giảm, bên kia tăng"
+    },
+    {
+      "num": 796,
+      "title": "Một năm rồi, cảm ơn đã đồng hành"
+    },
+    {
+      "num": 797,
+      "title": "“Tự hào”"
+    },
+    {
+      "num": 798,
+      "title": "Phun trào"
+    },
+    {
+      "num": 799,
+      "title": "Chúc mừng và đề nghị"
+    },
+    {
+      "num": 800,
+      "title": "Xem phát trực tiếp"
+    },
+    {
+      "num": 801,
+      "title": "Thí nghiệm xóa bỏ"
+    },
+    {
+      "num": 802,
+      "title": "Kẻ hủy diệt tam quan"
+    },
+    {
+      "num": 803,
+      "title": "Tiếng xấu lan xa"
+    },
+    {
+      "num": 804,
+      "title": "Thuật truyền tin mới"
+    },
+    {
+      "num": 805,
+      "title": "“Thế giới sau khi chết”"
+    },
+    {
+      "num": 806,
+      "title": "Thị trấn nhỏ trong địa ngục"
+    },
+    {
+      "num": 807,
+      "title": "Mỗi bên lấy thứ mình cần"
+    },
+    {
+      "num": 808,
+      "title": "Nhiệm vụ bí mật"
+    },
+    {
+      "num": 809,
+      "title": "Lõi sao"
+    },
+    {
+      "num": 810,
+      "title": "Bầy ma cuồng loạn"
+    },
+    {
+      "num": 811,
+      "title": "Xảo quyệt"
+    },
+    {
+      "num": 812,
+      "title": "Tâm và dấu vết"
+    },
+    {
+      "num": 813,
+      "title": "Viken “thật sự”"
+    },
+    {
+      "num": 814,
+      "title": "Ngăn cản"
+    },
+    {
+      "num": 815,
+      "title": "Loạn"
+    },
+    {
+      "num": 816,
+      "title": "Tính toán của “những con ma quỷ”"
+    },
+    {
+      "num": 817,
+      "title": "Kiểm soát cục diện"
+    },
+    {
+      "num": 818,
+      "title": "“Xác chứng”"
+    },
+    {
+      "num": 819,
+      "title": "Lưng tựa lưng"
+    },
+    {
+      "num": 820,
+      "title": "Một lá thư cảm ơn gửi mọi người"
+    },
+    {
+      "num": 821,
+      "title": "Quỷ khóc thần gào"
+    },
+    {
+      "num": 822,
+      "title": "Trở về"
+    },
+    {
+      "num": 823,
+      "title": "Ranh giới giữa thần và người"
+    },
+    {
+      "num": 824,
+      "title": "Cấp độ và sức mạnh"
+    },
+    {
+      "num": 825,
+      "title": "Kẻ phản diện thê thảm nhất trong lịch sử"
+    },
+    {
+      "num": 826,
+      "title": "Con đường bất hủ"
+    },
+    {
+      "num": 827,
+      "title": "Lời cảm ơn: Gian nan khốn khổ, ngọc càng mài càng sáng"
+    },
+    {
+      "num": 828,
+      "title": "Còn sáu mươi mốt ngày nữa"
+    },
+    {
+      "num": 829,
+      "title": "Bóng ma"
+    },
+    {
+      "num": 830,
+      "title": "“Ma trảo”"
+    },
+    {
+      "num": 831,
+      "title": "Lời cảm ơn khi được lên bìa đề cử lần hai"
+    },
+    {
+      "num": 832,
+      "title": "Phòng thi"
+    },
+    {
+      "num": 833,
+      "title": "Sự cố nhỏ"
+    },
+    {
+      "num": 834,
+      "title": "Sự cố"
+    },
+    {
+      "num": 835,
+      "title": "“Carl”"
+    },
+    {
+      "num": 836,
+      "title": "Bí mật buột miệng nói ra"
+    },
+    {
+      "num": 837,
+      "title": "Tấm lưới dày đặc"
+    },
+    {
+      "num": 838,
+      "title": "Nhập học"
+    },
+    {
+      "num": 839,
+      "title": "Học viện giữa tĩnh lặng"
+    },
+    {
+      "num": 840,
+      "title": "Các thành viên trong phòng ký túc"
+    },
+    {
+      "num": 841,
+      "title": "Bóng tối ở khắp mọi nơi"
+    },
+    {
+      "num": 842,
+      "title": "Ác mộng"
+    },
+    {
+      "num": 843,
+      "title": "Tia sét kỳ lạ"
+    },
+    {
+      "num": 844,
+      "title": "Xử lý"
+    },
+    {
+      "num": 845,
+      "title": "Một chuyến “phiêu lưu” kỳ quái"
+    },
+    {
+      "num": 846,
+      "title": "Ý tưởng của Carl"
+    },
+    {
+      "num": 847,
+      "title": "Buổi học mở"
+    },
+    {
+      "num": 848,
+      "title": "Phòng thí nghiệm di truyền"
+    },
+    {
+      "num": 849,
+      "title": "Chủ động"
+    },
+    {
+      "num": 850,
+      "title": "Giới thiệu một truyện vui nhộn 《Chương Trình Y Tế》"
+    },
+    {
+      "num": 851,
+      "title": "Viện nghiên cứu thứ tám của Nghị viện Ma pháp"
+    },
+    {
+      "num": 852,
+      "title": "Niêm phong"
+    },
+    {
+      "num": 853,
+      "title": "Vấn đề nhỏ bị bỏ sót"
+    },
+    {
+      "num": 854,
+      "title": "Con át chủ bài hay mối họa tiềm ẩn?"
+    },
+    {
+      "num": 855,
+      "title": "“Chứng kiến” (Ngoại truyện một kết thúc)"
+    },
+    {
+      "num": 856,
+      "title": "Ngoại truyện nhân vật 1"
+    },
+    {
+      "num": 857,
+      "title": "Ngoại truyện nhân vật 2 Maskelyne"
+    },
+    {
+      "num": 858,
+      "title": "Ngoại truyện nhân vật 3, tử tước Kalendia"
+    },
+    {
+      "num": 859,
+      "title": "Ngoại truyện nhân vật 4 Helen"
+    },
+    {
+      "num": 860,
+      "title": "Vị khách đường đột"
+    },
+    {
+      "num": 861,
+      "title": "Tình cảnh gian nan"
+    },
+    {
+      "num": 862,
+      "title": "Kẻ quái dị"
+    },
+    {
+      "num": 863,
+      "title": "Trò chuyện trong xe"
+    },
+    {
+      "num": 864,
+      "title": "Thử thách"
+    },
+    {
+      "num": 865,
+      "title": "Viên ngọc sáng trên vương miện ma pháp"
+    },
+    {
+      "num": 866,
+      "title": "“Một chuyến tới Tòa Thẩm Phán”"
+    },
+    {
+      "num": 867,
+      "title": "Giám mục nổi cơn thịnh nộ"
+    },
+    {
+      "num": 868,
+      "title": "Phó hội trưởng Rigg"
+    },
+    {
+      "num": 869,
+      "title": "Cuộc gặp gỡ định mệnh"
+    },
+    {
+      "num": 870,
+      "title": "Mỗi người luôn có lĩnh vực mình tự tin"
+    },
+    {
+      "num": 871,
+      "title": "Nhiệm vụ “khó khăn”"
+    },
+    {
+      "num": 872,
+      "title": "Một bài học"
+    },
+    {
+      "num": 873,
+      "title": "Lão hồ ly"
+    },
+    {
+      "num": 874,
+      "title": "Thành Phố Bầu Trời"
+    },
+    {
+      "num": 875,
+      "title": "Tranh cãi"
+    },
+    {
+      "num": 876,
+      "title": "Những người hợp tác"
+    },
+    {
+      "num": 877,
+      "title": "Diễn thuyết"
+    },
+    {
+      "num": 878,
+      "title": "Sắp xếp"
+    },
+    {
+      "num": 879,
+      "title": "Tình báo"
+    },
+    {
+      "num": 880,
+      "title": "Mỗi người một thủ đoạn"
+    },
+    {
+      "num": 881,
+      "title": "Ngoài dự liệu"
+    },
+    {
+      "num": 882,
+      "title": "Tâm nguyện của Arnold"
+    },
+    {
+      "num": 883,
+      "title": "“Liên động”"
+    },
+    {
+      "num": 884,
+      "title": "Phản ứng"
+    },
+    {
+      "num": 885,
+      "title": "Thay đổi trong tâm thái của quý tộc"
+    },
+    {
+      "num": 886,
+      "title": "Sự sắp xếp của Arnold"
+    },
+    {
+      "num": 887,
+      "title": "Mỗi người một việc"
+    },
+    {
+      "num": 888,
+      "title": "“Tay Phải Của Chúa Tể Cõi Âm”"
+    },
+    {
+      "num": 889,
+      "title": "Bạn tốt gặp nhau, càng thêm miệng độc"
+    },
+    {
+      "num": 890,
+      "title": "Bạn gái đi cùng"
+    },
+    {
+      "num": 891,
+      "title": "Đánh cược"
+    },
+    {
+      "num": 892,
+      "title": "Ai là con mồi"
+    },
+    {
+      "num": 893,
+      "title": "Hành tung"
+    },
+    {
+      "num": 894,
+      "title": "Thành Kufrey quỷ bí"
+    },
+    {
+      "num": 895,
+      "title": "Truy tìm tận gốc"
+    },
+    {
+      "num": 896,
+      "title": "Mạo hiểm"
+    },
+    {
+      "num": 897,
+      "title": "Mười năm"
+    },
+    {
+      "num": 898,
+      "title": "Cục diện đột biến"
+    },
+    {
+      "num": 899,
+      "title": "Bóng tối và rạng đông"
+    },
+    {
+      "num": 900,
+      "title": "Ba người gặp mặt"
+    },
+    {
+      "num": 901,
+      "title": "Bàn luận ở Hull"
+    },
+    {
+      "num": 902,
+      "title": "Vẫn trong đời thường"
+    },
+    {
+      "num": 903,
+      "title": "Tự chúc mừng một chút, Giấc Mơ Thành Hiện Thực thuận lợi đạt thành"
+    },
+    {
+      "num": 904,
+      "title": "Thế giới bi thảm"
+    },
+    {
+      "num": 905,
+      "title": "“Phẩm giá của quý tộc”"
+    },
+    {
+      "num": 906,
+      "title": "Thỏ bị dồn đến đường cùng cũng cắn người"
+    },
+    {
+      "num": 907,
+      "title": "Chỉ là chó mà thôi"
+    },
+    {
+      "num": 908,
+      "title": "Tôi sẽ trở lại"
+    },
+    {
+      "num": 909,
+      "title": "Kho báu"
+    },
+    {
+      "num": 910,
+      "title": "Lướt qua nhau"
+    },
+    {
+      "num": 911,
+      "title": "Ta đến đón nàng rồi"
+    },
+    {
+      "num": 912,
+      "title": "Đợi nàng trở về"
+    },
+    {
+      "num": 913,
+      "title": "Dòng chảy ngầm"
+    },
+    {
+      "num": 914,
+      "title": "Hội tụ"
+    },
+    {
+      "num": 915,
+      "title": "Chương nhạc dần tiến"
+    },
+    {
+      "num": 916,
+      "title": "Kẻ đuổi theo ánh sáng"
+    },
+    {
+      "num": 917,
+      "title": "Thành Phố Bầu Trời"
+    },
+    {
+      "num": 918,
+      "title": "Lời cuối và thời gian sách mới"
+    }
+  ],
+  "slug": "ao_thuat_than_toa",
+  "title": "Áo Thuật Thần Tọa",
+  "author": "Ái Tiềm Thủy Đích Ô Tặc",
+  "coverColor": "#2a3f6b",
+  "synopsis": "Hạ Phong xuyên vào thân xác Lucien Evans, chàng trai nghèo ở thành Alto, nơi Giáo hội săn lùng và thiêu sống phù thủy. Từ di sản của một nữ phù thủy, Lucien bước vào con đường ma pháp, vừa là nhạc sĩ lừng danh vừa bí mật nghiên cứu áo thuật. Mang theo kiến thức khoa học của Trái Đất, anh lần lượt làm đảo lộn thế giới quan của giới pháp sư và tiến dần tới Áo Thuật Thần Tọa."
+}
