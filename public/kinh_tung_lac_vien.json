@@ -1,0 +1,6038 @@
+{
+  "totalChapters": 1507,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Chương 8"
+    },
+    {
+      "num": 2,
+      "title": "Chương 9"
+    },
+    {
+      "num": 3,
+      "title": "Chương 10"
+    },
+    {
+      "num": 4,
+      "title": "Chương 11"
+    },
+    {
+      "num": 5,
+      "title": "Chương 12"
+    },
+    {
+      "num": 6,
+      "title": "Chương 13"
+    },
+    {
+      "num": 7,
+      "title": "Chương 14"
+    },
+    {
+      "num": 8,
+      "title": "Chương 15"
+    },
+    {
+      "num": 9,
+      "title": "Chương 16"
+    },
+    {
+      "num": 10,
+      "title": "Chương 17"
+    },
+    {
+      "num": 11,
+      "title": "Chương 18"
+    },
+    {
+      "num": 12,
+      "title": "Chương 19"
+    },
+    {
+      "num": 13,
+      "title": "Chương 20"
+    },
+    {
+      "num": 14,
+      "title": "Chương 21"
+    },
+    {
+      "num": 15,
+      "title": "Chương 22"
+    },
+    {
+      "num": 16,
+      "title": "Chương 23"
+    },
+    {
+      "num": 17,
+      "title": "Phần bóng ma mê thành (một)"
+    },
+    {
+      "num": 18,
+      "title": "Phần bóng ma mê thành (hai)"
+    },
+    {
+      "num": 19,
+      "title": "Phần bóng ma mê thành (ba)"
+    },
+    {
+      "num": 20,
+      "title": "Quỷ Ảnh Mê Thành Thiên (bốn)"
+    },
+    {
+      "num": 21,
+      "title": "Quỷ Ảnh Mê Thành Thiên (năm)"
+    },
+    {
+      "num": 22,
+      "title": "Phần bóng ma mê thành (sáu)"
+    },
+    {
+      "num": 23,
+      "title": "Bóng ma mê thành (7)"
+    },
+    {
+      "num": 24,
+      "title": "Bóng ma mê thành (tám)"
+    },
+    {
+      "num": 25,
+      "title": "Quỷ Ảnh Mê Thành Thiên (chín)"
+    },
+    {
+      "num": 26,
+      "title": "Phần bóng ma mê thành (mười)"
+    },
+    {
+      "num": 27,
+      "title": "Phần bóng ma mê thành (mười một)"
+    },
+    {
+      "num": 28,
+      "title": "Phần bóng ma mê thành (mười hai)"
+    },
+    {
+      "num": 29,
+      "title": "Phần bóng ma mê thành (mười ba)"
+    },
+    {
+      "num": 30,
+      "title": "Phần bóng ma mê thành (hết)"
+    },
+    {
+      "num": 31,
+      "title": "Chương 38"
+    },
+    {
+      "num": 32,
+      "title": "Chương 39"
+    },
+    {
+      "num": 33,
+      "title": "Chương 40"
+    },
+    {
+      "num": 34,
+      "title": "Phần nhà ma bên hồ núi (một)"
+    },
+    {
+      "num": 35,
+      "title": "Phần nhà ma bên hồ núi (hai)"
+    },
+    {
+      "num": 36,
+      "title": "Sơn Trì Quỷ Ốc, phần ba"
+    },
+    {
+      "num": 37,
+      "title": "Phần nhà ma bên hồ núi (bốn)"
+    },
+    {
+      "num": 38,
+      "title": "Phần nhà ma bên hồ núi (năm)"
+    },
+    {
+      "num": 39,
+      "title": "Phần nhà ma bên hồ núi (sáu)"
+    },
+    {
+      "num": 40,
+      "title": "Phần nhà ma bên hồ núi (bảy)"
+    },
+    {
+      "num": 41,
+      "title": "Phần nhà ma bên hồ núi (tám)"
+    },
+    {
+      "num": 42,
+      "title": "Phần nhà ma bên hồ núi (chín)"
+    },
+    {
+      "num": 43,
+      "title": "Phần nhà ma bên hồ núi (mười)"
+    },
+    {
+      "num": 44,
+      "title": "Phần nhà ma bên hồ núi (mười một)"
+    },
+    {
+      "num": 45,
+      "title": "Phần nhà ma bên hồ núi (hết)"
+    },
+    {
+      "num": 46,
+      "title": "Chương 53"
+    },
+    {
+      "num": 47,
+      "title": "Phần tỏi vô song (một)"
+    },
+    {
+      "num": 48,
+      "title": "Phần tỏi vô song (hai)"
+    },
+    {
+      "num": 49,
+      "title": "Phần tỏi vô song (ba)"
+    },
+    {
+      "num": 50,
+      "title": "Phần tỏi vô song (bốn)"
+    },
+    {
+      "num": 51,
+      "title": "Phần tỏi vô song (năm)"
+    },
+    {
+      "num": 52,
+      "title": "Phần tỏi vô song (sáu)"
+    },
+    {
+      "num": 53,
+      "title": "Phần tỏi vô song (bảy)"
+    },
+    {
+      "num": 54,
+      "title": "Thiên Tỏi Vô Song (Tám)"
+    },
+    {
+      "num": 55,
+      "title": "Phần Tỏi Vô Song (Chín)"
+    },
+    {
+      "num": 56,
+      "title": "Phần Tỏi Vô Song (Mười)"
+    },
+    {
+      "num": 57,
+      "title": "Phần Tỏi Vô Song (Mười một)"
+    },
+    {
+      "num": 58,
+      "title": "Phần Tỏi Vô Song (Mười hai)"
+    },
+    {
+      "num": 59,
+      "title": "Phần Tỏi Vô Song (Mười ba)"
+    },
+    {
+      "num": 60,
+      "title": "Phần Tỏi Vô Song (Mười bốn)"
+    },
+    {
+      "num": 61,
+      "title": "Phần Tỏi Vô Song (Mười lăm)"
+    },
+    {
+      "num": 62,
+      "title": "Phần Tỏi Vô Song (Kết thúc)"
+    },
+    {
+      "num": 63,
+      "title": "Chương 70"
+    },
+    {
+      "num": 64,
+      "title": "Chương 71"
+    },
+    {
+      "num": 65,
+      "title": "Chương 72"
+    },
+    {
+      "num": 66,
+      "title": "Chương 73"
+    },
+    {
+      "num": 67,
+      "title": "Chương 74"
+    },
+    {
+      "num": 68,
+      "title": "Chương 75"
+    },
+    {
+      "num": 69,
+      "title": "Chương 76"
+    },
+    {
+      "num": 70,
+      "title": "Chương 77"
+    },
+    {
+      "num": 71,
+      "title": "Chương 78"
+    },
+    {
+      "num": 72,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Một)"
+    },
+    {
+      "num": 73,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Hai)"
+    },
+    {
+      "num": 74,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Ba)"
+    },
+    {
+      "num": 75,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Bốn)"
+    },
+    {
+      "num": 76,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Năm)"
+    },
+    {
+      "num": 77,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Sáu)"
+    },
+    {
+      "num": 78,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Bảy)"
+    },
+    {
+      "num": 79,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Tám)"
+    },
+    {
+      "num": 80,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Chín)"
+    },
+    {
+      "num": 81,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Mười)"
+    },
+    {
+      "num": 82,
+      "title": "Giáo Viên Thất Bất Tư Nghị (Hết)"
+    },
+    {
+      "num": 83,
+      "title": "Đệ 90 Chương"
+    },
+    {
+      "num": 84,
+      "title": "Đệ 91 Chương"
+    },
+    {
+      "num": 85,
+      "title": "Liệp Nhân Đảo (Một)"
+    },
+    {
+      "num": 86,
+      "title": "Liệp Nhân Đảo (Hai)"
+    },
+    {
+      "num": 87,
+      "title": "Liệp Nhân Đảo (Ba)"
+    },
+    {
+      "num": 88,
+      "title": "Liệp Nhân Đảo (Bốn)"
+    },
+    {
+      "num": 89,
+      "title": "Liệp Nhân Đảo (Năm)"
+    },
+    {
+      "num": 90,
+      "title": "Liệp Nhân Đảo (Sáu)"
+    },
+    {
+      "num": 91,
+      "title": "Liệp Nhân Đảo (bảy)"
+    },
+    {
+      "num": 92,
+      "title": "Liệp Nhân Đảo (tám)"
+    },
+    {
+      "num": 93,
+      "title": "Liệp Nhân Đảo (Chín)"
+    },
+    {
+      "num": 94,
+      "title": "Liệp Nhân Đảo (Mười)"
+    },
+    {
+      "num": 95,
+      "title": "Liệp Nhân Đảo (Hết)"
+    },
+    {
+      "num": 96,
+      "title": "Chương 103"
+    },
+    {
+      "num": 97,
+      "title": "Chương 104"
+    },
+    {
+      "num": 98,
+      "title": "Chương 105"
+    },
+    {
+      "num": 99,
+      "title": "Chương 106"
+    },
+    {
+      "num": 100,
+      "title": "Chương 107"
+    },
+    {
+      "num": 101,
+      "title": "Lần đầu tới Phích Lịch (Mở đầu)"
+    },
+    {
+      "num": 102,
+      "title": "Phích Lịch mới đến (Phá)"
+    },
+    {
+      "num": 103,
+      "title": "Phích Lịch mới đến (Gấp)"
+    },
+    {
+      "num": 104,
+      "title": "Chương 111"
+    },
+    {
+      "num": 105,
+      "title": "Chương 112"
+    },
+    {
+      "num": 106,
+      "title": "Hắc Bạch Quỷ Vực (Một)"
+    },
+    {
+      "num": 107,
+      "title": "Hắc Bạch Quỷ Vực (Hai)"
+    },
+    {
+      "num": 108,
+      "title": "Hắc Bạch Quỷ Vực (Ba)"
+    },
+    {
+      "num": 109,
+      "title": "Hắc Bạch Quỷ Vực (Bốn)"
+    },
+    {
+      "num": 110,
+      "title": "Hắc Bạch Quỷ Vực (Năm)"
+    },
+    {
+      "num": 111,
+      "title": "Thế giới của Bình Điền (Sáu)"
+    },
+    {
+      "num": 112,
+      "title": "Thế giới của Bình Điền (7)"
+    },
+    {
+      "num": 113,
+      "title": "Thế giới của Bình Điền (Tám)"
+    },
+    {
+      "num": 114,
+      "title": "Thế giới của Bình Điền (Hết)"
+    },
+    {
+      "num": 115,
+      "title": "Chương 122"
+    },
+    {
+      "num": 116,
+      "title": "Chương 123"
+    },
+    {
+      "num": 117,
+      "title": "Tử Vong Vấn Đáp (Một)"
+    },
+    {
+      "num": 118,
+      "title": "Tử Vong Vấn Đáp (Hai)"
+    },
+    {
+      "num": 119,
+      "title": "Tử Vong Vấn Đáp (Ba)"
+    },
+    {
+      "num": 120,
+      "title": "Hỏi đáp tử vong (4)"
+    },
+    {
+      "num": 121,
+      "title": "Hỏi đáp tử vong (5)"
+    },
+    {
+      "num": 122,
+      "title": "Hỏi đáp tử vong (6)"
+    },
+    {
+      "num": 123,
+      "title": "Hỏi đáp tử vong (7)"
+    },
+    {
+      "num": 124,
+      "title": "Hỏi đáp tử vong (Hết)"
+    },
+    {
+      "num": 125,
+      "title": "Chương 132"
+    },
+    {
+      "num": 126,
+      "title": "Chương 133"
+    },
+    {
+      "num": 127,
+      "title": "Chương 134"
+    },
+    {
+      "num": 128,
+      "title": "Trái Đất hoang tàn (1)"
+    },
+    {
+      "num": 129,
+      "title": "Trái Đất hoang tàn (2)"
+    },
+    {
+      "num": 130,
+      "title": "Trái Đất hoang tàn (3)"
+    },
+    {
+      "num": 131,
+      "title": "Trái Đất hoang tàn (4)"
+    },
+    {
+      "num": 132,
+      "title": "Trái Đất hoang tàn (5)"
+    },
+    {
+      "num": 133,
+      "title": "Trái Đất hoang tàn (6)"
+    },
+    {
+      "num": 134,
+      "title": "Trái Đất hoang tàn (7)"
+    },
+    {
+      "num": 135,
+      "title": "Trái Đất hoang tàn (8)"
+    },
+    {
+      "num": 136,
+      "title": "Trái Đất hoang tàn (9)"
+    },
+    {
+      "num": 137,
+      "title": "Trái Đất hoang tàn (10)"
+    },
+    {
+      "num": 138,
+      "title": "Phần Trái Đất hoang tàn (mười một)"
+    },
+    {
+      "num": 139,
+      "title": "Trái Đất hoang tàn (12)"
+    },
+    {
+      "num": 140,
+      "title": "Trái Đất hoang tàn (13)"
+    },
+    {
+      "num": 141,
+      "title": "Trái Đất hoang tàn (14)"
+    },
+    {
+      "num": 142,
+      "title": "Trái Đất hoang tàn (15)"
+    },
+    {
+      "num": 143,
+      "title": "Trái Đất hoang tàn (16)"
+    },
+    {
+      "num": 144,
+      "title": "Địa Cầu Phế Thổ Thiên (mười bảy)"
+    },
+    {
+      "num": 145,
+      "title": "Phần đất hoang Địa Cầu (mười tám)"
+    },
+    {
+      "num": 146,
+      "title": "Phần Trái Đất hoang tàn (hết)"
+    },
+    {
+      "num": 147,
+      "title": "Chương 154"
+    },
+    {
+      "num": 148,
+      "title": "Chương 155"
+    },
+    {
+      "num": 149,
+      "title": "Nhân vật chính tiến công (một)"
+    },
+    {
+      "num": 150,
+      "title": "Nhân vật chính tiến công (hai)"
+    },
+    {
+      "num": 151,
+      "title": "Nhân vật chính tiến công (ba)"
+    },
+    {
+      "num": 152,
+      "title": "Nhân vật chính tiến công (bốn)"
+    },
+    {
+      "num": 153,
+      "title": "Nhân vật chính tiến công (năm)"
+    },
+    {
+      "num": 154,
+      "title": "Nhân vật chính tiến công (sáu)"
+    },
+    {
+      "num": 155,
+      "title": "Nhân vật chính tiến công (bảy)"
+    },
+    {
+      "num": 156,
+      "title": "Nhân vật chính tiến công (tám)"
+    },
+    {
+      "num": 157,
+      "title": "Nhân vật chính tiến công (chín)"
+    },
+    {
+      "num": 158,
+      "title": "Nhân vật chính tiến công (mười)"
+    },
+    {
+      "num": 159,
+      "title": "Nhân vật chính tiến công (mười một)"
+    },
+    {
+      "num": 160,
+      "title": "Nhân vật chính tiến công (mười hai)"
+    },
+    {
+      "num": 161,
+      "title": "Nhân vật chính tiến công (mười ba)"
+    },
+    {
+      "num": 162,
+      "title": "Nhân vật chính tiến công (mười bốn)"
+    },
+    {
+      "num": 163,
+      "title": "Nhân vật chính tiến công (mười lăm)"
+    },
+    {
+      "num": 164,
+      "title": "Nhân vật chính tiến công (mười sáu)"
+    },
+    {
+      "num": 165,
+      "title": "Nhân vật chính tiến công (hết)"
+    },
+    {
+      "num": 166,
+      "title": "Chương 173"
+    },
+    {
+      "num": 167,
+      "title": "Chương 174"
+    },
+    {
+      "num": 168,
+      "title": "Chương 175"
+    },
+    {
+      "num": 169,
+      "title": "Ta thật đê tiện (một)"
+    },
+    {
+      "num": 170,
+      "title": "Ta thật đê tiện (hai)"
+    },
+    {
+      "num": 171,
+      "title": "Ta thật đê tiện (ba)"
+    },
+    {
+      "num": 172,
+      "title": "Ta thật đê tiện (bốn)"
+    },
+    {
+      "num": 173,
+      "title": "Ta thật đê tiện (năm)"
+    },
+    {
+      "num": 174,
+      "title": "Ta thật đê tiện (sáu)"
+    },
+    {
+      "num": 175,
+      "title": "Ta thật đê tiện (bảy)"
+    },
+    {
+      "num": 176,
+      "title": "Ta thật đê tiện (tám)"
+    },
+    {
+      "num": 177,
+      "title": "Ta thật đê tiện (chín)"
+    },
+    {
+      "num": 178,
+      "title": "Ta thật đê tiện (mười)"
+    },
+    {
+      "num": 179,
+      "title": "Ta thật đê tiện (mười một)"
+    },
+    {
+      "num": 180,
+      "title": "Ta thật đê tiện (mười hai)"
+    },
+    {
+      "num": 181,
+      "title": "Ta thật đê tiện (mười ba)"
+    },
+    {
+      "num": 182,
+      "title": "Ta thật đê tiện (mười bốn)"
+    },
+    {
+      "num": 183,
+      "title": "Ta thật đê tiện (kết thúc)"
+    },
+    {
+      "num": 184,
+      "title": "Chương 191"
+    },
+    {
+      "num": 185,
+      "title": "Chương 192"
+    },
+    {
+      "num": 186,
+      "title": "Thương Linh Luận Kiếm (một)"
+    },
+    {
+      "num": 187,
+      "title": "Thương Linh Luận Kiếm (hai)"
+    },
+    {
+      "num": 188,
+      "title": "Thương Linh Luận Kiếm (ba)"
+    },
+    {
+      "num": 189,
+      "title": "Thương Linh Luận Kiếm (bốn)"
+    },
+    {
+      "num": 190,
+      "title": "Thương Linh Luận Kiếm (năm)"
+    },
+    {
+      "num": 191,
+      "title": "Thương Linh Luận Kiếm (sáu)"
+    },
+    {
+      "num": 192,
+      "title": "Thương Linh Luận Kiếm (bảy)"
+    },
+    {
+      "num": 193,
+      "title": "Thương Linh Luận Kiếm (tám)"
+    },
+    {
+      "num": 194,
+      "title": "Thương Linh Luận Kiếm (chín)"
+    },
+    {
+      "num": 195,
+      "title": "Thương Linh Luận Kiếm (mười)"
+    },
+    {
+      "num": 196,
+      "title": "Thương Linh Luận Kiếm (11)"
+    },
+    {
+      "num": 197,
+      "title": "Thương Linh Luận Kiếm (mười hai)"
+    },
+    {
+      "num": 198,
+      "title": "Thương Linh Luận Kiếm (mười ba)"
+    },
+    {
+      "num": 199,
+      "title": "Thương Linh Luận Kiếm (mười bốn)"
+    },
+    {
+      "num": 200,
+      "title": "Thương Linh Luận Kiếm (mười lăm)"
+    },
+    {
+      "num": 201,
+      "title": "Thương Linh Luận Kiếm (mười sáu)"
+    },
+    {
+      "num": 202,
+      "title": "Thương Linh Luận Kiếm (mười bảy)"
+    },
+    {
+      "num": 203,
+      "title": "Thương Linh Luận Kiếm (mười tám)"
+    },
+    {
+      "num": 204,
+      "title": "Thương Linh Luận Kiếm (mười chín)"
+    },
+    {
+      "num": 205,
+      "title": "Thương Linh Luận Kiếm (hai mươi)"
+    },
+    {
+      "num": 206,
+      "title": "Thương Linh Luận Kiếm (hai mươi mốt)"
+    },
+    {
+      "num": 207,
+      "title": "Thương Linh Luận Kiếm (hai mươi hai)"
+    },
+    {
+      "num": 208,
+      "title": "Thương Linh Luận Kiếm (hai mươi ba)"
+    },
+    {
+      "num": 209,
+      "title": "Thương Linh Luận Kiếm (hai mươi bốn)"
+    },
+    {
+      "num": 210,
+      "title": "Thương Linh Luận Kiếm (hai mươi lăm)"
+    },
+    {
+      "num": 211,
+      "title": "Thương Linh Luận Kiếm (hai mươi sáu)"
+    },
+    {
+      "num": 212,
+      "title": "Thương Linh Luận Kiếm (27)"
+    },
+    {
+      "num": 213,
+      "title": "Thương Linh Luận Kiếm (28)"
+    },
+    {
+      "num": 214,
+      "title": "Thương Linh Luận Kiếm (hai mươi chín)"
+    },
+    {
+      "num": 215,
+      "title": "Thương Linh Luận Kiếm (ba mươi)"
+    },
+    {
+      "num": 216,
+      "title": "Thương Linh Luận Kiếm (ba mươi mốt)"
+    },
+    {
+      "num": 217,
+      "title": "Thương Linh Luận Kiếm (32)"
+    },
+    {
+      "num": 218,
+      "title": "Thương Linh Luận Kiếm (ba mươi ba)"
+    },
+    {
+      "num": 219,
+      "title": "Thương Linh Luận Kiếm (ba mươi bốn)"
+    },
+    {
+      "num": 220,
+      "title": "Thương Linh Luận Kiếm (ba mươi lăm)"
+    },
+    {
+      "num": 221,
+      "title": "Thương Linh Luận Kiếm (ba mươi sáu)"
+    },
+    {
+      "num": 222,
+      "title": "Thương Linh Luận Kiếm (ba mươi bảy)"
+    },
+    {
+      "num": 223,
+      "title": "Thương Linh Luận Kiếm (ba mươi tám)"
+    },
+    {
+      "num": 224,
+      "title": "Thương Linh Luận Kiếm (ba mươi chín)"
+    },
+    {
+      "num": 225,
+      "title": "Thương Linh Luận Kiếm (bốn mươi)"
+    },
+    {
+      "num": 226,
+      "title": "Thương Linh Luận Kiếm (bốn mươi mốt)"
+    },
+    {
+      "num": 227,
+      "title": "Thương Linh Luận Kiếm (bốn mươi hai)"
+    },
+    {
+      "num": 228,
+      "title": "Thương Linh Luận Kiếm (bốn mươi ba)"
+    },
+    {
+      "num": 229,
+      "title": "Thương Linh Luận Kiếm (hết)"
+    },
+    {
+      "num": 230,
+      "title": "Đặt tiêu đề chẳng kiêng nể gì"
+    },
+    {
+      "num": 231,
+      "title": "Khắc họa nhân vật điên rồ mất trí"
+    },
+    {
+      "num": 232,
+      "title": "Dàn ý đều nằm trong đầu cả đấy"
+    },
+    {
+      "num": 233,
+      "title": "Nộp bản thảo chậm là hiện tượng bình thường"
+    },
+    {
+      "num": 234,
+      "title": "Viết câu chuyện mình thích"
+    },
+    {
+      "num": 235,
+      "title": "Tôi chính là cây viết như vậy đấy"
+    },
+    {
+      "num": 236,
+      "title": "Thay đổi (phần trên)"
+    },
+    {
+      "num": 237,
+      "title": "Thay đổi (phần dưới)"
+    },
+    {
+      "num": 238,
+      "title": "Anh em (một)"
+    },
+    {
+      "num": 239,
+      "title": "Anh em (hai)"
+    },
+    {
+      "num": 240,
+      "title": "Anh em (ba)"
+    },
+    {
+      "num": 241,
+      "title": "Anh em (bốn)"
+    },
+    {
+      "num": 242,
+      "title": "Anh em (năm)"
+    },
+    {
+      "num": 243,
+      "title": "Anh em (sáu)"
+    },
+    {
+      "num": 244,
+      "title": "Anh em (bảy)"
+    },
+    {
+      "num": 245,
+      "title": "Anh em (tám)"
+    },
+    {
+      "num": 246,
+      "title": "Anh em (chín)"
+    },
+    {
+      "num": 247,
+      "title": "Anh em (mười)"
+    },
+    {
+      "num": 248,
+      "title": "Anh em (mười một)"
+    },
+    {
+      "num": 249,
+      "title": "Anh em (mười hai)"
+    },
+    {
+      "num": 250,
+      "title": "Anh em (mười ba)"
+    },
+    {
+      "num": 251,
+      "title": "Anh em (mười bốn)"
+    },
+    {
+      "num": 252,
+      "title": "Anh em (mười lăm)"
+    },
+    {
+      "num": 253,
+      "title": "Anh em (mười sáu)"
+    },
+    {
+      "num": 254,
+      "title": "Anh em (mười bảy)"
+    },
+    {
+      "num": 255,
+      "title": "Anh em (mười tám)"
+    },
+    {
+      "num": 256,
+      "title": "Anh em (Hết)"
+    },
+    {
+      "num": 257,
+      "title": "Nhiệm vụ nhân vật đầu tiên"
+    },
+    {
+      "num": 258,
+      "title": "Giao dịch nguy hiểm"
+    },
+    {
+      "num": 259,
+      "title": "Tranh Đoạt Áo Choàng (một)"
+    },
+    {
+      "num": 260,
+      "title": "Tranh Đoạt Áo Choàng (hai)"
+    },
+    {
+      "num": 261,
+      "title": "Tranh Đoạt Áo Choàng (ba)"
+    },
+    {
+      "num": 262,
+      "title": "Tranh Đoạt Áo Choàng (bốn)"
+    },
+    {
+      "num": 263,
+      "title": "Tranh Đoạt Áo Choàng (năm)"
+    },
+    {
+      "num": 264,
+      "title": "Tranh Đoạt Áo Choàng (sáu)"
+    },
+    {
+      "num": 265,
+      "title": "Tranh Đoạt Áo Choàng (bảy)"
+    },
+    {
+      "num": 266,
+      "title": "Tranh Đoạt Áo Choàng (tám)"
+    },
+    {
+      "num": 267,
+      "title": "Tranh Đoạt Áo Choàng (chín)"
+    },
+    {
+      "num": 268,
+      "title": "Tranh Đoạt Áo Choàng (mười)"
+    },
+    {
+      "num": 269,
+      "title": "Tranh Đoạt Áo Choàng (mười một)"
+    },
+    {
+      "num": 270,
+      "title": "Tranh Đoạt Áo Choàng (mười hai)"
+    },
+    {
+      "num": 271,
+      "title": "Tranh Đoạt Áo Choàng (mười ba)"
+    },
+    {
+      "num": 272,
+      "title": "Tranh Đoạt Áo Choàng (mười bốn)"
+    },
+    {
+      "num": 273,
+      "title": "Tranh Đoạt Áo Choàng (mười lăm)"
+    },
+    {
+      "num": 274,
+      "title": "Tranh Đoạt Áo Choàng (mười sáu)"
+    },
+    {
+      "num": 275,
+      "title": "Tranh Đoạt Áo Choàng (mười bảy)"
+    },
+    {
+      "num": 276,
+      "title": "Tranh Đoạt Áo Choàng (mười tám)"
+    },
+    {
+      "num": 277,
+      "title": "Tranh Đoạt Áo Choàng (mười chín)"
+    },
+    {
+      "num": 278,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi)"
+    },
+    {
+      "num": 279,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi mốt)"
+    },
+    {
+      "num": 280,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi hai)"
+    },
+    {
+      "num": 281,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi ba)"
+    },
+    {
+      "num": 282,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi bốn)"
+    },
+    {
+      "num": 283,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi lăm)"
+    },
+    {
+      "num": 284,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi sáu)"
+    },
+    {
+      "num": 285,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi bảy)"
+    },
+    {
+      "num": 286,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi tám)"
+    },
+    {
+      "num": 287,
+      "title": "Tranh Đoạt Áo Choàng (hai mươi chín)"
+    },
+    {
+      "num": 288,
+      "title": "Tranh Đoạt Áo Choàng (ba mươi)"
+    },
+    {
+      "num": 289,
+      "title": "Tranh Đoạt Áo Choàng (ba mươi mốt)"
+    },
+    {
+      "num": 290,
+      "title": "Tranh Đoạt Áo Choàng (ba mươi hai)"
+    },
+    {
+      "num": 291,
+      "title": "Tranh Đoạt Áo Choàng (hết)"
+    },
+    {
+      "num": 292,
+      "title": "Danh hiệu mới"
+    },
+    {
+      "num": 293,
+      "title": "Trang bị cấp hoàn mỹ"
+    },
+    {
+      "num": 294,
+      "title": "Ký sự lên lầu (một)"
+    },
+    {
+      "num": 295,
+      "title": "Ký sự lên lầu (hai)"
+    },
+    {
+      "num": 296,
+      "title": "Ký sự lên lầu (ba)"
+    },
+    {
+      "num": 297,
+      "title": "Ký sự lên lầu (bốn)"
+    },
+    {
+      "num": 298,
+      "title": "Ký sự lên lầu (năm)"
+    },
+    {
+      "num": 299,
+      "title": "Ký Sự Lên Lầu (6)"
+    },
+    {
+      "num": 300,
+      "title": "Ký sự lên lầu (Bảy)"
+    },
+    {
+      "num": 301,
+      "title": "Ký sự lên lầu (tám)"
+    },
+    {
+      "num": 302,
+      "title": "Ký sự lên lầu (chín)"
+    },
+    {
+      "num": 303,
+      "title": "Ký sự lên lầu (mười)"
+    },
+    {
+      "num": 304,
+      "title": "Ký sự lên lầu (mười một)"
+    },
+    {
+      "num": 305,
+      "title": "Ký sự lên lầu (mười hai)"
+    },
+    {
+      "num": 306,
+      "title": "Ký sự lên lầu (mười ba)"
+    },
+    {
+      "num": 307,
+      "title": "Ký sự lên lầu (mười bốn)"
+    },
+    {
+      "num": 308,
+      "title": "Xâm nhập tế bào não (mười lăm)"
+    },
+    {
+      "num": 309,
+      "title": "Xâm nhập tế bào não (mười sáu)"
+    },
+    {
+      "num": 310,
+      "title": "Xâm nhập tế bào não (mười bảy)"
+    },
+    {
+      "num": 311,
+      "title": "Xâm nhập tế bào não (mười tám)"
+    },
+    {
+      "num": 312,
+      "title": "Xâm nhập tế bào não (mười chín)"
+    },
+    {
+      "num": 313,
+      "title": "Xâm nhập tế bào não (hai mươi)"
+    },
+    {
+      "num": 314,
+      "title": "Xâm nhập tế bào não (hai mươi mốt)"
+    },
+    {
+      "num": 315,
+      "title": "Xâm nhập tế bào não (hai mươi hai)"
+    },
+    {
+      "num": 316,
+      "title": "Xâm nhập tế bào não (hai mươi ba)"
+    },
+    {
+      "num": 317,
+      "title": "Xâm nhập tế bào não (hai mươi bốn)"
+    },
+    {
+      "num": 318,
+      "title": "Xâm nhập tế bào não (hai mươi lăm)"
+    },
+    {
+      "num": 319,
+      "title": "Xâm nhập tế bào não (hai mươi sáu)"
+    },
+    {
+      "num": 320,
+      "title": "Xâm nhập tế bào não (hai mươi bảy)"
+    },
+    {
+      "num": 321,
+      "title": "Xâm nhập tế bào não (hai mươi tám)"
+    },
+    {
+      "num": 322,
+      "title": "Xâm nhập tế bào não (hai mươi chín)"
+    },
+    {
+      "num": 323,
+      "title": "Xâm nhập tế bào não (ba mươi)"
+    },
+    {
+      "num": 324,
+      "title": "Xâm nhập tế bào não (hết)"
+    },
+    {
+      "num": 325,
+      "title": "Trứng thối"
+    },
+    {
+      "num": 326,
+      "title": "Mua thuật triệu hồi"
+    },
+    {
+      "num": 327,
+      "title": "Phần South Park (một)"
+    },
+    {
+      "num": 328,
+      "title": "Phần South Park (hai)"
+    },
+    {
+      "num": 329,
+      "title": "Phần South Park (ba)"
+    },
+    {
+      "num": 330,
+      "title": "Phần South Park (bốn)"
+    },
+    {
+      "num": 331,
+      "title": "Phần South Park (năm)"
+    },
+    {
+      "num": 332,
+      "title": "Phần South Park (sáu)"
+    },
+    {
+      "num": 333,
+      "title": "Phần South Park (bảy)"
+    },
+    {
+      "num": 334,
+      "title": "Phần South Park (tám)"
+    },
+    {
+      "num": 335,
+      "title": "Phần South Park (chín)"
+    },
+    {
+      "num": 336,
+      "title": "Phần South Park (mười)"
+    },
+    {
+      "num": 337,
+      "title": "Phần South Park (mười một)"
+    },
+    {
+      "num": 338,
+      "title": "Phần South Park (mười hai)"
+    },
+    {
+      "num": 339,
+      "title": "Phần South Park (mười ba)"
+    },
+    {
+      "num": 340,
+      "title": "Phần South Park (mười bốn)"
+    },
+    {
+      "num": 341,
+      "title": "Phần South Park (hết)"
+    },
+    {
+      "num": 342,
+      "title": "Đại tiểu thư"
+    },
+    {
+      "num": 343,
+      "title": "Đỉnh Phong Tranh Bá Chiến"
+    },
+    {
+      "num": 344,
+      "title": "Một tướng khó cầu"
+    },
+    {
+      "num": 345,
+      "title": "Thầy cãi riêng"
+    },
+    {
+      "num": 346,
+      "title": "Tình hình trước giải đấu"
+    },
+    {
+      "num": 347,
+      "title": "Trận luyện tập trong đoàn"
+    },
+    {
+      "num": 348,
+      "title": "Cuộc chiến đồ chơi (một)"
+    },
+    {
+      "num": 349,
+      "title": "Cuộc chiến đồ chơi (hai)"
+    },
+    {
+      "num": 350,
+      "title": "Cuộc chiến đồ chơi (ba)"
+    },
+    {
+      "num": 351,
+      "title": "Cuộc chiến đồ chơi (bốn)"
+    },
+    {
+      "num": 352,
+      "title": "Cuộc chiến đồ chơi (năm)"
+    },
+    {
+      "num": 353,
+      "title": "Cuộc chiến đồ chơi (sáu)"
+    },
+    {
+      "num": 354,
+      "title": "Cuộc chiến đồ chơi (bảy)"
+    },
+    {
+      "num": 355,
+      "title": "Cuộc chiến đồ chơi (tám)"
+    },
+    {
+      "num": 356,
+      "title": "Cuộc chiến đồ chơi (chín)"
+    },
+    {
+      "num": 357,
+      "title": "Cuộc chiến đồ chơi (mười)"
+    },
+    {
+      "num": 358,
+      "title": "Cuộc chiến đồ chơi (mười một)"
+    },
+    {
+      "num": 359,
+      "title": "Cuộc chiến đồ chơi (mười hai)"
+    },
+    {
+      "num": 360,
+      "title": "Cuộc chiến đồ chơi (mười ba)"
+    },
+    {
+      "num": 361,
+      "title": "Cuộc chiến đồ chơi (mười bốn)"
+    },
+    {
+      "num": 362,
+      "title": "Cuộc chiến đồ chơi (mười lăm)"
+    },
+    {
+      "num": 363,
+      "title": "Cuộc chiến đồ chơi (mười sáu)"
+    },
+    {
+      "num": 364,
+      "title": "Cuộc chiến đồ chơi (mười bảy)"
+    },
+    {
+      "num": 365,
+      "title": "Cuộc chiến đồ chơi (mười tám)"
+    },
+    {
+      "num": 366,
+      "title": "Cuộc chiến đồ chơi (mười chín)"
+    },
+    {
+      "num": 367,
+      "title": "Cuộc chiến đồ chơi (hết)"
+    },
+    {
+      "num": 368,
+      "title": "Kết toán đã lâu không gặp"
+    },
+    {
+      "num": 369,
+      "title": "Màn xuất hiện chật vật"
+    },
+    {
+      "num": 370,
+      "title": "Đi nhờ xe"
+    },
+    {
+      "num": 371,
+      "title": "Biệt thự trong núi"
+    },
+    {
+      "num": 372,
+      "title": "Vụ án xảy ra?"
+    },
+    {
+      "num": 373,
+      "title": "Tôi dù sao cũng là thám tử mà"
+    },
+    {
+      "num": 374,
+      "title": "Kẻ mật báo"
+    },
+    {
+      "num": 375,
+      "title": "Lời kể của Barton"
+    },
+    {
+      "num": 376,
+      "title": "Vụ giết người trong phòng kín"
+    },
+    {
+      "num": 377,
+      "title": "Thanh tra Schofield"
+    },
+    {
+      "num": 378,
+      "title": "Khám kỹ phòng kín"
+    },
+    {
+      "num": 379,
+      "title": "Suy đoán về chìa khóa"
+    },
+    {
+      "num": 380,
+      "title": "Tái hiện vụ án"
+    },
+    {
+      "num": 381,
+      "title": "Bí ẩn phòng kín"
+    },
+    {
+      "num": 382,
+      "title": "Cô Nancy đến muộn"
+    },
+    {
+      "num": 383,
+      "title": "Bắt đầu hỏi cung"
+    },
+    {
+      "num": 384,
+      "title": "Lời khai của Carol"
+    },
+    {
+      "num": 385,
+      "title": "Lời khai của Colston (phần trên)"
+    },
+    {
+      "num": 386,
+      "title": "Lời khai của Colston (phần dưới)"
+    },
+    {
+      "num": 387,
+      "title": "Lời khai của Jack (phần trên)"
+    },
+    {
+      "num": 388,
+      "title": "Lời khai của Jack (phần dưới)"
+    },
+    {
+      "num": 389,
+      "title": "Lời khai của Nancy (phần trên)"
+    },
+    {
+      "num": 390,
+      "title": "Lời khai của Nancy (hạ)"
+    },
+    {
+      "num": 391,
+      "title": "Đưa cả bọn họ tới đây"
+    },
+    {
+      "num": 392,
+      "title": "Suy luận phải để sau bữa tối"
+    },
+    {
+      "num": 393,
+      "title": "Thu hoạch bất ngờ"
+    },
+    {
+      "num": 394,
+      "title": "Vùng xám"
+    },
+    {
+      "num": 395,
+      "title": "Độc thoại của Schofield"
+    },
+    {
+      "num": 396,
+      "title": "Trong phòng ăn"
+    },
+    {
+      "num": 397,
+      "title": "Lời trần thuật của Phong Bất Giác"
+    },
+    {
+      "num": 398,
+      "title": "Bắt giữ"
+    },
+    {
+      "num": 399,
+      "title": "Giới của các vị loạn thật"
+    },
+    {
+      "num": 400,
+      "title": "Sự thật (phần trên)"
+    },
+    {
+      "num": 401,
+      "title": "Sự thật (phần dưới)"
+    },
+    {
+      "num": 402,
+      "title": "Lại bị hố như xưa"
+    },
+    {
+      "num": 403,
+      "title": "Gặp gỡ tình cờ ở cửa hàng"
+    },
+    {
+      "num": 404,
+      "title": "ROOT"
+    },
+    {
+      "num": 405,
+      "title": "Chính là tôi"
+    },
+    {
+      "num": 406,
+      "title": "Chiến cuộc sắp mở màn"
+    },
+    {
+      "num": 407,
+      "title": "Tuyển thủ hạt giống"
+    },
+    {
+      "num": 408,
+      "title": "Trận đầu của Tiểu Thán"
+    },
+    {
+      "num": 409,
+      "title": "Ra quân đã bại"
+    },
+    {
+      "num": 410,
+      "title": "Nổi tiếng rồi"
+    },
+    {
+      "num": 411,
+      "title": "Phế Sài Thúc"
+    },
+    {
+      "num": 412,
+      "title": "Giao dịch"
+    },
+    {
+      "num": 413,
+      "title": "Ám sát trong trận đá"
+    },
+    {
+      "num": 414,
+      "title": "Lần đầu gặp mặt"
+    },
+    {
+      "num": 415,
+      "title": "Tụ họp"
+    },
+    {
+      "num": 416,
+      "title": "Trận Kén"
+    },
+    {
+      "num": 417,
+      "title": "Thang treo trên vách núi hiểm"
+    },
+    {
+      "num": 418,
+      "title": "Tôi có thể thắng"
+    },
+    {
+      "num": 419,
+      "title": "Đối thủ ở vòng thứ hai"
+    },
+    {
+      "num": 420,
+      "title": "Trận chiến trong đường hầm"
+    },
+    {
+      "num": 421,
+      "title": "Kế sách tất sát"
+    },
+    {
+      "num": 422,
+      "title": "Một đòn quyết định thắng bại"
+    },
+    {
+      "num": 423,
+      "title": "Miễn đấu"
+    },
+    {
+      "num": 424,
+      "title": "Thiên Địa Nghịch Chuyển Thần Quyết"
+    },
+    {
+      "num": 425,
+      "title": "Giằng co"
+    },
+    {
+      "num": 426,
+      "title": "Thức tỉnh"
+    },
+    {
+      "num": 427,
+      "title": "Một phút"
+    },
+    {
+      "num": 428,
+      "title": "Vị khách bất ngờ"
+    },
+    {
+      "num": 429,
+      "title": "Sứ mệnh"
+    },
+    {
+      "num": 430,
+      "title": "Cảm ơn"
+    },
+    {
+      "num": 431,
+      "title": "Điệp Chi Chiến"
+    },
+    {
+      "num": 432,
+      "title": "Chuẩn bị trước trận chiến"
+    },
+    {
+      "num": 433,
+      "title": "Đây chính là khí thế"
+    },
+    {
+      "num": 434,
+      "title": "Phong Bất Giác VS Nhứ Hoài Thương"
+    },
+    {
+      "num": 435,
+      "title": "Tự chuốc lấy"
+    },
+    {
+      "num": 436,
+      "title": "Chi tiết quyết định thành bại"
+    },
+    {
+      "num": 437,
+      "title": "Danh hiệu thay đổi"
+    },
+    {
+      "num": 438,
+      "title": "Bí ẩn điểm kinh nghiệm"
+    },
+    {
+      "num": 439,
+      "title": "Máy nghiền hiển linh rồi"
+    },
+    {
+      "num": 440,
+      "title": "Sức chiến đấu"
+    },
+    {
+      "num": 441,
+      "title": "Yến tiệc của Chư Thần"
+    },
+    {
+      "num": 442,
+      "title": "Tử Linh Cửu Khôi"
+    },
+    {
+      "num": 443,
+      "title": "Bình luận viên hóa ra là……"
+    },
+    {
+      "num": 444,
+      "title": "Ngoài khu phong tỏa"
+    },
+    {
+      "num": 445,
+      "title": "Lại đấu với Chiếu Ảnh Vương"
+    },
+    {
+      "num": 446,
+      "title": "Lại là bồi thẩm viên"
+    },
+    {
+      "num": 447,
+      "title": "Đột phá khu phong tỏa"
+    },
+    {
+      "num": 448,
+      "title": "Thỏ hung dữ"
+    },
+    {
+      "num": 449,
+      "title": "Thế cục dần loạn"
+    },
+    {
+      "num": 450,
+      "title": "Đường Hầm Bạo Minh"
+    },
+    {
+      "num": 451,
+      "title": "Hoàng tước ở phía sau"
+    },
+    {
+      "num": 452,
+      "title": "Kết minh"
+    },
+    {
+      "num": 453,
+      "title": "Hoàng Kim Thư Trùng Nhất Hiệu"
+    },
+    {
+      "num": 454,
+      "title": "Lời khuyên của Vô Hình Ma"
+    },
+    {
+      "num": 455,
+      "title": "Thiên Mã Hành Không"
+    },
+    {
+      "num": 456,
+      "title": "Sám Hối Giả"
+    },
+    {
+      "num": 457,
+      "title": "Sàng lọc"
+    },
+    {
+      "num": 458,
+      "title": "Giao thiệp"
+    },
+    {
+      "num": 459,
+      "title": "Trận đầu, Y2-Thiểm Diệu"
+    },
+    {
+      "num": 460,
+      "title": "Phản ứng năng lượng cao"
+    },
+    {
+      "num": 461,
+      "title": "Một đợt sóng, ba phen trắc trở"
+    },
+    {
+      "num": 462,
+      "title": "Viện binh hùng mạnh"
+    },
+    {
+      "num": 463,
+      "title": "Chúng Ma Chi Thủ"
+    },
+    {
+      "num": 464,
+      "title": "D1-Long VS Chư ThầnTứ Thiên Vương"
+    },
+    {
+      "num": 465,
+      "title": "Giết bằng thùng giấy"
+    },
+    {
+      "num": 466,
+      "title": "ZERO"
+    },
+    {
+      "num": 467,
+      "title": "Giết rồng (thượng)"
+    },
+    {
+      "num": 468,
+      "title": "Giết rồng (hạ)"
+    },
+    {
+      "num": 469,
+      "title": "Chú Thần Quan"
+    },
+    {
+      "num": 470,
+      "title": "Phản công bắt đầu"
+    },
+    {
+      "num": 471,
+      "title": "J1-Khoái Đạc"
+    },
+    {
+      "num": 472,
+      "title": "Ma Phong Ba"
+    },
+    {
+      "num": 473,
+      "title": "ROOT giáng lâm"
+    },
+    {
+      "num": 474,
+      "title": "Phiên Vân Lãng Thiên Trọng"
+    },
+    {
+      "num": 475,
+      "title": "Ngoài sân"
+    },
+    {
+      "num": 476,
+      "title": "Đao xuất hiện!"
+    },
+    {
+      "num": 477,
+      "title": "Hình thái thứ bảy (phần trên)"
+    },
+    {
+      "num": 478,
+      "title": "Hình thái thứ bảy (tiếp)"
+    },
+    {
+      "num": 479,
+      "title": "Sao Băng Rực Sáng"
+    },
+    {
+      "num": 480,
+      "title": "Tuyệt cảnh"
+    },
+    {
+      "num": 481,
+      "title": "Bảo hiểm của ROOT"
+    },
+    {
+      "num": 482,
+      "title": "Biến thân nào!"
+    },
+    {
+      "num": 483,
+      "title": "Cường tập cơ giới"
+    },
+    {
+      "num": 484,
+      "title": "Cuối cùng……"
+    },
+    {
+      "num": 485,
+      "title": "Ra sân phải có khí thế"
+    },
+    {
+      "num": 486,
+      "title": "Thăm dò"
+    },
+    {
+      "num": 487,
+      "title": "Ma Yểu Linh Xu"
+    },
+    {
+      "num": 488,
+      "title": "Hình thái thứ nhất đáng sợ"
+    },
+    {
+      "num": 489,
+      "title": "Ba anh hùng chiến ROOT (thượng)"
+    },
+    {
+      "num": 490,
+      "title": "Ba anh hùng chiến ROOT (hạ)"
+    },
+    {
+      "num": 491,
+      "title": "Lây nhiễm"
+    },
+    {
+      "num": 492,
+      "title": "Khát khao điên cuồng"
+    },
+    {
+      "num": 493,
+      "title": "Bảo trì khẩn cấp"
+    },
+    {
+      "num": 494,
+      "title": "Bản vá phiên bản V1.10"
+    },
+    {
+      "num": 495,
+      "title": "Phần thưởng"
+    },
+    {
+      "num": 496,
+      "title": "Bệnh viện bị nguyền rủa (một)"
+    },
+    {
+      "num": 497,
+      "title": "Bệnh viện bị nguyền rủa (hai)"
+    },
+    {
+      "num": 498,
+      "title": "Bệnh viện bị nguyền rủa (ba)"
+    },
+    {
+      "num": 499,
+      "title": "Bệnh viện bị nguyền rủa (bốn)"
+    },
+    {
+      "num": 500,
+      "title": "Bệnh viện bị nguyền rủa (năm)"
+    },
+    {
+      "num": 501,
+      "title": "Bệnh viện bị nguyền rủa (sáu)"
+    },
+    {
+      "num": 502,
+      "title": "Bệnh viện bị nguyền rủa (bảy)"
+    },
+    {
+      "num": 503,
+      "title": "Bệnh viện bị nguyền rủa (tám)"
+    },
+    {
+      "num": 504,
+      "title": "Bệnh viện bị nguyền rủa (chín)"
+    },
+    {
+      "num": 505,
+      "title": "Bệnh viện bị nguyền rủa (mười)"
+    },
+    {
+      "num": 506,
+      "title": "Bệnh viện bị nguyền rủa (mười một)"
+    },
+    {
+      "num": 507,
+      "title": "Bệnh viện bị nguyền rủa (mười hai)"
+    },
+    {
+      "num": 508,
+      "title": "Bệnh viện bị nguyền rủa (mười ba)"
+    },
+    {
+      "num": 509,
+      "title": "Bệnh viện bị nguyền rủa (mười bốn)"
+    },
+    {
+      "num": 510,
+      "title": "Bệnh viện bị nguyền rủa (mười lăm)"
+    },
+    {
+      "num": 511,
+      "title": "Bệnh viện bị nguyền rủa (mười sáu)"
+    },
+    {
+      "num": 512,
+      "title": "Bệnh viện bị nguyền rủa (hết)"
+    },
+    {
+      "num": 513,
+      "title": "Chế độ khám phá tự do"
+    },
+    {
+      "num": 514,
+      "title": "Người Hành Tinh Tủng Kiên"
+    },
+    {
+      "num": 515,
+      "title": "Để cấp trên của ngươi đến nói chuyện với ta"
+    },
+    {
+      "num": 516,
+      "title": "Vũ Trụ Siêu Cấp Anh Hùng Liên Minh"
+    },
+    {
+      "num": 517,
+      "title": "Sự kiện cấp C"
+    },
+    {
+      "num": 518,
+      "title": "Đến muộn một bước"
+    },
+    {
+      "num": 519,
+      "title": "Sâu vào hậu phương địch"
+    },
+    {
+      "num": 520,
+      "title": "Giận dữ nuốt trọn first blood"
+    },
+    {
+      "num": 521,
+      "title": "Phân cấp sự kiện nguy cơ (thượng)"
+    },
+    {
+      "num": 522,
+      "title": "Phân cấp sự kiện nguy cơ (hạ)"
+    },
+    {
+      "num": 523,
+      "title": "Đối thủ ngu như lợn"
+    },
+    {
+      "num": 524,
+      "title": "Đồng đội... như thần?"
+    },
+    {
+      "num": 525,
+      "title": "Ứng phó ung dung"
+    },
+    {
+      "num": 526,
+      "title": "Ủy ban tối cao Vũ Siêu Liên"
+    },
+    {
+      "num": 527,
+      "title": "Tạm biệt chế độ khám phá"
+    },
+    {
+      "num": 528,
+      "title": "Trớ Ma Đảo (một)"
+    },
+    {
+      "num": 529,
+      "title": "Trớ Ma Đảo (hai)"
+    },
+    {
+      "num": 530,
+      "title": "Trớ Ma Đảo (ba)"
+    },
+    {
+      "num": 531,
+      "title": "Trớ Ma Đảo (bốn)"
+    },
+    {
+      "num": 532,
+      "title": "Trớ Ma Đảo (năm)"
+    },
+    {
+      "num": 533,
+      "title": "Trớ Ma Đảo (sáu)"
+    },
+    {
+      "num": 534,
+      "title": "Trớ Ma Đảo (bảy)"
+    },
+    {
+      "num": 535,
+      "title": "Trớ Ma Đảo (tám)"
+    },
+    {
+      "num": 536,
+      "title": "Trớ Ma Đảo (chín)"
+    },
+    {
+      "num": 537,
+      "title": "Trớ Ma Đảo (mười)"
+    },
+    {
+      "num": 538,
+      "title": "Trớ Ma Đảo (mười một)"
+    },
+    {
+      "num": 539,
+      "title": "Trớ Ma Đảo (mười hai)"
+    },
+    {
+      "num": 540,
+      "title": "Trớ Ma Đảo (mười ba)"
+    },
+    {
+      "num": 541,
+      "title": "Trớ Ma Đảo (mười bốn)"
+    },
+    {
+      "num": 542,
+      "title": "Trớ Ma Đảo (mười lăm)"
+    },
+    {
+      "num": 543,
+      "title": "Trớ Ma Đảo (mười sáu)"
+    },
+    {
+      "num": 544,
+      "title": "Trớ Ma Đảo (17)"
+    },
+    {
+      "num": 545,
+      "title": "Trớ Ma Đảo (mười tám)"
+    },
+    {
+      "num": 546,
+      "title": "Trớ Ma Đảo (mười chín)"
+    },
+    {
+      "num": 547,
+      "title": "Trớ Ma Đảo (hai mươi)"
+    },
+    {
+      "num": 548,
+      "title": "Trớ Ma Đảo (hai mươi mốt)"
+    },
+    {
+      "num": 549,
+      "title": "Trớ Ma Đảo (hai mươi hai)"
+    },
+    {
+      "num": 550,
+      "title": "Trớ Ma Đảo (hai mươi ba)"
+    },
+    {
+      "num": 551,
+      "title": "Trớ Ma Đảo (hai mươi bốn)"
+    },
+    {
+      "num": 552,
+      "title": "Trớ Ma Đảo (hai mươi lăm)"
+    },
+    {
+      "num": 553,
+      "title": "Trớ Ma Đảo (hai mươi sáu)"
+    },
+    {
+      "num": 554,
+      "title": "Trớ Ma Đảo (hai mươi bảy)"
+    },
+    {
+      "num": 555,
+      "title": "Trớ Ma Đảo (hai mươi tám)"
+    },
+    {
+      "num": 556,
+      "title": "Trớ Ma Đảo (hai mươi chín)"
+    },
+    {
+      "num": 557,
+      "title": "Trớ Ma Đảo (ba mươi)"
+    },
+    {
+      "num": 558,
+      "title": "Chương đơn trong truyền thuyết"
+    },
+    {
+      "num": 559,
+      "title": "Trớ Ma Đảo (ba mươi mốt)"
+    },
+    {
+      "num": 560,
+      "title": "Trớ Ma Đảo (ba mươi hai)"
+    },
+    {
+      "num": 561,
+      "title": "Trớ Ma Đảo (ba mươi ba)"
+    },
+    {
+      "num": 562,
+      "title": "Trớ Ma Đảo (ba mươi bốn)"
+    },
+    {
+      "num": 563,
+      "title": "Trớ Ma Đảo (ba mươi lăm)"
+    },
+    {
+      "num": 564,
+      "title": "Trớ Ma Đảo (ba mươi sáu)"
+    },
+    {
+      "num": 565,
+      "title": "Trớ Ma Đảo (ba mươi bảy)"
+    },
+    {
+      "num": 566,
+      "title": "Trớ Ma Đảo (ba mươi tám)"
+    },
+    {
+      "num": 567,
+      "title": "Trớ Ma Đảo (ba mươi chín)"
+    },
+    {
+      "num": 568,
+      "title": "Trớ Ma Đảo (bốn mươi)"
+    },
+    {
+      "num": 569,
+      "title": "Trớ Ma Đảo (bốn mươi mốt)"
+    },
+    {
+      "num": 570,
+      "title": "Trớ Ma Đảo (bốn mươi hai)"
+    },
+    {
+      "num": 571,
+      "title": "Trớ Ma Đảo (bốn mươi ba)"
+    },
+    {
+      "num": 572,
+      "title": "Trớ Ma Đảo (bốn mươi bốn)"
+    },
+    {
+      "num": 573,
+      "title": "Trớ Ma Đảo (bốn mươi lăm)"
+    },
+    {
+      "num": 574,
+      "title": "Trớ Ma Đảo (46)"
+    },
+    {
+      "num": 575,
+      "title": "Trớ Ma Đảo (bốn mươi bảy)"
+    },
+    {
+      "num": 576,
+      "title": "Trớ Ma Đảo (bốn mươi tám)"
+    },
+    {
+      "num": 577,
+      "title": "Trớ Ma Đảo (bốn mươi chín)"
+    },
+    {
+      "num": 578,
+      "title": "Trớ Ma Đảo (hết)"
+    },
+    {
+      "num": 579,
+      "title": "Dưỡng Khí Yên Đấu"
+    },
+    {
+      "num": 580,
+      "title": "Những kẻ kỳ quái"
+    },
+    {
+      "num": 581,
+      "title": "“Động viên” trước trận đấu"
+    },
+    {
+      "num": 582,
+      "title": "Dạo này khá phiền lòng"
+    },
+    {
+      "num": 583,
+      "title": "Tiến trình của tình yêu"
+    },
+    {
+      "num": 584,
+      "title": "Một người"
+    },
+    {
+      "num": 585,
+      "title": "Cười hồng trần"
+    },
+    {
+      "num": 586,
+      "title": "Tôi là một chú chim nhỏ"
+    },
+    {
+      "num": 587,
+      "title": "Cuộc đời cá hồi"
+    },
+    {
+      "num": 588,
+      "title": "Bài hát dành cho chính mình"
+    },
+    {
+      "num": 589,
+      "title": "À, bạn ơi tạm biệt"
+    },
+    {
+      "num": 590,
+      "title": "Vài chuyện về chế độ đấu đơn"
+    },
+    {
+      "num": 591,
+      "title": "Phần tuyệt thế cao thủ (thượng)"
+    },
+    {
+      "num": 592,
+      "title": "Phần tuyệt thế cao thủ (trung)"
+    },
+    {
+      "num": 593,
+      "title": "Phần tuyệt thế cao thủ (hạ)"
+    },
+    {
+      "num": 594,
+      "title": "Thành viên mới"
+    },
+    {
+      "num": 595,
+      "title": "Tôi, Tiểu Sửu (một)"
+    },
+    {
+      "num": 596,
+      "title": "Tôi, Tiểu Sửu (hai)"
+    },
+    {
+      "num": 597,
+      "title": "Tôi, Tiểu Sửu (ba)"
+    },
+    {
+      "num": 598,
+      "title": "Tôi, Tiểu Sửu (bốn)"
+    },
+    {
+      "num": 599,
+      "title": "Tôi, Tiểu Sửu (năm)"
+    },
+    {
+      "num": 600,
+      "title": "Tôi, Tiểu Sửu (sáu)"
+    },
+    {
+      "num": 601,
+      "title": "Cảm ơn mọi người"
+    },
+    {
+      "num": 602,
+      "title": "Tôi, Tiểu Sửu (bảy)"
+    },
+    {
+      "num": 603,
+      "title": "Ta, Tiểu Sửu (Tám)"
+    },
+    {
+      "num": 604,
+      "title": "Ta, Tiểu Sửu (chín)"
+    },
+    {
+      "num": 605,
+      "title": "Ta, Tiểu Sửu (mười)"
+    },
+    {
+      "num": 606,
+      "title": "Ta, Tiểu Sửu (mười một)"
+    },
+    {
+      "num": 607,
+      "title": "Ta, Tiểu Sửu (mười hai)"
+    },
+    {
+      "num": 608,
+      "title": "Ta, Tiểu Sửu (mười ba)"
+    },
+    {
+      "num": 609,
+      "title": "Ta, Tiểu Sửu (mười bốn)"
+    },
+    {
+      "num": 610,
+      "title": "Ta, Tiểu Sửu (mười lăm)"
+    },
+    {
+      "num": 611,
+      "title": "Ta, Tiểu Sửu (mười sáu)"
+    },
+    {
+      "num": 612,
+      "title": "Ta, Tiểu Sửu (mười bảy)"
+    },
+    {
+      "num": 613,
+      "title": "Ta, Tiểu Sửu (mười tám)"
+    },
+    {
+      "num": 614,
+      "title": "Ta, Tiểu Sửu (hết)"
+    },
+    {
+      "num": 615,
+      "title": "Đoán xem ta là ai"
+    },
+    {
+      "num": 616,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (một)"
+    },
+    {
+      "num": 617,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (hai)"
+    },
+    {
+      "num": 618,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (ba)"
+    },
+    {
+      "num": 619,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (bốn)"
+    },
+    {
+      "num": 620,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (năm)"
+    },
+    {
+      "num": 621,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (sáu)"
+    },
+    {
+      "num": 622,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (bảy)"
+    },
+    {
+      "num": 623,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (tám)"
+    },
+    {
+      "num": 624,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (chín)"
+    },
+    {
+      "num": 625,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (mười)"
+    },
+    {
+      "num": 626,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (mười một)"
+    },
+    {
+      "num": 627,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (mười hai)"
+    },
+    {
+      "num": 628,
+      "title": "Mãnh Quỷ Điện Lực Công Ty (hết)"
+    },
+    {
+      "num": 629,
+      "title": "Lần đầu khám phá Thế Giới Bên Trong"
+    },
+    {
+      "num": 630,
+      "title": "Đỏ và xanh"
+    },
+    {
+      "num": 631,
+      "title": "Ed"
+    },
+    {
+      "num": 632,
+      "title": "Truy đuổi"
+    },
+    {
+      "num": 633,
+      "title": "Giải vây"
+    },
+    {
+      "num": 634,
+      "title": "Biểu diễn"
+    },
+    {
+      "num": 635,
+      "title": "Chúng ta phải nói chuyện"
+    },
+    {
+      "num": 636,
+      "title": "Hẹn hò (thượng)"
+    },
+    {
+      "num": 637,
+      "title": "Hẹn hò (trung)"
+    },
+    {
+      "num": 638,
+      "title": "Hẹn hò (hạ)"
+    },
+    {
+      "num": 639,
+      "title": "Ná cao su và tuyệt học"
+    },
+    {
+      "num": 640,
+      "title": "Hoang Dã Cầu Độc (một)"
+    },
+    {
+      "num": 641,
+      "title": "Hoang Dã Cầu Độc (hai)"
+    },
+    {
+      "num": 642,
+      "title": "Hoang Dã Cầu Độc (ba)"
+    },
+    {
+      "num": 643,
+      "title": "Hoang Dã Cầu Độc (bốn)"
+    },
+    {
+      "num": 644,
+      "title": "Hoang Dã Cầu Độc (năm)"
+    },
+    {
+      "num": 645,
+      "title": "Hoang Dã Cầu Độc (sáu)"
+    },
+    {
+      "num": 646,
+      "title": "Ha ha ha ha!"
+    },
+    {
+      "num": 647,
+      "title": "Hoang Dã Cầu Độc (bảy)"
+    },
+    {
+      "num": 648,
+      "title": "Hoang Dã (tám)"
+    },
+    {
+      "num": 649,
+      "title": "Hoang Dã Cầu Độc (chín)"
+    },
+    {
+      "num": 650,
+      "title": "Hoang Dã Cầu Độc (mười)"
+    },
+    {
+      "num": 651,
+      "title": "Hoang Dã Cầu Độc (mười một)"
+    },
+    {
+      "num": 652,
+      "title": "Hoang Dã Cầu Độc (mười hai)"
+    },
+    {
+      "num": 653,
+      "title": "Hoang Dã Cầu Độc (mười ba)"
+    },
+    {
+      "num": 654,
+      "title": "Hoang Dã Cầu Độc (mười bốn)"
+    },
+    {
+      "num": 655,
+      "title": "Hoang Dã Cầu Độc (mười lăm)"
+    },
+    {
+      "num": 656,
+      "title": "Hoang Dã Cầu Độc (mười sáu)"
+    },
+    {
+      "num": 657,
+      "title": "Hoang Dã Cầu Độc (mười bảy)"
+    },
+    {
+      "num": 658,
+      "title": "Hoang Dã Cầu Độc (mười tám)"
+    },
+    {
+      "num": 659,
+      "title": "Hoang Dã Cầu Độc (mười chín)"
+    },
+    {
+      "num": 660,
+      "title": "Hoang Dã Cầu Độc (hai mươi)"
+    },
+    {
+      "num": 661,
+      "title": "Hoang Dã Cầu Độc (hai mươi mốt)"
+    },
+    {
+      "num": 662,
+      "title": "Hoang Dã Cầu Độc (hai mươi hai)"
+    },
+    {
+      "num": 663,
+      "title": "Hoang Dã Cầu Độc (hai mươi ba)"
+    },
+    {
+      "num": 664,
+      "title": "Hoang Dã Cầu Độc (hai mươi bốn)"
+    },
+    {
+      "num": 665,
+      "title": "Hoang Dã Cầu Độc (hai mươi lăm)"
+    },
+    {
+      "num": 666,
+      "title": "Hoang Dã Cầu Độc (hết)"
+    },
+    {
+      "num": 667,
+      "title": "DIE EASY（1/7）"
+    },
+    {
+      "num": 668,
+      "title": "DIE EASY（2/7）"
+    },
+    {
+      "num": 669,
+      "title": "DIE EASY (3/7)"
+    },
+    {
+      "num": 670,
+      "title": "DIE EASY (4/7)"
+    },
+    {
+      "num": 671,
+      "title": "DIE EASY (5/7)"
+    },
+    {
+      "num": 672,
+      "title": "DIE EASY (6/7)"
+    },
+    {
+      "num": 673,
+      "title": "DIE EASY (7/7)"
+    },
+    {
+      "num": 674,
+      "title": "Quỷ Sách Cuồng Mưu"
+    },
+    {
+      "num": 675,
+      "title": "Chúc mọi người có kỳ nghỉ vui vẻ"
+    },
+    {
+      "num": 676,
+      "title": "Khủng Bố Đồng Dao (một)"
+    },
+    {
+      "num": 677,
+      "title": "Khủng Bố Đồng Dao (hai)"
+    },
+    {
+      "num": 678,
+      "title": "Khủng Bố Đồng Dao (ba)"
+    },
+    {
+      "num": 679,
+      "title": "Khủng Bố Đồng Dao (bốn)"
+    },
+    {
+      "num": 680,
+      "title": "Khủng Bố Đồng Dao (năm)"
+    },
+    {
+      "num": 681,
+      "title": "Khủng Bố Đồng Dao (sáu)"
+    },
+    {
+      "num": 682,
+      "title": "Khủng Bố Đồng Dao (bảy)"
+    },
+    {
+      "num": 683,
+      "title": "Khủng Bố Đồng Dao (tám)"
+    },
+    {
+      "num": 684,
+      "title": "Khủng Bố Đồng Dao (chín)"
+    },
+    {
+      "num": 685,
+      "title": "Khủng Bố Đồng Dao (mười)"
+    },
+    {
+      "num": 686,
+      "title": "Khủng Bố Đồng Dao (mười một)"
+    },
+    {
+      "num": 687,
+      "title": "Khủng Bố Đồng Dao (mười hai)"
+    },
+    {
+      "num": 688,
+      "title": "Khủng Bố Đồng Dao (mười ba)"
+    },
+    {
+      "num": 689,
+      "title": "Khủng Bố Đồng Dao (mười bốn)"
+    },
+    {
+      "num": 690,
+      "title": "Khủng Bố Đồng Dao (mười lăm)"
+    },
+    {
+      "num": 691,
+      "title": "Khủng Bố Đồng Dao (mười sáu)"
+    },
+    {
+      "num": 692,
+      "title": "Khủng Bố Đồng Dao (mười bảy)"
+    },
+    {
+      "num": 693,
+      "title": "Thượng Cổ Thủ Ma (mười tám)"
+    },
+    {
+      "num": 694,
+      "title": "Thượng Cổ Thủ Ma (mười chín)"
+    },
+    {
+      "num": 695,
+      "title": "Thượng Cổ Thủ Ma (hai mươi)"
+    },
+    {
+      "num": 696,
+      "title": "Ma canh giữ thời thượng cổ (hai mươi mốt)"
+    },
+    {
+      "num": 697,
+      "title": "Thủ ma thượng cổ (22)"
+    },
+    {
+      "num": 698,
+      "title": "Ma canh giữ thời thượng cổ (23)"
+    },
+    {
+      "num": 699,
+      "title": "Ma canh giữ thời thượng cổ (hai mươi bốn)"
+    },
+    {
+      "num": 700,
+      "title": "Ma canh giữ thời thượng cổ (hết)"
+    },
+    {
+      "num": 701,
+      "title": "Một tháng sau"
+    },
+    {
+      "num": 702,
+      "title": "Hậu Cung Thiên (một)"
+    },
+    {
+      "num": 703,
+      "title": "Hậu Cung Thiên (hai)"
+    },
+    {
+      "num": 704,
+      "title": "Hậu Cung Thiên (ba)"
+    },
+    {
+      "num": 705,
+      "title": "Hậu Cung Thiên (bốn)"
+    },
+    {
+      "num": 706,
+      "title": "Hậu Cung Thiên (năm)"
+    },
+    {
+      "num": 707,
+      "title": "Hậu Cung Thiên (sáu)"
+    },
+    {
+      "num": 708,
+      "title": "Hậu Cung Thiên (bảy)"
+    },
+    {
+      "num": 709,
+      "title": "Hậu Cung Thiên (tám)"
+    },
+    {
+      "num": 710,
+      "title": "Hậu Cung Thiên (chín)"
+    },
+    {
+      "num": 711,
+      "title": "Hậu Cung Thiên (mười)"
+    },
+    {
+      "num": 712,
+      "title": "Hậu Cung Thiên (mười một)"
+    },
+    {
+      "num": 713,
+      "title": "Hậu Cung Thiên (mười hai)"
+    },
+    {
+      "num": 714,
+      "title": "Hậu Cung Thiên (mười ba)"
+    },
+    {
+      "num": 715,
+      "title": "Hậu Cung Thiên (mười bốn)"
+    },
+    {
+      "num": 716,
+      "title": "Hậu Cung Thiên (mười lăm)"
+    },
+    {
+      "num": 717,
+      "title": "Hậu Cung Thiên (mười sáu)"
+    },
+    {
+      "num": 718,
+      "title": "Hậu Cung Thiên (mười bảy)"
+    },
+    {
+      "num": 719,
+      "title": "Hậu Cung Thiên (mười tám)"
+    },
+    {
+      "num": 720,
+      "title": "Hậu Cung Thiên (mười chín)"
+    },
+    {
+      "num": 721,
+      "title": "Hậu Cung Thiên (hai mươi)"
+    },
+    {
+      "num": 722,
+      "title": "Hậu Cung Thiên (hai mươi mốt)"
+    },
+    {
+      "num": 723,
+      "title": "Hậu Cung Thiên (hai mươi hai)"
+    },
+    {
+      "num": 724,
+      "title": "Hậu Cung Thiên (hai mươi ba)"
+    },
+    {
+      "num": 725,
+      "title": "Hậu Cung Thiên (hai mươi bốn)"
+    },
+    {
+      "num": 726,
+      "title": "Hậu Cung Thiên (hai mươi lăm)"
+    },
+    {
+      "num": 727,
+      "title": "Hậu Cung Thiên (hai mươi sáu)"
+    },
+    {
+      "num": 728,
+      "title": "Hậu Cung Thiên (27)"
+    },
+    {
+      "num": 729,
+      "title": "Hậu Cung Thiên (Hết)"
+    },
+    {
+      "num": 730,
+      "title": "Phương án ứng phó khẩn cấp"
+    },
+    {
+      "num": 731,
+      "title": "Vượt giới hạn"
+    },
+    {
+      "num": 732,
+      "title": "Tát Già Lợi Á"
+    },
+    {
+      "num": 733,
+      "title": "Bắt giữ"
+    },
+    {
+      "num": 734,
+      "title": "Thử thách (thượng)"
+    },
+    {
+      "num": 735,
+      "title": "Thử thách (trung)"
+    },
+    {
+      "num": 736,
+      "title": "Thử thách (hạ)"
+    },
+    {
+      "num": 737,
+      "title": "Truyền thụ"
+    },
+    {
+      "num": 738,
+      "title": "Khoang game xa hoa"
+    },
+    {
+      "num": 739,
+      "title": "Người đưa thư ma (1)"
+    },
+    {
+      "num": 740,
+      "title": "Người đưa thư ma (2)"
+    },
+    {
+      "num": 741,
+      "title": "Người đưa thư ma (3)"
+    },
+    {
+      "num": 742,
+      "title": "Người đưa thư ma (4)"
+    },
+    {
+      "num": 743,
+      "title": "Người đưa thư ma (5)"
+    },
+    {
+      "num": 744,
+      "title": "Người đưa thư ma (6)"
+    },
+    {
+      "num": 745,
+      "title": "Người đưa thư ma (7)"
+    },
+    {
+      "num": 746,
+      "title": "Người đưa thư ma (8)"
+    },
+    {
+      "num": 747,
+      "title": "Vẫn nên nói vài câu"
+    },
+    {
+      "num": 748,
+      "title": "Người đưa thư ma (9)"
+    },
+    {
+      "num": 749,
+      "title": "Thế giới của Dave (10)"
+    },
+    {
+      "num": 750,
+      "title": "Thế giới của Dave (11)"
+    },
+    {
+      "num": 751,
+      "title": "Thế giới của Dave (12)"
+    },
+    {
+      "num": 752,
+      "title": "Thế giới của Dave (13)"
+    },
+    {
+      "num": 753,
+      "title": "Thế giới của Dave (14)"
+    },
+    {
+      "num": 754,
+      "title": "Thế giới của Dave (15)"
+    },
+    {
+      "num": 755,
+      "title": "Thế giới của Dave (16)"
+    },
+    {
+      "num": 756,
+      "title": "Thế giới của Dave (17)"
+    },
+    {
+      "num": 757,
+      "title": "Thế giới của Dave (18)"
+    },
+    {
+      "num": 758,
+      "title": "Thế giới của Dave (19)"
+    },
+    {
+      "num": 759,
+      "title": "Thế giới của Dave (20)"
+    },
+    {
+      "num": 760,
+      "title": "Thế giới của Dave (21)"
+    },
+    {
+      "num": 761,
+      "title": "Thế giới của Dave (hết)"
+    },
+    {
+      "num": 762,
+      "title": "Nói đến là đến"
+    },
+    {
+      "num": 763,
+      "title": "Đến mèo cũng không nhìn nổi nữa"
+    },
+    {
+      "num": 764,
+      "title": "Asclepius Chi Trượng"
+    },
+    {
+      "num": 765,
+      "title": "Hôm nay là một ngày tốt!"
+    },
+    {
+      "num": 766,
+      "title": "I WANNA BE A BELT"
+    },
+    {
+      "num": 767,
+      "title": "Miêu Tam Lang và Chuẩn Thái Lang, xuất hiện!"
+    },
+    {
+      "num": 768,
+      "title": "Kumakichi, lần đầu bị bắt gọn gàng dứt khoát!"
+    },
+    {
+      "num": 769,
+      "title": "Sau khi hung thủ ngất xỉu, sự kiện vẫn chưa kết thúc?"
+    },
+    {
+      "num": 770,
+      "title": "Chơi tiêu cực? Tùy tiện nhận tội là không được!"
+    },
+    {
+      "num": 771,
+      "title": "Ý nghĩa thật của lá thư, phân tích sửa sai của thám tử lừng danh!"
+    },
+    {
+      "num": 772,
+      "title": "Xí Nga Trợ chết thảm, hung thủ thật sự là kẻ khác"
+    },
+    {
+      "num": 773,
+      "title": "Sự thật gây chấn động, suy luận tinh vi của Chuẩn Thái Lang"
+    },
+    {
+      "num": 774,
+      "title": "Có điều kỳ quặc! Màn lật ngược dễ như trở bàn tay, đã được kích hoạt"
+    },
+    {
+      "num": 775,
+      "title": "Hẹn nhau đi chơi, hướng tới sự kiện mà tiến!"
+    },
+    {
+      "num": 776,
+      "title": "Thì ra là ba tên các người……"
+    },
+    {
+      "num": 777,
+      "title": "Phản tẩy não, màn phản công của thầy trò Tam Tạng!"
+    },
+    {
+      "num": 778,
+      "title": "Thố Mỹ Tương, màn suy luận lừng danh đầy khí phách!"
+    },
+    {
+      "num": 779,
+      "title": "Buổi dã ngoại bắt đầu, vụ án mới nổi lên mặt nước."
+    },
+    {
+      "num": 780,
+      "title": "Nhịp độ vụ án thay đổi, bỗng nhiên đã tuyên bố bị bắt?"
+    },
+    {
+      "num": 781,
+      "title": "Tác phẩm đắc ý? Quái đạo BEARS EYE, xuất hiện!"
+    },
+    {
+      "num": 782,
+      "title": "Người thầy dạy phạm tội? Giác ngộ của kẻ làm nhân vật chính?"
+    },
+    {
+      "num": 783,
+      "title": "Gặp thánh hài cú trên đường! Chuyến khám phá thế giới Biyori của Vương Thán Chi"
+    },
+    {
+      "num": 784,
+      "title": "Thầy trò quyết đấu! Kết quả ngoài dự đoán."
+    },
+    {
+      "num": 785,
+      "title": "Về bốn tuyến phụ kia……"
+    },
+    {
+      "num": 786,
+      "title": "Trinh sát hèn hạ, điểm đột phá đã bố trí từ lâu!"
+    },
+    {
+      "num": 787,
+      "title": "Thang người ba người, Miêu Tam Lang, đột nhập thành công!"
+    },
+    {
+      "num": 788,
+      "title": "Biến cố kinh hoàng, cái bẫy của Thố Mỹ Tương!"
+    },
+    {
+      "num": 789,
+      "title": "Siêu trộm là tôi! Bị bắt cũng tính là cú lật ngược tình thế lớn sao?"
+    },
+    {
+      "num": 790,
+      "title": "Hai vị khách đặc biệt?"
+    },
+    {
+      "num": 791,
+      "title": "Ngày trải nghiệm trường học của Thánh Đức Thái Tử (phần trên)"
+    },
+    {
+      "num": 792,
+      "title": "Ngày trải nghiệm trường học của Thánh Đức Thái Tử (phần dưới)"
+    },
+    {
+      "num": 793,
+      "title": "Sự kiện cuối cùng! Nhiệm vụ chưa từng thấy!"
+    },
+    {
+      "num": 794,
+      "title": "Lời độc thoại kinh ngạc! Thế giới của Bình Điền!"
+    },
+    {
+      "num": 795,
+      "title": "Biện chứng có hiệu quả? Xí Nga Trợ lại xuất hiện!"
+    },
+    {
+      "num": 796,
+      "title": "Bố cục của các thám tử lừng danh (phần trên)"
+    },
+    {
+      "num": 797,
+      "title": "Bố cục của các thám tử lừng danh (phần giữa)"
+    },
+    {
+      "num": 798,
+      "title": "Bố cục của các thám tử lừng danh (phần dưới)"
+    },
+    {
+      "num": 799,
+      "title": "Vị cứu thế cuối cùng! Quý ông mang danh **!"
+    },
+    {
+      "num": 800,
+      "title": "Tin tức gây chấn động"
+    },
+    {
+      "num": 801,
+      "title": "Phần thưởng, thời kỳ thích ứng, tổ đội."
+    },
+    {
+      "num": 802,
+      "title": "Trận luyện tập trong đội"
+    },
+    {
+      "num": 803,
+      "title": "Đại hội võ đấu vô song (một)"
+    },
+    {
+      "num": 804,
+      "title": "Đại hội võ đấu vô song (hai)"
+    },
+    {
+      "num": 805,
+      "title": "Đại hội võ đấu vô song (ba)"
+    },
+    {
+      "num": 806,
+      "title": "Đại hội võ đấu vô song (bốn)"
+    },
+    {
+      "num": 807,
+      "title": "Đại hội võ đấu vô song (năm)"
+    },
+    {
+      "num": 808,
+      "title": "Đại hội võ đấu vô song (sáu)"
+    },
+    {
+      "num": 809,
+      "title": "Đại hội võ đấu vô song (bảy)"
+    },
+    {
+      "num": 810,
+      "title": "Đại hội võ đấu vô song (tám)"
+    },
+    {
+      "num": 811,
+      "title": "Đại hội võ đấu vô song (chín)"
+    },
+    {
+      "num": 812,
+      "title": "Đại hội võ đấu vô song (mười)"
+    },
+    {
+      "num": 813,
+      "title": "Đại hội võ đấu vô song (mười một)"
+    },
+    {
+      "num": 814,
+      "title": "Đại hội võ đấu vô song (mười hai)"
+    },
+    {
+      "num": 815,
+      "title": "Đại hội võ đấu vô song (mười ba)"
+    },
+    {
+      "num": 816,
+      "title": "Đại hội võ đấu vô song (mười bốn)"
+    },
+    {
+      "num": 817,
+      "title": "Đại Hội Võ Đấu Vô Song (mười lăm)"
+    },
+    {
+      "num": 818,
+      "title": "Hội Võ Đấu Vô Song (mười sáu)"
+    },
+    {
+      "num": 819,
+      "title": "Hội Võ Đấu Vô Song (Mười Bảy)"
+    },
+    {
+      "num": 820,
+      "title": "Đại hội võ đấu Vô Song (18)"
+    },
+    {
+      "num": 821,
+      "title": "Đại hội võ đấu Vô Song (19)"
+    },
+    {
+      "num": 822,
+      "title": "Đại Hội Võ Đấu Vô Song (Hai Mươi)"
+    },
+    {
+      "num": 823,
+      "title": "Hội Võ Đấu Vô Song (21)"
+    },
+    {
+      "num": 824,
+      "title": "Đại hội võ đấu vô song (hai mươi hai)"
+    },
+    {
+      "num": 825,
+      "title": "Vô Song Võ Đấu Hội (Hai mươi ba)"
+    },
+    {
+      "num": 826,
+      "title": "Đại hội võ đấu Vô Song (24)"
+    },
+    {
+      "num": 827,
+      "title": "Loạn Đấu Siêu Thứ Nguyên (25) – Thử Thách Của Ngũ Hổ"
+    },
+    {
+      "num": 828,
+      "title": "Loạn đấu siêu thứ nguyên (26) Thiên Hạ Phong Đao"
+    },
+    {
+      "num": 829,
+      "title": "Siêu Thứ Nguyên Loạn Đấu (27): Sức Mạnh Của Biến Thân"
+    },
+    {
+      "num": 830,
+      "title": "Siêu thứ nguyên loạn đấu (Hai mươi tám) Đao kích trừ ma (Thượng)"
+    },
+    {
+      "num": 831,
+      "title": "Loạn đấu siêu thứ nguyên (Hai mươi chín): Đao kích dẹp ma (Trung)"
+    },
+    {
+      "num": 832,
+      "title": "Siêu thứ nguyên loạn đấu (Ba mươi): Đao kích dẹp ma (Hạ)"
+    },
+    {
+      "num": 833,
+      "title": "Loạn Đấu Siêu Thứ Nguyên (Ba Mươi Mốt): Ma Vương Giáng Lâm"
+    },
+    {
+      "num": 834,
+      "title": "Loạn Đấu Siêu Thứ Nguyên (Ba Mươi Hai): Thế Trận Dây Đàn"
+    },
+    {
+      "num": 835,
+      "title": "Loạn đấu siêu thứ nguyên (33) Sụp đổ?"
+    },
+    {
+      "num": 836,
+      "title": "Siêu thứ nguyên loạn đấu (34) Khí Thiên Đế"
+    },
+    {
+      "num": 837,
+      "title": "Siêu Thứ Nguyên Loạn Đấu (Ba Mươi Lăm): Chạy? Giết!"
+    },
+    {
+      "num": 838,
+      "title": "Loạn đấu siêu thứ nguyên (36) – Trận chiến giữa hai phe"
+    },
+    {
+      "num": 839,
+      "title": "Loạn đấu siêu thứ nguyên (37): Đội Đặc Chiến Ginyu"
+    },
+    {
+      "num": 840,
+      "title": "Loạn đấu siêu thứ nguyên (Ba mươi tám): Cuộc hợp thể đáng sợ nhất lịch sử"
+    },
+    {
+      "num": 841,
+      "title": "Loạn Đấu Siêu Thứ Nguyên (Ba Mươi Chín) – Cực Võ · Tu La Biến"
+    },
+    {
+      "num": 842,
+      "title": "Loạn đấu siêu thứ nguyên (40): Ba Ma Vương đã tụ hội"
+    },
+    {
+      "num": 843,
+      "title": "Loạn đấu siêu thứ nguyên (41): Xà Ma, Quy Nhận!"
+    },
+    {
+      "num": 844,
+      "title": "Siêu thứ nguyên loạn đấu (42): Đối đầu, mẹo hay,"
+    },
+    {
+      "num": 845,
+      "title": "Loạn đấu siêu thứ nguyên (43): Xà ma hấp thụ sức mạnh"
+    },
+    {
+      "num": 846,
+      "title": "Siêu thứ nguyên loạn đấu (44) – Hợp nhất"
+    },
+    {
+      "num": 847,
+      "title": "Siêu thứ nguyên loạn đấu (45): Mệnh sát"
+    },
+    {
+      "num": 848,
+      "title": "Loạn đấu siêu thứ nguyên (Hết)"
+    },
+    {
+      "num": 849,
+      "title": "Infinite"
+    },
+    {
+      "num": 850,
+      "title": "Sức mạnh Ma ban"
+    },
+    {
+      "num": 851,
+      "title": "Phá rồi lập lại"
+    },
+    {
+      "num": 852,
+      "title": "Trở lại Vũ Siêu Liên"
+    },
+    {
+      "num": 853,
+      "title": "Bài kiểm tra xếp hạng anh hùng (Thượng)"
+    },
+    {
+      "num": 854,
+      "title": "Kiểm tra cấp bậc anh hùng (Hạ)"
+    },
+    {
+      "num": 855,
+      "title": "Có nhầm lẫn gì không vậy?"
+    },
+    {
+      "num": 856,
+      "title": "Khủng hoảng cấp C"
+    },
+    {
+      "num": 857,
+      "title": "Khủng hoảng được giải quyết?"
+    },
+    {
+      "num": 858,
+      "title": "Huyết Thi Thần"
+    },
+    {
+      "num": 859,
+      "title": "Bao vây"
+    },
+    {
+      "num": 860,
+      "title": "Dị Chủng Dận Hô"
+    },
+    {
+      "num": 861,
+      "title": "Khiêu khích, nhìn thấu"
+    },
+    {
+      "num": 862,
+      "title": "Nảy ra một kế hoạch"
+    },
+    {
+      "num": 863,
+      "title": "Một lựa chọn khác"
+    },
+    {
+      "num": 864,
+      "title": "Món ăn của nàng"
+    },
+    {
+      "num": 865,
+      "title": "Đơn giản là không phải con người"
+    },
+    {
+      "num": 866,
+      "title": "Đăng ký thành công, chuẩn bị khai chiến!"
+    },
+    {
+      "num": 867,
+      "title": "Cuộc chiến nước Trắng (1)"
+    },
+    {
+      "num": 868,
+      "title": "Cuộc chiến nước Trắng (2)"
+    },
+    {
+      "num": 869,
+      "title": "Cuộc chiến nước Trắng (3)"
+    },
+    {
+      "num": 870,
+      "title": "Cuộc chiến nước Trắng (4)"
+    },
+    {
+      "num": 871,
+      "title": "Cuộc chiến nước Trắng (5)"
+    },
+    {
+      "num": 872,
+      "title": "Cuộc chiến nước Trắng (6)"
+    },
+    {
+      "num": 873,
+      "title": "Cuộc chiến nước Trắng (7)"
+    },
+    {
+      "num": 874,
+      "title": "Cuộc chiến nước Trắng (8)"
+    },
+    {
+      "num": 875,
+      "title": "Cuộc chiến nước Trắng (9)"
+    },
+    {
+      "num": 876,
+      "title": "Cuộc chiến nước Trắng (10)"
+    },
+    {
+      "num": 877,
+      "title": "Cuộc chiến ở Bạch Quốc (hết)"
+    },
+    {
+      "num": 878,
+      "title": "Bị bắt"
+    },
+    {
+      "num": 879,
+      "title": "Biện bác"
+    },
+    {
+      "num": 880,
+      "title": "Xin đại sư siêu độ"
+    },
+    {
+      "num": 881,
+      "title": "Giải cứu cuối cùng (1)"
+    },
+    {
+      "num": 882,
+      "title": "Giải cứu cuối cùng (2)"
+    },
+    {
+      "num": 883,
+      "title": "Giải cứu cuối cùng (3)"
+    },
+    {
+      "num": 884,
+      "title": "Giải cứu cuối cùng (4)"
+    },
+    {
+      "num": 885,
+      "title": "Giải cứu cuối cùng (5)"
+    },
+    {
+      "num": 886,
+      "title": "Giải cứu cuối cùng (6)"
+    },
+    {
+      "num": 887,
+      "title": "Giải cứu cuối cùng (7)"
+    },
+    {
+      "num": 888,
+      "title": "Giải cứu cuối cùng (8)"
+    },
+    {
+      "num": 889,
+      "title": "Giải cứu cuối cùng (9)"
+    },
+    {
+      "num": 890,
+      "title": "Giải cứu cuối cùng (10)"
+    },
+    {
+      "num": 891,
+      "title": "Giải cứu cuối cùng (11)"
+    },
+    {
+      "num": 892,
+      "title": "Giải cứu cuối cùng (12)"
+    },
+    {
+      "num": 893,
+      "title": "Giải cứu cuối cùng (13)"
+    },
+    {
+      "num": 894,
+      "title": "Giải cứu cuối cùng (14)"
+    },
+    {
+      "num": 895,
+      "title": "Giải cứu cuối cùng (15)"
+    },
+    {
+      "num": 896,
+      "title": "Cứu viện tối hậu (mười sáu)"
+    },
+    {
+      "num": 897,
+      "title": "Cuộc giải cứu tối thượng (mười bảy)"
+    },
+    {
+      "num": 898,
+      "title": "Cuộc giải cứu tối thượng (mười tám)"
+    },
+    {
+      "num": 899,
+      "title": "Cuộc giải cứu tối thượng (mười chín)"
+    },
+    {
+      "num": 900,
+      "title": "Cuộc giải cứu tối thượng (hai mươi)"
+    },
+    {
+      "num": 901,
+      "title": "Cuộc giải cứu tối thượng (hai mươi mốt)"
+    },
+    {
+      "num": 902,
+      "title": "Cuộc giải cứu tối thượng (hết)"
+    },
+    {
+      "num": 903,
+      "title": "Hai tin tình báo"
+    },
+    {
+      "num": 904,
+      "title": "Được"
+    },
+    {
+      "num": 905,
+      "title": "Quy tắc vòng loại"
+    },
+    {
+      "num": 906,
+      "title": "Đá thử vàng"
+    },
+    {
+      "num": 907,
+      "title": "Bạn học, cậu là ai?"
+    },
+    {
+      "num": 908,
+      "title": "Quyết chiến ở vách đá đao kiếm"
+    },
+    {
+      "num": 909,
+      "title": "Thế thân"
+    },
+    {
+      "num": 910,
+      "title": "Tiêu Thổ Nghị Hội"
+    },
+    {
+      "num": 911,
+      "title": "Buổi sáng"
+    },
+    {
+      "num": 912,
+      "title": "Yêu cầu vô lý"
+    },
+    {
+      "num": 913,
+      "title": "Mê thành xuất hiện trở lại"
+    },
+    {
+      "num": 914,
+      "title": "Ba phía cùng hành động"
+    },
+    {
+      "num": 915,
+      "title": "Cảm Nhiễm Đấu Sĩ Nhất Hào"
+    },
+    {
+      "num": 916,
+      "title": "Mời vào cuộc"
+    },
+    {
+      "num": 917,
+      "title": "Lời thì thầm trong bóng tối"
+    },
+    {
+      "num": 918,
+      "title": "Thời khắc gặp ma"
+    },
+    {
+      "num": 919,
+      "title": "Huyễn Ma Giáo hội"
+    },
+    {
+      "num": 920,
+      "title": "Dọn sân (thượng)"
+    },
+    {
+      "num": 921,
+      "title": "Dọn sân (hạ)"
+    },
+    {
+      "num": 922,
+      "title": "Nguồn gốc"
+    },
+    {
+      "num": 923,
+      "title": "Đấu Ma, khởi động"
+    },
+    {
+      "num": 924,
+      "title": "Giới hạn mới (thượng)"
+    },
+    {
+      "num": 925,
+      "title": "Giới hạn mới (trung)"
+    },
+    {
+      "num": 926,
+      "title": "Giới hạn mới (hạ)"
+    },
+    {
+      "num": 927,
+      "title": "Hồn ý bậc hai"
+    },
+    {
+      "num": 928,
+      "title": "Hủ Vụ Tàn Tiêu"
+    },
+    {
+      "num": 929,
+      "title": "Xuân Thu Bát Pháp"
+    },
+    {
+      "num": 930,
+      "title": "Vũ khí bí mật"
+    },
+    {
+      "num": 931,
+      "title": "Thành tích vòng loại"
+    },
+    {
+      "num": 932,
+      "title": "Chân Lý Chi Mậu"
+    },
+    {
+      "num": 933,
+      "title": "Địa Ngục Tiền Tuyến VS Thi Đao nhị phiên đội"
+    },
+    {
+      "num": 934,
+      "title": "Màn đọ sức giữa những nắm đấm ướt át"
+    },
+    {
+      "num": 935,
+      "title": "Chiến Giáp Khắc Bạc 13/20"
+    },
+    {
+      "num": 936,
+      "title": "Thành trại sa mạc"
+    },
+    {
+      "num": 937,
+      "title": "Tư Mệnh Tinh Quân"
+    },
+    {
+      "num": 938,
+      "title": "Ngôi làng trong hẻm núi"
+    },
+    {
+      "num": 939,
+      "title": "Thố Ngạo Thiên"
+    },
+    {
+      "num": 940,
+      "title": "Kẻ địch mạnh sắp tới"
+    },
+    {
+      "num": 941,
+      "title": "Thừa sức"
+    },
+    {
+      "num": 942,
+      "title": "Đánh giá sai tình thế"
+    },
+    {
+      "num": 943,
+      "title": "Kho báu của Râu Đen"
+    },
+    {
+      "num": 944,
+      "title": "Quy tắc đoạt bảo"
+    },
+    {
+      "num": 945,
+      "title": "Mười chiêu (thượng)"
+    },
+    {
+      "num": 946,
+      "title": "Mười chiêu (hạ)"
+    },
+    {
+      "num": 947,
+      "title": "Nghênh chiến"
+    },
+    {
+      "num": 948,
+      "title": "Tay vung, dao rơi"
+    },
+    {
+      "num": 949,
+      "title": "Đội hai Chiến Quốc"
+    },
+    {
+      "num": 950,
+      "title": "Loạn Thân Xung"
+    },
+    {
+      "num": 951,
+      "title": "Cục diện chiến đấu các phía"
+    },
+    {
+      "num": 952,
+      "title": "Vĩnh Sinh Chi Thần"
+    },
+    {
+      "num": 953,
+      "title": "Bỏ lỡ cơ hội tốt"
+    },
+    {
+      "num": 954,
+      "title": "Email từ Thi Đao"
+    },
+    {
+      "num": 955,
+      "title": "Vòng hai vòng loại"
+    },
+    {
+      "num": 956,
+      "title": "Gặp Huyễn Ma nơi phòng tối"
+    },
+    {
+      "num": 957,
+      "title": "Chiến tranh trên đảo"
+    },
+    {
+      "num": 958,
+      "title": "Chiến Quốc…… đội một?"
+    },
+    {
+      "num": 959,
+      "title": "Ván cược"
+    },
+    {
+      "num": 960,
+      "title": "Đổ Hoàng Trai"
+    },
+    {
+      "num": 961,
+      "title": "Đấu trí"
+    },
+    {
+      "num": 962,
+      "title": "Kết thúc ván cược"
+    },
+    {
+      "num": 963,
+      "title": "Đánh lén"
+    },
+    {
+      "num": 964,
+      "title": "Dụ địch"
+    },
+    {
+      "num": 965,
+      "title": "Mồi máu"
+    },
+    {
+      "num": 966,
+      "title": "Chưa uống thuốc"
+    },
+    {
+      "num": 967,
+      "title": "biubiubiu"
+    },
+    {
+      "num": 968,
+      "title": "Sương máu sau cánh cửa"
+    },
+    {
+      "num": 969,
+      "title": "Quỷ mị trong sương"
+    },
+    {
+      "num": 970,
+      "title": "Bám theo, mai phục, đồ tể"
+    },
+    {
+      "num": 971,
+      "title": "Trong ngoài nhà bếp"
+    },
+    {
+      "num": 972,
+      "title": "Uống cạn bát này"
+    },
+    {
+      "num": 973,
+      "title": "Lục đạo hung linh"
+    },
+    {
+      "num": 974,
+      "title": "Ăn nói ngông cuồng"
+    },
+    {
+      "num": 975,
+      "title": "Bóng quái trong tháp"
+    },
+    {
+      "num": 976,
+      "title": "Thông Minh Nhi"
+    },
+    {
+      "num": 977,
+      "title": "Gian tầng thứ năm"
+    },
+    {
+      "num": 978,
+      "title": "Tập kích, kế hoạch"
+    },
+    {
+      "num": 979,
+      "title": "Lợi dụng, ảo giác"
+    },
+    {
+      "num": 980,
+      "title": "Trận tiêu điểm vòng bốn"
+    },
+    {
+      "num": 981,
+      "title": "Trận pháp khả nghi"
+    },
+    {
+      "num": 982,
+      "title": "Bố cục trước sau"
+    },
+    {
+      "num": 983,
+      "title": "Băng Lăng Chi Kính Bích"
+    },
+    {
+      "num": 984,
+      "title": "Một quân sư nham hiểm, và một tên ngốc"
+    },
+    {
+      "num": 985,
+      "title": "Trận quyết đấu, trận tiêu hao"
+    },
+    {
+      "num": 986,
+      "title": "Anh-Nguyệt Đoạn"
+    },
+    {
+      "num": 987,
+      "title": "Tổng kết sau trận đấu, ván cược nhà vô địch"
+    },
+    {
+      "num": 988,
+      "title": "Đối thủ đáng gờm"
+    },
+    {
+      "num": 989,
+      "title": "Đội biệt động diệt yêu (một)"
+    },
+    {
+      "num": 990,
+      "title": "Đội biệt động diệt yêu (hai)"
+    },
+    {
+      "num": 991,
+      "title": "Đội biệt động diệt yêu (ba)"
+    },
+    {
+      "num": 992,
+      "title": "Giáng Yêu Biệt Động Đội (bốn)"
+    },
+    {
+      "num": 993,
+      "title": "Giáng Yêu Biệt Động Đội (năm)"
+    },
+    {
+      "num": 994,
+      "title": "Giáng Yêu Biệt Động Đội (sáu)"
+    },
+    {
+      "num": 995,
+      "title": "Giáng Yêu Biệt Động Đội (bảy)"
+    },
+    {
+      "num": 996,
+      "title": "Giáng Yêu Biệt Động Đội (tám)"
+    },
+    {
+      "num": 997,
+      "title": "Giáng Yêu Biệt Động Đội (chín)"
+    },
+    {
+      "num": 998,
+      "title": "Giáng Yêu Biệt Động Đội (mười)"
+    },
+    {
+      "num": 999,
+      "title": "Đao Phong xông vào thành ma (một)"
+    },
+    {
+      "num": 1000,
+      "title": "Đao Phong xông vào thành ma (hai)"
+    },
+    {
+      "num": 1001,
+      "title": "Đao Phong xông vào thành ma (ba)"
+    },
+    {
+      "num": 1002,
+      "title": "Đao Phong xông vào thành ma (bốn)"
+    },
+    {
+      "num": 1003,
+      "title": "Đao Phong xông vào thành ma (năm)"
+    },
+    {
+      "num": 1004,
+      "title": "Đao Phong xông vào thành ma (sáu)"
+    },
+    {
+      "num": 1005,
+      "title": "Đao Phong xông vào thành ma (bảy)"
+    },
+    {
+      "num": 1006,
+      "title": "Giác Ca trở về"
+    },
+    {
+      "num": 1007,
+      "title": "Át chủ bài của Đao Phong"
+    },
+    {
+      "num": 1008,
+      "title": "Nhiệm vụ tuyến phụ"
+    },
+    {
+      "num": 1009,
+      "title": "Long Kỵ Sĩ"
+    },
+    {
+      "num": 1010,
+      "title": "Thế cờ tất thắng"
+    },
+    {
+      "num": 1011,
+      "title": "Đặc biệt đăng một chương riêng để nhắc một chút"
+    },
+    {
+      "num": 1012,
+      "title": "Nguyện vọng của Bá tước"
+    },
+    {
+      "num": 1013,
+      "title": "Kết thúc mới là khởi đầu"
+    },
+    {
+      "num": 1014,
+      "title": "Vấn đề"
+    },
+    {
+      "num": 1015,
+      "title": "Thu thập thông tin"
+    },
+    {
+      "num": 1016,
+      "title": "Chào một tiếng"
+    },
+    {
+      "num": 1017,
+      "title": "Người dự bị ở bán kết lại là……"
+    },
+    {
+      "num": 1018,
+      "title": "Phong vân thiên hạ xuất từ lứa chúng ta"
+    },
+    {
+      "num": 1019,
+      "title": "Một bước vào giang hồ, năm tháng giục người"
+    },
+    {
+      "num": 1020,
+      "title": "Cơ đồ bá nghiệp trong tiếng cười nói"
+    },
+    {
+      "num": 1021,
+      "title": "Không bằng một trận say trong đời"
+    },
+    {
+      "num": 1022,
+      "title": "Xách kiếm cưỡi ngựa vung mưa quỷ"
+    },
+    {
+      "num": 1023,
+      "title": "Xương cốt chất núi, chim kinh bay"
+    },
+    {
+      "num": 1024,
+      "title": "Chuyện đời như triều, người như nước"
+    },
+    {
+      "num": 1025,
+      "title": "Chỉ than giang hồ mấy người về"
+    },
+    {
+      "num": 1026,
+      "title": "Người về lẻ loi, lòng đã mỏi mệt"
+    },
+    {
+      "num": 1027,
+      "title": "Hồng nhan đầu bạc sau màn lụa"
+    },
+    {
+      "num": 1028,
+      "title": "Chớ hỏi ba nghìn chuyện hồng trần"
+    },
+    {
+      "num": 1029,
+      "title": "Nâng hoa cầm rượu, uống cạn chén còn lại"
+    },
+    {
+      "num": 1030,
+      "title": "Không còn lựa chọn khác"
+    },
+    {
+      "num": 1031,
+      "title": "Táng tâm"
+    },
+    {
+      "num": 1032,
+      "title": "Sứ mệnh"
+    },
+    {
+      "num": 1033,
+      "title": "Đao kiếm quyết (thượng)"
+    },
+    {
+      "num": 1034,
+      "title": "Đao kiếm quyết (trung)"
+    },
+    {
+      "num": 1035,
+      "title": "Đao kiếm quyết (hạ)"
+    },
+    {
+      "num": 1036,
+      "title": "Mười hai tuyệt học (thượng)"
+    },
+    {
+      "num": 1037,
+      "title": "Mười hai tuyệt học (hạ)"
+    },
+    {
+      "num": 1038,
+      "title": "Mưu kế trên sương mù"
+    },
+    {
+      "num": 1039,
+      "title": "Giằng co"
+    },
+    {
+      "num": 1040,
+      "title": "Tình"
+    },
+    {
+      "num": 1041,
+      "title": "Hối tiếc"
+    },
+    {
+      "num": 1042,
+      "title": "Thắng thua hai trận"
+    },
+    {
+      "num": 1043,
+      "title": "Bắt cóc"
+    },
+    {
+      "num": 1044,
+      "title": "Công chức"
+    },
+    {
+      "num": 1045,
+      "title": "Đấu trí (thượng)"
+    },
+    {
+      "num": 1046,
+      "title": "Đấu trí (hạ)"
+    },
+    {
+      "num": 1047,
+      "title": "Bỏ quyền thi đấu"
+    },
+    {
+      "num": 1048,
+      "title": "Ba thông báo"
+    },
+    {
+      "num": 1049,
+      "title": "Siêu chiều xâm nhập"
+    },
+    {
+      "num": 1050,
+      "title": "Kẻ càn quét"
+    },
+    {
+      "num": 1051,
+      "title": "Mật Sư"
+    },
+    {
+      "num": 1052,
+      "title": "Người khổng lồ"
+    },
+    {
+      "num": 1053,
+      "title": "Chuyện chia làm hai ngả"
+    },
+    {
+      "num": 1054,
+      "title": "Để Lão Biện Lên Sân"
+    },
+    {
+      "num": 1055,
+      "title": "Sức mạnh của Đấu Ma"
+    },
+    {
+      "num": 1056,
+      "title": "Mở phiên tòa"
+    },
+    {
+      "num": 1057,
+      "title": "Linh Vương (Thượng)"
+    },
+    {
+      "num": 1058,
+      "title": "Linh Vương (Trung)"
+    },
+    {
+      "num": 1059,
+      "title": "Linh Vương (Hạ)"
+    },
+    {
+      "num": 1060,
+      "title": "Đàm phán, từ chối đàm phán, phản đối!"
+    },
+    {
+      "num": 1061,
+      "title": "Đảo ngược phiên tòa (Thượng)"
+    },
+    {
+      "num": 1062,
+      "title": "Đảo ngược phiên tòa (Giữa)"
+    },
+    {
+      "num": 1063,
+      "title": "Đảo ngược phiên tòa (Hạ)"
+    },
+    {
+      "num": 1064,
+      "title": "Tận cùng của thời gian (Thượng)"
+    },
+    {
+      "num": 1065,
+      "title": "Cuối cùng của thời không (Trung)"
+    },
+    {
+      "num": 1066,
+      "title": "Cuối Miền Thời Gian (Hạ)"
+    },
+    {
+      "num": 1067,
+      "title": "Thỏ bị chém đôi (Thượng)"
+    },
+    {
+      "num": 1068,
+      "title": "Thỏ Song Tiệt (Trung)"
+    },
+    {
+      "num": 1069,
+      "title": "Thỏ Song Tiết (Hạ)"
+    },
+    {
+      "num": 1070,
+      "title": "Sự hoa lệ của Quyền Tông"
+    },
+    {
+      "num": 1071,
+      "title": "Lại là Đường Hầm Bùng Nổ"
+    },
+    {
+      "num": 1072,
+      "title": "Pháo Đại Bác Triết Học"
+    },
+    {
+      "num": 1073,
+      "title": "Ed VS ROOT (Thượng)"
+    },
+    {
+      "num": 1074,
+      "title": "Ed VS ROOT (Hạ)"
+    },
+    {
+      "num": 1075,
+      "title": "Cảnh Giới Trong Gương"
+    },
+    {
+      "num": 1076,
+      "title": "Trận Pháp Cửa U Minh Giết Chóc"
+    },
+    {
+      "num": 1077,
+      "title": "Tuyệt Vọng"
+    },
+    {
+      "num": 1078,
+      "title": "Phản công (Thượng)"
+    },
+    {
+      "num": 1079,
+      "title": "Phản công (Hạ)"
+    },
+    {
+      "num": 1080,
+      "title": "Lời tuyên bố của “sinh vật hoàn mỹ”"
+    },
+    {
+      "num": 1081,
+      "title": "Phế Sài giáng lâm"
+    },
+    {
+      "num": 1082,
+      "title": "Dâng Châu Kinh Ma"
+    },
+    {
+      "num": 1083,
+      "title": "Tế Mệnh Tạo Thần"
+    },
+    {
+      "num": 1084,
+      "title": "Đàm phán thất bại"
+    },
+    {
+      "num": 1085,
+      "title": "Không phục thì đánh!"
+    },
+    {
+      "num": 1086,
+      "title": "Bắt Thần"
+    },
+    {
+      "num": 1087,
+      "title": "Không còn đường lui (Thượng)"
+    },
+    {
+      "num": 1088,
+      "title": "Không còn đường lui (Hạ)"
+    },
+    {
+      "num": 1089,
+      "title": "Làm một gã vô dụng thì đã sao"
+    },
+    {
+      "num": 1090,
+      "title": "Vũ điệu tử thần"
+    },
+    {
+      "num": 1091,
+      "title": "Đùi to đến từ hành tinh Namek"
+    },
+    {
+      "num": 1092,
+      "title": "Vượt xa dự đoán"
+    },
+    {
+      "num": 1093,
+      "title": "Kẻ Mạnh Nhất"
+    },
+    {
+      "num": 1094,
+      "title": "Biến cố bất ngờ"
+    },
+    {
+      "num": 1095,
+      "title": "Tôi trọc đầu rồi, cũng mạnh lên rồi."
+    },
+    {
+      "num": 1096,
+      "title": "Ba Kỵ Sĩ Tử Linh"
+    },
+    {
+      "num": 1097,
+      "title": "Phủ định"
+    },
+    {
+      "num": 1098,
+      "title": "Hồi Kết Của Hoàng Hôn"
+    },
+    {
+      "num": 1099,
+      "title": "Những chuyện lặt vặt sau trận đấu"
+    },
+    {
+      "num": 1100,
+      "title": "Đũa và nút thắt"
+    },
+    {
+      "num": 1101,
+      "title": "Nhiệm vụ kết thúc"
+    },
+    {
+      "num": 1102,
+      "title": "Trống Rỗng"
+    },
+    {
+      "num": 1103,
+      "title": "Bản vá phiên bản V1.50"
+    },
+    {
+      "num": 1104,
+      "title": "Thí nghiệm giới hạn (1)"
+    },
+    {
+      "num": 1105,
+      "title": "Thí nghiệm cực hạn (hai)"
+    },
+    {
+      "num": 1106,
+      "title": "Thí nghiệm giới hạn (3)"
+    },
+    {
+      "num": 1107,
+      "title": "Thí nghiệm giới hạn (4)"
+    },
+    {
+      "num": 1108,
+      "title": "Thí nghiệm giới hạn (5)"
+    },
+    {
+      "num": 1109,
+      "title": "Thí nghiệm giới hạn (6)"
+    },
+    {
+      "num": 1110,
+      "title": "Thí nghiệm giới hạn (7)"
+    },
+    {
+      "num": 1111,
+      "title": "Thí nghiệm giới hạn (8)"
+    },
+    {
+      "num": 1112,
+      "title": "Thí nghiệm giới hạn (9)"
+    },
+    {
+      "num": 1113,
+      "title": "Thí nghiệm giới hạn (10)"
+    },
+    {
+      "num": 1114,
+      "title": "Thí nghiệm cực hạn (mười một)"
+    },
+    {
+      "num": 1115,
+      "title": "Thí nghiệm cực hạn (mười hai)"
+    },
+    {
+      "num": 1116,
+      "title": "Thí nghiệm cực hạn (mười ba)"
+    },
+    {
+      "num": 1117,
+      "title": "Thí nghiệm cực hạn (mười bốn)"
+    },
+    {
+      "num": 1118,
+      "title": "Thí nghiệm cực hạn (mười lăm)"
+    },
+    {
+      "num": 1119,
+      "title": "Thí nghiệm cực hạn (mười sáu)"
+    },
+    {
+      "num": 1120,
+      "title": "Thí nghiệm cực hạn (mười bảy)"
+    },
+    {
+      "num": 1121,
+      "title": "Thí nghiệm cực hạn (mười tám)"
+    },
+    {
+      "num": 1122,
+      "title": "Thí nghiệm cực hạn (hết)"
+    },
+    {
+      "num": 1123,
+      "title": "Quỹ Tương Lai (một)"
+    },
+    {
+      "num": 1124,
+      "title": "Quỹ Tương Lai (hai)"
+    },
+    {
+      "num": 1125,
+      "title": "Quỹ Tương Lai (ba)"
+    },
+    {
+      "num": 1126,
+      "title": "Quỹ Tương Lai (bốn)"
+    },
+    {
+      "num": 1127,
+      "title": "Quỹ Tương Lai (năm)"
+    },
+    {
+      "num": 1128,
+      "title": "Quỹ Tương Lai (sáu)"
+    },
+    {
+      "num": 1129,
+      "title": "Quỹ Tương Lai (bảy)"
+    },
+    {
+      "num": 1130,
+      "title": "Quỹ Tương Lai (tám)"
+    },
+    {
+      "num": 1131,
+      "title": "Tôi là một chiếc máy nướng bánh mì"
+    },
+    {
+      "num": 1132,
+      "title": "Quỹ Tương Lai (kết)"
+    },
+    {
+      "num": 1133,
+      "title": "Phòng chứa đồ mới"
+    },
+    {
+      "num": 1134,
+      "title": "Lời khuyên của người từng trải (phần đầu)"
+    },
+    {
+      "num": 1135,
+      "title": "Lời khuyên của người từng trải (phần cuối)"
+    },
+    {
+      "num": 1136,
+      "title": "Phần thưởng bổ sung"
+    },
+    {
+      "num": 1137,
+      "title": "Lời mời của Hiệp Sĩ Giấy Bạc"
+    },
+    {
+      "num": 1138,
+      "title": "Thăng thẳng lên cấp thiên hà"
+    },
+    {
+      "num": 1139,
+      "title": "Trò chơi đoán tên"
+    },
+    {
+      "num": 1140,
+      "title": "Một đội thiện chiến"
+    },
+    {
+      "num": 1141,
+      "title": "Một đội biết chạy"
+    },
+    {
+      "num": 1142,
+      "title": "Đấu Ma lấy lại mắt"
+    },
+    {
+      "num": 1143,
+      "title": "Rìa cao địa"
+    },
+    {
+      "num": 1144,
+      "title": "Cấp Bang Phí Bang và những kẻ rình rập"
+    },
+    {
+      "num": 1145,
+      "title": "Kèo cược"
+    },
+    {
+      "num": 1146,
+      "title": "Công Viên Chiến Thần"
+    },
+    {
+      "num": 1147,
+      "title": "Tàn Niệm LưuVSSiêu Thực Lưu"
+    },
+    {
+      "num": 1148,
+      "title": "Bố cục không chịu nổi một đòn"
+    },
+    {
+      "num": 1149,
+      "title": "Nhã Ca Hiệu"
+    },
+    {
+      "num": 1150,
+      "title": "Người tổ chức"
+    },
+    {
+      "num": 1151,
+      "title": "Hoạt động giải trí"
+    },
+    {
+      "num": 1152,
+      "title": "Lựa chọn vay tiền"
+    },
+    {
+      "num": 1153,
+      "title": "Đối quyết đoán số (thượng)"
+    },
+    {
+      "num": 1154,
+      "title": "Đối quyết đoán số (trung)"
+    },
+    {
+      "num": 1155,
+      "title": "Đối quyết đoán số (trung hai)"
+    },
+    {
+      "num": 1156,
+      "title": "Đối quyết đoán số (hạ)"
+    },
+    {
+      "num": 1157,
+      "title": "Kẻ thách đấu"
+    },
+    {
+      "num": 1158,
+      "title": "Lĩnh vực tính toán"
+    },
+    {
+      "num": 1159,
+      "title": "Lĩnh vực cờ bạc (thượng)"
+    },
+    {
+      "num": 1160,
+      "title": "Lĩnh vực cờ bạc (hạ)"
+    },
+    {
+      "num": 1161,
+      "title": "Tôi cũng đâu phải ác ma gì"
+    },
+    {
+      "num": 1162,
+      "title": "Trước và sau nửa đêm"
+    },
+    {
+      "num": 1163,
+      "title": "Bướm đen"
+    },
+    {
+      "num": 1164,
+      "title": "Quan sát"
+    },
+    {
+      "num": 1165,
+      "title": "Anh nghĩ mình vẫn còn cơ hội sao?"
+    },
+    {
+      "num": 1166,
+      "title": "Khiêu khích"
+    },
+    {
+      "num": 1167,
+      "title": "Tuyên ngôn chiến thắng"
+    },
+    {
+      "num": 1168,
+      "title": "Vận thế"
+    },
+    {
+      "num": 1169,
+      "title": "Cười một cái"
+    },
+    {
+      "num": 1170,
+      "title": "Linh tinh"
+    },
+    {
+      "num": 1171,
+      "title": "Tư duy điên cuồng"
+    },
+    {
+      "num": 1172,
+      "title": "Thêm cược"
+    },
+    {
+      "num": 1173,
+      "title": "Một hiệp không còn bài trên tay"
+    },
+    {
+      "num": 1174,
+      "title": "Bệnh chuunibyou bộc phát?"
+    },
+    {
+      "num": 1175,
+      "title": "Chênh lệch diễn xuất"
+    },
+    {
+      "num": 1176,
+      "title": "Rút thần Cửu Vĩ Hồ"
+    },
+    {
+      "num": 1177,
+      "title": "Khuynh hướng"
+    },
+    {
+      "num": 1178,
+      "title": "Đấu phép sinh tử"
+    },
+    {
+      "num": 1179,
+      "title": "Vô Danh Chi Vương"
+    },
+    {
+      "num": 1180,
+      "title": "Quyết đấu giả chân chính"
+    },
+    {
+      "num": 1181,
+      "title": "Lời giải đáp"
+    },
+    {
+      "num": 1182,
+      "title": "Trò chơi ứng cử viên"
+    },
+    {
+      "num": 1183,
+      "title": "Âm mưu, vận mệnh, gen?"
+    },
+    {
+      "num": 1184,
+      "title": "Người đàn ông này đến từ Trái Đất"
+    },
+    {
+      "num": 1185,
+      "title": "Lời hứa"
+    },
+    {
+      "num": 1186,
+      "title": "Hồi ức ngày hè (1)"
+    },
+    {
+      "num": 1187,
+      "title": "Hồi ức ngày hè (2)"
+    },
+    {
+      "num": 1188,
+      "title": "Ký ức mùa hè (ba)"
+    },
+    {
+      "num": 1189,
+      "title": "Ký ức mùa hè (bốn)"
+    },
+    {
+      "num": 1190,
+      "title": "Ký ức mùa hè (năm)"
+    },
+    {
+      "num": 1191,
+      "title": "Ký ức mùa hè (sáu)"
+    },
+    {
+      "num": 1192,
+      "title": "Ký ức mùa hè (bảy)"
+    },
+    {
+      "num": 1193,
+      "title": "Ký ức mùa hè (tám)"
+    },
+    {
+      "num": 1194,
+      "title": "Ký ức mùa hè (chín)"
+    },
+    {
+      "num": 1195,
+      "title": "Ký ức mùa hè (mười)"
+    },
+    {
+      "num": 1196,
+      "title": "Ký ức mùa hè (mười một)"
+    },
+    {
+      "num": 1197,
+      "title": "Ký ức mùa hè (mười hai)"
+    },
+    {
+      "num": 1198,
+      "title": "Ký ức mùa hè (mười ba)"
+    },
+    {
+      "num": 1199,
+      "title": "Ký ức mùa hè (mười bốn)"
+    },
+    {
+      "num": 1200,
+      "title": "Ký ức mùa hè (mười lăm)"
+    },
+    {
+      "num": 1201,
+      "title": "Ký ức mùa hè (mười sáu)"
+    },
+    {
+      "num": 1202,
+      "title": "Ký ức mùa hè (mười bảy)"
+    },
+    {
+      "num": 1203,
+      "title": "Ký ức mùa hè (mười tám)"
+    },
+    {
+      "num": 1204,
+      "title": "Ký ức mùa hè (mười chín)"
+    },
+    {
+      "num": 1205,
+      "title": "Ký ức mùa hè (hai mươi)"
+    },
+    {
+      "num": 1206,
+      "title": "Ký ức mùa hè (hai mươi mốt)"
+    },
+    {
+      "num": 1207,
+      "title": "Ký ức mùa hè (hai mươi hai)"
+    },
+    {
+      "num": 1208,
+      "title": "Ký ức mùa hè (kết thúc)"
+    },
+    {
+      "num": 1209,
+      "title": "Dữ liệu nhân vật đã lâu không thấy"
+    },
+    {
+      "num": 1210,
+      "title": "Thế giới không có trò chơi (một)"
+    },
+    {
+      "num": 1211,
+      "title": "Thế giới không có trò chơi (hai)"
+    },
+    {
+      "num": 1212,
+      "title": "Thế giới không có trò chơi (ba)"
+    },
+    {
+      "num": 1213,
+      "title": "Thế giới không có trò chơi (bốn)"
+    },
+    {
+      "num": 1214,
+      "title": "Thế giới không có trò chơi (năm)"
+    },
+    {
+      "num": 1215,
+      "title": "Thế giới không có trò chơi (sáu)"
+    },
+    {
+      "num": 1216,
+      "title": "Thế giới không có trò chơi (bảy)"
+    },
+    {
+      "num": 1217,
+      "title": "Thế giới không có trò chơi (tám)"
+    },
+    {
+      "num": 1218,
+      "title": "Thế giới không có trò chơi (chín)"
+    },
+    {
+      "num": 1219,
+      "title": "Thế giới không có trò chơi (mười)"
+    },
+    {
+      "num": 1220,
+      "title": "Thế giới không có trò chơi (mười một)"
+    },
+    {
+      "num": 1221,
+      "title": "Thế giới không có trò chơi (mười hai)"
+    },
+    {
+      "num": 1222,
+      "title": "Thế giới không có trò chơi (mười ba)"
+    },
+    {
+      "num": 1223,
+      "title": "Thế giới không có trò chơi (mười bốn)"
+    },
+    {
+      "num": 1224,
+      "title": "Thế giới không có trò chơi (mười lăm)"
+    },
+    {
+      "num": 1225,
+      "title": "Thế giới không có trò chơi (kết)"
+    },
+    {
+      "num": 1226,
+      "title": "Tái chế sử dụng lại"
+    },
+    {
+      "num": 1227,
+      "title": "Hình như cậu biết chuyện gì đó"
+    },
+    {
+      "num": 1228,
+      "title": "Chuyến đi “kho hàng” của Vương Thán Chi (phần trên)"
+    },
+    {
+      "num": 1229,
+      "title": "Chuyến đi “kho hàng” của Vương Thán Chi (phần giữa)"
+    },
+    {
+      "num": 1230,
+      "title": "Chuyến đi “kho hàng” của Vương Thán Chi (phần dưới)"
+    },
+    {
+      "num": 1231,
+      "title": "Thư của Snow"
+    },
+    {
+      "num": 1232,
+      "title": "Vũ Siêu Liên-Nguồn gốc (1)"
+    },
+    {
+      "num": 1233,
+      "title": "Vũ Siêu Liên - Khởi nguồn (2)"
+    },
+    {
+      "num": 1234,
+      "title": "Vũ Siêu Liên-Nguồn gốc (ba)"
+    },
+    {
+      "num": 1235,
+      "title": "Vũ Siêu Liên-Nguồn gốc (bốn)"
+    },
+    {
+      "num": 1236,
+      "title": "Vũ Siêu Liên-Nguồn gốc (năm)"
+    },
+    {
+      "num": 1237,
+      "title": "Vũ Siêu Liên-Nguồn gốc (sáu)"
+    },
+    {
+      "num": 1238,
+      "title": "Phong.Bất.Giác (một)"
+    },
+    {
+      "num": 1239,
+      "title": "Điên. Không. Tỉnh (2)"
+    },
+    {
+      "num": 1240,
+      "title": "Phong.Bất.Giác (ba)"
+    },
+    {
+      "num": 1241,
+      "title": "Phong.Bất.Giác (bốn)"
+    },
+    {
+      "num": 1242,
+      "title": "Phong.Bất.Giác (năm)"
+    },
+    {
+      "num": 1243,
+      "title": "Phong.Bất.Giác (sáu)"
+    },
+    {
+      "num": 1244,
+      "title": "Phong.Bất.Giác (bảy)"
+    },
+    {
+      "num": 1245,
+      "title": "Phong.Bất.Giác (tám)"
+    },
+    {
+      "num": 1246,
+      "title": "Phong.Bất.Giác (chín)"
+    },
+    {
+      "num": 1247,
+      "title": "Phong.Bất.Giác (hết)"
+    },
+    {
+      "num": 1248,
+      "title": "Vũ Siêu Liên-Nguồn gốc (bảy)"
+    },
+    {
+      "num": 1249,
+      "title": "Vũ Siêu Liên-Nguồn gốc (tám)"
+    },
+    {
+      "num": 1250,
+      "title": "Vũ Siêu Liên-Nguồn gốc (chín)"
+    },
+    {
+      "num": 1251,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười)"
+    },
+    {
+      "num": 1252,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười một)"
+    },
+    {
+      "num": 1253,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười hai)"
+    },
+    {
+      "num": 1254,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười ba)"
+    },
+    {
+      "num": 1255,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười bốn)"
+    },
+    {
+      "num": 1256,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười lăm)"
+    },
+    {
+      "num": 1257,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười sáu)"
+    },
+    {
+      "num": 1258,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười bảy)"
+    },
+    {
+      "num": 1259,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười tám)"
+    },
+    {
+      "num": 1260,
+      "title": "Vũ Siêu Liên-Nguồn gốc (mười chín)"
+    },
+    {
+      "num": 1261,
+      "title": "Vũ Siêu Liên-Nguồn gốc (kết)"
+    },
+    {
+      "num": 1262,
+      "title": "Món quà tiễn biệt từ các anh hùng"
+    },
+    {
+      "num": 1263,
+      "title": "Nỗi đau của Uriel (phần trên)"
+    },
+    {
+      "num": 1264,
+      "title": "Nỗi đau của Uriel (phần dưới)"
+    },
+    {
+      "num": 1265,
+      "title": "Quỳ Mạc Lỵ"
+    },
+    {
+      "num": 1266,
+      "title": "Hoạt động tìm kho báu Giáng sinh (phần trên)"
+    },
+    {
+      "num": 1267,
+      "title": "Hoạt động tìm kho báu Giáng sinh (phần dưới)"
+    },
+    {
+      "num": 1268,
+      "title": "Xếp đơn"
+    },
+    {
+      "num": 1269,
+      "title": "Hải tặc trở về (1)"
+    },
+    {
+      "num": 1270,
+      "title": "Hải tặc trở về (2)"
+    },
+    {
+      "num": 1271,
+      "title": "Hải tặc trở về (3)"
+    },
+    {
+      "num": 1272,
+      "title": "Hải tặc trở về (4)"
+    },
+    {
+      "num": 1273,
+      "title": "Hải tặc trở về (5)"
+    },
+    {
+      "num": 1274,
+      "title": "Hải tặc trở về (6)"
+    },
+    {
+      "num": 1275,
+      "title": "Hải tặc trở về (7)"
+    },
+    {
+      "num": 1276,
+      "title": "Hải tặc trở về (8)"
+    },
+    {
+      "num": 1277,
+      "title": "Hải tặc trở về (Chín)"
+    },
+    {
+      "num": 1278,
+      "title": "Hải tặc trở về (Mười)"
+    },
+    {
+      "num": 1279,
+      "title": "Hải Tặc Trở Về (Mười Một)"
+    },
+    {
+      "num": 1280,
+      "title": "Hải Tặc Trở Về (Mười Hai) Thời gian quay ngược về hơn nửa tiếng trước. Dù thời tiết trên biển đang nắng đẹp, nhưng bên dưới mặt nước... chỉ cần lặn xuống một chút, xung quanh sẽ lập tức tối đen như mực, chẳng nhìn thấy gì."
+    },
+    {
+      "num": 1281,
+      "title": "Hải tặc trở về (Mười ba)"
+    },
+    {
+      "num": 1282,
+      "title": "Hải tặc trở về (Mười bốn)"
+    },
+    {
+      "num": 1283,
+      "title": "Hải tặc trở về (15)"
+    },
+    {
+      "num": 1284,
+      "title": "Hải tặc trở về (Mười sáu)"
+    },
+    {
+      "num": 1285,
+      "title": "Hải tặc trở về (Mười bảy)"
+    },
+    {
+      "num": 1286,
+      "title": "Hải tặc trở về (18)"
+    },
+    {
+      "num": 1287,
+      "title": "Hải tặc trở về (mười chín)"
+    },
+    {
+      "num": 1288,
+      "title": "Trở lại Trớ Ma Đảo (1)"
+    },
+    {
+      "num": 1289,
+      "title": "Trở lại Trớ Ma Đảo (2)"
+    },
+    {
+      "num": 1290,
+      "title": "Trở lại đảo Trở Lại Đảo Trớ Ma (3)"
+    },
+    {
+      "num": 1291,
+      "title": "Trở Lại Đảo Ăn Thịt Người (4)"
+    },
+    {
+      "num": 1292,
+      "title": "Trở lại đảo Trớ Ma Đảo (Năm)"
+    },
+    {
+      "num": 1293,
+      "title": "Trở lại Đảo Chú Ma (6)"
+    },
+    {
+      "num": 1294,
+      "title": "Trở Lại Đảo Ma Nhai (7)"
+    },
+    {
+      "num": 1295,
+      "title": "Lời ngoài lề (1611)"
+    },
+    {
+      "num": 1296,
+      "title": "Trở lại đảo Trớ Ma Đảo (8)"
+    },
+    {
+      "num": 1297,
+      "title": "Trở lại Đảo Ma Chú (Chín)"
+    },
+    {
+      "num": 1298,
+      "title": "Trở lại Đảo Ma Chú (10)"
+    },
+    {
+      "num": 1299,
+      "title": "Trở lại Trớ Ma Đảo (Mười Một)"
+    },
+    {
+      "num": 1300,
+      "title": "Trở lại đảo Chú Ma (12)"
+    },
+    {
+      "num": 1301,
+      "title": "Trở Lại Đảo Ma Quỷ (Mười Ba): “Chậc... Tấn công cảm tử à...” Nhìn hành động của đám tín đồ kia, ngài Voge nghiến răng thốt ra một câu. “Ừm...” Nhưng điều mà Phong Bất Giác chú ý lại không phải chuyện này. “Có gì đó không ổn... Tín đồ của Huyễn Ma Giáo đâu phải kiểu người sẵn sàng hy sinh vô điều kiện vì đức tin.”"
+    },
+    {
+      "num": 1302,
+      "title": "Trở lại đảo Trớ Ma Đảo (14)"
+    },
+    {
+      "num": 1303,
+      "title": "Trở lại đảo Trớ Ma Đảo (Mười lăm)"
+    },
+    {
+      "num": 1304,
+      "title": "Trở lại đảo Trớ Ma Đảo (Mười sáu)"
+    },
+    {
+      "num": 1305,
+      "title": "Trở lại đảo Chú Ma (mười bảy) “Được thôi.” Không ngờ, Phong Bất Giác lại tỏ ra vô cùng bình thản trước lời nói bán đứng đồng đội của Hồng Hộc. “Tôi cũng thấy hai người nên rời đi thì hơn.” “Này này... Rốt cuộc anh lại đang tính toán chuyện gì vậy?” Snow ngày càng khôn ra, gã nhìn Phong Bất Giác đầy ngờ vực rồi hỏi tiếp: “Anh không định nhân lúc bọn tôi đi rồi... bắt tay với ba tên kia, đạt được thỏa thuận nguy hiểm nào đó đấy chứ?”"
+    },
+    {
+      "num": 1306,
+      "title": "Trở lại Trớ Ma Đảo (Mười Tám)"
+    },
+    {
+      "num": 1307,
+      "title": "Trở lại đảo Chú Ma (mười chín)"
+    },
+    {
+      "num": 1308,
+      "title": "Trở lại Trớ Ma Đảo (20) “Ta cho ngươi thêm một cơ hội nữa.” Thấy ma năng trên nhà tù xương của đối phương đã bị hấp thụ gần hết, Phong Bất Giác lên tiếng: “Nói cho ta biết… chủ nhân của ngươi là ai. Như vậy, ta còn có thể cân nhắc tha cho ngươi một mạng.” “Hừ… Ngươi nghĩ ta sẽ tin ngươi sao?” Khắc Vinh Ân vẫn đang gắng gượng đáp: “Một khi ta nói ra tin tình báo mà ngươi muốn biết, ngươi sẽ lập tức trở mặt, lấy mạng ta ngay.”"
+    },
+    {
+      "num": 1309,
+      "title": "Trở lại đảo Trớ Ma Đảo (Hai mươi mốt)"
+    },
+    {
+      "num": 1310,
+      "title": "Trở lại Trớ Ma Đảo (22)"
+    },
+    {
+      "num": 1311,
+      "title": "Trở lại đảo Chú Ma (23)"
+    },
+    {
+      "num": 1312,
+      "title": "Trở Lại Đảo Chú Ma (24)"
+    },
+    {
+      "num": 1313,
+      "title": "Trở lại Đảo Chú Ma (Hết)"
+    },
+    {
+      "num": 1314,
+      "title": "Chỉ dẫn (Thượng)"
+    },
+    {
+      "num": 1315,
+      "title": "Chỉ dẫn (Trung)"
+    },
+    {
+      "num": 1316,
+      "title": "Chỉ đường (Hạ)"
+    },
+    {
+      "num": 1317,
+      "title": "Kiếm Thần Nhất Tiếu (Mở đầu)"
+    },
+    {
+      "num": 1318,
+      "title": "Kiếm Thần Nhất Tiếu (1)"
+    },
+    {
+      "num": 1319,
+      "title": "Kiếm Thần Nhất Tiếu (II)"
+    },
+    {
+      "num": 1320,
+      "title": "Kiếm Thần Nhất Tiếu (3)"
+    },
+    {
+      "num": 1321,
+      "title": "Kiếm Thần Nhất Tiếu (4)"
+    },
+    {
+      "num": 1322,
+      "title": "Kiếm Thần Nhất Tiếu (Năm)"
+    },
+    {
+      "num": 1323,
+      "title": "Kiếm Thần Nhất Tiếu (6)"
+    },
+    {
+      "num": 1324,
+      "title": "Kiếm Thần Nhất Tiếu (7)"
+    },
+    {
+      "num": 1325,
+      "title": "Kiếm Thần Nhất Tiếu (8)"
+    },
+    {
+      "num": 1326,
+      "title": "Kiếm Thần Nhất Tiếu (Chín)"
+    },
+    {
+      "num": 1327,
+      "title": "Kiếm Thần Mỉm Cười (Mười)"
+    },
+    {
+      "num": 1328,
+      "title": "Kiếm Thần Nhất Tiếu (Mười Một)"
+    },
+    {
+      "num": 1329,
+      "title": "Kiếm Thần Nhất Tiếu (12)"
+    },
+    {
+      "num": 1330,
+      "title": "Kiếm Thần Nhất Tiếu (Mười Ba)"
+    },
+    {
+      "num": 1331,
+      "title": "Kiếm Thần Nhất Tiếu (mười bốn)"
+    },
+    {
+      "num": 1332,
+      "title": "Kiếm Thần Nhất Tiếu (15)"
+    },
+    {
+      "num": 1333,
+      "title": "Kiếm Thần Nhất Tiếu (16)"
+    },
+    {
+      "num": 1334,
+      "title": "Kiếm Thần Nhất Tiếu (Mười bảy)"
+    },
+    {
+      "num": 1335,
+      "title": "Kiếm Thần Nhất Tiếu (Mười tám)"
+    },
+    {
+      "num": 1336,
+      "title": "Kiếm Thần Nhất Tiếu (Mười Chín)"
+    },
+    {
+      "num": 1337,
+      "title": "Kiếm Thần Nhất Tiếu (Hai Mươi)"
+    },
+    {
+      "num": 1338,
+      "title": "Kiếm Thần Nhất Tiếu (Hai mươi mốt)"
+    },
+    {
+      "num": 1339,
+      "title": "Kiếm Thần Nhất Tiếu (22)"
+    },
+    {
+      "num": 1340,
+      "title": "Kiếm Thần Nhất Tiếu (23)"
+    },
+    {
+      "num": 1341,
+      "title": "Kiếm Thần Nhất Tiếu (24)"
+    },
+    {
+      "num": 1342,
+      "title": "Kiếm Thần Nhất Tiếu (25)"
+    },
+    {
+      "num": 1343,
+      "title": "Kiếm Thần Nhất Tiếu (26)"
+    },
+    {
+      "num": 1344,
+      "title": "Kiếm Thần Nhất Tiếu (27)"
+    },
+    {
+      "num": 1345,
+      "title": "Kiếm Thần Nhất Tiếu (hết)"
+    },
+    {
+      "num": 1346,
+      "title": "Khuyên nhủ"
+    },
+    {
+      "num": 1347,
+      "title": "Hai triệu chứng cực đoan"
+    },
+    {
+      "num": 1348,
+      "title": "Kcochctih Đảo"
+    },
+    {
+      "num": 1349,
+      "title": "Công Ty Herbert"
+    },
+    {
+      "num": 1350,
+      "title": "Bắt chuyện làm quen"
+    },
+    {
+      "num": 1351,
+      "title": "Quyết tâm"
+    },
+    {
+      "num": 1352,
+      "title": "Bí ẩn của di chúc (thượng)"
+    },
+    {
+      "num": 1353,
+      "title": "Bí ẩn của di chúc (trung)"
+    },
+    {
+      "num": 1354,
+      "title": "Bí ẩn của di chúc (hạ)"
+    },
+    {
+      "num": 1355,
+      "title": "Quán bar “tình cờ gặp gỡ”"
+    },
+    {
+      "num": 1356,
+      "title": "Quấy nhiễu"
+    },
+    {
+      "num": 1357,
+      "title": "Bất ngờ"
+    },
+    {
+      "num": 1358,
+      "title": "Tôi là thám tử"
+    },
+    {
+      "num": 1359,
+      "title": "Cảnh trưởng"
+    },
+    {
+      "num": 1360,
+      "title": "Vào phòng"
+    },
+    {
+      "num": 1361,
+      "title": "Hiện trường vụ án"
+    },
+    {
+      "num": 1362,
+      "title": "Anh định kiện ai?"
+    },
+    {
+      "num": 1363,
+      "title": "Quân địch đã tới chiến trường"
+    },
+    {
+      "num": 1364,
+      "title": "Thỏa hiệp"
+    },
+    {
+      "num": 1365,
+      "title": "Học phí"
+    },
+    {
+      "num": 1366,
+      "title": "Suy luận bắt đầu rất nhanh"
+    },
+    {
+      "num": 1367,
+      "title": "Động cơ (phần trên)"
+    },
+    {
+      "num": 1368,
+      "title": "Động cơ (phần giữa)"
+    },
+    {
+      "num": 1369,
+      "title": "Động cơ (phần dưới)"
+    },
+    {
+      "num": 1370,
+      "title": "Millet (phần trên)"
+    },
+    {
+      "num": 1371,
+      "title": "Millet (phần giữa)"
+    },
+    {
+      "num": 1372,
+      "title": "Millet (phần dưới)"
+    },
+    {
+      "num": 1373,
+      "title": "Thuê hung thủ giết người (phần trên)"
+    },
+    {
+      "num": 1374,
+      "title": "Thuê hung thủ giết người (phần giữa)"
+    },
+    {
+      "num": 1375,
+      "title": "Thuê hung thủ giết người (phần dưới)"
+    },
+    {
+      "num": 1376,
+      "title": "Cưỡng ép thoát tội (phần trên)"
+    },
+    {
+      "num": 1377,
+      "title": "Cưỡng ép thoát tội (phần dưới)"
+    },
+    {
+      "num": 1378,
+      "title": "Đảo lộn trắng đen (phần trên)"
+    },
+    {
+      "num": 1379,
+      "title": "Đảo lộn trắng đen (phần dưới)"
+    },
+    {
+      "num": 1380,
+      "title": "Từ biệt dưới ngòi bút"
+    },
+    {
+      "num": 1381,
+      "title": "Thông báo (lừa) trước về đoạn kết (đảo)"
+    },
+    {
+      "num": 1382,
+      "title": "Tiếp xúc"
+    },
+    {
+      "num": 1383,
+      "title": "Nói tên của ta ra (một)"
+    },
+    {
+      "num": 1384,
+      "title": "Nói tên của ta ra (hai)"
+    },
+    {
+      "num": 1385,
+      "title": "Nói tên của ta ra (ba)"
+    },
+    {
+      "num": 1386,
+      "title": "Nói tên của ta ra (bốn)"
+    },
+    {
+      "num": 1387,
+      "title": "Nói tên của ta ra (năm)"
+    },
+    {
+      "num": 1388,
+      "title": "Nói tên của ta ra (sáu)"
+    },
+    {
+      "num": 1389,
+      "title": "Nói tên của ta ra (bảy)"
+    },
+    {
+      "num": 1390,
+      "title": "Nói tên của ta ra (tám)"
+    },
+    {
+      "num": 1391,
+      "title": "Nói tên của ta ra (chín)"
+    },
+    {
+      "num": 1392,
+      "title": "Nói tên của ta ra (mười)"
+    },
+    {
+      "num": 1393,
+      "title": "Nói tên của ta ra (mười một)"
+    },
+    {
+      "num": 1394,
+      "title": "Nói tên của ta ra (mười hai)"
+    },
+    {
+      "num": 1395,
+      "title": "Nói tên của ta ra (mười ba)"
+    },
+    {
+      "num": 1396,
+      "title": "Nói tên của ta ra (hết)"
+    },
+    {
+      "num": 1397,
+      "title": "Tin lớn"
+    },
+    {
+      "num": 1398,
+      "title": "Thành viên thứ sáu của Địa Ngục Tiền Tuyến"
+    },
+    {
+      "num": 1399,
+      "title": "Tập kết xuất phát"
+    },
+    {
+      "num": 1400,
+      "title": "Đêm tối đen nhất (một)"
+    },
+    {
+      "num": 1401,
+      "title": "Đêm tối đen nhất (hai)"
+    },
+    {
+      "num": 1402,
+      "title": "Đêm tối đen nhất (ba)"
+    },
+    {
+      "num": 1403,
+      "title": "Đêm tối đen nhất (bốn)"
+    },
+    {
+      "num": 1404,
+      "title": "Đêm tối đen nhất (năm)"
+    },
+    {
+      "num": 1405,
+      "title": "Đêm tối đen nhất (sáu)"
+    },
+    {
+      "num": 1406,
+      "title": "Như ánh mặt trời xuyên qua đêm tối"
+    },
+    {
+      "num": 1407,
+      "title": "Bình minh lặng lẽ lướt qua chân trời"
+    },
+    {
+      "num": 1408,
+      "title": "Bóng dáng của ai xuyên qua luân hồi"
+    },
+    {
+      "num": 1409,
+      "title": "Con đường tương lai ở ngay dưới chân"
+    },
+    {
+      "num": 1410,
+      "title": "Đừng đau buồn, đừng sợ hãi"
+    },
+    {
+      "num": 1411,
+      "title": "Đầy tự tin mong chờ ngày mai"
+    },
+    {
+      "num": 1412,
+      "title": "Cơn bão mới đã xuất hiện"
+    },
+    {
+      "num": 1413,
+      "title": "Sao có thể dậm chân tại chỗ"
+    },
+    {
+      "num": 1414,
+      "title": "Xuyên qua thời không, dốc hết sức lực"
+    },
+    {
+      "num": 1415,
+      "title": "Tôi sẽ đến bên bạn"
+    },
+    {
+      "num": 1416,
+      "title": "Mỉm cười đối mặt với nguy hiểm"
+    },
+    {
+      "num": 1417,
+      "title": "Ước mơ thành hiện thực sẽ không xa"
+    },
+    {
+      "num": 1418,
+      "title": "Lấy hết dũng khí, kiên định tiến lên"
+    },
+    {
+      "num": 1419,
+      "title": "Kỳ tích nhất định sẽ xuất hiện"
+    },
+    {
+      "num": 1420,
+      "title": "Đêm tối nhất (Hết)"
+    },
+    {
+      "num": 1421,
+      "title": "Chỉnh đốn trang bị"
+    },
+    {
+      "num": 1422,
+      "title": "Trận chiến đẫm máu ở Santiago (một)"
+    },
+    {
+      "num": 1423,
+      "title": "Trận chiến đẫm máu ở Santiago (hai)"
+    },
+    {
+      "num": 1424,
+      "title": "Trận chiến đẫm máu ở Santiago (ba)"
+    },
+    {
+      "num": 1425,
+      "title": "Trận chiến đẫm máu ở Santiago (bốn)"
+    },
+    {
+      "num": 1426,
+      "title": "Trận chiến đẫm máu ở Santiago (năm)"
+    },
+    {
+      "num": 1427,
+      "title": "Trận chiến đẫm máu ở Santiago (sáu)"
+    },
+    {
+      "num": 1428,
+      "title": "Trận chiến đẫm máu ở Santiago (bảy)"
+    },
+    {
+      "num": 1429,
+      "title": "Trận chiến đẫm máu ở Santiago (hết)"
+    },
+    {
+      "num": 1430,
+      "title": "Ngoài nhà thờ"
+    },
+    {
+      "num": 1431,
+      "title": "Trả lại cảm động cho tôi!"
+    },
+    {
+      "num": 1432,
+      "title": "Liên quan đến thể thức thi đấu"
+    },
+    {
+      "num": 1433,
+      "title": "“Công dân hạng hai”"
+    },
+    {
+      "num": 1434,
+      "title": "Dị tượng"
+    },
+    {
+      "num": 1435,
+      "title": "Trận tiên phong, quay đầu bỏ chạy"
+    },
+    {
+      "num": 1436,
+      "title": "Một phát tiễn luôn"
+    },
+    {
+      "num": 1437,
+      "title": "Trận trung kiên, công thủ đấu trí"
+    },
+    {
+      "num": 1438,
+      "title": "Double kill"
+    },
+    {
+      "num": 1439,
+      "title": "Trận tham tướng, và…… một trận đối đầu khác"
+    },
+    {
+      "num": 1440,
+      "title": "Kịch chiến! Long Quyền-Bộc Phát VS A Tu La Bá"
+    },
+    {
+      "num": 1441,
+      "title": "Áp lực"
+    },
+    {
+      "num": 1442,
+      "title": "Quá non trẻ"
+    },
+    {
+      "num": 1443,
+      "title": "Khổ chiến (thượng)"
+    },
+    {
+      "num": 1444,
+      "title": "Khổ chiến (hạ)"
+    },
+    {
+      "num": 1445,
+      "title": "Trận rượt đuổi"
+    },
+    {
+      "num": 1446,
+      "title": "Quỷ Kiêu, Shiva, quyết đấu đỉnh cao"
+    },
+    {
+      "num": 1447,
+      "title": "Một phút"
+    },
+    {
+      "num": 1448,
+      "title": "Đầu hàng"
+    },
+    {
+      "num": 1449,
+      "title": "Chiến thuật pháo kích (thượng)"
+    },
+    {
+      "num": 1450,
+      "title": "Chiến thuật pháo kích (hạ)"
+    },
+    {
+      "num": 1451,
+      "title": "Vòng hai"
+    },
+    {
+      "num": 1452,
+      "title": "Vòng ba (thượng)"
+    },
+    {
+      "num": 1453,
+      "title": "Vòng ba (hạ)"
+    },
+    {
+      "num": 1454,
+      "title": "Hai đội mạnh chạm trán"
+    },
+    {
+      "num": 1455,
+      "title": "Kiếm khách bệnh tật (thượng)"
+    },
+    {
+      "num": 1456,
+      "title": "Kiếm khách bệnh tật (hạ)"
+    },
+    {
+      "num": 1457,
+      "title": "Truyền thuyết mạnh nhất, xuất hiện!"
+    },
+    {
+      "num": 1458,
+      "title": "Tướng ba bước"
+    },
+    {
+      "num": 1459,
+      "title": "Không ai có thể đánh thắng ta trong BGM của ta"
+    },
+    {
+      "num": 1460,
+      "title": "Truyền thuyết mạnh nhất tiến công"
+    },
+    {
+      "num": 1461,
+      "title": "Đối đầu bình thường"
+    },
+    {
+      "num": 1462,
+      "title": "Diễn biến bình thường"
+    },
+    {
+      "num": 1463,
+      "title": "Đánh xong bình thường"
+    },
+    {
+      "num": 1464,
+      "title": "“Quái vật” (thượng)"
+    },
+    {
+      "num": 1465,
+      "title": "“Quái vật” (trung)"
+    },
+    {
+      "num": 1466,
+      "title": "“Quái vật” (hạ)"
+    },
+    {
+      "num": 1467,
+      "title": "La Sát (thượng)"
+    },
+    {
+      "num": 1468,
+      "title": "La Sát (hạ)"
+    },
+    {
+      "num": 1469,
+      "title": "Thần Lực Tái Thôi (thượng)"
+    },
+    {
+      "num": 1470,
+      "title": "Thần Lực Tái Thôi (hạ)"
+    },
+    {
+      "num": 1471,
+      "title": "Có chuyện thì kể dài, không chuyện thì kể ngắn"
+    },
+    {
+      "num": 1472,
+      "title": "Lôi Quang đấu Phong Ma (thượng)"
+    },
+    {
+      "num": 1473,
+      "title": "Lôi Quang đấu Phong Ma (hạ)"
+    },
+    {
+      "num": 1474,
+      "title": "Họ đã dùng “bom hạt nhân”"
+    },
+    {
+      "num": 1475,
+      "title": "Ngươi dựng FLAG nhiều quá rồi"
+    },
+    {
+      "num": 1476,
+      "title": "Trận đấu tế nhị"
+    },
+    {
+      "num": 1477,
+      "title": "Vạn Giải"
+    },
+    {
+      "num": 1478,
+      "title": "Báo cáo nội bộ"
+    },
+    {
+      "num": 1479,
+      "title": "Phong·Kiếm·Quyết (thượng)"
+    },
+    {
+      "num": 1480,
+      "title": "Phong·Kiếm·Quyết (hạ)"
+    },
+    {
+      "num": 1481,
+      "title": "Chiến lược"
+    },
+    {
+      "num": 1482,
+      "title": "Tranh thủ thời gian"
+    },
+    {
+      "num": 1483,
+      "title": "Xác suất (thượng)"
+    },
+    {
+      "num": 1484,
+      "title": "Xác suất (hạ)"
+    },
+    {
+      "num": 1485,
+      "title": "Đao thần cười một tiếng"
+    },
+    {
+      "num": 1486,
+      "title": "Tứ cường"
+    },
+    {
+      "num": 1487,
+      "title": "Phân phối thần khí"
+    },
+    {
+      "num": 1488,
+      "title": "Tuyển chọn"
+    },
+    {
+      "num": 1489,
+      "title": "Việc công xử theo phép công"
+    },
+    {
+      "num": 1490,
+      "title": "Trò chơi kết thúc"
+    },
+    {
+      "num": 1491,
+      "title": "Trận chung kết bắt đầu"
+    },
+    {
+      "num": 1492,
+      "title": "Chọc giận"
+    },
+    {
+      "num": 1493,
+      "title": "Trận đối quyết cấp sử thi"
+    },
+    {
+      "num": 1494,
+      "title": "Định luận"
+    },
+    {
+      "num": 1495,
+      "title": "Đoạt"
+    },
+    {
+      "num": 1496,
+      "title": "Ván cờ"
+    },
+    {
+      "num": 1497,
+      "title": "Xâm thực chiều không gian"
+    },
+    {
+      "num": 1498,
+      "title": "Khởi hành"
+    },
+    {
+      "num": 1499,
+      "title": "Độc hành"
+    },
+    {
+      "num": 1500,
+      "title": "Yểm hộ"
+    },
+    {
+      "num": 1501,
+      "title": "Không địch nổi"
+    },
+    {
+      "num": 1502,
+      "title": "Thần trợ"
+    },
+    {
+      "num": 1503,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 1504,
+      "title": "Mưu kế của Giác (thượng)"
+    },
+    {
+      "num": 1505,
+      "title": "Mưu kế của Giác (hạ)"
+    },
+    {
+      "num": 1506,
+      "title": "REWRITE"
+    },
+    {
+      "num": 1507,
+      "title": "Chương cuối: Hạ màn"
+    }
+  ],
+  "slug": "kinh_tung_lac_vien",
+  "title": "Kinh Tủng Lạc Viên",
+  "synopsis": "Phong Bất Giác bước vào Kinh Tủng Lạc Viên, trò chơi thực tế ảo kết nối thần kinh mang lại trải nghiệm năm giác quan chân thật đến khó phân biệt thật giả. Trong những phó bản kinh dị đầy cạm bẫy, quái vật và quy tắc chết người, hắn phải giữ cái đầu lạnh để suy luận, phá giải và sống sót. Càng chơi sâu, thế giới trò chơi càng trở nên quỷ dị, nơi nỗi sợ không chỉ đến từ ma quỷ mà còn từ những bí mật ẩn sau hệ thống. Đây là hành trình vừa rùng rợn vừa hài hước của một người chơi tỉnh táo bất thường giữa cõi kinh hoàng.",
+  "author": "Tam Thiên Lưỡng Giác",
+  "coverColor": "#4a2f3a"
+}
