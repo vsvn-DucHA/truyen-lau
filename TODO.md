@@ -1,0 +1,78 @@
+# TODO: Điều khiển từ xa (sang chương bằng phím tắt iPhone)
+
+Trạng thái ngày 28/12/2026: Worker đã deploy (bản `a1b02e41`). FE commit + push lên `main`.
+Còn lại: dựng phím tắt trên iPhone (mục 3, 5) và kiểm bản thật (mục 4).
+
+API: `POST https://woker.ducha181-work.workers.dev/_remote/next`, header `x-api-key: <khoá>`.
+Trả về `{"listeners": <số máy nghe>, "message": "..."}`.
+
+## Cách hoạt động
+
+```text
+iPhone ── POST /_remote/next ──► Worker ──► Durable Object ══ WebSocket ══► trang chương
+```
+
+- `worker/`: code Worker `woker` (đọc R2 như cũ + điều khiển từ xa).
+- `src/scripts/remoteControl.js`: trang chương nghe lệnh, chỉ khi công tắc bật và tab đang hiện.
+- Công tắc "Điều khiển từ xa" trong bảng cài đặt đọc, mặc định tắt.
+
+## 1. Deploy Worker
+
+- [x] Ghi lại cấu hình cũ: bản `0a000335`, KV + R2, ngày 2026-05-09, workers.dev. Khớp `wrangler.toml`.
+      Code cũ = `worker.js` bỏ phần điều khiển từ xa.
+- [x] `npx wrangler@4.177.0 deploy` → bản `a1b02e41`, có binding `REMOTE`. Gọi thiếu khoá trả 401.
+- [ ] Mở một chương cũ trên web thật để chắc R2 vẫn đọc được (cần đăng nhập).
+
+Lưu ý: lần deploy này tạo Durable Object mới (migration `v1`), có thể không rollback một nút được.
+
+## 2. Deploy FE
+
+- [ ] Commit và push `truyen-lau` (làm sau khi Worker đã chạy). Vercel tự build nếu đã nối với repo.
+
+## 3. Phím tắt iPhone
+
+App Phím tắt → **+** → đặt tên "Chương tiếp":
+
+- [ ] Tác vụ **Lấy nội dung của URL** (Get Contents of URL), URL `https://woker.ducha181-work.workers.dev/_remote/next`
+- [ ] Bấm mũi tên mở rộng: Phương thức **POST**; Đầu đề (Headers) thêm `x-api-key` = khoá đăng nhập web
+- [ ] Tác vụ **Lấy giá trị từ điển** (Get Dictionary Value): khoá `message`
+- [ ] Tác vụ **Hiển thị thông báo** (Show Notification) với kết quả trên
+- [ ] Chạy thử lần đầu: cho phép kết nối tới `workers.dev`. Khi chưa mở trang chương nào phải thấy
+      "Không có máy nào đang nghe" (đúng URL + khoá). Thấy lỗi 401 là sai khoá.
+- [ ] Gán: Cài đặt → Trợ năng → Cảm ứng → Chạm mặt sau → Chạm hai lần → "Chương tiếp".
+      Hoặc Cài đặt → Nút Tác vụ → Phím tắt (iPhone 15 Pro trở lên).
+
+## 5. Widget màn hình chính
+
+- [ ] Giữ màn hình chính → **Sửa** → **Thêm tiện ích** → **Phím tắt** → chọn cỡ nhỏ → **Thêm**
+- [ ] Chạm vào widget vừa thêm → **Phím tắt** → chọn "Chương tiếp"
+- [ ] (Tuỳ chọn) Màn hình khoá: giữ màn hình khoá → Tuỳ chỉnh → thêm tiện ích Phím tắt
+
+Lưu ý: trang chương chỉ nghe khi tab **đang hiện**. Ra màn hình chính để bấm widget thì Safari bị ẩn,
+lệnh không tới ai. Widget chỉ hợp khi iPhone điều khiển **máy khác** (máy tính, iPad).
+Đọc ngay trên iPhone thì dùng Chạm mặt sau hoặc nút Tác vụ (mục 3).
+
+## 4. Kiểm trên bản thật
+
+- [ ] Bật công tắc, bấm phím tắt: sang chương, độ trễ tín hiệu dưới 1 giây
+- [ ] Bấm liên tiếp nhiều chương: trang mới tự nối lại
+- [ ] Tắt công tắc: phím tắt báo "Không có máy nào đang nghe"
+- [ ] Chương cuối: không sang đâu cả, không lỗi
+- [ ] Tắt mạng rồi bật lại: tự nối lại
+- [ ] Đọc trên iPhone, kích hoạt bằng Chạm mặt sau: Safari không bị che
+
+## Giới hạn đã biết
+
+- Mọi máy đang mở trang chương và bật công tắc sẽ cùng sang chương.
+- Lệnh gửi đúng lúc trang đang tải sẽ bị bỏ.
+- Mỗi lần sang chương thêm khoảng 2 request (hạn mức free 100.000/ngày).
+
+## Thử lại trên máy
+
+Trong `worker/`:
+
+```bash
+npx wrangler@4.177.0 kv key put SECRET_KEY test-key --binding KV --local
+npx wrangler@4.177.0 dev --port 8787
+node test.mjs   # ở cửa sổ khác
+```

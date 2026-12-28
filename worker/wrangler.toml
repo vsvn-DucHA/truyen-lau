@@ -1,0 +1,21 @@
+name = "woker"
+main = "worker.js"
+compatibility_date = "2026-05-09"
+workers_dev = true
+keep_vars = true
+
+[[kv_namespaces]]
+binding = "KV"
+id = "ea87416487f84aedb06f2109e3828ce2"
+
+[[r2_buckets]]
+binding = "bucket"
+bucket_name = "data-truyen"
+
+[[durable_objects.bindings]]
+name = "REMOTE"
+class_name = "Remote"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Remote"]

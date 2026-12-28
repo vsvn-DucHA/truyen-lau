@@ -172,6 +172,8 @@ const navTitle = meta ? `${meta.title} · ${displayTitle}` : displayTitle
 <script>
   import { saveProgress, isFinished, setFinished } from '../../../../scripts/readingProgress.js'
 
+  import { startRemoteControl } from '../../../../scripts/remoteControl.js'
+
   const metaEl = document.getElementById('chapter-meta') as HTMLElement | null
   const slug = metaEl?.dataset.slug
   const chapterNum = Number(metaEl?.dataset.chapterNum)
@@ -181,6 +183,12 @@ const navTitle = meta ? `${meta.title} · ${displayTitle}` : displayTitle
   if (slug && chapterNum) {
     saveProgress(slug, chapterNum)
   }
+
+  startRemoteControl(() => {
+    const next = document.querySelector<HTMLAnchorElement>('.float-next')
+    next?.click()
+    return Boolean(next) // chương cuối: không có nút, tiếp tục nghe
+  })
 
   const btnFinished = document.getElementById('btn-finished')
   if (btnFinished && slug) {

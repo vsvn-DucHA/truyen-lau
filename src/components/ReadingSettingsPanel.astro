@@ -116,6 +116,13 @@
       </div>
     </div>
 
+    <label class='flex items-center justify-between gap-3 cursor-pointer'>
+      <span class='text-[12px] font-medium text-muted uppercase tracking-[1.2px]'
+        >Điều khiển từ xa</span
+      >
+      <input id='remote-toggle' type='checkbox' class='w-5 h-5 accent-primary' />
+    </label>
+
     <div
       id='settings-preview'
       class='bg-surface-soft rounded-md p-4 text-body italic leading-[1.7] min-h-15'
@@ -132,6 +139,7 @@
     setFontId,
     setFontSize,
     setFloatNext,
+    setRemoteControl,
   } from '../scripts/readingSettings.js'
 
   const backdrop = document.getElementById('settings-backdrop')
@@ -139,6 +147,10 @@
     'font-size-slider',
   ) as HTMLInputElement | null
   const sizeDisplay = document.getElementById('font-size-display')
+  const remoteToggle = document.getElementById(
+    'remote-toggle',
+  ) as HTMLInputElement | null
+  remoteToggle?.addEventListener('change', () => setRemoteControl(remoteToggle.checked))
 
   function syncUI() {
     const s = getSettings()
@@ -161,6 +173,7 @@
       btn.classList.toggle('bg-canvas', !isActive)
       btn.classList.toggle('text-body', !isActive)
     })
+    if (remoteToggle) remoteToggle.checked = s.remoteControl
     // Sync slider
     if (slider) slider.value = String(s.fontSize)
     if (sizeDisplay) sizeDisplay.textContent = s.fontSize + 'px'

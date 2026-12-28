@@ -16,9 +16,9 @@ export const FONT_OPTIONS = [
   { id: 'mono',         label: 'Mono',         family: "'JetBrains Mono', monospace" },
 ]
 
-const DEFAULT = { fontId: 'garamond', fontSize: 20, darkMode: false, floatNext: 'off' }
+const DEFAULT = { fontId: 'garamond', fontSize: 20, darkMode: false, floatNext: 'off', remoteControl: false }
 
-/** @type {{ fontId: string, fontSize: number, darkMode: boolean, floatNext: 'off'|'left'|'right' }} */
+/** @type {{ fontId: string, fontSize: number, darkMode: boolean, floatNext: 'off'|'left'|'right', remoteControl: boolean }} */
 let settings = DEFAULT
 
 function load() {
@@ -75,4 +75,11 @@ export function setFloatNext(floatNext) {
   settings = { ...settings, floatNext }
   persist()
   applyToDOM()
+}
+
+/** @param {boolean} remoteControl */
+export function setRemoteControl(remoteControl) {
+  settings = { ...settings, remoteControl }
+  persist()
+  document.dispatchEvent(new CustomEvent('settings:remotechanged'))
 }
