@@ -1,0 +1,4862 @@
+{
+  "totalChapters": 1213,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Mở đầu – Hai điều cấm kỵ của sát thủ"
+    },
+    {
+      "num": 2,
+      "title": "Chương 1: Rời khỏi trang viên"
+    },
+    {
+      "num": 3,
+      "title": "Chương 2: Kẻ truy đuổi"
+    },
+    {
+      "num": 4,
+      "title": "Chương thứ ba: Diệt môn"
+    },
+    {
+      "num": 5,
+      "title": "Chương 4: Ngã rẽ"
+    },
+    {
+      "num": 6,
+      "title": "Chương thứ năm: Kiếm khách"
+    },
+    {
+      "num": 7,
+      "title": "Chương 6: Sát thủ"
+    },
+    {
+      "num": 8,
+      "title": "Chương thứ bảy: Gương mặt nhọn hoắt"
+    },
+    {
+      "num": 9,
+      "title": "Chương tám: Trại thổ phỉ"
+    },
+    {
+      "num": 10,
+      "title": "Kết nghĩa huynh đệ"
+    },
+    {
+      "num": 11,
+      "title": "Tân lang"
+    },
+    {
+      "num": 12,
+      "title": "Tên gọi"
+    },
+    {
+      "num": 13,
+      "title": "Chương mười hai: Lời thề"
+    },
+    {
+      "num": 14,
+      "title": "Chương mười ba: Tiêu Nô"
+    },
+    {
+      "num": 15,
+      "title": "Người quen"
+    },
+    {
+      "num": 16,
+      "title": "Chương mười lăm: Truyền công"
+    },
+    {
+      "num": 17,
+      "title": "Chương mười sáu: Tẩu hỏa nhập ma"
+    },
+    {
+      "num": 18,
+      "title": "Chương mười bảy: Lời nói thật"
+    },
+    {
+      "num": 19,
+      "title": "Chương mười tám: Phát tác"
+    },
+    {
+      "num": 20,
+      "title": "Chương mười chín: Lời mời"
+    },
+    {
+      "num": 21,
+      "title": "Mũi dao nhọn"
+    },
+    {
+      "num": 22,
+      "title": "Chương hai mươi mốt: Dưới gầm giường"
+    },
+    {
+      "num": 23,
+      "title": "Vứt xác"
+    },
+    {
+      "num": 24,
+      "title": "Phòng tra tấn"
+    },
+    {
+      "num": 25,
+      "title": "Chương hai mươi bốn: Trả lại lụa"
+    },
+    {
+      "num": 26,
+      "title": "Chương thứ hai mươi lăm: Bại lộ"
+    },
+    {
+      "num": 27,
+      "title": "Chương hai mươi sáu: Học võ"
+    },
+    {
+      "num": 28,
+      "title": "Đối địch"
+    },
+    {
+      "num": 29,
+      "title": "Chương 28: Đổi chủ"
+    },
+    {
+      "num": 30,
+      "title": "Chương hai mươi chín: Mười chiêu"
+    },
+    {
+      "num": 31,
+      "title": "Đấu tập"
+    },
+    {
+      "num": 32,
+      "title": "Chương 31: Thách đấu"
+    },
+    {
+      "num": 33,
+      "title": "Chương ba mươi hai: Một chiêu"
+    },
+    {
+      "num": 34,
+      "title": "Chương ba mươi ba: Toàn Cơ"
+    },
+    {
+      "num": 35,
+      "title": "Công bằng"
+    },
+    {
+      "num": 36,
+      "title": "Học đồ"
+    },
+    {
+      "num": 37,
+      "title": "Vãng Sinh"
+    },
+    {
+      "num": 38,
+      "title": "Bài học"
+    },
+    {
+      "num": 39,
+      "title": "Chương 38: Món đồ thất lạc"
+    },
+    {
+      "num": 40,
+      "title": "Chương 39: Tuyệt chiêu"
+    },
+    {
+      "num": 41,
+      "title": "Ván cược"
+    },
+    {
+      "num": 42,
+      "title": "Thắng thua"
+    },
+    {
+      "num": 43,
+      "title": "Lời thật lòng"
+    },
+    {
+      "num": 44,
+      "title": "Chương 43: Huấn luyện"
+    },
+    {
+      "num": 45,
+      "title": "Bò tường"
+    },
+    {
+      "num": 46,
+      "title": "Chương 45: Ám sát"
+    },
+    {
+      "num": 47,
+      "title": "Chương bốn mươi sáu: Của ta"
+    },
+    {
+      "num": 48,
+      "title": "Tổ chim"
+    },
+    {
+      "num": 49,
+      "title": "Chương 48: Kỳ tích"
+    },
+    {
+      "num": 50,
+      "title": "Kiếm phổ"
+    },
+    {
+      "num": 51,
+      "title": "Chương năm mươi: Thà chết"
+    },
+    {
+      "num": 52,
+      "title": "Chương thứ năm mươi mốt: Đêm khuya đến thăm"
+    },
+    {
+      "num": 53,
+      "title": "Chương 52: Trốn chạy"
+    },
+    {
+      "num": 54,
+      "title": "Tuyết Nương"
+    },
+    {
+      "num": 55,
+      "title": "Chương năm mươi tư: Nội trạch"
+    },
+    {
+      "num": 56,
+      "title": "Chương năm mươi lăm: Xúi giục"
+    },
+    {
+      "num": 57,
+      "title": "Trực giác"
+    },
+    {
+      "num": 58,
+      "title": "Chương 57: Kế hoạch"
+    },
+    {
+      "num": 59,
+      "title": "Chương năm mươi tám: Lăng Không"
+    },
+    {
+      "num": 60,
+      "title": "Thất bại trong gang tấc"
+    },
+    {
+      "num": 61,
+      "title": "Nghi thức"
+    },
+    {
+      "num": 62,
+      "title": "Chương 61: Con tin"
+    },
+    {
+      "num": 63,
+      "title": "Thắng lợi"
+    },
+    {
+      "num": 64,
+      "title": "Chương sáu mươi ba: Tố giác"
+    },
+    {
+      "num": 65,
+      "title": "Chương 64: Cái bẫy"
+    },
+    {
+      "num": 66,
+      "title": "Chuyện trong nhà"
+    },
+    {
+      "num": 67,
+      "title": "Chương 66: Giữ kín"
+    },
+    {
+      "num": 68,
+      "title": "Chương 67: Học đồ"
+    },
+    {
+      "num": 69,
+      "title": "Chương sáu mươi tám: Nuôi chim"
+    },
+    {
+      "num": 70,
+      "title": "Chương 69: Sư phụ"
+    },
+    {
+      "num": 71,
+      "title": "Chương bảy mươi: Thử sức tháng"
+    },
+    {
+      "num": 72,
+      "title": "Xuống núi"
+    },
+    {
+      "num": 73,
+      "title": "Chương 72: Bức Tường Phía Nam"
+    },
+    {
+      "num": 74,
+      "title": "Chương 73: Đêm giết người"
+    },
+    {
+      "num": 75,
+      "title": "Chương 74: Báo mây"
+    },
+    {
+      "num": 76,
+      "title": "Con chim xấu xí"
+    },
+    {
+      "num": 77,
+      "title": "Kết minh"
+    },
+    {
+      "num": 78,
+      "title": "Chương 77: Tàn sát"
+    },
+    {
+      "num": 79,
+      "title": "Chương 78: Quyết đấu"
+    },
+    {
+      "num": 80,
+      "title": "Người sống sót"
+    },
+    {
+      "num": 81,
+      "title": "Đánh đồ đệ"
+    },
+    {
+      "num": 82,
+      "title": "Chương tám mươi mốt: Giết thầy"
+    },
+    {
+      "num": 83,
+      "title": "Thuê người giết người"
+    },
+    {
+      "num": 84,
+      "title": "Chương tám mươi ba: Kỹ nữ"
+    },
+    {
+      "num": 85,
+      "title": "Ba cái xác"
+    },
+    {
+      "num": 86,
+      "title": "Đoán hung thủ"
+    },
+    {
+      "num": 87,
+      "title": "Vấn đề"
+    },
+    {
+      "num": 88,
+      "title": "Chỉ mặt hung thủ"
+    },
+    {
+      "num": 89,
+      "title": "Chương 88: Giết người diệt khẩu"
+    },
+    {
+      "num": 90,
+      "title": "Văn thư"
+    },
+    {
+      "num": 91,
+      "title": "Gian tế"
+    },
+    {
+      "num": 92,
+      "title": "Chương chín mươi mốt: Giải mã"
+    },
+    {
+      "num": 93,
+      "title": "Vết sẹo"
+    },
+    {
+      "num": 94,
+      "title": "Khách đến thăm"
+    },
+    {
+      "num": 95,
+      "title": "Chương 94: Sai lầm"
+    },
+    {
+      "num": 96,
+      "title": "Trận hỏa hoạn"
+    },
+    {
+      "num": 97,
+      "title": "Cứu người"
+    },
+    {
+      "num": 98,
+      "title": "Trận chiến trong ngõ"
+    },
+    {
+      "num": 99,
+      "title": "Chương 98: Tù binh"
+    },
+    {
+      "num": 100,
+      "title": "Chương 99: Lời dạy bảo"
+    },
+    {
+      "num": 101,
+      "title": "Ngộ Kiếm"
+    },
+    {
+      "num": 102,
+      "title": "Chương 101: Luyện kiếm"
+    },
+    {
+      "num": 103,
+      "title": "Chim Đại Bằng Cất Cánh"
+    },
+    {
+      "num": 104,
+      "title": "Chương một trăm lẻ ba: Bại lộ"
+    },
+    {
+      "num": 105,
+      "title": "Chương 104: Liên minh tội lỗi"
+    },
+    {
+      "num": 106,
+      "title": "Oan giết"
+    },
+    {
+      "num": 107,
+      "title": "Lời thì thầm riêng tư"
+    },
+    {
+      "num": 108,
+      "title": "Nhiệm vụ"
+    },
+    {
+      "num": 109,
+      "title": "Đội ngũ"
+    },
+    {
+      "num": 110,
+      "title": "Hợp doanh"
+    },
+    {
+      "num": 111,
+      "title": "Chương 110: Chia rẽ"
+    },
+    {
+      "num": 112,
+      "title": "Con chim đen"
+    },
+    {
+      "num": 113,
+      "title": "Mưu sĩ"
+    },
+    {
+      "num": 114,
+      "title": "Khách đến"
+    },
+    {
+      "num": 115,
+      "title": "Chương 114: Xông qua cửa ải"
+    },
+    {
+      "num": 116,
+      "title": "Chương 115: Vung tiền mua đường sống"
+    },
+    {
+      "num": 117,
+      "title": "Viện binh"
+    },
+    {
+      "num": 118,
+      "title": "Bàn về thế cuộc"
+    },
+    {
+      "num": 119,
+      "title": "Chương 118: Mối đe dọa"
+    },
+    {
+      "num": 120,
+      "title": "Chương 119: Căn nhà đất"
+    },
+    {
+      "num": 121,
+      "title": "Truy đuổi"
+    },
+    {
+      "num": 122,
+      "title": "Tựa như giấc mộng"
+    },
+    {
+      "num": 123,
+      "title": "Dạy dỗ con gái"
+    },
+    {
+      "num": 124,
+      "title": "Phúc họa"
+    },
+    {
+      "num": 125,
+      "title": "Chương 124: Kinh văn"
+    },
+    {
+      "num": 126,
+      "title": "Chiếc ô che chở"
+    },
+    {
+      "num": 127,
+      "title": "Nhiệm vụ"
+    },
+    {
+      "num": 128,
+      "title": "Chương 129: Lòng sinh ngờ vực"
+    },
+    {
+      "num": 129,
+      "title": "Mất lòng tin"
+    },
+    {
+      "num": 130,
+      "title": "Cái đinh"
+    },
+    {
+      "num": 131,
+      "title": "Truy tìm dấu vết"
+    },
+    {
+      "num": 132,
+      "title": "Chân ngôn"
+    },
+    {
+      "num": 133,
+      "title": "Ba ngày"
+    },
+    {
+      "num": 134,
+      "title": "Buổi gặp mặt"
+    },
+    {
+      "num": 135,
+      "title": "Bận rộn"
+    },
+    {
+      "num": 136,
+      "title": "Tình bạn"
+    },
+    {
+      "num": 137,
+      "title": "Trộm người"
+    },
+    {
+      "num": 138,
+      "title": "Ngự Chúng"
+    },
+    {
+      "num": 139,
+      "title": "Tỉ võ"
+    },
+    {
+      "num": 140,
+      "title": "Hợp Hòa"
+    },
+    {
+      "num": 141,
+      "title": "Thân xác nhuốm máu"
+    },
+    {
+      "num": 142,
+      "title": "Nuôi người"
+    },
+    {
+      "num": 143,
+      "title": "Chuyện tình năm xưa"
+    },
+    {
+      "num": 144,
+      "title": "Giết thầy"
+    },
+    {
+      "num": 145,
+      "title": "Trộm nghe"
+    },
+    {
+      "num": 146,
+      "title": "Canh ba"
+    },
+    {
+      "num": 147,
+      "title": "Quân cờ"
+    },
+    {
+      "num": 148,
+      "title": "Kẻ giết chủ"
+    },
+    {
+      "num": 149,
+      "title": "Đường chủ"
+    },
+    {
+      "num": 150,
+      "title": "Đòi tiền"
+    },
+    {
+      "num": 151,
+      "title": "Lập ước"
+    },
+    {
+      "num": 152,
+      "title": "Đao Máu"
+    },
+    {
+      "num": 153,
+      "title": "Tranh đoạt đao khách"
+    },
+    {
+      "num": 154,
+      "title": "Kiếm khách"
+    },
+    {
+      "num": 155,
+      "title": "Tranh giành việc làm ăn"
+    },
+    {
+      "num": 156,
+      "title": "Khuất phục"
+    },
+    {
+      "num": 157,
+      "title": "Truy tìm hung thủ"
+    },
+    {
+      "num": 158,
+      "title": "Chương 157: Tiệm gạo"
+    },
+    {
+      "num": 159,
+      "title": "Đâm xuống đất"
+    },
+    {
+      "num": 160,
+      "title": "Chương 159: Món nợ"
+    },
+    {
+      "num": 161,
+      "title": "Chương một trăm sáu mươi: Vô vị"
+    },
+    {
+      "num": 162,
+      "title": "Viễn Nô"
+    },
+    {
+      "num": 163,
+      "title": "Lời chỉ dạy"
+    },
+    {
+      "num": 164,
+      "title": "Chương 163: Cầu cứu"
+    },
+    {
+      "num": 165,
+      "title": "Trà quán"
+    },
+    {
+      "num": 166,
+      "title": "Áo Tím"
+    },
+    {
+      "num": 167,
+      "title": "Vết thương do kiếm"
+    },
+    {
+      "num": 168,
+      "title": "Bọ ngựa"
+    },
+    {
+      "num": 169,
+      "title": "Chương 158: Hẹn ngày quyết đấu"
+    },
+    {
+      "num": 170,
+      "title": "Chương 169: Hồng Y"
+    },
+    {
+      "num": 171,
+      "title": "Lời trăn trối"
+    },
+    {
+      "num": 172,
+      "title": "Trận chiến báo thù"
+    },
+    {
+      "num": 173,
+      "title": "Chương 172: Rừng đào"
+    },
+    {
+      "num": 174,
+      "title": "Đại Hỏa"
+    },
+    {
+      "num": 175,
+      "title": "Đêm trò chuyện"
+    },
+    {
+      "num": 176,
+      "title": "Chương 175: Đàm phán"
+    },
+    {
+      "num": 177,
+      "title": "Rút khỏi bang"
+    },
+    {
+      "num": 178,
+      "title": "Anh trai"
+    },
+    {
+      "num": 179,
+      "title": "Hợp sức"
+    },
+    {
+      "num": 180,
+      "title": "Chương 179: Tiên nhân"
+    },
+    {
+      "num": 181,
+      "title": "Trở về bảo"
+    },
+    {
+      "num": 182,
+      "title": "Dự đoán trước tương lai"
+    },
+    {
+      "num": 183,
+      "title": "Thủ đoạn"
+    },
+    {
+      "num": 184,
+      "title": "Chương 183: Chấn chỉnh lại từ đầu"
+    },
+    {
+      "num": 185,
+      "title": "Quân sư"
+    },
+    {
+      "num": 186,
+      "title": "Thăm dò lòng người"
+    },
+    {
+      "num": 187,
+      "title": "Uống trà"
+    },
+    {
+      "num": 188,
+      "title": "Ngọn đèn cô độc"
+    },
+    {
+      "num": 189,
+      "title": "Chương 188: Run rẩy"
+    },
+    {
+      "num": 190,
+      "title": "Kẻ giết tiên nhân"
+    },
+    {
+      "num": 191,
+      "title": "Dẫn rắn ra khỏi hang"
+    },
+    {
+      "num": 192,
+      "title": "Giết thần tiên"
+    },
+    {
+      "num": 193,
+      "title": "Bạn bè"
+    },
+    {
+      "num": 194,
+      "title": "Đoạt bảo"
+    },
+    {
+      "num": 195,
+      "title": "Giao dịch"
+    },
+    {
+      "num": 196,
+      "title": "Trận chiến trong rừng"
+    },
+    {
+      "num": 197,
+      "title": "Chương 196: Quyết liệt"
+    },
+    {
+      "num": 198,
+      "title": "Chương 197: Liên hoàn"
+    },
+    {
+      "num": 199,
+      "title": "Chương 198: Bao vây"
+    },
+    {
+      "num": 200,
+      "title": "Chương 199: Anh em"
+    },
+    {
+      "num": 201,
+      "title": "Dạo chơi ban đêm"
+    },
+    {
+      "num": 202,
+      "title": "Phản bội"
+    },
+    {
+      "num": 203,
+      "title": "Hối lộ"
+    },
+    {
+      "num": 204,
+      "title": "Chương 203: Thôn làng"
+    },
+    {
+      "num": 205,
+      "title": "Tái quyết"
+    },
+    {
+      "num": 206,
+      "title": "Xác chết sống dậy"
+    },
+    {
+      "num": 207,
+      "title": "Vệ Thị"
+    },
+    {
+      "num": 208,
+      "title": "Giữa hồ"
+    },
+    {
+      "num": 209,
+      "title": "Chiêu mộ"
+    },
+    {
+      "num": 210,
+      "title": "Cầu kiến"
+    },
+    {
+      "num": 211,
+      "title": "Bẻ Gãy Cành Sen"
+    },
+    {
+      "num": 212,
+      "title": "Dịch Kinh"
+    },
+    {
+      "num": 213,
+      "title": "Lòng tin"
+    },
+    {
+      "num": 214,
+      "title": "Thu mua"
+    },
+    {
+      "num": 215,
+      "title": "Lời đồn"
+    },
+    {
+      "num": 216,
+      "title": "Làm ăn"
+    },
+    {
+      "num": 217,
+      "title": "Thẩm vấn"
+    },
+    {
+      "num": 218,
+      "title": "Chương 217: Nghe lén"
+    },
+    {
+      "num": 219,
+      "title": "Trở về thành"
+    },
+    {
+      "num": 220,
+      "title": "Cứu mạng"
+    },
+    {
+      "num": 221,
+      "title": "Chuyện kín trong thành"
+    },
+    {
+      "num": 222,
+      "title": "Địa lao"
+    },
+    {
+      "num": 223,
+      "title": "Kẻ có tội"
+    },
+    {
+      "num": 224,
+      "title": "Cứu người"
+    },
+    {
+      "num": 225,
+      "title": "Chương 224: Trả lời"
+    },
+    {
+      "num": 226,
+      "title": "Chương 225: Hòa giải"
+    },
+    {
+      "num": 227,
+      "title": "Chương thứ hai trăm hai mươi sáu: Hỏng việc"
+    },
+    {
+      "num": 228,
+      "title": "Hân Nô"
+    },
+    {
+      "num": 229,
+      "title": "Cha con"
+    },
+    {
+      "num": 230,
+      "title": "Chương 229: Bị vây khốn"
+    },
+    {
+      "num": 231,
+      "title": "Không đầu"
+    },
+    {
+      "num": 232,
+      "title": "Chương 231: Kẻ bảo vệ chủ nhân"
+    },
+    {
+      "num": 233,
+      "title": "Lên tiếng"
+    },
+    {
+      "num": 234,
+      "title": "Âm mưu"
+    },
+    {
+      "num": 235,
+      "title": "Chuyện ấy"
+    },
+    {
+      "num": 236,
+      "title": "Phòng ngủ"
+    },
+    {
+      "num": 237,
+      "title": "Chương 236: Đêm kinh hoàng"
+    },
+    {
+      "num": 238,
+      "title": "Chương thứ hai trăm ba mươi bảy: Bảy chương"
+    },
+    {
+      "num": 239,
+      "title": "Thanh Đoản Kiếm"
+    },
+    {
+      "num": 240,
+      "title": "Nghe lén"
+    },
+    {
+      "num": 241,
+      "title": "Vào lưới"
+    },
+    {
+      "num": 242,
+      "title": "Chương 241: Động hình"
+    },
+    {
+      "num": 243,
+      "title": "Chương 242: Lời từ biệt"
+    },
+    {
+      "num": 244,
+      "title": "Hàn ý"
+    },
+    {
+      "num": 245,
+      "title": "Chương 244: Phía sau lưng"
+    },
+    {
+      "num": 246,
+      "title": "Tháp tên"
+    },
+    {
+      "num": 247,
+      "title": "Đồng thời"
+    },
+    {
+      "num": 248,
+      "title": "Trên dưới"
+    },
+    {
+      "num": 249,
+      "title": "Cô bé"
+    },
+    {
+      "num": 250,
+      "title": "Chương 249: Hai năm"
+    },
+    {
+      "num": 251,
+      "title": "Ba năm"
+    },
+    {
+      "num": 252,
+      "title": "Mưu sĩ"
+    },
+    {
+      "num": 253,
+      "title": "Thắng bại"
+    },
+    {
+      "num": 254,
+      "title": "Phú ông"
+    },
+    {
+      "num": 255,
+      "title": "Chương hai trăm năm mươi tư: Lòng can đảm"
+    },
+    {
+      "num": 256,
+      "title": "Nửa cái đầu"
+    },
+    {
+      "num": 257,
+      "title": "Năm ngày"
+    },
+    {
+      "num": 258,
+      "title": "Chương 257: Chiến thắng"
+    },
+    {
+      "num": 259,
+      "title": "Chương 258: Bàn chuyện triều chính"
+    },
+    {
+      "num": 260,
+      "title": "Chương 259: Phản kích"
+    },
+    {
+      "num": 261,
+      "title": "Mượn dao giết người"
+    },
+    {
+      "num": 262,
+      "title": "Râu"
+    },
+    {
+      "num": 263,
+      "title": "Chương 262: Ba kế"
+    },
+    {
+      "num": 264,
+      "title": "Giết người giữa đại điện"
+    },
+    {
+      "num": 265,
+      "title": "Chương 264: Vụ bê bối"
+    },
+    {
+      "num": 266,
+      "title": "Thần binh"
+    },
+    {
+      "num": 267,
+      "title": "Chương 266: Hắc Kỳ"
+    },
+    {
+      "num": 268,
+      "title": "Chương 267: Xung phong"
+    },
+    {
+      "num": 269,
+      "title": "Chương 268: Bày binh bố trận"
+    },
+    {
+      "num": 270,
+      "title": "Chương 269: Kỳ binh"
+    },
+    {
+      "num": 271,
+      "title": "Ban đao"
+    },
+    {
+      "num": 272,
+      "title": "Thiên Hựu"
+    },
+    {
+      "num": 273,
+      "title": "Người cũ"
+    },
+    {
+      "num": 274,
+      "title": "Chương 273: Ký ức"
+    },
+    {
+      "num": 275,
+      "title": "Chương 274: Sợi dây mảnh"
+    },
+    {
+      "num": 276,
+      "title": "Chương hai trăm bảy mươi lăm: Trò lừa bịp"
+    },
+    {
+      "num": 277,
+      "title": "Cạnh tranh"
+    },
+    {
+      "num": 278,
+      "title": "Chương 277: Treo thưởng"
+    },
+    {
+      "num": 279,
+      "title": "Dựng cờ"
+    },
+    {
+      "num": 280,
+      "title": "Chương 279: Cung tên"
+    },
+    {
+      "num": 281,
+      "title": "Chương 280: Giao dịch"
+    },
+    {
+      "num": 282,
+      "title": "Gài bẫy đổ tội"
+    },
+    {
+      "num": 283,
+      "title": "Chương 282: Phục kích"
+    },
+    {
+      "num": 284,
+      "title": "Thiên Cơ"
+    },
+    {
+      "num": 285,
+      "title": "Chương 284: Địa cung"
+    },
+    {
+      "num": 286,
+      "title": "Lừa lấy bí kíp"
+    },
+    {
+      "num": 287,
+      "title": "Chương 286: Nội gián"
+    },
+    {
+      "num": 288,
+      "title": "Thiên Sơn"
+    },
+    {
+      "num": 289,
+      "title": "Bầy quạ"
+    },
+    {
+      "num": 290,
+      "title": "Chương 289: Cuộc họp"
+    },
+    {
+      "num": 291,
+      "title": "Cương Nhu"
+    },
+    {
+      "num": 292,
+      "title": "Chương 291: Bằng chứng"
+    },
+    {
+      "num": 293,
+      "title": "Chương 292: Tấn công doanh trại"
+    },
+    {
+      "num": 294,
+      "title": "Chương 293: Giữ vững phòng tuyến"
+    },
+    {
+      "num": 295,
+      "title": "Chương 294: Chuyện kỳ lạ"
+    },
+    {
+      "num": 296,
+      "title": "Chương 295: Đáp lễ"
+    },
+    {
+      "num": 297,
+      "title": "Đao báu"
+    },
+    {
+      "num": 298,
+      "title": "Sàn đấu"
+    },
+    {
+      "num": 299,
+      "title": "Tiếng Ngáy"
+    },
+    {
+      "num": 300,
+      "title": "Chương 299: Nội công"
+    },
+    {
+      "num": 301,
+      "title": "Chương thứ ba trăm: Trách ta"
+    },
+    {
+      "num": 302,
+      "title": "Kẻ hám tiền"
+    },
+    {
+      "num": 303,
+      "title": "Chương 302: Xích Phách"
+    },
+    {
+      "num": 304,
+      "title": "Bán người"
+    },
+    {
+      "num": 305,
+      "title": "Tiền trang"
+    },
+    {
+      "num": 306,
+      "title": "Chương 305: Mất tích"
+    },
+    {
+      "num": 307,
+      "title": "Chương 306: Núi bạc"
+    },
+    {
+      "num": 308,
+      "title": "Chương 307: Đêm tuyết"
+    },
+    {
+      "num": 309,
+      "title": "Kẻ nhút nhát"
+    },
+    {
+      "num": 310,
+      "title": "Kẻ thù"
+    },
+    {
+      "num": 311,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 312,
+      "title": "Chương 311: Khai chiến"
+    },
+    {
+      "num": 313,
+      "title": "Chương thứ ba trăm mười hai: Dụ địch"
+    },
+    {
+      "num": 314,
+      "title": "Chương 313: Sự tin tưởng"
+    },
+    {
+      "num": 315,
+      "title": "Đột Kích"
+    },
+    {
+      "num": 316,
+      "title": "Chương 315: Trúng độc"
+    },
+    {
+      "num": 317,
+      "title": "Mạnh Nhị"
+    },
+    {
+      "num": 318,
+      "title": "Gặp lại"
+    },
+    {
+      "num": 319,
+      "title": "Được cứu"
+    },
+    {
+      "num": 320,
+      "title": "Chương 319: Tin tức"
+    },
+    {
+      "num": 321,
+      "title": "Cự Nỗ"
+    },
+    {
+      "num": 322,
+      "title": "Nhận tội bằng roi gai"
+    },
+    {
+      "num": 323,
+      "title": "Quay người"
+    },
+    {
+      "num": 324,
+      "title": "Chương 323: Đau lòng"
+    },
+    {
+      "num": 325,
+      "title": "Chương 324: Gặp ta"
+    },
+    {
+      "num": 326,
+      "title": "Quyết Đoạn"
+    },
+    {
+      "num": 327,
+      "title": "Ngôi làng nhỏ"
+    },
+    {
+      "num": 328,
+      "title": "Lời nhắc nhở"
+    },
+    {
+      "num": 329,
+      "title": "Chương 328: Cầu hòa"
+    },
+    {
+      "num": 330,
+      "title": "Chương 329: Báo thù"
+    },
+    {
+      "num": 331,
+      "title": "Chương 330: Bị phản phệ"
+    },
+    {
+      "num": 332,
+      "title": "Chương 331: Thách Đấu"
+    },
+    {
+      "num": 333,
+      "title": "Ma công"
+    },
+    {
+      "num": 334,
+      "title": "Thần Công"
+    },
+    {
+      "num": 335,
+      "title": "Chương 334: Đầu hàng"
+    },
+    {
+      "num": 336,
+      "title": "Khách đến"
+    },
+    {
+      "num": 337,
+      "title": "Chương 336: Thử dò"
+    },
+    {
+      "num": 338,
+      "title": "Chương 337: Trung thành"
+    },
+    {
+      "num": 339,
+      "title": "Chương 338: Lời đồn"
+    },
+    {
+      "num": 340,
+      "title": "Chương 339: Mua chuộc"
+    },
+    {
+      "num": 341,
+      "title": "Lợi dụng"
+    },
+    {
+      "num": 342,
+      "title": "Chương 341: Bỏ trốn"
+    },
+    {
+      "num": 343,
+      "title": "Thế hòa"
+    },
+    {
+      "num": 344,
+      "title": "Vị quốc vương"
+    },
+    {
+      "num": 345,
+      "title": "Chương 344: Công chúa"
+    },
+    {
+      "num": 346,
+      "title": "Chương 345: Biến cố trong cung"
+    },
+    {
+      "num": 347,
+      "title": "Chương 347: Dã tâm"
+    },
+    {
+      "num": 348,
+      "title": "Huynh muội"
+    },
+    {
+      "num": 349,
+      "title": "Bí mật"
+    },
+    {
+      "num": 350,
+      "title": "Do dự"
+    },
+    {
+      "num": 351,
+      "title": "Khởi hành"
+    },
+    {
+      "num": 352,
+      "title": "Đâm tim"
+    },
+    {
+      "num": 353,
+      "title": "Lão già"
+    },
+    {
+      "num": 354,
+      "title": "Ma Âm"
+    },
+    {
+      "num": 355,
+      "title": "Trúng kế"
+    },
+    {
+      "num": 356,
+      "title": "Ánh nắng"
+    },
+    {
+      "num": 357,
+      "title": "Ly biệt"
+    },
+    {
+      "num": 358,
+      "title": "Rẽ đôi đường"
+    },
+    {
+      "num": 359,
+      "title": "Chấn động"
+    },
+    {
+      "num": 360,
+      "title": "Quyết chiến"
+    },
+    {
+      "num": 361,
+      "title": "Xung phong"
+    },
+    {
+      "num": 362,
+      "title": "Rút lui về phía Tây"
+    },
+    {
+      "num": 363,
+      "title": "Thả người"
+    },
+    {
+      "num": 364,
+      "title": "Nội gián"
+    },
+    {
+      "num": 365,
+      "title": "Khu rừng"
+    },
+    {
+      "num": 366,
+      "title": "Cuộc gặp gỡ bí mật"
+    },
+    {
+      "num": 367,
+      "title": "Hiến tế"
+    },
+    {
+      "num": 368,
+      "title": "Cứu người"
+    },
+    {
+      "num": 369,
+      "title": "Cầu đồ đệ"
+    },
+    {
+      "num": 370,
+      "title": "Kẻ điên"
+    },
+    {
+      "num": 371,
+      "title": "Thức ăn"
+    },
+    {
+      "num": 372,
+      "title": "Rút kiếm"
+    },
+    {
+      "num": 373,
+      "title": "Chương thứ ba trăm bảy mươi ba: Chỉ pháp"
+    },
+    {
+      "num": 374,
+      "title": "Bị lừa"
+    },
+    {
+      "num": 375,
+      "title": "Làm chuyện ác"
+    },
+    {
+      "num": 376,
+      "title": "Truy đuổi"
+    },
+    {
+      "num": 377,
+      "title": "Tế Tự"
+    },
+    {
+      "num": 378,
+      "title": "Giảng võ"
+    },
+    {
+      "num": 379,
+      "title": "Đầu hàng"
+    },
+    {
+      "num": 380,
+      "title": "Tiếng tù và"
+    },
+    {
+      "num": 381,
+      "title": "Chinh phục"
+    },
+    {
+      "num": 382,
+      "title": "Kẻ vướng chân"
+    },
+    {
+      "num": 383,
+      "title": "Tân Binh"
+    },
+    {
+      "num": 384,
+      "title": "Đối đầu"
+    },
+    {
+      "num": 385,
+      "title": "Thưởng phạt"
+    },
+    {
+      "num": 386,
+      "title": "Giấc mộng tan biến"
+    },
+    {
+      "num": 387,
+      "title": "Cướp người"
+    },
+    {
+      "num": 388,
+      "title": "Thỉnh giáo"
+    },
+    {
+      "num": 389,
+      "title": "Tuyệt Kỹ"
+    },
+    {
+      "num": 390,
+      "title": "Chương 390: Đổi công pháp"
+    },
+    {
+      "num": 391,
+      "title": "Chọn người giết"
+    },
+    {
+      "num": 392,
+      "title": "Chương 392: Bái sư"
+    },
+    {
+      "num": 393,
+      "title": "Con tin"
+    },
+    {
+      "num": 394,
+      "title": "Khẩu quyết"
+    },
+    {
+      "num": 395,
+      "title": "Đại hỏa"
+    },
+    {
+      "num": 396,
+      "title": "Chương 397: Thung lũng"
+    },
+    {
+      "num": 397,
+      "title": "Lời khuyên răn"
+    },
+    {
+      "num": 398,
+      "title": "Gian Tế"
+    },
+    {
+      "num": 399,
+      "title": "Đường tắt"
+    },
+    {
+      "num": 400,
+      "title": "Nữ Nô"
+    },
+    {
+      "num": 401,
+      "title": "Kết giao"
+    },
+    {
+      "num": 402,
+      "title": "Giết nhầm"
+    },
+    {
+      "num": 403,
+      "title": "Cầu thân"
+    },
+    {
+      "num": 404,
+      "title": "Độc dược"
+    },
+    {
+      "num": 405,
+      "title": "Nha Hoàn"
+    },
+    {
+      "num": 406,
+      "title": "Món quà"
+    },
+    {
+      "num": 407,
+      "title": "Nhường ngôi"
+    },
+    {
+      "num": 408,
+      "title": "Châm lửa"
+    },
+    {
+      "num": 409,
+      "title": "Chương 409: Người đứng đầu"
+    },
+    {
+      "num": 410,
+      "title": "Tướng quân"
+    },
+    {
+      "num": 411,
+      "title": "Lục soát toàn thành"
+    },
+    {
+      "num": 412,
+      "title": "Bất ngờ"
+    },
+    {
+      "num": 413,
+      "title": "Thu phục thành trì"
+    },
+    {
+      "num": 414,
+      "title": "Giữ thành"
+    },
+    {
+      "num": 415,
+      "title": "Lòng trung thành"
+    },
+    {
+      "num": 416,
+      "title": "Chính biến"
+    },
+    {
+      "num": 417,
+      "title": "Chương 417: Không còn đường lui"
+    },
+    {
+      "num": 418,
+      "title": "Lòng trung thành"
+    },
+    {
+      "num": 419,
+      "title": "Kẻ Vô Danh"
+    },
+    {
+      "num": 420,
+      "title": "Kỳ binh"
+    },
+    {
+      "num": 421,
+      "title": "Ý kiến"
+    },
+    {
+      "num": 422,
+      "title": "Luyện binh"
+    },
+    {
+      "num": 423,
+      "title": "Đến muộn"
+    },
+    {
+      "num": 424,
+      "title": "Mắc bẫy"
+    },
+    {
+      "num": 425,
+      "title": "Diễn kịch"
+    },
+    {
+      "num": 426,
+      "title": "Vây hãm doanh trại"
+    },
+    {
+      "num": 427,
+      "title": "Quân lòng người"
+    },
+    {
+      "num": 428,
+      "title": "Hôn kỳ"
+    },
+    {
+      "num": 429,
+      "title": "Ép cưới"
+    },
+    {
+      "num": 430,
+      "title": "Có chuyện"
+    },
+    {
+      "num": 431,
+      "title": "Chương 431: Nỗi đau vì tình"
+    },
+    {
+      "num": 432,
+      "title": "Chương 432: Bài toán khó"
+    },
+    {
+      "num": 433,
+      "title": "Cầu chết"
+    },
+    {
+      "num": 434,
+      "title": "Vương hậu"
+    },
+    {
+      "num": 435,
+      "title": "Đêm đen"
+    },
+    {
+      "num": 436,
+      "title": "Dựng quân"
+    },
+    {
+      "num": 437,
+      "title": "Tiễn biệt"
+    },
+    {
+      "num": 438,
+      "title": "Chương 438: Giả chết"
+    },
+    {
+      "num": 439,
+      "title": "Vào thành"
+    },
+    {
+      "num": 440,
+      "title": "Điều kiện"
+    },
+    {
+      "num": 441,
+      "title": "Chiêu hàng"
+    },
+    {
+      "num": 442,
+      "title": "Tra Hỏi"
+    },
+    {
+      "num": 443,
+      "title": "Đêm khuya viếng thăm"
+    },
+    {
+      "num": 444,
+      "title": "Cứu người"
+    },
+    {
+      "num": 445,
+      "title": "Giám sát"
+    },
+    {
+      "num": 446,
+      "title": "Mắc bệnh"
+    },
+    {
+      "num": 447,
+      "title": "Căn nhà chìm xuống"
+    },
+    {
+      "num": 448,
+      "title": "Gương mặt thật"
+    },
+    {
+      "num": 449,
+      "title": "Tin dữ"
+    },
+    {
+      "num": 450,
+      "title": "Giải tỏa nghi vấn"
+    },
+    {
+      "num": 451,
+      "title": "Niềm tin"
+    },
+    {
+      "num": 452,
+      "title": "Đám cưới"
+    },
+    {
+      "num": 453,
+      "title": "Thức dậy"
+    },
+    {
+      "num": 454,
+      "title": "Đất đai"
+    },
+    {
+      "num": 455,
+      "title": "Manh mối"
+    },
+    {
+      "num": 456,
+      "title": "Giúp đỡ"
+    },
+    {
+      "num": 457,
+      "title": "Mâu thuẫn"
+    },
+    {
+      "num": 458,
+      "title": "Vợ chồng"
+    },
+    {
+      "num": 459,
+      "title": "Nhường cung điện"
+    },
+    {
+      "num": 460,
+      "title": "Luyện công"
+    },
+    {
+      "num": 461,
+      "title": "Hung án"
+    },
+    {
+      "num": 462,
+      "title": "Công khai xét xử"
+    },
+    {
+      "num": 463,
+      "title": "Chưa chết"
+    },
+    {
+      "num": 464,
+      "title": "Lợi dụng"
+    },
+    {
+      "num": 465,
+      "title": "Chị em"
+    },
+    {
+      "num": 466,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 467,
+      "title": "Giết Vua"
+    },
+    {
+      "num": 468,
+      "title": "Đồng bọn"
+    },
+    {
+      "num": 469,
+      "title": "Quyền uy"
+    },
+    {
+      "num": 470,
+      "title": "Chứng minh"
+    },
+    {
+      "num": 471,
+      "title": "Đánh cược"
+    },
+    {
+      "num": 472,
+      "title": "Bình Định Loạn Quân"
+    },
+    {
+      "num": 473,
+      "title": "Hỗn loạn"
+    },
+    {
+      "num": 474,
+      "title": "Bắt cầu"
+    },
+    {
+      "num": 475,
+      "title": "Phong vương"
+    },
+    {
+      "num": 476,
+      "title": "Thủy quân"
+    },
+    {
+      "num": 477,
+      "title": "Chịu khổ"
+    },
+    {
+      "num": 478,
+      "title": "Đường lui"
+    },
+    {
+      "num": 479,
+      "title": "Hỏa Đạn"
+    },
+    {
+      "num": 480,
+      "title": "Tiết lộ bí mật"
+    },
+    {
+      "num": 481,
+      "title": "Kẻ thừa thãi"
+    },
+    {
+      "num": 482,
+      "title": "Thái Giám"
+    },
+    {
+      "num": 483,
+      "title": "Mạo hiểm"
+    },
+    {
+      "num": 484,
+      "title": "Chương 484: Cùng thuyền"
+    },
+    {
+      "num": 485,
+      "title": "Phía sau lưng"
+    },
+    {
+      "num": 486,
+      "title": "Cái giá phải trả"
+    },
+    {
+      "num": 487,
+      "title": "Cao Thủ"
+    },
+    {
+      "num": 488,
+      "title": "Trao đổi"
+    },
+    {
+      "num": 489,
+      "title": "Giải tán"
+    },
+    {
+      "num": 490,
+      "title": "Trân Bảo"
+    },
+    {
+      "num": 491,
+      "title": "Trận đầu tiên"
+    },
+    {
+      "num": 492,
+      "title": "Chương 492: Chia quân"
+    },
+    {
+      "num": 493,
+      "title": "Rời quân"
+    },
+    {
+      "num": 494,
+      "title": "Tiến vào núi"
+    },
+    {
+      "num": 495,
+      "title": "Chương bốn trăm chín mươi lăm: Không tin"
+    },
+    {
+      "num": 496,
+      "title": "Chương 496: Khuyên hàng"
+    },
+    {
+      "num": 497,
+      "title": "Chương 479: Ra sức vì người"
+    },
+    {
+      "num": 498,
+      "title": "Giải huyệt"
+    },
+    {
+      "num": 499,
+      "title": "Chương 499: Hội hợp"
+    },
+    {
+      "num": 500,
+      "title": "Tín sứ"
+    },
+    {
+      "num": 501,
+      "title": "Quần thương"
+    },
+    {
+      "num": 502,
+      "title": "Bắt cóc"
+    },
+    {
+      "num": 503,
+      "title": "Lời nhắc nhở"
+    },
+    {
+      "num": 504,
+      "title": "Quyết chiến"
+    },
+    {
+      "num": 505,
+      "title": "Hầm mỏ"
+    },
+    {
+      "num": 506,
+      "title": "Nữ Binh"
+    },
+    {
+      "num": 507,
+      "title": "Món đồ được đào lên"
+    },
+    {
+      "num": 508,
+      "title": "Luyện quân"
+    },
+    {
+      "num": 509,
+      "title": "Vào doanh trại"
+    },
+    {
+      "num": 510,
+      "title": "Thất bại tan tác"
+    },
+    {
+      "num": 511,
+      "title": "Chương 511: Tháo chạy"
+    },
+    {
+      "num": 512,
+      "title": "Chương 512: Giữ cầu"
+    },
+    {
+      "num": 513,
+      "title": "Đao Khách Trang Bị"
+    },
+    {
+      "num": 514,
+      "title": "Tình báo"
+    },
+    {
+      "num": 515,
+      "title": "Chương 515: Giăng dây kết mối"
+    },
+    {
+      "num": 516,
+      "title": "Gặp mặt"
+    },
+    {
+      "num": 517,
+      "title": "Bảo Đảm"
+    },
+    {
+      "num": 518,
+      "title": "Ăn khuya"
+    },
+    {
+      "num": 519,
+      "title": "Biến số"
+    },
+    {
+      "num": 520,
+      "title": "Chuyện cũ"
+    },
+    {
+      "num": 521,
+      "title": "Nguồn binh"
+    },
+    {
+      "num": 522,
+      "title": "Hồi đáp"
+    },
+    {
+      "num": 523,
+      "title": "Lời mời"
+    },
+    {
+      "num": 524,
+      "title": "Qua ải"
+    },
+    {
+      "num": 525,
+      "title": "Dấu ấn"
+    },
+    {
+      "num": 526,
+      "title": "Khẩn cầu"
+    },
+    {
+      "num": 527,
+      "title": "Người đàn bà"
+    },
+    {
+      "num": 528,
+      "title": "Gặp lại"
+    },
+    {
+      "num": 529,
+      "title": "Đêm tập kích"
+    },
+    {
+      "num": 530,
+      "title": "Điểm Huyệt"
+    },
+    {
+      "num": 531,
+      "title": "Trì hoãn"
+    },
+    {
+      "num": 532,
+      "title": "Lời thật lòng"
+    },
+    {
+      "num": 533,
+      "title": "Chiêu trò hèn hạ"
+    },
+    {
+      "num": 534,
+      "title": "Gã Béo"
+    },
+    {
+      "num": 535,
+      "title": "Ba phe"
+    },
+    {
+      "num": 536,
+      "title": "Lão Sát"
+    },
+    {
+      "num": 537,
+      "title": "Trộm ngựa"
+    },
+    {
+      "num": 538,
+      "title": "Đối đầu"
+    },
+    {
+      "num": 539,
+      "title": "Rút Đao"
+    },
+    {
+      "num": 540,
+      "title": "Khuôn mặt vàng vọt"
+    },
+    {
+      "num": 541,
+      "title": "Bảo Tiêu"
+    },
+    {
+      "num": 542,
+      "title": "Tứ Vương"
+    },
+    {
+      "num": 543,
+      "title": "Đòi ngựa"
+    },
+    {
+      "num": 544,
+      "title": "Yến tiệc"
+    },
+    {
+      "num": 545,
+      "title": "Chuyện cũ"
+    },
+    {
+      "num": 546,
+      "title": "Vương gia"
+    },
+    {
+      "num": 547,
+      "title": "Cầu cứu"
+    },
+    {
+      "num": 548,
+      "title": "Uy hiếp"
+    },
+    {
+      "num": 549,
+      "title": "Bái sư"
+    },
+    {
+      "num": 550,
+      "title": "Rượu dở"
+    },
+    {
+      "num": 551,
+      "title": "Bao vây"
+    },
+    {
+      "num": 552,
+      "title": "Chữa bệnh"
+    },
+    {
+      "num": 553,
+      "title": "Ác mộng"
+    },
+    {
+      "num": 554,
+      "title": "Người giả"
+    },
+    {
+      "num": 555,
+      "title": "Vương tôn"
+    },
+    {
+      "num": 556,
+      "title": "Nhận thua"
+    },
+    {
+      "num": 557,
+      "title": "Nước bọt"
+    },
+    {
+      "num": 558,
+      "title": "Song Kiếm"
+    },
+    {
+      "num": 559,
+      "title": "Hai nhánh"
+    },
+    {
+      "num": 560,
+      "title": "Báu vật"
+    },
+    {
+      "num": 561,
+      "title": "Con tin"
+    },
+    {
+      "num": 562,
+      "title": "Tối hậu thư"
+    },
+    {
+      "num": 563,
+      "title": "Đổi đối tượng kết hôn"
+    },
+    {
+      "num": 564,
+      "title": "Tấm Bình Phong"
+    },
+    {
+      "num": 565,
+      "title": "Mượn kiếm"
+    },
+    {
+      "num": 566,
+      "title": "Thách thức"
+    },
+    {
+      "num": 567,
+      "title": "Thần Công"
+    },
+    {
+      "num": 568,
+      "title": "Hiểu ý"
+    },
+    {
+      "num": 569,
+      "title": "Mời lại"
+    },
+    {
+      "num": 570,
+      "title": "Tiếng tăm mỹ nhân"
+    },
+    {
+      "num": 571,
+      "title": "Minh Ước"
+    },
+    {
+      "num": 572,
+      "title": "Lòng trung thành"
+    },
+    {
+      "num": 573,
+      "title": "Chương năm trăm bảy mươi ba: Tiếng cười"
+    },
+    {
+      "num": 574,
+      "title": "Chương 574: Lòng tin"
+    },
+    {
+      "num": 575,
+      "title": "Tương trợ"
+    },
+    {
+      "num": 576,
+      "title": "Trợ thủ"
+    },
+    {
+      "num": 577,
+      "title": "Sạch sẽ"
+    },
+    {
+      "num": 578,
+      "title": "Thành danh"
+    },
+    {
+      "num": 579,
+      "title": "Chương năm trăm bảy mươi chín: Tàng hình"
+    },
+    {
+      "num": 580,
+      "title": "Mở lời"
+    },
+    {
+      "num": 581,
+      "title": "Thu phục"
+    },
+    {
+      "num": 582,
+      "title": "Chương năm trăm tám mươi hai: Dẹp loạn"
+    },
+    {
+      "num": 583,
+      "title": "Tranh ngôi vương"
+    },
+    {
+      "num": 584,
+      "title": "Pháp sư"
+    },
+    {
+      "num": 585,
+      "title": "Giành chức vô địch"
+    },
+    {
+      "num": 586,
+      "title": "Thu Mua"
+    },
+    {
+      "num": 587,
+      "title": "Đêm khuya viếng thăm"
+    },
+    {
+      "num": 588,
+      "title": "Nảy Sinh Tình Cảm"
+    },
+    {
+      "num": 589,
+      "title": "Tín hiệu"
+    },
+    {
+      "num": 590,
+      "title": "Diễn xuất"
+    },
+    {
+      "num": 591,
+      "title": "Vợ chồng"
+    },
+    {
+      "num": 592,
+      "title": "Thao túng"
+    },
+    {
+      "num": 593,
+      "title": "Anh hùng"
+    },
+    {
+      "num": 594,
+      "title": "Nội gián"
+    },
+    {
+      "num": 595,
+      "title": "So kè nội lực"
+    },
+    {
+      "num": 596,
+      "title": "Giằng co"
+    },
+    {
+      "num": 597,
+      "title": "Chương 882: Liều mạng phá vòng vây"
+    },
+    {
+      "num": 598,
+      "title": "Chương 597: Hèn hạ"
+    },
+    {
+      "num": 599,
+      "title": "Tra Tấn"
+    },
+    {
+      "num": 600,
+      "title": "Chương 599: Uy hiếp"
+    },
+    {
+      "num": 601,
+      "title": "Chương sáu trăm: Thân thiện"
+    },
+    {
+      "num": 602,
+      "title": "Chuyện cũ"
+    },
+    {
+      "num": 603,
+      "title": "Trường Sinh"
+    },
+    {
+      "num": 604,
+      "title": "Đổi võ công"
+    },
+    {
+      "num": 605,
+      "title": "Đấu tiếp"
+    },
+    {
+      "num": 606,
+      "title": "Truyền Nhiễm"
+    },
+    {
+      "num": 607,
+      "title": "Chương 606: Bao vây"
+    },
+    {
+      "num": 608,
+      "title": "Đụng phải người"
+    },
+    {
+      "num": 609,
+      "title": "Phấn khích"
+    },
+    {
+      "num": 610,
+      "title": "Chương 609: Bóng mây"
+    },
+    {
+      "num": 611,
+      "title": "Chương 610: Bao vây"
+    },
+    {
+      "num": 612,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 613,
+      "title": "Thả người"
+    },
+    {
+      "num": 614,
+      "title": "Nghiền nát"
+    },
+    {
+      "num": 615,
+      "title": "Đấu khẩu"
+    },
+    {
+      "num": 616,
+      "title": "Quỳ xuống"
+    },
+    {
+      "num": 617,
+      "title": "Chương 616: Thời gian"
+    },
+    {
+      "num": 618,
+      "title": "Côn Luân"
+    },
+    {
+      "num": 619,
+      "title": "Tà Kình"
+    },
+    {
+      "num": 620,
+      "title": "Chương 619: Mười ba"
+    },
+    {
+      "num": 621,
+      "title": "Ánh mắt"
+    },
+    {
+      "num": 622,
+      "title": "Lộ tẩy"
+    },
+    {
+      "num": 623,
+      "title": "Chương 622: Hỗn chiến"
+    },
+    {
+      "num": 624,
+      "title": "Chương 623: Quá đáng"
+    },
+    {
+      "num": 625,
+      "title": "Chương 624: Không ổn"
+    },
+    {
+      "num": 626,
+      "title": "Vương tử"
+    },
+    {
+      "num": 627,
+      "title": "Chương 626: Thuần phục"
+    },
+    {
+      "num": 628,
+      "title": "Chương 627: Lão vương"
+    },
+    {
+      "num": 629,
+      "title": "Tiệc tối"
+    },
+    {
+      "num": 630,
+      "title": "Ám sát"
+    },
+    {
+      "num": 631,
+      "title": "Báo đáp"
+    },
+    {
+      "num": 632,
+      "title": "Chương 631: Yên tĩnh"
+    },
+    {
+      "num": 633,
+      "title": "Chuẩn bị chiến đấu"
+    },
+    {
+      "num": 634,
+      "title": "Chương 633: Trò chơi"
+    },
+    {
+      "num": 635,
+      "title": "Thủ lĩnh"
+    },
+    {
+      "num": 636,
+      "title": "Chương 635: Vương cung"
+    },
+    {
+      "num": 637,
+      "title": "Chương 636: Người đàn bà"
+    },
+    {
+      "num": 638,
+      "title": "Món quà"
+    },
+    {
+      "num": 639,
+      "title": "Chứng minh"
+    },
+    {
+      "num": 640,
+      "title": "Đường chủ"
+    },
+    {
+      "num": 641,
+      "title": "Quyết Âm"
+    },
+    {
+      "num": 642,
+      "title": "Tỏ tình"
+    },
+    {
+      "num": 643,
+      "title": "Chương 642: Khoa Nhật"
+    },
+    {
+      "num": 644,
+      "title": "Chương 643: Nhật Trục"
+    },
+    {
+      "num": 645,
+      "title": "Kết thúc"
+    },
+    {
+      "num": 646,
+      "title": "Ngọn lửa"
+    },
+    {
+      "num": 647,
+      "title": "Nhà sư"
+    },
+    {
+      "num": 648,
+      "title": "Phá Giới"
+    },
+    {
+      "num": 649,
+      "title": "Chương 648: Làm điều ác"
+    },
+    {
+      "num": 650,
+      "title": "Chương 649: Người đàn bà"
+    },
+    {
+      "num": 651,
+      "title": "Mưu kế tuyệt diệu"
+    },
+    {
+      "num": 652,
+      "title": "Chương 651: Điều kiện"
+    },
+    {
+      "num": 653,
+      "title": "Men rượu"
+    },
+    {
+      "num": 654,
+      "title": "Chương 653: Thế mạnh"
+    },
+    {
+      "num": 655,
+      "title": "Chương sáu trăm năm mươi bốn: Truyền công"
+    },
+    {
+      "num": 656,
+      "title": "Chương 655: Bóng tối sâu thẳm"
+    },
+    {
+      "num": 657,
+      "title": "Đêm xuống"
+    },
+    {
+      "num": 658,
+      "title": "Chương 657: Trốn chạy"
+    },
+    {
+      "num": 659,
+      "title": "Thức tỉnh"
+    },
+    {
+      "num": 660,
+      "title": "Chương 659: Kiêu hãnh"
+    },
+    {
+      "num": 661,
+      "title": "Tái thiết"
+    },
+    {
+      "num": 662,
+      "title": "Chương 661: Tân vương"
+    },
+    {
+      "num": 663,
+      "title": "Sảng khoái"
+    },
+    {
+      "num": 664,
+      "title": "Chương 663: Buổi tụ họp"
+    },
+    {
+      "num": 665,
+      "title": "Chương 664: Ép hỏi"
+    },
+    {
+      "num": 666,
+      "title": "Cơ hội"
+    },
+    {
+      "num": 667,
+      "title": "Chương 666: Hợp tác"
+    },
+    {
+      "num": 668,
+      "title": "Đầu người"
+    },
+    {
+      "num": 669,
+      "title": "Ghế Mây"
+    },
+    {
+      "num": 670,
+      "title": "Hạ độc"
+    },
+    {
+      "num": 671,
+      "title": "Bí mật"
+    },
+    {
+      "num": 672,
+      "title": "Gợi ý ngầm"
+    },
+    {
+      "num": 673,
+      "title": "Chương 672: Dực vệ"
+    },
+    {
+      "num": 674,
+      "title": "Chương 673: Vây công"
+    },
+    {
+      "num": 675,
+      "title": "Chương 674: Thả người"
+    },
+    {
+      "num": 676,
+      "title": "Chương 675: Sĩ quan"
+    },
+    {
+      "num": 677,
+      "title": "Chương 676: Giúp sức"
+    },
+    {
+      "num": 678,
+      "title": "Chương 677: Binh biến"
+    },
+    {
+      "num": 679,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 680,
+      "title": "Xung động"
+    },
+    {
+      "num": 681,
+      "title": "Ngoại lực"
+    },
+    {
+      "num": 682,
+      "title": "Chương 681: Luyện quyền"
+    },
+    {
+      "num": 683,
+      "title": "Chương 682: Giải huyệt"
+    },
+    {
+      "num": 684,
+      "title": "Chương 683: Hành động"
+    },
+    {
+      "num": 685,
+      "title": "Chương 684: Cầu cứu"
+    },
+    {
+      "num": 686,
+      "title": "Chương 685: Mảnh giấy"
+    },
+    {
+      "num": 687,
+      "title": "Chương 686: Chưởng pháp"
+    },
+    {
+      "num": 688,
+      "title": "Chương 687: Học ngay tại chỗ"
+    },
+    {
+      "num": 689,
+      "title": "Đao pháp"
+    },
+    {
+      "num": 690,
+      "title": "Bao vây"
+    },
+    {
+      "num": 691,
+      "title": "Tân soái"
+    },
+    {
+      "num": 692,
+      "title": "Châm ngòi"
+    },
+    {
+      "num": 693,
+      "title": "Chương 692: Kháng mệnh"
+    },
+    {
+      "num": 696,
+      "title": "Tranh chấp"
+    },
+    {
+      "num": 697,
+      "title": "Đám đông"
+    },
+    {
+      "num": 698,
+      "title": "Trốn khỏi doanh trại"
+    },
+    {
+      "num": 699,
+      "title": "Chương 696: Sớm khôn"
+    },
+    {
+      "num": 700,
+      "title": "Chương 697: Gặp mặt"
+    },
+    {
+      "num": 701,
+      "title": "Chương 698: Tự sát"
+    },
+    {
+      "num": 702,
+      "title": "Chương 699: Bí mật"
+    },
+    {
+      "num": 703,
+      "title": "Chương 700: Độc y"
+    },
+    {
+      "num": 704,
+      "title": "Chương 701: Thuốc giải"
+    },
+    {
+      "num": 705,
+      "title": "Chương 702: Bắt chước"
+    },
+    {
+      "num": 706,
+      "title": "Ván cược"
+    },
+    {
+      "num": 707,
+      "title": "Chương 704: Khám bệnh"
+    },
+    {
+      "num": 708,
+      "title": "Chương 705: Kinh Vĩ"
+    },
+    {
+      "num": 709,
+      "title": "Chương 706: Một chiếc lá"
+    },
+    {
+      "num": 710,
+      "title": "Quy củ"
+    },
+    {
+      "num": 711,
+      "title": "Đầu hàng"
+    },
+    {
+      "num": 712,
+      "title": "Chương 709: Giữ lời hứa"
+    },
+    {
+      "num": 713,
+      "title": "Kẻ gian trá"
+    },
+    {
+      "num": 714,
+      "title": "Chương 711: Đối Đầu"
+    },
+    {
+      "num": 715,
+      "title": "Vu Sư"
+    },
+    {
+      "num": 716,
+      "title": "Chương 713: Xin quân"
+    },
+    {
+      "num": 717,
+      "title": "Chương 714: Sự thật"
+    },
+    {
+      "num": 718,
+      "title": "Chương 715: Cải tạo"
+    },
+    {
+      "num": 719,
+      "title": "Chương 716: Điểm yếu"
+    },
+    {
+      "num": 720,
+      "title": "Quân tâm"
+    },
+    {
+      "num": 721,
+      "title": "Chương 718: Cao kiến"
+    },
+    {
+      "num": 722,
+      "title": "Chương 719: Phóng hỏa"
+    },
+    {
+      "num": 723,
+      "title": "Đọ rượu"
+    },
+    {
+      "num": 724,
+      "title": "Chương 721: Nói rõ mọi chuyện"
+    },
+    {
+      "num": 725,
+      "title": "Món nợ cũ"
+    },
+    {
+      "num": 726,
+      "title": "Chương 723: Kẻ đào ngũ"
+    },
+    {
+      "num": 727,
+      "title": "Mạnh ai nấy chạy"
+    },
+    {
+      "num": 728,
+      "title": "Tiếng huýt sáo"
+    },
+    {
+      "num": 729,
+      "title": "Chém cờ"
+    },
+    {
+      "num": 730,
+      "title": "Chương 727: Thần điểu"
+    },
+    {
+      "num": 731,
+      "title": "Chương 728: Chất vấn"
+    },
+    {
+      "num": 732,
+      "title": "Cầu nguyện"
+    },
+    {
+      "num": 733,
+      "title": "Chương 730: Thách đấu"
+    },
+    {
+      "num": 734,
+      "title": "Chương 731: Chưởng môn"
+    },
+    {
+      "num": 735,
+      "title": "Chương bảy trăm ba mươi hai: Cao thấp"
+    },
+    {
+      "num": 736,
+      "title": "Chương 733: Quyết định"
+    },
+    {
+      "num": 737,
+      "title": "Chương 734: Ý muốn"
+    },
+    {
+      "num": 738,
+      "title": "Chương thứ bảy trăm ba mươi lăm: Bắt giữ"
+    },
+    {
+      "num": 739,
+      "title": "Bóng đen"
+    },
+    {
+      "num": 740,
+      "title": "Chương 737: Quy củ"
+    },
+    {
+      "num": 741,
+      "title": "Ngã rẽ"
+    },
+    {
+      "num": 742,
+      "title": "Thất bại thảm hại"
+    },
+    {
+      "num": 743,
+      "title": "Mềm lòng"
+    },
+    {
+      "num": 744,
+      "title": "Hiệp khách"
+    },
+    {
+      "num": 745,
+      "title": "Chương 742: Đánh bóng tên tuổi"
+    },
+    {
+      "num": 746,
+      "title": "Tâm tính"
+    },
+    {
+      "num": 747,
+      "title": "Mưa"
+    },
+    {
+      "num": 748,
+      "title": "Chương 745: Câu trả lời"
+    },
+    {
+      "num": 749,
+      "title": "Chương 746: Lăng mộ"
+    },
+    {
+      "num": 750,
+      "title": "Tìm người"
+    },
+    {
+      "num": 751,
+      "title": "Hành lang dài"
+    },
+    {
+      "num": 752,
+      "title": "Tiếng quỷ khóc"
+    },
+    {
+      "num": 753,
+      "title": "Sảnh vòng"
+    },
+    {
+      "num": 754,
+      "title": "Hành lang vuông"
+    },
+    {
+      "num": 755,
+      "title": "Phòng sách"
+    },
+    {
+      "num": 756,
+      "title": "Chương 753: Chứng Đạo"
+    },
+    {
+      "num": 757,
+      "title": "Kiếm Gãy"
+    },
+    {
+      "num": 758,
+      "title": "Chương thứ bảy trăm năm mươi lăm: Tự sát"
+    },
+    {
+      "num": 759,
+      "title": "Tung hoành giang hồ"
+    },
+    {
+      "num": 760,
+      "title": "Chương 757: Sợ hãi"
+    },
+    {
+      "num": 761,
+      "title": "Chương 758: Trở về doanh trại"
+    },
+    {
+      "num": 762,
+      "title": "Chương 759: Nhập xác"
+    },
+    {
+      "num": 763,
+      "title": "Biến cố"
+    },
+    {
+      "num": 764,
+      "title": "Chương bảy trăm sáu mươi mốt: Gan lớn"
+    },
+    {
+      "num": 765,
+      "title": "Mạo hiểm"
+    },
+    {
+      "num": 766,
+      "title": "Chương 763: Tuyệt Cảnh"
+    },
+    {
+      "num": 767,
+      "title": "Nắm chắc phần thắng"
+    },
+    {
+      "num": 768,
+      "title": "Khuyên cưới"
+    },
+    {
+      "num": 769,
+      "title": "Chương 766: Thành kiên cố"
+    },
+    {
+      "num": 770,
+      "title": "Chương 767: Đóng cửa luyện công"
+    },
+    {
+      "num": 771,
+      "title": "Chương 768: Trả tiền"
+    },
+    {
+      "num": 772,
+      "title": "Chương 769: Mượn ngựa"
+    },
+    {
+      "num": 773,
+      "title": "Nhiệm vụ"
+    },
+    {
+      "num": 774,
+      "title": "Giải đáp thắc mắc"
+    },
+    {
+      "num": 775,
+      "title": "Chương 772: Ghen tuông"
+    },
+    {
+      "num": 776,
+      "title": "Chương 773: Mượn tiền"
+    },
+    {
+      "num": 777,
+      "title": "Thủy tạ"
+    },
+    {
+      "num": 778,
+      "title": "Chương 775: Của cải"
+    },
+    {
+      "num": 779,
+      "title": "Thích"
+    },
+    {
+      "num": 780,
+      "title": "Dạo chơi"
+    },
+    {
+      "num": 781,
+      "title": "Thu mua"
+    },
+    {
+      "num": 782,
+      "title": "Trăng sáng"
+    },
+    {
+      "num": 783,
+      "title": "Chương 780: Dụ rắn"
+    },
+    {
+      "num": 784,
+      "title": "Chương 781: Ra tay kẹp kiếm"
+    },
+    {
+      "num": 785,
+      "title": "Chương bảy trăm tám mươi hai: Đứng xem"
+    },
+    {
+      "num": 786,
+      "title": "Trói buộc"
+    },
+    {
+      "num": 787,
+      "title": "Thắt Cổ"
+    },
+    {
+      "num": 788,
+      "title": "Chương bảy trăm tám mươi lăm: Máu thịt"
+    },
+    {
+      "num": 789,
+      "title": "Chương 786: Lão Hồng"
+    },
+    {
+      "num": 790,
+      "title": "Màn sau hậu trường"
+    },
+    {
+      "num": 791,
+      "title": "Hàng rào ngăn cách"
+    },
+    {
+      "num": 792,
+      "title": "Chương 789: Tranh giành"
+    },
+    {
+      "num": 793,
+      "title": "Quyền quản lý tiền bạc"
+    },
+    {
+      "num": 794,
+      "title": "Chương thứ bảy trăm chín mươi mốt: Sự thật"
+    },
+    {
+      "num": 795,
+      "title": "Chương 792: Không hận"
+    },
+    {
+      "num": 796,
+      "title": "Cầu viện"
+    },
+    {
+      "num": 797,
+      "title": "Đêm uống rượu"
+    },
+    {
+      "num": 798,
+      "title": "Chương 795: Lĩnh Ngộ"
+    },
+    {
+      "num": 799,
+      "title": "Tên cầm đầu"
+    },
+    {
+      "num": 800,
+      "title": "Chương 797: Cục bướu"
+    },
+    {
+      "num": 801,
+      "title": "Chương 798: Đồng hành"
+    },
+    {
+      "num": 802,
+      "title": "Món quà"
+    },
+    {
+      "num": 803,
+      "title": "Chương tám trăm: Lòng chân thành"
+    },
+    {
+      "num": 804,
+      "title": "Khuyên nhủ"
+    },
+    {
+      "num": 805,
+      "title": "Chương 802: Vận chuyển hàng hóa"
+    },
+    {
+      "num": 806,
+      "title": "Sĩ khí"
+    },
+    {
+      "num": 807,
+      "title": "Chương 804: Chia chác"
+    },
+    {
+      "num": 808,
+      "title": "Chương 805: Thông đồng với địch"
+    },
+    {
+      "num": 809,
+      "title": "Bước ngoặt"
+    },
+    {
+      "num": 810,
+      "title": "Chương tám trăm lẻ bảy: Trò đùa"
+    },
+    {
+      "num": 811,
+      "title": "Ranh giới"
+    },
+    {
+      "num": 812,
+      "title": "Khiêu khích"
+    },
+    {
+      "num": 813,
+      "title": "Sự quyến luyến"
+    },
+    {
+      "num": 814,
+      "title": "Chương 811: Ép hỏi"
+    },
+    {
+      "num": 815,
+      "title": "Người đàn bà"
+    },
+    {
+      "num": 816,
+      "title": "Khóc lóc kể tội"
+    },
+    {
+      "num": 817,
+      "title": "Chương 814: Ra mặt"
+    },
+    {
+      "num": 818,
+      "title": "Chương 815: Dò la tin tức"
+    },
+    {
+      "num": 819,
+      "title": "Chương 816: Bị tập kích"
+    },
+    {
+      "num": 820,
+      "title": "Bất ngờ"
+    },
+    {
+      "num": 821,
+      "title": "Chương 818: Màn kịch phía sau"
+    },
+    {
+      "num": 822,
+      "title": "Cạnh tranh"
+    },
+    {
+      "num": 823,
+      "title": "Xin lỗi"
+    },
+    {
+      "num": 824,
+      "title": "Thân thế"
+    },
+    {
+      "num": 825,
+      "title": "Chương 822: Truy binh"
+    },
+    {
+      "num": 826,
+      "title": "Thế cục"
+    },
+    {
+      "num": 827,
+      "title": "Liên quân"
+    },
+    {
+      "num": 828,
+      "title": "Chủ soái"
+    },
+    {
+      "num": 829,
+      "title": "Chương 826: Chiến thư"
+    },
+    {
+      "num": 830,
+      "title": "Cầu cứu"
+    },
+    {
+      "num": 831,
+      "title": "Tam quân"
+    },
+    {
+      "num": 832,
+      "title": "Lời nói dối"
+    },
+    {
+      "num": 833,
+      "title": "Chương tám trăm ba mươi: Uy hiếp"
+    },
+    {
+      "num": 834,
+      "title": "Chương 831: Đêm gặp riêng"
+    },
+    {
+      "num": 835,
+      "title": "Khai chiến"
+    },
+    {
+      "num": 836,
+      "title": "Chương tám trăm ba mươi ba: Ra tay"
+    },
+    {
+      "num": 837,
+      "title": "Rút đao"
+    },
+    {
+      "num": 838,
+      "title": "Kẻ ngã xuống"
+    },
+    {
+      "num": 839,
+      "title": "Không một bóng người"
+    },
+    {
+      "num": 840,
+      "title": "Đổi ý"
+    },
+    {
+      "num": 841,
+      "title": "Chương 838: Hỗn chiến"
+    },
+    {
+      "num": 842,
+      "title": "Mượn đường"
+    },
+    {
+      "num": 843,
+      "title": "Chương 840: Bắn đổ cờ"
+    },
+    {
+      "num": 844,
+      "title": "Chương tám trăm bốn mươi mốt: Cầu viện"
+    },
+    {
+      "num": 845,
+      "title": "Viện binh"
+    },
+    {
+      "num": 846,
+      "title": "Chương 843: Bình yên"
+    },
+    {
+      "num": 847,
+      "title": "Chương tám trăm bốn mươi bốn: Phán quyết"
+    },
+    {
+      "num": 848,
+      "title": "Câu chuyện"
+    },
+    {
+      "num": 849,
+      "title": "Chương 846: Lời từ biệt"
+    },
+    {
+      "num": 850,
+      "title": "Chương 847: Nóng vội"
+    },
+    {
+      "num": 851,
+      "title": "Chủ nhân"
+    },
+    {
+      "num": 852,
+      "title": "Chương 849: Đỉnh núi"
+    },
+    {
+      "num": 853,
+      "title": "Dưới nước"
+    },
+    {
+      "num": 854,
+      "title": "Nghi binh"
+    },
+    {
+      "num": 855,
+      "title": "Thứ Tám Trăm Năm Mươi Hai: Ưu Và Nhược Điểm"
+    },
+    {
+      "num": 856,
+      "title": "Giao dịch"
+    },
+    {
+      "num": 857,
+      "title": "Kẻ sát nhân"
+    },
+    {
+      "num": 858,
+      "title": "Chương 855: Khám nghiệm tử thi"
+    },
+    {
+      "num": 859,
+      "title": "Giải thù"
+    },
+    {
+      "num": 860,
+      "title": "Chương 857: Quyết định"
+    },
+    {
+      "num": 861,
+      "title": "Chương 858: Mời khách"
+    },
+    {
+      "num": 862,
+      "title": "Bóng người"
+    },
+    {
+      "num": 863,
+      "title": "Hình tượng"
+    },
+    {
+      "num": 864,
+      "title": "Nhận Ra"
+    },
+    {
+      "num": 865,
+      "title": "Đường đi"
+    },
+    {
+      "num": 866,
+      "title": "Co giật"
+    },
+    {
+      "num": 867,
+      "title": "Chương 864: Giám sát"
+    },
+    {
+      "num": 868,
+      "title": "Chương 865: Mồi nhử"
+    },
+    {
+      "num": 869,
+      "title": "Thú nhận"
+    },
+    {
+      "num": 870,
+      "title": "Mái tóc"
+    },
+    {
+      "num": 871,
+      "title": "Chương 868: Đổi chủ"
+    },
+    {
+      "num": 872,
+      "title": "Chương 869: Giải thích"
+    },
+    {
+      "num": 873,
+      "title": "Đầm Nước"
+    },
+    {
+      "num": 874,
+      "title": "Thiết Sơn"
+    },
+    {
+      "num": 875,
+      "title": "Thăm dò"
+    },
+    {
+      "num": 876,
+      "title": "Chương tám trăm bảy mươi ba: Tin tưởng"
+    },
+    {
+      "num": 877,
+      "title": "Chương tám trăm bảy mươi bốn: Báo thù"
+    },
+    {
+      "num": 878,
+      "title": "Chương 875: Tin khẩn"
+    },
+    {
+      "num": 879,
+      "title": "Lời nói dối"
+    },
+    {
+      "num": 880,
+      "title": "Sứ giả"
+    },
+    {
+      "num": 881,
+      "title": "Đẩy lòng thành"
+    },
+    {
+      "num": 882,
+      "title": "Quân cờ"
+    },
+    {
+      "num": 883,
+      "title": "Im miệng"
+    },
+    {
+      "num": 884,
+      "title": "Mạnh thị"
+    },
+    {
+      "num": 885,
+      "title": "Chương 882: Cuộc săn"
+    },
+    {
+      "num": 886,
+      "title": "Lễ Phật"
+    },
+    {
+      "num": 887,
+      "title": "Tiết lộ bí mật"
+    },
+    {
+      "num": 888,
+      "title": "Chôn vùi"
+    },
+    {
+      "num": 889,
+      "title": "Chương 886: Ngón tay đứt"
+    },
+    {
+      "num": 890,
+      "title": "Cầu Sinh"
+    },
+    {
+      "num": 891,
+      "title": "Tiếng nói"
+    },
+    {
+      "num": 892,
+      "title": "Chương tám trăm tám mươi chín: Bạn bè"
+    },
+    {
+      "num": 893,
+      "title": "Lời nói thật"
+    },
+    {
+      "num": 894,
+      "title": "Khắc chế"
+    },
+    {
+      "num": 895,
+      "title": "Chương 892: Lợi ích"
+    },
+    {
+      "num": 896,
+      "title": "Câu trả lời"
+    },
+    {
+      "num": 897,
+      "title": "Chương 894: Người đàn bà họ Mạnh"
+    },
+    {
+      "num": 898,
+      "title": "Mẹ con"
+    },
+    {
+      "num": 899,
+      "title": "Chương 896: Tội trách"
+    },
+    {
+      "num": 900,
+      "title": "Dạ hành"
+    },
+    {
+      "num": 901,
+      "title": "Thập Tử"
+    },
+    {
+      "num": 902,
+      "title": "Chương 899: Kế địch"
+    },
+    {
+      "num": 903,
+      "title": "Cao Thủ"
+    },
+    {
+      "num": 904,
+      "title": "Chương 901: Mắt tinh"
+    },
+    {
+      "num": 905,
+      "title": "Lời khai"
+    },
+    {
+      "num": 906,
+      "title": "Vết thương do đao"
+    },
+    {
+      "num": 907,
+      "title": "Tính khí"
+    },
+    {
+      "num": 908,
+      "title": "Tất cả"
+    },
+    {
+      "num": 909,
+      "title": "Thư tín"
+    },
+    {
+      "num": 910,
+      "title": "Gian hoạn"
+    },
+    {
+      "num": 911,
+      "title": "Lời thuyết khách"
+    },
+    {
+      "num": 912,
+      "title": "Chương 909: Kế hoạch"
+    },
+    {
+      "num": 913,
+      "title": "Chấn Tuyết"
+    },
+    {
+      "num": 914,
+      "title": "Con trai"
+    },
+    {
+      "num": 915,
+      "title": "Chính Đường"
+    },
+    {
+      "num": 916,
+      "title": "Ám khí"
+    },
+    {
+      "num": 917,
+      "title": "Chương 914: Đứa con yêu"
+    },
+    {
+      "num": 918,
+      "title": "Ba chiêu"
+    },
+    {
+      "num": 919,
+      "title": "Đoản kiếm"
+    },
+    {
+      "num": 920,
+      "title": "Chương 917: Chuyện năm xưa"
+    },
+    {
+      "num": 921,
+      "title": "Leo lên vách đá"
+    },
+    {
+      "num": 922,
+      "title": "Chương 919: Đao dày"
+    },
+    {
+      "num": 923,
+      "title": "Chương 920: Ngộ Kiếm"
+    },
+    {
+      "num": 924,
+      "title": "Xông thẳng vào"
+    },
+    {
+      "num": 925,
+      "title": "Hái quả"
+    },
+    {
+      "num": 926,
+      "title": "Chiến minh"
+    },
+    {
+      "num": 927,
+      "title": "Chương chín trăm hai mươi bốn: Mắt thấy tận mắt"
+    },
+    {
+      "num": 928,
+      "title": "Khai trương"
+    },
+    {
+      "num": 929,
+      "title": "Chương 926: Dưới lòng đất"
+    },
+    {
+      "num": 930,
+      "title": "Chương 927: Tiền Trận"
+    },
+    {
+      "num": 931,
+      "title": "Chương 928: Đột phá"
+    },
+    {
+      "num": 932,
+      "title": "Chương 929: Lối vào"
+    },
+    {
+      "num": 933,
+      "title": "Luyện kiếm"
+    },
+    {
+      "num": 934,
+      "title": "Ngọn lửa xác chết"
+    },
+    {
+      "num": 935,
+      "title": "Chương 932: Bàn chuyện kiếm pháp"
+    },
+    {
+      "num": 936,
+      "title": "Thất Sát"
+    },
+    {
+      "num": 937,
+      "title": "Chương 934: Đòn phản phệ"
+    },
+    {
+      "num": 938,
+      "title": "Chương 935: Tự sát"
+    },
+    {
+      "num": 939,
+      "title": "Chương 936: Giữ mạng"
+    },
+    {
+      "num": 940,
+      "title": "Chương 937: Nửa chiêu"
+    },
+    {
+      "num": 941,
+      "title": "Chương 938: Thuốc giải"
+    },
+    {
+      "num": 942,
+      "title": "Chương chín trăm ba mươi chín: Mượn sức"
+    },
+    {
+      "num": 943,
+      "title": "Chương chín trăm bốn mươi: Máu đông"
+    },
+    {
+      "num": 944,
+      "title": "Chương 941: Câm miệng"
+    },
+    {
+      "num": 945,
+      "title": "Chương 942: Thị uy"
+    },
+    {
+      "num": 946,
+      "title": "Nội gián"
+    },
+    {
+      "num": 947,
+      "title": "Chương thứ chín trăm bốn mươi bốn: Cốc Thần"
+    },
+    {
+      "num": 948,
+      "title": "Trăm Hội Huyệt"
+    },
+    {
+      "num": 949,
+      "title": "Chương 946: Ban lệnh"
+    },
+    {
+      "num": 950,
+      "title": "Lợi ích"
+    },
+    {
+      "num": 951,
+      "title": "Giấc mơ"
+    },
+    {
+      "num": 952,
+      "title": "Chương 949: Tân soái"
+    },
+    {
+      "num": 953,
+      "title": "Tống tiền"
+    },
+    {
+      "num": 954,
+      "title": "Thỏi vàng"
+    },
+    {
+      "num": 955,
+      "title": "Lòng bàn tay"
+    },
+    {
+      "num": 956,
+      "title": "Chương 953: Ban đao"
+    },
+    {
+      "num": 957,
+      "title": "Kẻ to xác"
+    },
+    {
+      "num": 958,
+      "title": "Suy đoán"
+    },
+    {
+      "num": 959,
+      "title": "Đánh cược"
+    },
+    {
+      "num": 960,
+      "title": "Chương 957: Giải đáp thắc mắc"
+    },
+    {
+      "num": 961,
+      "title": "Chương 958: Kho chứa"
+    },
+    {
+      "num": 962,
+      "title": "Chương 959: Cướp phủ"
+    },
+    {
+      "num": 963,
+      "title": "Chìm thuyền"
+    },
+    {
+      "num": 964,
+      "title": "Chương chín trăm sáu mươi mốt: Căn nhà vàng"
+    },
+    {
+      "num": 965,
+      "title": "Chương 962: Ý định phản bội"
+    },
+    {
+      "num": 966,
+      "title": "Độc dược"
+    },
+    {
+      "num": 967,
+      "title": "Chương chín trăm sáu mươi tư: Đăng ký"
+    },
+    {
+      "num": 968,
+      "title": "Chương 965: Vòng tay ôm ấp"
+    },
+    {
+      "num": 969,
+      "title": "Chương 966: Bóng người"
+    },
+    {
+      "num": 970,
+      "title": "Phân chia cai quản"
+    },
+    {
+      "num": 971,
+      "title": "Tiểu trọc"
+    },
+    {
+      "num": 972,
+      "title": "Chương 969: Danh sách tăng nhân"
+    },
+    {
+      "num": 973,
+      "title": "Ân tình"
+    },
+    {
+      "num": 974,
+      "title": "Chương 971: Lợi dụng"
+    },
+    {
+      "num": 975,
+      "title": "Đánh cược"
+    },
+    {
+      "num": 976,
+      "title": "Chương chín trăm bảy mươi ba: Thẩm vấn"
+    },
+    {
+      "num": 977,
+      "title": "Chào mừng"
+    },
+    {
+      "num": 978,
+      "title": "Chương 975: Sự thay đổi"
+    },
+    {
+      "num": 979,
+      "title": "Yến tiệc gia đình"
+    },
+    {
+      "num": 980,
+      "title": "Chương thứ chín trong bảy mươi bảy chương – Đồng môn"
+    },
+    {
+      "num": 981,
+      "title": "Thuyết mới"
+    },
+    {
+      "num": 982,
+      "title": "Chương 979: Gạt mình ra khỏi chuyện này"
+    },
+    {
+      "num": 983,
+      "title": "Kẻ vô lại"
+    },
+    {
+      "num": 984,
+      "title": "Chương chín trăm tám mươi mốt: Có ích"
+    },
+    {
+      "num": 985,
+      "title": "Chương 982: Hối Ngộ"
+    },
+    {
+      "num": 986,
+      "title": "Nhận nhầm người"
+    },
+    {
+      "num": 987,
+      "title": "Chương 984: Vì tình"
+    },
+    {
+      "num": 988,
+      "title": "Chương 985: Ý định ban đầu"
+    },
+    {
+      "num": 989,
+      "title": "Quốc gia mới"
+    },
+    {
+      "num": 990,
+      "title": "Nhận thua"
+    },
+    {
+      "num": 991,
+      "title": "Vụ án chưa có lời giải"
+    },
+    {
+      "num": 992,
+      "title": "Chương 989: Phủ nhận"
+    },
+    {
+      "num": 993,
+      "title": "Chương 990: Bị lạnh nhạt"
+    },
+    {
+      "num": 994,
+      "title": "Cách chết"
+    },
+    {
+      "num": 995,
+      "title": "Chương 992: Tay trái"
+    },
+    {
+      "num": 996,
+      "title": "Chương 193: Bên cạnh mình"
+    },
+    {
+      "num": 997,
+      "title": "Thu hút"
+    },
+    {
+      "num": 998,
+      "title": "Chương 995: Cho uống thuốc"
+    },
+    {
+      "num": 999,
+      "title": "Mục đích"
+    },
+    {
+      "num": 1000,
+      "title": "Chương 991: Tự đâm mình"
+    },
+    {
+      "num": 1001,
+      "title": "Chim hết, thỏ chết"
+    },
+    {
+      "num": 1002,
+      "title": "Đồng hương"
+    },
+    {
+      "num": 1003,
+      "title": "Chương thứ một nghìn – Màn khói"
+    },
+    {
+      "num": 1004,
+      "title": "Ngọn nến"
+    },
+    {
+      "num": 1005,
+      "title": "Tiết lộ bí mật"
+    },
+    {
+      "num": 1006,
+      "title": "Chương 1003: Đổi chủ"
+    },
+    {
+      "num": 1007,
+      "title": "Gan lớn bằng trời"
+    },
+    {
+      "num": 1008,
+      "title": "Bịt miệng"
+    },
+    {
+      "num": 1009,
+      "title": "Chương 1006: Trốn khỏi doanh trại"
+    },
+    {
+      "num": 1010,
+      "title": "Đứa trẻ"
+    },
+    {
+      "num": 1011,
+      "title": "Vây doanh"
+    },
+    {
+      "num": 1012,
+      "title": "Đầu hàng"
+    },
+    {
+      "num": 1013,
+      "title": "Giương cờ thu quân"
+    },
+    {
+      "num": 1014,
+      "title": "Sương Trắng"
+    },
+    {
+      "num": 1015,
+      "title": "Hoàng Kim"
+    },
+    {
+      "num": 1016,
+      "title": "Trên không trung"
+    },
+    {
+      "num": 1017,
+      "title": "Chương thứ một nghìn không trăm mười bốn: Đến đây nào"
+    },
+    {
+      "num": 1018,
+      "title": "Về nhà"
+    },
+    {
+      "num": 1019,
+      "title": "Nhát kiếm đâm trúng"
+    },
+    {
+      "num": 1020,
+      "title": "Nụ hôn độc"
+    },
+    {
+      "num": 1021,
+      "title": "Chương 1018: Trêu đùa"
+    },
+    {
+      "num": 1022,
+      "title": "Chương 1019: Cơn thịnh nộ"
+    },
+    {
+      "num": 1023,
+      "title": "Kiếm Khí"
+    },
+    {
+      "num": 1024,
+      "title": "Nói rõ mọi chuyện"
+    },
+    {
+      "num": 1025,
+      "title": "Lời xin lỗi"
+    },
+    {
+      "num": 1026,
+      "title": "Truyền lời"
+    },
+    {
+      "num": 1027,
+      "title": "Cơ hội"
+    },
+    {
+      "num": 1028,
+      "title": "Chương 1025: Chần chừ"
+    },
+    {
+      "num": 1029,
+      "title": "Mẹ con"
+    },
+    {
+      "num": 1030,
+      "title": "Chương thứ nhất hàng không hai mươi bảy: Tự sáng tạo"
+    },
+    {
+      "num": 1031,
+      "title": "Nguy hiểm"
+    },
+    {
+      "num": 1032,
+      "title": "Chương 1029: Tân vương"
+    },
+    {
+      "num": 1033,
+      "title": "Giao dịch"
+    },
+    {
+      "num": 1034,
+      "title": "Chương 1031: Khinh công"
+    },
+    {
+      "num": 1035,
+      "title": "Chương 1032: Món quà"
+    },
+    {
+      "num": 1036,
+      "title": "Chương 1033: Nỗi băn khoăn"
+    },
+    {
+      "num": 1037,
+      "title": "Pháp môn"
+    },
+    {
+      "num": 1038,
+      "title": "Phát điên"
+    },
+    {
+      "num": 1039,
+      "title": "Nhường đường"
+    },
+    {
+      "num": 1040,
+      "title": "Dưa Đông"
+    },
+    {
+      "num": 1041,
+      "title": "Chương 1038: Vây bắt"
+    },
+    {
+      "num": 1042,
+      "title": "Chương 1039: Thuận theo dòng nước"
+    },
+    {
+      "num": 1043,
+      "title": "Chương 1040: Bức thư giả"
+    },
+    {
+      "num": 1044,
+      "title": "Kiếm Khí"
+    },
+    {
+      "num": 1045,
+      "title": "Chương thứ một nghìn không trăm bốn mươi hai: Tin khẩn"
+    },
+    {
+      "num": 1046,
+      "title": "Thận Trọng"
+    },
+    {
+      "num": 1047,
+      "title": "Sát thủ"
+    },
+    {
+      "num": 1048,
+      "title": "Chương 1045: Biến đổi"
+    },
+    {
+      "num": 1049,
+      "title": "Chương 1046: Đạo lý chí cao"
+    },
+    {
+      "num": 1050,
+      "title": "Chương 1047: Băng đảng thổ phỉ"
+    },
+    {
+      "num": 1051,
+      "title": "Chương 1048: Lời đe dọa"
+    },
+    {
+      "num": 1052,
+      "title": "Chương 1049: Thủ ấn"
+    },
+    {
+      "num": 1053,
+      "title": "Thú nhận"
+    },
+    {
+      "num": 1054,
+      "title": "Mời rượu"
+    },
+    {
+      "num": 1055,
+      "title": "Ra tay sau"
+    },
+    {
+      "num": 1056,
+      "title": "Lời giải thích"
+    },
+    {
+      "num": 1057,
+      "title": "Tán Công"
+    },
+    {
+      "num": 1058,
+      "title": "Chị em"
+    },
+    {
+      "num": 1059,
+      "title": "Chương 1056: Vây khốn"
+    },
+    {
+      "num": 1060,
+      "title": "Chương 1057: Leo vách núi"
+    },
+    {
+      "num": 1061,
+      "title": "Đáng thương"
+    },
+    {
+      "num": 1062,
+      "title": "Chương 1059: Huynh đệ"
+    },
+    {
+      "num": 1063,
+      "title": "Nắm quyền"
+    },
+    {
+      "num": 1064,
+      "title": "Chương 1061: Truy đuổi"
+    },
+    {
+      "num": 1065,
+      "title": "Chương 1062: Thả đi"
+    },
+    {
+      "num": 1066,
+      "title": "Chương 1063: Sứ giả thuyết phục"
+    },
+    {
+      "num": 1067,
+      "title": "Chương 1064: Thẳng thắn"
+    },
+    {
+      "num": 1068,
+      "title": "Quân bài tẩy"
+    },
+    {
+      "num": 1069,
+      "title": "Chương 1066: Giơ đao"
+    },
+    {
+      "num": 1070,
+      "title": "Chương 1067: Tìm người"
+    },
+    {
+      "num": 1071,
+      "title": "Cướp người"
+    },
+    {
+      "num": 1072,
+      "title": "Chương 1069: Giấy cũ"
+    },
+    {
+      "num": 1073,
+      "title": "Bia đá"
+    },
+    {
+      "num": 1074,
+      "title": "Nhận con"
+    },
+    {
+      "num": 1075,
+      "title": "Đại kế"
+    },
+    {
+      "num": 1076,
+      "title": "Rắc rối"
+    },
+    {
+      "num": 1077,
+      "title": "Giang hồ"
+    },
+    {
+      "num": 1078,
+      "title": "Tụ hội"
+    },
+    {
+      "num": 1079,
+      "title": "Đội ngũ"
+    },
+    {
+      "num": 1080,
+      "title": "Phi Đầu"
+    },
+    {
+      "num": 1081,
+      "title": "Kẻ bỏ chạy một mình"
+    },
+    {
+      "num": 1082,
+      "title": "Báo thù"
+    },
+    {
+      "num": 1083,
+      "title": "Thần tiên"
+    },
+    {
+      "num": 1084,
+      "title": "Giết gà"
+    },
+    {
+      "num": 1085,
+      "title": "Khách đến thăm"
+    },
+    {
+      "num": 1086,
+      "title": "Chương 1083: Khói Tím"
+    },
+    {
+      "num": 1087,
+      "title": "Bức tường đổ"
+    },
+    {
+      "num": 1088,
+      "title": "Chó Vàng"
+    },
+    {
+      "num": 1089,
+      "title": "Rời khỏi sơn cốc"
+    },
+    {
+      "num": 1090,
+      "title": "Chương 1087: Đêm khuya đến thăm"
+    },
+    {
+      "num": 1091,
+      "title": "Kinh thành"
+    },
+    {
+      "num": 1092,
+      "title": "Chưởng môn"
+    },
+    {
+      "num": 1093,
+      "title": "Cướp người"
+    },
+    {
+      "num": 1094,
+      "title": "Chương Một Ngàn Không Trăm Chín Mươi Mốt: Cắt Đứt Quan Hệ"
+    },
+    {
+      "num": 1095,
+      "title": "Uống thuốc"
+    },
+    {
+      "num": 1096,
+      "title": "Chương 1093: Địch và ta"
+    },
+    {
+      "num": 1097,
+      "title": "Chương 1094: Nổi giận"
+    },
+    {
+      "num": 1098,
+      "title": "Sương tan"
+    },
+    {
+      "num": 1099,
+      "title": "Thả thuốc"
+    },
+    {
+      "num": 1100,
+      "title": "Hỏi chuyện"
+    },
+    {
+      "num": 1101,
+      "title": "Khách ẩn danh"
+    },
+    {
+      "num": 1102,
+      "title": "Chương một nghìn không trăm chín mươi chín: Trộm sách"
+    },
+    {
+      "num": 1103,
+      "title": "Đọ nội công"
+    },
+    {
+      "num": 1104,
+      "title": "Tỉ kiếm"
+    },
+    {
+      "num": 1105,
+      "title": "Tái ngộ"
+    },
+    {
+      "num": 1106,
+      "title": "Tây Vực"
+    },
+    {
+      "num": 1107,
+      "title": "Người quen"
+    },
+    {
+      "num": 1108,
+      "title": "Phô trương thanh thế"
+    },
+    {
+      "num": 1109,
+      "title": "Chén trà"
+    },
+    {
+      "num": 1110,
+      "title": "Mười ngày"
+    },
+    {
+      "num": 1111,
+      "title": "Hòa giải"
+    },
+    {
+      "num": 1112,
+      "title": "Chỗ nghỉ chân"
+    },
+    {
+      "num": 1113,
+      "title": "Công chúa"
+    },
+    {
+      "num": 1114,
+      "title": "Người hầu cận"
+    },
+    {
+      "num": 1115,
+      "title": "Ngôi nhà cũ"
+    },
+    {
+      "num": 1116,
+      "title": "Vị vương gia bệnh tật"
+    },
+    {
+      "num": 1117,
+      "title": "Khuyên lui"
+    },
+    {
+      "num": 1118,
+      "title": "Đột kích ban đêm"
+    },
+    {
+      "num": 1119,
+      "title": "Chương 1116: Dấu răng"
+    },
+    {
+      "num": 1120,
+      "title": "Đồ Long"
+    },
+    {
+      "num": 1121,
+      "title": "Cốc Thần"
+    },
+    {
+      "num": 1122,
+      "title": "Sóng biếc"
+    },
+    {
+      "num": 1123,
+      "title": "Thoáng chốc"
+    },
+    {
+      "num": 1124,
+      "title": "Thất Khiếu"
+    },
+    {
+      "num": 1125,
+      "title": "Chuyện thật"
+    },
+    {
+      "num": 1126,
+      "title": "Chương 1123: Bộ mặt thật"
+    },
+    {
+      "num": 1127,
+      "title": "Mối thù"
+    },
+    {
+      "num": 1128,
+      "title": "Chương 1125: Ngôi miếu nhỏ"
+    },
+    {
+      "num": 1129,
+      "title": "Xuống núi"
+    },
+    {
+      "num": 1130,
+      "title": "Đường núi"
+    },
+    {
+      "num": 1131,
+      "title": "Tỉnh lại"
+    },
+    {
+      "num": 1132,
+      "title": "Lục soát người"
+    },
+    {
+      "num": 1133,
+      "title": "Xin Vương"
+    },
+    {
+      "num": 1134,
+      "title": "Suy ngẫm"
+    },
+    {
+      "num": 1135,
+      "title": "Phạm nhân"
+    },
+    {
+      "num": 1136,
+      "title": "Chương Một nghìn một trăm ba mươi ba: Gậy gộc"
+    },
+    {
+      "num": 1137,
+      "title": "Chương 1134: Giết chủ"
+    },
+    {
+      "num": 1138,
+      "title": "Tình nghĩa"
+    },
+    {
+      "num": 1139,
+      "title": "Hòn đá"
+    },
+    {
+      "num": 1140,
+      "title": "Chương 1137: Dạy đồ đệ"
+    },
+    {
+      "num": 1141,
+      "title": "Chương 1138: Lấy lòng tin"
+    },
+    {
+      "num": 1142,
+      "title": "Chương 1139: Tỷ võ"
+    },
+    {
+      "num": 1143,
+      "title": "Đồ trượng"
+    },
+    {
+      "num": 1144,
+      "title": "Lều trà"
+    },
+    {
+      "num": 1145,
+      "title": "Chương một nghìn một trăm bốn mươi hai: Báo ân"
+    },
+    {
+      "num": 1146,
+      "title": "Nội Gian"
+    },
+    {
+      "num": 1147,
+      "title": "Nhìn thấu"
+    },
+    {
+      "num": 1148,
+      "title": "Chương 1145: Sống an nhàn"
+    },
+    {
+      "num": 1149,
+      "title": "Đêm xuống"
+    },
+    {
+      "num": 1150,
+      "title": "Công chúa"
+    },
+    {
+      "num": 1151,
+      "title": "Nước cờ dự phòng"
+    },
+    {
+      "num": 1152,
+      "title": "Chương 1149: Gãy tay"
+    },
+    {
+      "num": 1153,
+      "title": "Người cũ"
+    },
+    {
+      "num": 1154,
+      "title": "Chương 1151: Tế cờ"
+    },
+    {
+      "num": 1155,
+      "title": "Xông vào hoàng cung"
+    },
+    {
+      "num": 1156,
+      "title": "Tốt hay xấu"
+    },
+    {
+      "num": 1157,
+      "title": "Cung nữ"
+    },
+    {
+      "num": 1158,
+      "title": "Tìm người"
+    },
+    {
+      "num": 1159,
+      "title": "Khu vườn"
+    },
+    {
+      "num": 1160,
+      "title": "Giang hồ"
+    },
+    {
+      "num": 1161,
+      "title": "Cái tên"
+    },
+    {
+      "num": 1162,
+      "title": "Chương 1159: Hương thơm"
+    },
+    {
+      "num": 1163,
+      "title": "Tham chiến"
+    },
+    {
+      "num": 1164,
+      "title": "Lẻn vào"
+    },
+    {
+      "num": 1165,
+      "title": "Kinh tỉnh"
+    },
+    {
+      "num": 1166,
+      "title": "Án binh bất động"
+    },
+    {
+      "num": 1167,
+      "title": "Cướp binh quyền"
+    },
+    {
+      "num": 1168,
+      "title": "Cướp ngọc tỷ"
+    },
+    {
+      "num": 1169,
+      "title": "Thái hậu"
+    },
+    {
+      "num": 1170,
+      "title": "Hoàng nhi"
+    },
+    {
+      "num": 1171,
+      "title": "Hoàng đế"
+    },
+    {
+      "num": 1172,
+      "title": "Thay quần áo"
+    },
+    {
+      "num": 1173,
+      "title": "Người chết"
+    },
+    {
+      "num": 1174,
+      "title": "Nhận mặt"
+    },
+    {
+      "num": 1175,
+      "title": "Thắng bại"
+    },
+    {
+      "num": 1176,
+      "title": "Tổ tôn"
+    },
+    {
+      "num": 1177,
+      "title": "Độn thổ"
+    },
+    {
+      "num": 1178,
+      "title": "Hy vọng"
+    },
+    {
+      "num": 1179,
+      "title": "Theo dấu"
+    },
+    {
+      "num": 1180,
+      "title": "Đống lửa"
+    },
+    {
+      "num": 1181,
+      "title": "Đợi người"
+    },
+    {
+      "num": 1182,
+      "title": "Đại thụ"
+    },
+    {
+      "num": 1183,
+      "title": "Chương 1180: Được lòng người"
+    },
+    {
+      "num": 1184,
+      "title": "Tin tưởng"
+    },
+    {
+      "num": 1185,
+      "title": "Chương 1182: Ở nhờ"
+    },
+    {
+      "num": 1186,
+      "title": "Bánh ngọt"
+    },
+    {
+      "num": 1187,
+      "title": "Con hẻm nhỏ"
+    },
+    {
+      "num": 1188,
+      "title": "Chương 1185: Bẻ gãy nhuệ khí"
+    },
+    {
+      "num": 1189,
+      "title": "Rút quân"
+    },
+    {
+      "num": 1190,
+      "title": "Làm ăn"
+    },
+    {
+      "num": 1191,
+      "title": "Chương 1188: Tái sinh"
+    },
+    {
+      "num": 1192,
+      "title": "Phối hợp"
+    },
+    {
+      "num": 1193,
+      "title": "Cầu chết"
+    },
+    {
+      "num": 1194,
+      "title": "Sợ chết"
+    },
+    {
+      "num": 1195,
+      "title": "Bảo vệ"
+    },
+    {
+      "num": 1196,
+      "title": "Cầu cứu"
+    },
+    {
+      "num": 1197,
+      "title": "Quyết định"
+    },
+    {
+      "num": 1198,
+      "title": "Chương 1195: Biết mình biết người"
+    },
+    {
+      "num": 1199,
+      "title": "Theo dõi"
+    },
+    {
+      "num": 1200,
+      "title": "Tình bạn"
+    },
+    {
+      "num": 1201,
+      "title": "Phân công"
+    },
+    {
+      "num": 1202,
+      "title": "Chương 1199: Từ biệt"
+    },
+    {
+      "num": 1203,
+      "title": "Đường hầm"
+    },
+    {
+      "num": 1204,
+      "title": "Thành danh"
+    },
+    {
+      "num": 1205,
+      "title": "Hiểu rõ"
+    },
+    {
+      "num": 1206,
+      "title": "Chương 1203: Thức ăn"
+    },
+    {
+      "num": 1207,
+      "title": "Dị tượng"
+    },
+    {
+      "num": 1208,
+      "title": "Chương 1205: Cầm đau"
+    },
+    {
+      "num": 1209,
+      "title": "Chương 1206: Trao ngọc tỷ"
+    },
+    {
+      "num": 1210,
+      "title": "Chương 1207: Suy đoán"
+    },
+    {
+      "num": 1211,
+      "title": "Đại kế"
+    },
+    {
+      "num": 1212,
+      "title": "Mưu kế nhỏ"
+    },
+    {
+      "num": 1213,
+      "title": "Xác độc"
+    },
+    {
+      "num": 1214,
+      "title": "Chân tướng"
+    },
+    {
+      "num": 1215,
+      "title": "Lời từ biệt"
+    }
+  ],
+  "slug": "tu_nhan_kinh",
+  "title": "Tử Nhân Kinh",
+  "synopsis": "Tử Nhân Kinh là truyện võ hiệp hắc ám xoay quanh Cố Thận Vi và hành trình báo thù trong thế giới sát thủ của Kim Bằng bảo, nơi danh tiếng giang hồ chỉ là trò màu mè vô nghĩa. Ở đó, giết người phải dứt khoát, gọn gàng, có thể đánh lén thì đánh lén, có thể một chiêu lấy mạng thì tuyệt không dùng chiêu thứ hai. Sát thủ hàng đầu không tranh hư danh hay quyết đấu quang minh chính đại, mà ẩn mình trong bóng tối, bất chấp thủ đoạn để nắm chắc phần thắng. Tiêu chuẩn duy nhất của kẻ sống sót là sống sót thật lâu, còn mọi cao thủ ngạo mạn đều có thể chết lặng lẽ như chưa từng tồn tại.",
+  "author": "Băng Lâm Thần Hạ",
+  "coverColor": "#4a1f24"
+}
