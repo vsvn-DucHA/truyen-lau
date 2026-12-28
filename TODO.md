@@ -27,7 +27,7 @@ Lưu ý: lần deploy này tạo Durable Object mới (migration `v1`), có th�
 
 ## 2. Deploy FE
 
-- [ ] Commit và push `truyen-lau` (làm sau khi Worker đã chạy). Vercel tự build nếu đã nối với repo.
+- [x] Commit `8b07d3e`, push `main`. Vercel Production build xong, trang chương có công tắc.
 
 ## 3. Phím tắt iPhone
 
