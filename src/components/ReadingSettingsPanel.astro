@@ -116,23 +116,6 @@
       </div>
     </div>
 
-    <label class='flex items-center justify-between gap-3 cursor-pointer'>
-      <span class='text-[12px] font-medium text-muted uppercase tracking-[1.2px]'
-        >Điều khiển từ xa</span
-      >
-      <input id='remote-toggle' type='checkbox' class='w-5 h-5 accent-primary' />
-    </label>
-    <div id='remote-room' class='hidden -mt-3 flex items-center gap-2 text-[12px] text-muted'>
-      <span class='shrink-0'>Mã phòng</span>
-      <code id='remote-room-code' class='flex-1 min-w-0 truncate select-all text-body'></code>
-      <button
-        id='remote-room-copy'
-        type='button'
-        class='shrink-0 h-8 px-3 rounded-md border border-hairline bg-canvas text-body hover:bg-surface-card'
-        >Chép</button
-      >
-    </div>
-
     <div
       id='settings-preview'
       class='bg-surface-soft rounded-md p-4 text-body italic leading-[1.7] min-h-15'
@@ -149,38 +132,13 @@
     setFontId,
     setFontSize,
     setFloatNext,
-    setRemoteControl,
   } from '../scripts/readingSettings.js'
-  import { getRemoteRoom } from '../scripts/remoteControl.js'
 
   const backdrop = document.getElementById('settings-backdrop')
   const slider = document.getElementById(
     'font-size-slider',
   ) as HTMLInputElement | null
   const sizeDisplay = document.getElementById('font-size-display')
-  const remoteToggle = document.getElementById(
-    'remote-toggle',
-  ) as HTMLInputElement | null
-  const roomBox = document.getElementById('remote-room')
-  const roomCode = document.getElementById('remote-room-code')
-  const roomCopy = document.getElementById('remote-room-copy')
-  function syncRoom(on: boolean) {
-    roomBox?.classList.toggle('hidden', !on)
-    if (on && roomCode) roomCode.textContent = getRemoteRoom()
-  }
-  remoteToggle?.addEventListener('change', () => {
-    setRemoteControl(remoteToggle.checked)
-    syncRoom(remoteToggle.checked)
-  })
-  roomCopy?.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(getRemoteRoom())
-      roomCopy.textContent = 'Đã chép'
-    } catch {
-      roomCopy.textContent = 'Hãy chọn và chép tay'
-    }
-    setTimeout(() => (roomCopy.textContent = 'Chép'), 2000)
-  })
 
   function syncUI() {
     const s = getSettings()
@@ -203,8 +161,6 @@
       btn.classList.toggle('bg-canvas', !isActive)
       btn.classList.toggle('text-body', !isActive)
     })
-    if (remoteToggle) remoteToggle.checked = s.remoteControl
-    syncRoom(s.remoteControl)
     // Sync slider
     if (slider) slider.value = String(s.fontSize)
     if (sizeDisplay) sizeDisplay.textContent = s.fontSize + 'px'
