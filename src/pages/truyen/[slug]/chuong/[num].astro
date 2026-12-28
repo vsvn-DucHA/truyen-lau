@@ -184,11 +184,11 @@ const navTitle = meta ? `${meta.title} · ${displayTitle}` : displayTitle
     saveProgress(slug, chapterNum)
   }
 
+  const nextLink = document.querySelector<HTMLAnchorElement>('.float-next')
   startRemoteControl(() => {
-    const next = document.querySelector<HTMLAnchorElement>('.float-next')
-    next?.click()
-    return Boolean(next) // chương cuối: không có nút, tiếp tục nghe
-  })
+    nextLink?.click()
+    return Boolean(nextLink) // chương cuối: không có nút, tiếp tục nghe
+  }, nextLink?.href ?? null)
 
   const btnFinished = document.getElementById('btn-finished')
   if (btnFinished && slug) {

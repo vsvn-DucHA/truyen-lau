@@ -52,6 +52,20 @@ Lưu ý: trang chương chỉ nghe khi tab **đang hiện**. Ra màn hình chín
 lệnh không tới ai. Widget chỉ hợp khi iPhone điều khiển **máy khác** (máy tính, iPad).
 Đọc ngay trên iPhone thì dùng Chạm mặt sau hoặc nút Tác vụ (mục 3).
 
+## 6. Cách 2: mở chương tiếp ở tab mới (dùng được từ widget, màn hình khoá)
+
+Trang chương (công tắc bật, tab đang hiện) lưu link chương tiếp lên Worker.
+`GET /_remote/open` (header `x-api-key`) trả `{"url": "...", "message": "..."}`.
+
+Phím tắt "Mở chương tiếp":
+- [ ] **Lấy nội dung của URL**: `https://woker.ducha181-work.workers.dev/_remote/open`, Phương thức **GET**, Đầu đề `x-api-key`
+- [ ] **Lấy giá trị từ điển**: khoá `url`
+- [ ] **Mở URL** (Open URLs) với Giá trị từ điển
+- [ ] Gán vào widget (mục 5)
+
+Giới hạn: mỗi lần mở thêm một tab; trang không tự đóng được tab cũ.
+Link lưu theo tab hiện ra gần nhất; chương cuối thì `url` là null.
+
 ## 4. Kiểm trên bản thật
 
 - [ ] Bật công tắc, bấm phím tắt: sang chương, độ trễ tín hiệu dưới 1 giây

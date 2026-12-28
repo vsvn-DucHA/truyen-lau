@@ -8,6 +8,19 @@ export class Remote extends DurableObject {
   }
 
   async fetch(request) {
+    const path = new URL(request.url).pathname;
+    // Trang chương lưu link chương tiếp; phím tắt "mở tab mới" đọc lại link đó.
+    if (path === "/_remote/pos") {
+      const { next } = await request.json().catch(() => ({}));
+      const ok = typeof next === "string" && /^https?:\/\//.test(next);
+      await this.ctx.storage.put("next", ok ? next : null);
+      return new Response(null, { status: 204, headers: { "Access-Control-Allow-Origin": "*" } });
+    }
+    if (path === "/_remote/open") {
+      const url = (await this.ctx.storage.get("next")) ?? null;
+      const message = url ? "Mở chương tiếp" : "Chưa có chương tiếp";
+      return Response.json({ url, message });
+    }
     if (request.headers.get("Upgrade") === "websocket") {
       const [client, server] = Object.values(new WebSocketPair());
       this.ctx.acceptWebSocket(server);
@@ -52,7 +65,7 @@ export default {
   async fetch(request, env, ctx) {
     const corsHeaders = {
       "Access-Control-Allow-Origin": "*",
-      "Access-Control-Allow-Methods": "GET, OPTIONS",
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
       "Access-Control-Allow-Headers": "x-api-key, Content-Type",
       "Access-Control-Max-Age": "7200",
     };
@@ -84,7 +97,9 @@ export default {
     // 3. ĐIỀU KHIỂN TỪ XA
     const isListen = keyInR2 === "_remote/ws" && request.headers.get("Upgrade") === "websocket";
     const isNext = keyInR2 === "_remote/next" && request.method === "POST";
-    if (isListen || isNext) {
+    const isPos = keyInR2 === "_remote/pos" && request.method === "POST";
+    const isOpen = keyInR2 === "_remote/open";
+    if (isListen || isNext || isPos || isOpen) {
       return env.REMOTE.get(env.REMOTE.idFromName("main")).fetch(request);
     }
 

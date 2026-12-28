@@ -28,3 +28,15 @@ assert.equal((await (await next()).json()).listeners, 1);
 assert.equal(await got, "next");
 console.log(`OK, lệnh tới sau ${Math.round(performance.now() - start)}ms (cục bộ)`);
 ws.close();
+
+// Cách mở tab mới: lưu link rồi đọc lại.
+const call = (path, init = {}) =>
+  fetch(`${BASE}${path}`, { ...init, headers: { "x-api-key": key, ...init.headers } });
+const pos = (next) => call("/_remote/pos", { method: "POST", body: JSON.stringify({ next }) });
+const read = async () => (await (await call("/_remote/open")).json()).url;
+assert.equal((await pos("https://vi.du/truyen/a/chuong/2")).status, 204);
+assert.equal(await read(), "https://vi.du/truyen/a/chuong/2");
+await pos("javascript:alert(1)"); // link lạ bị bỏ
+assert.equal(await read(), null);
+assert.equal((await fetch(`${BASE}/_remote/open`)).status, 401);
+console.log("OK, lưu/đọc link chương tiếp");

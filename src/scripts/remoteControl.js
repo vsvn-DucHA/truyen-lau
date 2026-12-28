@@ -7,7 +7,8 @@ import { getApiKey, WORKER_URL } from './auth.js'
 
 const PING_MS = 60_000 // giữ kết nối; server tự trả "pong" mà không thức dậy
 
-export function startRemoteControl(onNext) {
+/** @param {() => boolean} onNext @param {string | null} nextUrl link chương tiếp, cho phím tắt "mở tab mới" */
+export function startRemoteControl(onNext, nextUrl) {
   let ws = null
   let timer = null
   let delay = 1000
@@ -20,6 +21,22 @@ export function startRemoteControl(onNext) {
     const old = ws
     ws = null
     old?.close()
+  }
+
+  // Tab nào đang hiện thì link chương tiếp của tab đó được lưu.
+  function report() {
+    const key = getApiKey()
+    if (!wanted() || !key) return
+    fetch(`${WORKER_URL.replace(/\/$/, '')}/_remote/pos`, {
+      method: 'POST',
+      headers: { 'x-api-key': key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ next: nextUrl }),
+    }).catch(() => {})
+  }
+
+  function refresh() {
+    report()
+    connect()
   }
 
   function connect() {
@@ -48,9 +65,9 @@ export function startRemoteControl(onNext) {
     }
   }
 
-  document.addEventListener('visibilitychange', connect)
-  document.addEventListener('settings:remotechanged', connect)
+  document.addEventListener('visibilitychange', refresh)
+  document.addEventListener('settings:remotechanged', refresh)
   window.addEventListener('pagehide', disconnect)
-  window.addEventListener('pageshow', (e) => e.persisted && connect())
-  connect()
+  window.addEventListener('pageshow', (e) => e.persisted && refresh())
+  refresh()
 }
