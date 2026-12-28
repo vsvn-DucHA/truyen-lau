@@ -100,7 +100,12 @@ export default {
     const isPos = keyInR2 === "_remote/pos" && request.method === "POST";
     const isOpen = keyInR2 === "_remote/open";
     if (isListen || isNext || isPos || isOpen) {
-      return env.REMOTE.get(env.REMOTE.idFromName("main")).fetch(request);
+      // Mỗi trình duyệt một phòng: mã UUID vĩnh viễn trong localStorage, gửi qua ?phong=
+      const room = url.searchParams.get("phong") ?? "";
+      if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(room)) {
+        return new Response("Thiếu hoặc sai mã phòng", { status: 400, headers: corsHeaders });
+      }
+      return env.REMOTE.get(env.REMOTE.idFromName(room.toLowerCase())).fetch(request);
     }
 
     // 4. TRUY CẬP TRỰC TIẾP R2 (không cache)

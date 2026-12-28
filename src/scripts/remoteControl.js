@@ -6,6 +6,17 @@ import { getSettings } from './readingSettings.js'
 import { getApiKey, WORKER_URL } from './auth.js'
 
 const PING_MS = 60_000 // giữ kết nối; server tự trả "pong" mà không thức dậy
+const ROOM_KEY = 'truyen_remote_room'
+
+/** Mã phòng vĩnh viễn của trình duyệt này: phím tắt gửi kèm để chỉ điều khiển đúng máy này. */
+export function getRemoteRoom() {
+  let room = localStorage.getItem(ROOM_KEY)
+  if (!room) localStorage.setItem(ROOM_KEY, (room = crypto.randomUUID()))
+  return room
+}
+
+const remoteUrl = (path) =>
+  `${WORKER_URL.replace(/\/$/, '')}/_remote/${path}?phong=${getRemoteRoom()}`
 
 /** @param {() => boolean} onNext @param {string | null} nextUrl link chương tiếp, cho phím tắt "mở tab mới" */
 export function startRemoteControl(onNext, nextUrl) {
@@ -24,18 +35,18 @@ export function startRemoteControl(onNext, nextUrl) {
   }
 
   // Tab nào đang hiện thì link chương tiếp của tab đó được lưu.
-  function report() {
+  function report(next) {
     const key = getApiKey()
-    if (!wanted() || !key) return
-    fetch(`${WORKER_URL.replace(/\/$/, '')}/_remote/pos`, {
+    if (!key) return
+    fetch(remoteUrl('pos'), {
       method: 'POST',
       headers: { 'x-api-key': key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ next: nextUrl }),
+      body: JSON.stringify({ next }),
     }).catch(() => {})
   }
 
   function refresh() {
-    report()
+    if (wanted()) report(nextUrl)
     connect()
   }
 
@@ -45,7 +56,7 @@ export function startRemoteControl(onNext, nextUrl) {
     if (!wanted() || !key) return
     const bytes = String.fromCharCode(...new TextEncoder().encode(key))
     const encoded = btoa(bytes).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
-    const url = `${WORKER_URL.replace(/^http/, 'ws').replace(/\/$/, '')}/_remote/ws`
+    const url = remoteUrl('ws').replace(/^http/, 'ws')
     const socket = new WebSocket(url, ['remote', encoded])
     ws = socket
     socket.onopen = () => {
@@ -66,7 +77,10 @@ export function startRemoteControl(onNext, nextUrl) {
   }
 
   document.addEventListener('visibilitychange', refresh)
-  document.addEventListener('settings:remotechanged', refresh)
+  document.addEventListener('settings:remotechanged', () => {
+    if (!getSettings().remoteControl) report(null) // tắt: xoá link đã lưu, giữ mã phòng
+    refresh()
+  })
   window.addEventListener('pagehide', disconnect)
   window.addEventListener('pageshow', (e) => e.persisted && refresh())
   refresh()

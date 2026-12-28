@@ -3,8 +3,16 @@
 Trạng thái ngày 28/12/2026: Worker đã deploy (bản `a1b02e41`). FE commit + push lên `main`.
 Còn lại: dựng phím tắt trên iPhone (mục 3, 5) và kiểm bản thật (mục 4).
 
-API: `POST https://woker.ducha181-work.workers.dev/_remote/next`, header `x-api-key: <khoá>`.
+API: `POST https://woker.ducha181-work.workers.dev/_remote/next?phong=<mã phòng>`, header `x-api-key: <khoá>`.
 Trả về `{"listeners": <số máy nghe>, "message": "..."}`.
+
+## Mã phòng (mỗi người một phòng)
+
+- Bật công tắc lần đầu: trình duyệt tạo một UUID ngẫu nhiên, lưu vĩnh viễn ở localStorage (`truyen_remote_room`).
+- Bảng cài đặt hiện mã + nút "Chép". Dán mã vào `?phong=` trong URL của phím tắt.
+- Tắt công tắc: ngừng nghe và xoá link đã lưu trên Worker; **mã giữ nguyên**, không phải sửa phím tắt.
+- Mỗi trình duyệt một mã: phím tắt chỉ điều khiển đúng máy có mã đó. Xoá dữ liệu trình duyệt thì mất mã.
+- Worker từ chối (400) nếu thiếu hoặc sai mã.
 
 ## Cách hoạt động
 
@@ -33,7 +41,7 @@ Lưu ý: lần deploy này tạo Durable Object mới (migration `v1`), có th�
 
 App Phím tắt → **+** → đặt tên "Chương tiếp":
 
-- [ ] Tác vụ **Lấy nội dung của URL** (Get Contents of URL), URL `https://woker.ducha181-work.workers.dev/_remote/next`
+- [ ] Tác vụ **Lấy nội dung của URL** (Get Contents of URL), URL `https://woker.ducha181-work.workers.dev/_remote/next?phong=<mã phòng>`
 - [ ] Bấm mũi tên mở rộng: Phương thức **POST**; Đầu đề (Headers) thêm `x-api-key` = khoá đăng nhập web
 - [ ] Tác vụ **Lấy giá trị từ điển** (Get Dictionary Value): khoá `message`
 - [ ] Tác vụ **Hiển thị thông báo** (Show Notification) với kết quả trên
@@ -58,7 +66,7 @@ Trang chương (công tắc bật, tab đang hiện) lưu link chương tiếp l
 `GET /_remote/open` (header `x-api-key`) trả `{"url": "...", "message": "..."}`.
 
 Phím tắt "Mở chương tiếp":
-- [ ] **Lấy nội dung của URL**: `https://woker.ducha181-work.workers.dev/_remote/open`, Phương thức **GET**, Đầu đề `x-api-key`
+- [ ] **Lấy nội dung của URL**: `https://woker.ducha181-work.workers.dev/_remote/open?phong=<mã phòng>`, Phương thức **GET**, Đầu đề `x-api-key`
 - [ ] **Lấy giá trị từ điển**: khoá `url`
 - [ ] **Mở URL** (Open URLs) với Giá trị từ điển
 - [ ] Gán vào widget (mục 5)
@@ -77,7 +85,7 @@ Link lưu theo tab hiện ra gần nhất; chương cuối thì `url` là null.
 
 ## Giới hạn đã biết
 
-- Mọi máy đang mở trang chương và bật công tắc sẽ cùng sang chương.
+- Mọi tab cùng trình duyệt (cùng mã phòng) đang hiện và bật công tắc sẽ cùng sang chương.
 - Lệnh gửi đúng lúc trang đang tải sẽ bị bỏ.
 - Mỗi lần sang chương thêm khoảng 2 request (hạn mức free 100.000/ngày).
 
