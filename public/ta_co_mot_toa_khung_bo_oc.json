@@ -1,0 +1,4862 @@
+{
+  "totalChapters": 1213,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Nhà kinh dị sắp đóng cửa"
+    },
+    {
+      "num": 2,
+      "title": "Nhiệm vụ hằng ngày"
+    },
+    {
+      "num": 3,
+      "title": "Nhiệm vụ cấp ác mộng"
+    },
+    {
+      "num": 4,
+      "title": "Phần thưởng ngoài dự liệu"
+    },
+    {
+      "num": 5,
+      "title": "25 phút 14 giây!"
+    },
+    {
+      "num": 6,
+      "title": "Trang điểm cho người đẹp"
+    },
+    {
+      "num": 7,
+      "title": "Tôi không sợ!"
+    },
+    {
+      "num": 8,
+      "title": "Thứ Sáu đen"
+    },
+    {
+      "num": 9,
+      "title": "Sinh viên ngành y cũng khóc hết rồi"
+    },
+    {
+      "num": 10,
+      "title": "Tôi bắt đầu hoảng rồi……"
+    },
+    {
+      "num": 11,
+      "title": "Lương tâm của anh không đau sao"
+    },
+    {
+      "num": 12,
+      "title": "Vòng quay"
+    },
+    {
+      "num": 13,
+      "title": "Đây là trời muốn diệt tôi sao?"
+    },
+    {
+      "num": 14,
+      "title": "Thông báo tìm người"
+    },
+    {
+      "num": 15,
+      "title": "Chủ nhà"
+    },
+    {
+      "num": 16,
+      "title": "Đừng qua đêm ở đây"
+    },
+    {
+      "num": 17,
+      "title": "Phú An Công Ngụ"
+    },
+    {
+      "num": 18,
+      "title": "Livestream"
+    },
+    {
+      "num": 19,
+      "title": "Lượt người xem tăng lên"
+    },
+    {
+      "num": 20,
+      "title": "Hiện trường"
+    },
+    {
+      "num": 21,
+      "title": "Một người? Mấy người?"
+    },
+    {
+      "num": 22,
+      "title": "Nguy hiểm!"
+    },
+    {
+      "num": 23,
+      "title": "Hung thủ thật sự!"
+    },
+    {
+      "num": 24,
+      "title": "Tóm được rồi!"
+    },
+    {
+      "num": 25,
+      "title": "Cảnh được mở"
+    },
+    {
+      "num": 26,
+      "title": "Ông chủ, anh lên tivi rồi"
+    },
+    {
+      "num": 27,
+      "title": "Đạo cụ mới"
+    },
+    {
+      "num": 28,
+      "title": "Cái này không giống như đã nói mà"
+    },
+    {
+      "num": 29,
+      "title": "Bác sĩ điên cuồng Tiểu Uyển"
+    },
+    {
+      "num": 30,
+      "title": "Sao lại thừa một người?"
+    },
+    {
+      "num": 31,
+      "title": "Hắn là ai?"
+    },
+    {
+      "num": 32,
+      "title": "Hình như thật sự có vấn đề"
+    },
+    {
+      "num": 33,
+      "title": "Cách dùng đúng của thông báo tìm người"
+    },
+    {
+      "num": 34,
+      "title": "Thiện ý"
+    },
+    {
+      "num": 35,
+      "title": "Xảy ra chuyện rồi?"
+    },
+    {
+      "num": 36,
+      "title": "Nguy hiểm"
+    },
+    {
+      "num": 37,
+      "title": "Đáp ứng yêu cầu mở rộng"
+    },
+    {
+      "num": 38,
+      "title": "Bãi đỗ xe ngầm"
+    },
+    {
+      "num": 39,
+      "title": "Tiếng động truyền đến từ tầng ba"
+    },
+    {
+      "num": 40,
+      "title": "Nhiệm vụ ác mộng mới"
+    },
+    {
+      "num": 41,
+      "title": "Nín thở"
+    },
+    {
+      "num": 42,
+      "title": "60 giây"
+    },
+    {
+      "num": 43,
+      "title": "Hoàn thành nhiệm vụ"
+    },
+    {
+      "num": 44,
+      "title": "Lúc này chỉ có thể dựa vào đồng đội thôi"
+    },
+    {
+      "num": 45,
+      "title": "Có người muốn giết tôi!"
+    },
+    {
+      "num": 46,
+      "title": "Kẻ tình nghi"
+    },
+    {
+      "num": 47,
+      "title": "Tôi là một sát thủ không có tình cảm"
+    },
+    {
+      "num": 48,
+      "title": "Cầu xin anh thả tôi đi!"
+    },
+    {
+      "num": 49,
+      "title": "Tiểu Trần, cậu không bị thương chứ!"
+    },
+    {
+      "num": 50,
+      "title": "Ý nghĩa của con số"
+    },
+    {
+      "num": 51,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 52,
+      "title": "Buổi hẹn hò đầu tiên"
+    },
+    {
+      "num": 53,
+      "title": "Cái ghế thật sự đang di chuyển"
+    },
+    {
+      "num": 54,
+      "title": "Trung tâm hoạt động nghệ thuật"
+    },
+    {
+      "num": 55,
+      "title": "Năm cô gái"
+    },
+    {
+      "num": 56,
+      "title": "Cái tên không thể nhắc đến"
+    },
+    {
+      "num": 57,
+      "title": "Cô ấy đến rồi"
+    },
+    {
+      "num": 58,
+      "title": "Giày múa"
+    },
+    {
+      "num": 59,
+      "title": "Hãy mãi mãi ở bên nhau nhé"
+    },
+    {
+      "num": 60,
+      "title": "Cậu lại phát hiện một vụ án mạng nữa à?"
+    },
+    {
+      "num": 61,
+      "title": "Độ hảo cảm tăng lên"
+    },
+    {
+      "num": 62,
+      "title": "Bối cảnh bốn sao!"
+    },
+    {
+      "num": 63,
+      "title": "Trong nhà có người"
+    },
+    {
+      "num": 64,
+      "title": "Ăn mất rồi?"
+    },
+    {
+      "num": 65,
+      "title": "Đội trưởng Nhan"
+    },
+    {
+      "num": 66,
+      "title": "Vì cô bé mà xây một khu vui chơi"
+    },
+    {
+      "num": 67,
+      "title": "Ông có thể nhìn thấy cô bé sao?"
+    },
+    {
+      "num": 68,
+      "title": "Quầy bán vé lúc nửa đêm"
+    },
+    {
+      "num": 69,
+      "title": "Cánh cửa trong gương"
+    },
+    {
+      "num": 70,
+      "title": "Du khách đặc biệt"
+    },
+    {
+      "num": 71,
+      "title": "Thiên đường ở trong giếng"
+    },
+    {
+      "num": 72,
+      "title": "Chỉ số la hét hai sao!"
+    },
+    {
+      "num": 73,
+      "title": "Màu đỏ và màu đen"
+    },
+    {
+      "num": 74,
+      "title": "Ảnh chụp chung"
+    },
+    {
+      "num": 75,
+      "title": "Đối thủ cạnh tranh"
+    },
+    {
+      "num": 76,
+      "title": "Đêm mưa vào trường"
+    },
+    {
+      "num": 77,
+      "title": "Giấy và bút trên bàn học"
+    },
+    {
+      "num": 78,
+      "title": "Tôi không khống chế nổi tay phải của mình nữa"
+    },
+    {
+      "num": 79,
+      "title": "Cho ngươi một cơ hội sắp xếp lại lời nói!"
+    },
+    {
+      "num": 80,
+      "title": "Buồng vệ sinh thứ năm"
+    },
+    {
+      "num": 81,
+      "title": "Đứa trẻ nguy hiểm"
+    },
+    {
+      "num": 82,
+      "title": "Nhân chứng duy nhất"
+    },
+    {
+      "num": 83,
+      "title": "Nhiệm vụ này phải hoàn thành thế nào?"
+    },
+    {
+      "num": 84,
+      "title": "Chạm trán trực diện"
+    },
+    {
+      "num": 85,
+      "title": "Người phải sợ là tôi mới đúng!"
+    },
+    {
+      "num": 86,
+      "title": "Phòng học cuối cùng"
+    },
+    {
+      "num": 87,
+      "title": "Trong tranh có cậu"
+    },
+    {
+      "num": 88,
+      "title": "Ngửa bài"
+    },
+    {
+      "num": 89,
+      "title": "Giếng sâu"
+    },
+    {
+      "num": 90,
+      "title": "Bút bi quấn đầy oán niệm"
+    },
+    {
+      "num": 91,
+      "title": "Độ hot tăng vọt"
+    },
+    {
+      "num": 92,
+      "title": "Lời dặn dò"
+    },
+    {
+      "num": 93,
+      "title": "Hai mươi bốn cái tên"
+    },
+    {
+      "num": 94,
+      "title": "Tìm đến tận cửa"
+    },
+    {
+      "num": 95,
+      "title": "Toàn là đồng phục học sinh"
+    },
+    {
+      "num": 96,
+      "title": "Trò chơi bắt đầu"
+    },
+    {
+      "num": 97,
+      "title": "Cây bút bi phát cuồng"
+    },
+    {
+      "num": 98,
+      "title": "Trên lưng cậu có người"
+    },
+    {
+      "num": 99,
+      "title": "Tôi cứ lặng lẽ nhìn cậu như vậy"
+    },
+    {
+      "num": 100,
+      "title": "Phí Hữu Lượng mình đồng da sắt"
+    },
+    {
+      "num": 101,
+      "title": "Mười chương, tình nghĩa vẫn còn!"
+    },
+    {
+      "num": 102,
+      "title": "Nhiệm vụ ẩn! (Canh một)"
+    },
+    {
+      "num": 103,
+      "title": "Phần thưởng: Thuê bút bi (Canh hai)"
+    },
+    {
+      "num": 104,
+      "title": "Chỉ có một người còn sống (Canh ba)"
+    },
+    {
+      "num": 105,
+      "title": "Cho tôi một phút (Canh bốn)"
+    },
+    {
+      "num": 106,
+      "title": "Nhân viên thứ hai! (Canh năm cầu đặt mua!)"
+    },
+    {
+      "num": 107,
+      "title": "Âm thanh sau cánh cửa (Canh sáu)"
+    },
+    {
+      "num": 108,
+      "title": "Vị khách không nhìn thấy (Canh một)"
+    },
+    {
+      "num": 109,
+      "title": "Bí mật của Tòa Bệnh Thứ Ba (Canh hai)"
+    },
+    {
+      "num": 110,
+      "title": "Du khách đặc biệt thứ hai (Canh ba, bù một chương)"
+    },
+    {
+      "num": 111,
+      "title": "Tôi luôn mơ cùng một giấc mơ (Canh một)"
+    },
+    {
+      "num": 112,
+      "title": "Càng lúc càng gần (Canh hai)"
+    },
+    {
+      "num": 113,
+      "title": "Tôi từng nghe họ nói qua (Canh ba)"
+    },
+    {
+      "num": 114,
+      "title": "Tôi có một ý tưởng táo bạo"
+    },
+    {
+      "num": 115,
+      "title": "Chung cư Hải Minh"
+    },
+    {
+      "num": 116,
+      "title": "Phòng 303 (Canh ba 3/4)"
+    },
+    {
+      "num": 117,
+      "title": "Chứng ám ảnh cưỡng bức"
+    },
+    {
+      "num": 118,
+      "title": "Nguyên nhân gội đầu"
+    },
+    {
+      "num": 119,
+      "title": "Hắn là một kẻ điên (Canh ba)"
+    },
+    {
+      "num": 120,
+      "title": "Hắn từng quay lại"
+    },
+    {
+      "num": 121,
+      "title": "Chìa khóa gỉ sét"
+    },
+    {
+      "num": 122,
+      "title": "Mộng du?"
+    },
+    {
+      "num": 123,
+      "title": "Đánh thức cậu ấy!"
+    },
+    {
+      "num": 124,
+      "title": "Hù cho bỏ chạy"
+    },
+    {
+      "num": 125,
+      "title": "Có thể có hồng y tồn tại"
+    },
+    {
+      "num": 126,
+      "title": "Mau mang hình nhân của anh đi! (Canh ba)"
+    },
+    {
+      "num": 127,
+      "title": "Có ý tưởng táo bạo thì phải thử"
+    },
+    {
+      "num": 128,
+      "title": "Nâng cấp thiết bị"
+    },
+    {
+      "num": 129,
+      "title": "Mèo hoang"
+    },
+    {
+      "num": 130,
+      "title": "Con mèo có thể nhìn thấy chúng"
+    },
+    {
+      "num": 131,
+      "title": "Chào mừng ghé thăm"
+    },
+    {
+      "num": 132,
+      "title": "Tôi nắm chắc trong lòng"
+    },
+    {
+      "num": 133,
+      "title": "Chú Từ nói có lý"
+    },
+    {
+      "num": 134,
+      "title": "Vừa vào đã là độ khó cấp địa ngục"
+    },
+    {
+      "num": 135,
+      "title": "Long Ca khóc rồi!"
+    },
+    {
+      "num": 136,
+      "title": "Đáy giếng"
+    },
+    {
+      "num": 137,
+      "title": "Chiếc thuyền tình bạn nổ tung rồi"
+    },
+    {
+      "num": 138,
+      "title": "Bốn mắt nhìn nhau"
+    },
+    {
+      "num": 139,
+      "title": "Hóa ra trốn ở đây (3)"
+    },
+    {
+      "num": 140,
+      "title": "Tôi ở gian thứ tư"
+    },
+    {
+      "num": 141,
+      "title": "Phân cấp bối cảnh"
+    },
+    {
+      "num": 142,
+      "title": "Xem ai mở miệng nói trước (3)"
+    },
+    {
+      "num": 143,
+      "title": "Mọi manh mối đều chỉ về một nơi"
+    },
+    {
+      "num": 144,
+      "title": "Ba nhân cách"
+    },
+    {
+      "num": 145,
+      "title": "Chúng ta đều là quái vật (phần trên)"
+    },
+    {
+      "num": 146,
+      "title": "Chúng ta đều là quái vật (phần dưới)"
+    },
+    {
+      "num": 147,
+      "title": "Xác định thời gian phát trực tiếp"
+    },
+    {
+      "num": 148,
+      "title": "Sự công nhận của mèo trắng"
+    },
+    {
+      "num": 149,
+      "title": "Chín bệnh nhân, mười phòng bệnh"
+    },
+    {
+      "num": 150,
+      "title": "Bệnh nhân nguy hiểm nhất"
+    },
+    {
+      "num": 151,
+      "title": "Lần quay thưởng thứ hai"
+    },
+    {
+      "num": 152,
+      "title": "Đừng mang tôi theo!"
+    },
+    {
+      "num": 153,
+      "title": "Trên người hắn có một sức hút rất riêng"
+    },
+    {
+      "num": 154,
+      "title": "Trung tâm phục hồi bệnh tâm thần"
+    },
+    {
+      "num": 155,
+      "title": "Lồng chó? (3)"
+    },
+    {
+      "num": 156,
+      "title": "Trong tòa nhà không chỉ có một người"
+    },
+    {
+      "num": 157,
+      "title": "Ai đang theo dõi tôi?"
+    },
+    {
+      "num": 158,
+      "title": "Nạn nhân"
+    },
+    {
+      "num": 159,
+      "title": "Hai bát nước"
+    },
+    {
+      "num": 160,
+      "title": "Bệnh nhân phòng số tám (3)"
+    },
+    {
+      "num": 161,
+      "title": "Cậu chơi thật đấy à!"
+    },
+    {
+      "num": 162,
+      "title": "Tôi tự xem còn thấy sợ"
+    },
+    {
+      "num": 163,
+      "title": "Hứa Đồng"
+    },
+    {
+      "num": 164,
+      "title": "Bí mật của Vương Hải Minh"
+    },
+    {
+      "num": 165,
+      "title": "Tôi đã nhìn thấy ma quỷ"
+    },
+    {
+      "num": 166,
+      "title": "Ai đang đóng vai bác sĩ"
+    },
+    {
+      "num": 167,
+      "title": "Chẳng phải cô ta đã chết rồi sao?"
+    },
+    {
+      "num": 168,
+      "title": "Tủ quần áo"
+    },
+    {
+      "num": 169,
+      "title": "Bệnh nhân phòng số ba"
+    },
+    {
+      "num": 170,
+      "title": "Cánh cửa!"
+    },
+    {
+      "num": 171,
+      "title": "Chỉ có một cách duy nhất"
+    },
+    {
+      "num": 172,
+      "title": "Tần Quảng gặp chuyện rồi"
+    },
+    {
+      "num": 173,
+      "title": "Quái vật sau cánh cửa"
+    },
+    {
+      "num": 174,
+      "title": "Đánh thức nhân cách"
+    },
+    {
+      "num": 175,
+      "title": "Điểm yếu của quái vật"
+    },
+    {
+      "num": 176,
+      "title": "Lá bài tẩy cuối cùng"
+    },
+    {
+      "num": 177,
+      "title": "Hãy nhớ lại đi"
+    },
+    {
+      "num": 178,
+      "title": "Hắn vẫn luôn ở trong cửa"
+    },
+    {
+      "num": 179,
+      "title": "Cô cũng liều quá rồi đấy"
+    },
+    {
+      "num": 180,
+      "title": "Nhân cách chính"
+    },
+    {
+      "num": 181,
+      "title": "Thế giới trong mắt cậu bé"
+    },
+    {
+      "num": 182,
+      "title": "Anh đã đánh thức ma quỷ rồi"
+    },
+    {
+      "num": 183,
+      "title": "Bác sĩ Trần"
+    },
+    {
+      "num": 184,
+      "title": "Trở về"
+    },
+    {
+      "num": 185,
+      "title": "Không kìm được lòng (1)"
+    },
+    {
+      "num": 186,
+      "title": "Trong đầu anh chứa sắt à? (2)"
+    },
+    {
+      "num": 187,
+      "title": "Một mình thách đấu nhà ma (3)"
+    },
+    {
+      "num": 188,
+      "title": "Bệnh viện Điền Đằng"
+    },
+    {
+      "num": 189,
+      "title": "Một mình tôi là đủ rồi"
+    },
+    {
+      "num": 190,
+      "title": "Gặp phải đối thủ ngang tài"
+    },
+    {
+      "num": 191,
+      "title": "Đừng sợ, tôi là du khách"
+    },
+    {
+      "num": 192,
+      "title": "Hôm nay có phải tôi quên trang điểm không?"
+    },
+    {
+      "num": 193,
+      "title": "Cô diễn giống ma thật đấy"
+    },
+    {
+      "num": 194,
+      "title": "Ngày càng thú vị rồi"
+    },
+    {
+      "num": 195,
+      "title": "Đau quá! Đau quá!"
+    },
+    {
+      "num": 196,
+      "title": "Sự kiện Bệnh viện Điền Đằng có ma"
+    },
+    {
+      "num": 197,
+      "title": "Đung đưa trái phải"
+    },
+    {
+      "num": 198,
+      "title": "Du khách vẫn còn ở bên trong?!"
+    },
+    {
+      "num": 199,
+      "title": "Ngươi thích màu gì"
+    },
+    {
+      "num": 200,
+      "title": "Khu dân cư Phương Hoa Uyển"
+    },
+    {
+      "num": 201,
+      "title": "Lần sau các anh đến chỗ tôi chơi nhé"
+    },
+    {
+      "num": 202,
+      "title": "Người phụ nữ điên"
+    },
+    {
+      "num": 203,
+      "title": "Tòa ba, tầng mười ba"
+    },
+    {
+      "num": 204,
+      "title": "Tôi tận mắt nhìn thấy"
+    },
+    {
+      "num": 205,
+      "title": "Đừng đi thang máy"
+    },
+    {
+      "num": 206,
+      "title": "Cô ấy là em gái tôi"
+    },
+    {
+      "num": 207,
+      "title": "Cô ấy là chị tôi"
+    },
+    {
+      "num": 208,
+      "title": "Trắng? Đen? Hay là đỏ?"
+    },
+    {
+      "num": 209,
+      "title": "Đây là một bài tình ca"
+    },
+    {
+      "num": 210,
+      "title": "Sao cậu lại có mặt ở hiện trường?"
+    },
+    {
+      "num": 211,
+      "title": "Trạm nghỉ"
+    },
+    {
+      "num": 212,
+      "title": "Hình nhân"
+    },
+    {
+      "num": 213,
+      "title": "Trái tim lương thiện như mặt trời"
+    },
+    {
+      "num": 214,
+      "title": "Ông chủ Trần sảng khoái"
+    },
+    {
+      "num": 215,
+      "title": "Kỳ tích bảy tuần"
+    },
+    {
+      "num": 216,
+      "title": "Đạo cụ trang phục thứ hai"
+    },
+    {
+      "num": 217,
+      "title": "Tôi có linh cảm chẳng lành (1)"
+    },
+    {
+      "num": 218,
+      "title": "Du khách trong lòng tôi xếp thứ nhất (2)"
+    },
+    {
+      "num": 219,
+      "title": "Điều này hơi khác với những gì tôi nghĩ (3)"
+    },
+    {
+      "num": 220,
+      "title": "Tất cả đều giống như thật"
+    },
+    {
+      "num": 221,
+      "title": "Như hình với bóng (1)"
+    },
+    {
+      "num": 222,
+      "title": "Đi nhầm phim trường rồi (2)"
+    },
+    {
+      "num": 223,
+      "title": "Bình tĩnh, đừng hoảng, đừng sợ! (3)"
+    },
+    {
+      "num": 224,
+      "title": "Hắn nhất định là một bệnh nhân!"
+    },
+    {
+      "num": 225,
+      "title": "Muốn chết cũng phải có giới hạn chứ!"
+    },
+    {
+      "num": 226,
+      "title": "Máy ghi âm vẫn đang hoạt động"
+    },
+    {
+      "num": 227,
+      "title": "Tin tôi đi, không sai đâu"
+    },
+    {
+      "num": 228,
+      "title": "Cứu mạng! Cứu mạng với! (3)"
+    },
+    {
+      "num": 229,
+      "title": "Câu chuyện của ma quỷ"
+    },
+    {
+      "num": 230,
+      "title": "Tờ quảng cáo của Hiệp hội quái đàm"
+    },
+    {
+      "num": 231,
+      "title": "Kinh ngạc không, bất ngờ không!"
+    },
+    {
+      "num": 232,
+      "title": "Tôi quên mất mình đã trang điểm"
+    },
+    {
+      "num": 233,
+      "title": "Thứ tư"
+    },
+    {
+      "num": 234,
+      "title": "Chu Tú"
+    },
+    {
+      "num": 235,
+      "title": "Không được gặp người khác"
+    },
+    {
+      "num": 236,
+      "title": "Người già bên ngoài thang máy"
+    },
+    {
+      "num": 237,
+      "title": "Bốn người mới"
+    },
+    {
+      "num": 238,
+      "title": "Kể câu chuyện của anh"
+    },
+    {
+      "num": 239,
+      "title": "Tìm thấy ngươi rồi!"
+    },
+    {
+      "num": 240,
+      "title": "Đến lượt tôi rồi sao? (1)"
+    },
+    {
+      "num": 241,
+      "title": "Cậu đến ứng cử hội trưởng sao? (2)"
+    },
+    {
+      "num": 242,
+      "title": "Ai là hội trưởng? (3)"
+    },
+    {
+      "num": 243,
+      "title": "Anh là câu chuyện tiếp theo của tôi (4)"
+    },
+    {
+      "num": 244,
+      "title": "Nhiệm vụ thử luyện bốn sao"
+    },
+    {
+      "num": 245,
+      "title": "Ngươi đã thấy thứ không nên thấy"
+    },
+    {
+      "num": 246,
+      "title": "Thân phận của số mười"
+    },
+    {
+      "num": 247,
+      "title": "Vết sẹo tàn thuốc (4)"
+    },
+    {
+      "num": 248,
+      "title": "Lần mở rộng thứ hai"
+    },
+    {
+      "num": 249,
+      "title": "Trò chơi không thể vượt ải"
+    },
+    {
+      "num": 250,
+      "title": "Taxi lúc nửa đêm"
+    },
+    {
+      "num": 251,
+      "title": "Hắn nói đi hẹn hò ở trường bỏ hoang"
+    },
+    {
+      "num": 252,
+      "title": "Bọc đồ màu đen"
+    },
+    {
+      "num": 253,
+      "title": "Người ngồi phía sau xe của anh không phải người"
+    },
+    {
+      "num": 254,
+      "title": "Lúc ấy hắn cứ thế đập xuống"
+    },
+    {
+      "num": 255,
+      "title": "Hứa Âm hung dữ"
+    },
+    {
+      "num": 256,
+      "title": "Cảm ơn bạn đã lắng nghe"
+    },
+    {
+      "num": 257,
+      "title": "Giọng nói của hội trưởng"
+    },
+    {
+      "num": 258,
+      "title": "Phòng thay đồ"
+    },
+    {
+      "num": 259,
+      "title": "Khách không mời mà đến"
+    },
+    {
+      "num": 260,
+      "title": "Ba điều kiêng kỵ (chương 4000 chữ)"
+    },
+    {
+      "num": 261,
+      "title": "Chúng ta cứ phối hợp với màn diễn của hắn"
+    },
+    {
+      "num": 262,
+      "title": "Bản đồ vẽ sai rồi?"
+    },
+    {
+      "num": 263,
+      "title": "Người đứng treo cổ (4000 chữ)"
+    },
+    {
+      "num": 264,
+      "title": "Mùi hôi thối"
+    },
+    {
+      "num": 265,
+      "title": "Màng bọc thực phẩm"
+    },
+    {
+      "num": 266,
+      "title": "Tôi không chịu nổi nữa!"
+    },
+    {
+      "num": 267,
+      "title": "Đừng vội đi chứ"
+    },
+    {
+      "num": 268,
+      "title": "Xin anh hãy tha cho hắn một con đường sống!"
+    },
+    {
+      "num": 269,
+      "title": "Xem ra ngươi không hiểu sự quý giá của sinh mệnh"
+    },
+    {
+      "num": 270,
+      "title": "Khả năng trở thành hồng y"
+    },
+    {
+      "num": 271,
+      "title": "Không có gì là một nhát búa không giải quyết được"
+    },
+    {
+      "num": 272,
+      "title": "Có đó không? (4000 chữ)"
+    },
+    {
+      "num": 273,
+      "title": "Hắn không phải Lão Vương!"
+    },
+    {
+      "num": 274,
+      "title": "Tiểu Cố chạy mau!"
+    },
+    {
+      "num": 275,
+      "title": "Tin nhắn chết người (4000 chữ)"
+    },
+    {
+      "num": 276,
+      "title": "Trong lòng hắn có quỷ!"
+    },
+    {
+      "num": 277,
+      "title": "Chỉ thiếu một chút nữa"
+    },
+    {
+      "num": 278,
+      "title": "Ngay cả bóng cũng mang hình dáng yêu em"
+    },
+    {
+      "num": 279,
+      "title": "Đã đến lúc rút thưởng rồi"
+    },
+    {
+      "num": 280,
+      "title": "Tôi đã chờ ngươi rất lâu rồi"
+    },
+    {
+      "num": 281,
+      "title": "Người gõ cửa"
+    },
+    {
+      "num": 282,
+      "title": "Chị là con nhện"
+    },
+    {
+      "num": 283,
+      "title": "Viện phúc lợi trẻ em Hàm Giang"
+    },
+    {
+      "num": 284,
+      "title": "Chị chạy ra sau lưng người kia rồi"
+    },
+    {
+      "num": 285,
+      "title": "Giang Linh"
+    },
+    {
+      "num": 286,
+      "title": "Sẽ biến thành thứ khác"
+    },
+    {
+      "num": 287,
+      "title": "Hắn đang đào cái gì?"
+    },
+    {
+      "num": 288,
+      "title": "Dù nghe thấy gì cũng đừng ra ngoài"
+    },
+    {
+      "num": 289,
+      "title": "Kết bạn thì thế nào?"
+    },
+    {
+      "num": 290,
+      "title": "Xác chết chôn trong rừng đào"
+    },
+    {
+      "num": 291,
+      "title": "Làng quan tài"
+    },
+    {
+      "num": 292,
+      "title": "Nhiệm vụ thử luyện ba sao mới"
+    },
+    {
+      "num": 293,
+      "title": "Quay lẻ ra kỳ tích?"
+    },
+    {
+      "num": 294,
+      "title": "Ngăn kéo"
+    },
+    {
+      "num": 295,
+      "title": "Lời nhắc của Phạm Uất"
+    },
+    {
+      "num": 296,
+      "title": "Bàn tay biến mất"
+    },
+    {
+      "num": 297,
+      "title": "Muốn dọa tôi à?"
+    },
+    {
+      "num": 298,
+      "title": "Ngươi là ai?"
+    },
+    {
+      "num": 299,
+      "title": "Băng ghi hình"
+    },
+    {
+      "num": 300,
+      "title": "Lũ diễn sâu các người!"
+    },
+    {
+      "num": 301,
+      "title": "Họa sĩ"
+    },
+    {
+      "num": 302,
+      "title": "Sau này để tôi chăm sóc các người"
+    },
+    {
+      "num": 303,
+      "title": "Tôi đến thực hiện giấc mơ của anh (1)"
+    },
+    {
+      "num": 304,
+      "title": "Dưới hồng y (2)"
+    },
+    {
+      "num": 305,
+      "title": "Đêm quái đàm (3)"
+    },
+    {
+      "num": 306,
+      "title": "Lâm Giang Huyết Phòng Trạm"
+    },
+    {
+      "num": 307,
+      "title": "Mất tích rồi"
+    },
+    {
+      "num": 308,
+      "title": "Về nhà (3)"
+    },
+    {
+      "num": 309,
+      "title": "Tôi muốn đến xem thử"
+    },
+    {
+      "num": 310,
+      "title": "Ảnh đen trắng"
+    },
+    {
+      "num": 311,
+      "title": "Đi nhanh lên (Chương thứ ba, cầu phiếu tháng!)"
+    },
+    {
+      "num": 312,
+      "title": "Khóc đủ chưa?"
+    },
+    {
+      "num": 313,
+      "title": "Trời tối đừng gõ cửa"
+    },
+    {
+      "num": 314,
+      "title": "Trong nhà có ba gian phòng (3)"
+    },
+    {
+      "num": 315,
+      "title": "Đỏ trắng đảo ngược"
+    },
+    {
+      "num": 316,
+      "title": "Nhìn lên trên"
+    },
+    {
+      "num": 317,
+      "title": "Áo thọ (1)"
+    },
+    {
+      "num": 318,
+      "title": "Búp bê (2)"
+    },
+    {
+      "num": 319,
+      "title": "Chuyện lạ dồn dập (3)"
+    },
+    {
+      "num": 320,
+      "title": "Bí mật (Cầu phiếu tháng! Bốn)"
+    },
+    {
+      "num": 321,
+      "title": "Vật tế! (1)"
+    },
+    {
+      "num": 322,
+      "title": "Ngôi làng"
+    },
+    {
+      "num": 323,
+      "title": "Đây mới chỉ là bắt đầu (1)"
+    },
+    {
+      "num": 324,
+      "title": "Chút thiện lương duy nhất (2)"
+    },
+    {
+      "num": 325,
+      "title": "Phẩm chất được công nhận (3)"
+    },
+    {
+      "num": 326,
+      "title": "Cứu người"
+    },
+    {
+      "num": 327,
+      "title": "Cách của anh hoang quá rồi!"
+    },
+    {
+      "num": 328,
+      "title": "Chạy cái gì! (3)"
+    },
+    {
+      "num": 329,
+      "title": "Hôm nay ta sẽ cho ngươi xem"
+    },
+    {
+      "num": 330,
+      "title": "Kiệu hoa"
+    },
+    {
+      "num": 331,
+      "title": "Thế này sợ là sẽ dọa chết du khách mất thôi (3)"
+    },
+    {
+      "num": 332,
+      "title": "Nhất định phải đưa đứa trẻ ra ngoài"
+    },
+    {
+      "num": 333,
+      "title": "Đoạt giếng"
+    },
+    {
+      "num": 334,
+      "title": "Tất cả đều loạn hết cả lên"
+    },
+    {
+      "num": 335,
+      "title": "Không chịu nổi nữa"
+    },
+    {
+      "num": 336,
+      "title": "Ngô Phi"
+    },
+    {
+      "num": 337,
+      "title": "Nơi giấc mơ bắt đầu"
+    },
+    {
+      "num": 338,
+      "title": "Trừ tôi ra, bọn họ đều đến cả rồi"
+    },
+    {
+      "num": 339,
+      "title": "Mèo ở đâu ra?"
+    },
+    {
+      "num": 340,
+      "title": "Nợ ngươi một khúc xương"
+    },
+    {
+      "num": 341,
+      "title": "Nứt ra rồi"
+    },
+    {
+      "num": 342,
+      "title": "Áo cưới của Tú Nương (cầu phiếu tháng)"
+    },
+    {
+      "num": 343,
+      "title": "Ai đã trộm mất ký ức của tôi"
+    },
+    {
+      "num": 344,
+      "title": "Nhìn về phía sau"
+    },
+    {
+      "num": 345,
+      "title": "Bắt đầu mở cửa!"
+    },
+    {
+      "num": 346,
+      "title": "Ông chủ Trần thấu hiểu lòng người"
+    },
+    {
+      "num": 347,
+      "title": "Đang đến gần (cầu phiếu tháng)"
+    },
+    {
+      "num": 348,
+      "title": "Chúng ta có thể vượt ải nhanh, nhưng không cần thiết"
+    },
+    {
+      "num": 349,
+      "title": "Có chút không ổn (cầu phiếu tháng)"
+    },
+    {
+      "num": 350,
+      "title": "Tay tôi đâu? (cầu phiếu tháng)"
+    },
+    {
+      "num": 351,
+      "title": "Niềm vui gấp ba (cầu phiếu tháng)"
+    },
+    {
+      "num": 352,
+      "title": "Lão Chu: Lúc ấy tôi bị dọa chết khiếp! (cầu phiếu tháng)"
+    },
+    {
+      "num": 353,
+      "title": "Hiện giờ vẫn chưa phải tình huống tệ nhất (cầu phiếu tháng)"
+    },
+    {
+      "num": 354,
+      "title": "Quả bóng da đang nhả bong bóng (cầu phiếu tháng)"
+    },
+    {
+      "num": 355,
+      "title": "Chính bọn họ mới là! (cầu phiếu tháng)"
+    },
+    {
+      "num": 356,
+      "title": "Tôi còn chưa ra tay, bọn họ đã ngã xuống rồi (cầu"
+    },
+    {
+      "num": 357,
+      "title": "Hãy hứa với tôi một chuyện (cầu phiếu tháng)"
+    },
+    {
+      "num": 358,
+      "title": "Anh là ai? (cầu phiếu tháng)"
+    },
+    {
+      "num": 359,
+      "title": "Mục đích thật sự của bọn họ (cầu phiếu tháng)"
+    },
+    {
+      "num": 360,
+      "title": "Điện thoại có ma (cầu phiếu tháng)"
+    },
+    {
+      "num": 361,
+      "title": "Mở cửa (cầu phiếu tháng)"
+    },
+    {
+      "num": 362,
+      "title": "Điện thoại (kinh dị nhẹ)"
+    },
+    {
+      "num": 363,
+      "title": "Cậu đang ở đâu?"
+    },
+    {
+      "num": 364,
+      "title": "Ngay từ đầu tôi đã biết cô đang nói dối"
+    },
+    {
+      "num": 365,
+      "title": "Thiếu một trái tim"
+    },
+    {
+      "num": 366,
+      "title": "Áo mưa"
+    },
+    {
+      "num": 367,
+      "title": "Phương pháp loại trừ của Trần Ca"
+    },
+    {
+      "num": 368,
+      "title": "Búp bê vải trước cửa"
+    },
+    {
+      "num": 369,
+      "title": "Di thư"
+    },
+    {
+      "num": 370,
+      "title": "Thành viên của Hiệp hội Quái Đàm"
+    },
+    {
+      "num": 371,
+      "title": "Đẹp nhất"
+    },
+    {
+      "num": 372,
+      "title": "Hàn Bảo Nhi"
+    },
+    {
+      "num": 373,
+      "title": "Nếu vẻ đẹp là một tội lỗi (cập nhật thứ hai)"
+    },
+    {
+      "num": 374,
+      "title": "Du khách đặc biệt thứ ba (cập nhật thứ ba, cầu phiếu tháng)"
+    },
+    {
+      "num": 375,
+      "title": "Cô gái không biết sợ (cập nhật thứ tư, cầu phiếu tháng)"
+    },
+    {
+      "num": 376,
+      "title": "Người vợ biến mất (cập nhật thứ năm, cầu phiếu tháng)"
+    },
+    {
+      "num": 377,
+      "title": "Anh ấy có lẽ không yêu tôi (cập nhật thứ nhất)"
+    },
+    {
+      "num": 378,
+      "title": "Chương 378"
+    },
+    {
+      "num": 379,
+      "title": "Có người đã vào đây (cập nhật thứ nhất)"
+    },
+    {
+      "num": 380,
+      "title": "Ghen tị (cập nhật thứ hai)"
+    },
+    {
+      "num": 381,
+      "title": "Người thứ ba (cập nhật thứ ba, cầu phiếu tháng)"
+    },
+    {
+      "num": 382,
+      "title": "Bức tượng rơi lệ (cập nhật thứ nhất)"
+    },
+    {
+      "num": 383,
+      "title": "Chuyện còn tuyệt vọng hơn đã xảy ra (cập nhật thứ hai)"
+    },
+    {
+      "num": 384,
+      "title": "Tôi không phải người xấu (cầu phiếu tháng)"
+    },
+    {
+      "num": 385,
+      "title": "Vừa rồi nó vẫn còn ở đây (cầu phiếu tháng)"
+    },
+    {
+      "num": 386,
+      "title": "Thật sự khóc không nổi nữa rồi! (cầu phiếu tháng)"
+    },
+    {
+      "num": 387,
+      "title": "Ông chủ Trần? (cầu phiếu tháng)"
+    },
+    {
+      "num": 388,
+      "title": "Tôi, Trần Ca, công dân nhiệt tình (4000 chữ)"
+    },
+    {
+      "num": 389,
+      "title": "Ba anh em không nổi tiếng (cầu phiếu tháng)"
+    },
+    {
+      "num": 390,
+      "title": "Chủ nhà (cập nhật đầu tiên)"
+    },
+    {
+      "num": 391,
+      "title": "Năng lực đặc biệt của Tiểu Tiểu (cập nhật thứ hai)"
+    },
+    {
+      "num": 392,
+      "title": "Tôi cũng từng muốn chết cho xong (cập nhật thứ ba)"
+    },
+    {
+      "num": 393,
+      "title": "Là hắn? (cập nhật đầu tiên)"
+    },
+    {
+      "num": 394,
+      "title": "Đây chẳng phải là nhân tài tôi cần sao (cập nhật thứ hai)"
+    },
+    {
+      "num": 395,
+      "title": "Độ khó ác mộng (cập nhật thứ ba)"
+    },
+    {
+      "num": 396,
+      "title": "Anh cứ suy nghĩ kỹ lại đi (cập nhật đầu tiên)"
+    },
+    {
+      "num": 397,
+      "title": "Đường hầm (cập nhật thứ hai)"
+    },
+    {
+      "num": 398,
+      "title": "Đây dường như là một câu hỏi chí mạng (cập nhật đầu tiên)"
+    },
+    {
+      "num": 399,
+      "title": "Bí mật chôn giấu trong lòng (cập nhật thứ hai)"
+    },
+    {
+      "num": 400,
+      "title": "Tôi đúng là một thánh mẫu! (cập nhật đầu tiên)"
+    },
+    {
+      "num": 401,
+      "title": "Anh ấy là... của tôi! (cập nhật thứ hai)"
+    },
+    {
+      "num": 402,
+      "title": "Xe tải (cập nhật đầu tiên)"
+    },
+    {
+      "num": 403,
+      "title": "Bác sĩ, bệnh nhân (4000 chữ)"
+    },
+    {
+      "num": 404,
+      "title": "Yêu cầu của Đồng Đồng (cập nhật đầu tiên)"
+    },
+    {
+      "num": 405,
+      "title": "Xin lỗi (4000 chữ)"
+    },
+    {
+      "num": 406,
+      "title": "Không ai được bắt nạt nhân viên của tôi (cập nhật đầu tiên)"
+    },
+    {
+      "num": 407,
+      "title": "Đầu thú (cập nhật thứ hai)"
+    },
+    {
+      "num": 408,
+      "title": "Bốn chuyện kỳ lạ (cập nhật thứ ba)"
+    },
+    {
+      "num": 409,
+      "title": "Sở thích đặc biệt của Lưu Triết (4000)"
+    },
+    {
+      "num": 410,
+      "title": "Cậu khách sáo với tôi quá rồi"
+    },
+    {
+      "num": 411,
+      "title": "Trái tim"
+    },
+    {
+      "num": 412,
+      "title": "Thiện và ác"
+    },
+    {
+      "num": 413,
+      "title": "Cảm giác quen thuộc này (cập nhật đầu tiên)"
+    },
+    {
+      "num": 414,
+      "title": "Thẻ bảo vệ (cập nhật thứ hai)"
+    },
+    {
+      "num": 415,
+      "title": "Tôi muốn giúp anh"
+    },
+    {
+      "num": 416,
+      "title": "Người cung cấp tin"
+    },
+    {
+      "num": 417,
+      "title": "Mở rộng nhà xác"
+    },
+    {
+      "num": 418,
+      "title": "Đêm kinh hoàng"
+    },
+    {
+      "num": 419,
+      "title": "Chúng nặng hơn người sống (cảm ơn Huyễn Vũ vì bạc trắng"
+    },
+    {
+      "num": 420,
+      "title": "Người giúp đỡ"
+    },
+    {
+      "num": 421,
+      "title": "Xuất phát!"
+    },
+    {
+      "num": 422,
+      "title": "Năm lối đi (4000)"
+    },
+    {
+      "num": 423,
+      "title": "Lối đi của xác chết"
+    },
+    {
+      "num": 424,
+      "title": "Quả táo"
+    },
+    {
+      "num": 425,
+      "title": "Nhân viên?"
+    },
+    {
+      "num": 426,
+      "title": "Kho số tám"
+    },
+    {
+      "num": 427,
+      "title": "Bể nước"
+    },
+    {
+      "num": 428,
+      "title": "Nó ẩn trong hố"
+    },
+    {
+      "num": 429,
+      "title": "Tôi là người gì?"
+    },
+    {
+      "num": 430,
+      "title": "Lối đi “đỏ”"
+    },
+    {
+      "num": 431,
+      "title": "Cuộc vui bắt đầu"
+    },
+    {
+      "num": 432,
+      "title": "Tôi sẽ không làm khó các người"
+    },
+    {
+      "num": 433,
+      "title": "Bệnh nhân số 41"
+    },
+    {
+      "num": 434,
+      "title": "Con số ba"
+    },
+    {
+      "num": 435,
+      "title": "Cửa mở rồi"
+    },
+    {
+      "num": 436,
+      "title": "Cảnh đáng sợ nhất từ trước đến nay (bản cập nhật đầu tiên)"
+    },
+    {
+      "num": 437,
+      "title": "Thế giới của Bác sĩ Cao (cập nhật thứ hai)"
+    },
+    {
+      "num": 438,
+      "title": "Cần giúp đỡ không? (cập nhật thứ ba)"
+    },
+    {
+      "num": 439,
+      "title": "Lưu Chính Nghĩa (cập nhật thứ tư, cầu phiếu tháng)"
+    },
+    {
+      "num": 440,
+      "title": "Chạm vào cái chết (cập nhật thứ năm, cầu phiếu tháng)"
+    },
+    {
+      "num": 441,
+      "title": "Năm loại quái vật (cập nhật đầu tiên)"
+    },
+    {
+      "num": 442,
+      "title": "Chẳng phải tôi đã chết rồi sao? (cập nhật thứ hai)"
+    },
+    {
+      "num": 443,
+      "title": "Người then chốt (cập nhật thứ ba)"
+    },
+    {
+      "num": 444,
+      "title": "Vệ Cửu Khanh (cập nhật thứ tư, 4000 chữ, cầu phiếu tháng)"
+    },
+    {
+      "num": 445,
+      "title": "Xem ai đông người hơn? (cập nhật đầu tiên)"
+    },
+    {
+      "num": 446,
+      "title": "Bác sĩ Trần không mang họ Trần"
+    },
+    {
+      "num": 447,
+      "title": "Tôi cũng là bác sĩ, Bác Sĩ Vỡ Sọ!"
+    },
+    {
+      "num": 448,
+      "title": "Bác sĩ Cao, chúng ta lại gặp nhau rồi!"
+    },
+    {
+      "num": 449,
+      "title": "Sinh ra làm người! (4000)"
+    },
+    {
+      "num": 450,
+      "title": "Rốt cuộc trên người hắn giấu bao nhiêu con quỷ?"
+    },
+    {
+      "num": 451,
+      "title": "Dốc hết lá bài tẩy"
+    },
+    {
+      "num": 452,
+      "title": "Cái bóng đã trở nên khác lạ"
+    },
+    {
+      "num": 453,
+      "title": "Đã lâu không gặp"
+    },
+    {
+      "num": 454,
+      "title": "Trương Nhã! Trương Nhã!"
+    },
+    {
+      "num": 455,
+      "title": "Hồng y cuối cùng (canh thứ nhất)"
+    },
+    {
+      "num": 456,
+      "title": "Tôi sẽ không thua, trừ khi tôi chưa từng nghĩ đến việc thắng"
+    },
+    {
+      "num": 457,
+      "title": "Ba cánh cửa"
+    },
+    {
+      "num": 458,
+      "title": "Nhà ma có thêm đội cấp cứu y tế"
+    },
+    {
+      "num": 459,
+      "title": "Mê cung rùng rợn!"
+    },
+    {
+      "num": 460,
+      "title": "Lần này chơi lớn một phen!"
+    },
+    {
+      "num": 461,
+      "title": "Cậu tỉnh rồi? (canh thứ nhất)"
+    },
+    {
+      "num": 462,
+      "title": "Người đàn ông đó (canh thứ hai)"
+    },
+    {
+      "num": 463,
+      "title": "Cả nhà chúng tôi đều là người thật thà, an phận"
+    },
+    {
+      "num": 464,
+      "title": "Cậu muốn đi đâu?"
+    },
+    {
+      "num": 465,
+      "title": "Chào mừng đến với mê cung rùng rợn!"
+    },
+    {
+      "num": 466,
+      "title": "Đông người có lẽ sẽ an toàn hơn một chút"
+    },
+    {
+      "num": 467,
+      "title": "Cùng vào đi!"
+    },
+    {
+      "num": 468,
+      "title": "Sao nơi này lại có chút quen thuộc thế?"
+    },
+    {
+      "num": 469,
+      "title": "Ngã rẽ đầu tiên"
+    },
+    {
+      "num": 470,
+      "title": "Sắp bắt đầu rồi!"
+    },
+    {
+      "num": 471,
+      "title": "Ra tay?"
+    },
+    {
+      "num": 472,
+      "title": "Đến cơ hội vùng vẫy cũng không có sao?"
+    },
+    {
+      "num": 473,
+      "title": "Các người còn muốn vượt ải sao?"
+    },
+    {
+      "num": 474,
+      "title": "Vĩ Ba, đừng sợ, tôi sẽ ở bên em"
+    },
+    {
+      "num": 475,
+      "title": "Người thích hợp làm đồng đội nhất"
+    },
+    {
+      "num": 476,
+      "title": "Âm thanh trong tủ đựng xác"
+    },
+    {
+      "num": 477,
+      "title": "Ác mộng luân hồi không thể thoát khỏi?!"
+    },
+    {
+      "num": 478,
+      "title": "Anh, mau tỉnh lại!"
+    },
+    {
+      "num": 479,
+      "title": "Bị lộ rồi"
+    },
+    {
+      "num": 480,
+      "title": "Sự thật chỉ có một! (4000 chữ)"
+    },
+    {
+      "num": 481,
+      "title": "Bạn học, bây giờ chắc là giờ lên lớp nhỉ?"
+    },
+    {
+      "num": 482,
+      "title": "Đây là một đợt diệt sạch cả đội (4500)"
+    },
+    {
+      "num": 483,
+      "title": "Trần Ca đẩy hai xe du khách đi ra"
+    },
+    {
+      "num": 484,
+      "title": "Sức hút nhân cách của ông chủ Trần"
+    },
+    {
+      "num": 485,
+      "title": "Chương 485"
+    },
+    {
+      "num": 486,
+      "title": "Áo mưa đỏ"
+    },
+    {
+      "num": 487,
+      "title": "Bạn có nhìn thấy con tôi không?"
+    },
+    {
+      "num": 488,
+      "title": "Cô ta đã đi theo tới rồi"
+    },
+    {
+      "num": 489,
+      "title": "Bốn người"
+    },
+    {
+      "num": 490,
+      "title": "Tin nhắn của Trần Ca"
+    },
+    {
+      "num": 491,
+      "title": "Làm theo lời tôi nói"
+    },
+    {
+      "num": 492,
+      "title": "Bọn chúng đều là quỷ cả!"
+    },
+    {
+      "num": 493,
+      "title": "Cậu đưa điện thoại cho cô ta, để tôi nói chuyện với cô ta"
+    },
+    {
+      "num": 494,
+      "title": "Đứa trẻ"
+    },
+    {
+      "num": 495,
+      "title": "Tôi chính là đứa trẻ bị anh giết chết"
+    },
+    {
+      "num": 496,
+      "title": "Quái đàm đứng đầu trong mười quái đàm ở Đông Giao"
+    },
+    {
+      "num": 497,
+      "title": "Không phải anh ta gọi điện"
+    },
+    {
+      "num": 498,
+      "title": "Người chồng xa lạ"
+    },
+    {
+      "num": 499,
+      "title": "Tông chỉ của Hiệp hội Quái Đàm"
+    },
+    {
+      "num": 500,
+      "title": "Tôi còn đặc biệt hầm cho cô một nồi canh"
+    },
+    {
+      "num": 501,
+      "title": "Người chồng đáng sợ"
+    },
+    {
+      "num": 502,
+      "title": "Toàn là kết cục xấu"
+    },
+    {
+      "num": 503,
+      "title": "Vụ án giết người tương ứng với trò chơi thay trang phục"
+    },
+    {
+      "num": 504,
+      "title": "Tất cả đều tên là Tiểu Bố"
+    },
+    {
+      "num": 505,
+      "title": "Manh mối then chốt!"
+    },
+    {
+      "num": 506,
+      "title": "Gặp mặt"
+    },
+    {
+      "num": 507,
+      "title": "Ác có ác báo"
+    },
+    {
+      "num": 508,
+      "title": "Người mua"
+    },
+    {
+      "num": 509,
+      "title": "Chúng tôi là người của Đông Thành Phái Xuất Sở"
+    },
+    {
+      "num": 510,
+      "title": "Chính là người này!"
+    },
+    {
+      "num": 511,
+      "title": "Chuyện lạ ở Khu dân cư Minh Dương (4000)"
+    },
+    {
+      "num": 512,
+      "title": "Phòng 104"
+    },
+    {
+      "num": 513,
+      "title": "Búp bê trong phòng"
+    },
+    {
+      "num": 514,
+      "title": "Đã bị luộc qua"
+    },
+    {
+      "num": 515,
+      "title": "Rốt cuộc hắn vẫn đến"
+    },
+    {
+      "num": 516,
+      "title": "Chuyên nghiệp"
+    },
+    {
+      "num": 517,
+      "title": "Kẻ giết người bình thường đâu dám so với ngài (phần đầu)"
+    },
+    {
+      "num": 518,
+      "title": "Kẻ giết người bình thường đâu dám so với ngài (phần cuối)"
+    },
+    {
+      "num": 519,
+      "title": "Cách xử lý khiến người ta nghẹt thở"
+    },
+    {
+      "num": 520,
+      "title": "Nguy cơ chết người trong bóng đêm"
+    },
+    {
+      "num": 521,
+      "title": "Nhà trọ"
+    },
+    {
+      "num": 522,
+      "title": "Người tốt duy nhất?"
+    },
+    {
+      "num": 523,
+      "title": "Chia đều"
+    },
+    {
+      "num": 524,
+      "title": "Bí mật cuối cùng trong nhà trọ"
+    },
+    {
+      "num": 525,
+      "title": "Một mạng vượt ải!"
+    },
+    {
+      "num": 526,
+      "title": "Tôi quyết định chinh phục chúng ngoài đời thực"
+    },
+    {
+      "num": 527,
+      "title": "Chú ơi, cháu phải về nhà sửa cửa sổ rồi"
+    },
+    {
+      "num": 528,
+      "title": "Báo mộng"
+    },
+    {
+      "num": 529,
+      "title": "Cô ấy chính là Tiểu Bố sao?"
+    },
+    {
+      "num": 530,
+      "title": "Đứa trẻ hư"
+    },
+    {
+      "num": 531,
+      "title": "Cả nhà đều là kẻ điên"
+    },
+    {
+      "num": 532,
+      "title": "Gọi hết hồng y tới"
+    },
+    {
+      "num": 533,
+      "title": "Nếu cậu không nói, sau này ngày nào tôi cũng đến"
+    },
+    {
+      "num": 534,
+      "title": "Phố Tây Trấn Lệ Loan"
+    },
+    {
+      "num": 535,
+      "title": "Nội dung đã hẹn (canh thứ ba)"
+    },
+    {
+      "num": 536,
+      "title": "Xe tang tuyệt mệnh"
+    },
+    {
+      "num": 537,
+      "title": "Chọc vào hắn làm gì!"
+    },
+    {
+      "num": 538,
+      "title": "Họ tên? Nghề nghiệp? Anh có sở thích và sở trường gì"
+    },
+    {
+      "num": 539,
+      "title": "Người sống trên xe tang"
+    },
+    {
+      "num": 540,
+      "title": "Mọi người (4000)"
+    },
+    {
+      "num": 541,
+      "title": "Anh đã từng nghe nói đến Hiệp hội quái đàm chưa? (Cảm ơn Huyễn"
+    },
+    {
+      "num": 542,
+      "title": "Đưa đứa trẻ đó cho tôi"
+    },
+    {
+      "num": 543,
+      "title": "Lên xe cùng tôi đi"
+    },
+    {
+      "num": 544,
+      "title": "Trạm dừng biến mất"
+    },
+    {
+      "num": 545,
+      "title": "Câu chuyện của người tài xế"
+    },
+    {
+      "num": 546,
+      "title": "Mở khóa nhiệm vụ thử luyện hoàn toàn mới!"
+    },
+    {
+      "num": 547,
+      "title": "Thuyết phục"
+    },
+    {
+      "num": 548,
+      "title": "Tòa số một, tầng một"
+    },
+    {
+      "num": 549,
+      "title": "Phòng kín trong hung trạch"
+    },
+    {
+      "num": 550,
+      "title": "Cánh cửa biến mất"
+    },
+    {
+      "num": 551,
+      "title": "Trong nhà tôi rốt cuộc có mấy người?"
+    },
+    {
+      "num": 552,
+      "title": "Lý do chọn anh"
+    },
+    {
+      "num": 553,
+      "title": "Nhân viên mới"
+    },
+    {
+      "num": 554,
+      "title": "Quay thêm lần cuối cùng nữa!"
+    },
+    {
+      "num": 555,
+      "title": "Số điện thoại được người chết hôn"
+    },
+    {
+      "num": 556,
+      "title": "Người chết đầu tiên"
+    },
+    {
+      "num": 557,
+      "title": "Tên của tôi"
+    },
+    {
+      "num": 558,
+      "title": "Dã Bỉ Đại Hùng"
+    },
+    {
+      "num": 559,
+      "title": "Bậc thang lên thiên đường"
+    },
+    {
+      "num": 560,
+      "title": "Cứu người còn cần lý do sao?"
+    },
+    {
+      "num": 561,
+      "title": "Nhân viên trực điện thoại can thiệp tự sát"
+    },
+    {
+      "num": 562,
+      "title": "Người thứ tư"
+    },
+    {
+      "num": 563,
+      "title": "Hồng y đặc biệt"
+    },
+    {
+      "num": 564,
+      "title": "Người có bóng"
+    },
+    {
+      "num": 565,
+      "title": "Mong anh đời này sống hết mình, chân thành lương thiện"
+    },
+    {
+      "num": 566,
+      "title": "Du khách đặc biệt mới"
+    },
+    {
+      "num": 567,
+      "title": "Hai cha con"
+    },
+    {
+      "num": 568,
+      "title": "Chị gái"
+    },
+    {
+      "num": 569,
+      "title": "Nước"
+    },
+    {
+      "num": 570,
+      "title": "Gieo giống"
+    },
+    {
+      "num": 571,
+      "title": "Giấy bùa"
+    },
+    {
+      "num": 572,
+      "title": "Đông Cương Thủy Khố"
+    },
+    {
+      "num": 573,
+      "title": "Cá lớn"
+    },
+    {
+      "num": 574,
+      "title": "Mồi câu cá"
+    },
+    {
+      "num": 575,
+      "title": "Dưới làn nước sâu"
+    },
+    {
+      "num": 576,
+      "title": "Nhiều quá rồi"
+    },
+    {
+      "num": 577,
+      "title": "Tôi cần một kẻ biết lặn"
+    },
+    {
+      "num": 578,
+      "title": "Đừng uống nước"
+    },
+    {
+      "num": 579,
+      "title": "Tìm thấy tôi rồi sao?"
+    },
+    {
+      "num": 580,
+      "title": "Mặt nước, mặt gương"
+    },
+    {
+      "num": 581,
+      "title": "Ta còn để ngươi chạy được sao?"
+    },
+    {
+      "num": 582,
+      "title": "Thành phố đỏ như máu"
+    },
+    {
+      "num": 583,
+      "title": "Mùi hương quen thuộc, ta muốn ăn hắn!"
+    },
+    {
+      "num": 584,
+      "title": "Bên trong cánh cửa, bên ngoài cánh cửa"
+    },
+    {
+      "num": 585,
+      "title": "Ta đợi ngươi!"
+    },
+    {
+      "num": 586,
+      "title": "HOW OLD ARE YOU"
+    },
+    {
+      "num": 587,
+      "title": "Một mình trục vớt"
+    },
+    {
+      "num": 588,
+      "title": "Nhà"
+    },
+    {
+      "num": 589,
+      "title": "Lấy thành phố làm cơ thể mẹ"
+    },
+    {
+      "num": 590,
+      "title": "Sương mù dày đặc"
+    },
+    {
+      "num": 591,
+      "title": "Cách chết thứ hai"
+    },
+    {
+      "num": 592,
+      "title": "Dưới nước"
+    },
+    {
+      "num": 593,
+      "title": "Mở khóa cảnh kinh dị dưới nước"
+    },
+    {
+      "num": 594,
+      "title": "Nịch Thủy Giả Đích Ngoại Y"
+    },
+    {
+      "num": 595,
+      "title": "Phát triển đa dạng"
+    },
+    {
+      "num": 596,
+      "title": "Hắn đã chết rồi"
+    },
+    {
+      "num": 597,
+      "title": "Chuyện ma"
+    },
+    {
+      "num": 598,
+      "title": "Như bóng theo hình"
+    },
+    {
+      "num": 599,
+      "title": "Có người sau lưng tôi"
+    },
+    {
+      "num": 600,
+      "title": "Nếu tôi nói"
+    },
+    {
+      "num": 601,
+      "title": "Người không có bóng"
+    },
+    {
+      "num": 602,
+      "title": "Hắn muốn đẩy mở cánh cửa ở Tây Giao"
+    },
+    {
+      "num": 603,
+      "title": "Quỷ Vực"
+    },
+    {
+      "num": 604,
+      "title": "Sâu trong đường hầm"
+    },
+    {
+      "num": 605,
+      "title": "Khách không mời mà đến"
+    },
+    {
+      "num": 606,
+      "title": "Cậu đang tìm gì?"
+    },
+    {
+      "num": 607,
+      "title": "Người thứ ba"
+    },
+    {
+      "num": 608,
+      "title": "Không còn đường lui"
+    },
+    {
+      "num": 609,
+      "title": "Lắng nghe bóng tối"
+    },
+    {
+      "num": 610,
+      "title": "Đường hầm luân hồi vô hạn"
+    },
+    {
+      "num": 611,
+      "title": "Quái vật sống trong ác mộng"
+    },
+    {
+      "num": 612,
+      "title": "Nữ quỷ đường hầm và bóng nhện (5555 chữ)"
+    },
+    {
+      "num": 613,
+      "title": "Dệt ác mộng?"
+    },
+    {
+      "num": 614,
+      "title": "Cánh cửa mắc kẹt trong cơ thể"
+    },
+    {
+      "num": 615,
+      "title": "Hãy đi cùng tôi"
+    },
+    {
+      "num": 616,
+      "title": "Công tác chuẩn bị hoàn thành"
+    },
+    {
+      "num": 617,
+      "title": "Mưa lớn! Mưa lớn!"
+    },
+    {
+      "num": 618,
+      "title": "Hành khách lên xe xin chú ý"
+    },
+    {
+      "num": 619,
+      "title": "Mặt cười"
+    },
+    {
+      "num": 620,
+      "title": "Cặp sách đen"
+    },
+    {
+      "num": 621,
+      "title": "Điềm báo"
+    },
+    {
+      "num": 622,
+      "title": "Sát cục"
+    },
+    {
+      "num": 623,
+      "title": "Đối thủ quỷ dị nhất (4000)"
+    },
+    {
+      "num": 624,
+      "title": "Trẻ con nói không kiêng dè"
+    },
+    {
+      "num": 625,
+      "title": "Độ khó của bối cảnh ba sao rưỡi"
+    },
+    {
+      "num": 626,
+      "title": "Hành khách cuối cùng"
+    },
+    {
+      "num": 627,
+      "title": "Trạm tiếp theo, Trấn Lệ Loan!"
+    },
+    {
+      "num": 628,
+      "title": "Thành phố được gọi là ác mộng"
+    },
+    {
+      "num": 629,
+      "title": "Gắp lửa bỏ tay người"
+    },
+    {
+      "num": 630,
+      "title": "Nơi này tôi từng đến"
+    },
+    {
+      "num": 631,
+      "title": "Bữa tiệc kinh dị bắt đầu"
+    },
+    {
+      "num": 632,
+      "title": "Phía trước có biến lớn"
+    },
+    {
+      "num": 633,
+      "title": "Sao cứ thấy trong phòng chỗ nào cũng có"
+    },
+    {
+      "num": 634,
+      "title": "Không còn đường trốn"
+    },
+    {
+      "num": 635,
+      "title": "Mỗi ngôi nhà đều có một quái đàm"
+    },
+    {
+      "num": 636,
+      "title": "Trốn tìm"
+    },
+    {
+      "num": 637,
+      "title": "Đến tìm tôi đi"
+    },
+    {
+      "num": 638,
+      "title": "Chúng tìm thấy ngươi rồi"
+    },
+    {
+      "num": 639,
+      "title": "Còn quái đàm nào đáng sợ hơn ta nữa sao?（4000"
+    },
+    {
+      "num": 640,
+      "title": "Tất cả đều là kẻ ác（4000）"
+    },
+    {
+      "num": 641,
+      "title": "Bí mật của bệnh viện（4000）"
+    },
+    {
+      "num": 642,
+      "title": "Chó đen"
+    },
+    {
+      "num": 643,
+      "title": "Nhiệm vụ thử luyện bị cưỡng chế kích hoạt"
+    },
+    {
+      "num": 644,
+      "title": "Tôi đang dụ chúng đấy（4000）"
+    },
+    {
+      "num": 645,
+      "title": "Đi theo hướng dẫn"
+    },
+    {
+      "num": 646,
+      "title": "Chạy điên cuồng"
+    },
+    {
+      "num": 647,
+      "title": "Ông chủ"
+    },
+    {
+      "num": 648,
+      "title": "Xé bỏ lớp ngụy trang (4000)"
+    },
+    {
+      "num": 649,
+      "title": "Lựa chọn thế nào (4000)"
+    },
+    {
+      "num": 650,
+      "title": "Hồng y đỉnh cấp (4000)"
+    },
+    {
+      "num": 651,
+      "title": "Đến giờ ăn rồi!"
+    },
+    {
+      "num": 652,
+      "title": "Dọn sân (4000)"
+    },
+    {
+      "num": 653,
+      "title": "Trái tim màu máu"
+    },
+    {
+      "num": 654,
+      "title": "Cảnh sát và tội phạm (4000)"
+    },
+    {
+      "num": 655,
+      "title": "Khách ác tề tựu (4000)"
+    },
+    {
+      "num": 656,
+      "title": "Thực lực thật sự của cái bóng (4000)"
+    },
+    {
+      "num": 657,
+      "title": "Cửa xe đã hàn chết, ai cũng đừng hòng xuống xe"
+    },
+    {
+      "num": 658,
+      "title": "Câu hồn"
+    },
+    {
+      "num": 659,
+      "title": "Ta ở giữa các người"
+    },
+    {
+      "num": 660,
+      "title": "Chẳng thể tin ai cả"
+    },
+    {
+      "num": 661,
+      "title": "Làm gì phức tạp đến thế?"
+    },
+    {
+      "num": 662,
+      "title": "Hoàn thành mọi nhiệm vụ phụ"
+    },
+    {
+      "num": 663,
+      "title": "Cánh cửa không đóng được (4000)"
+    },
+    {
+      "num": 664,
+      "title": "Gặp nhau rồi!"
+    },
+    {
+      "num": 665,
+      "title": "Ai mới là quái đàm đáng sợ nhất trong thành phố này"
+    },
+    {
+      "num": 666,
+      "title": "Lá bài tẩy của cái bóng (4000)"
+    },
+    {
+      "num": 667,
+      "title": "Vết bẩn, thang máy, thuốc lá (4000)"
+    },
+    {
+      "num": 668,
+      "title": "Người không có cái bóng"
+    },
+    {
+      "num": 669,
+      "title": "Bác sĩ Cao! (4000)"
+    },
+    {
+      "num": 670,
+      "title": "Truy đuổi liều mạng"
+    },
+    {
+      "num": 671,
+      "title": "Ngươi, rốt cuộc là ai! (4400)"
+    },
+    {
+      "num": 672,
+      "title": "Điều lãng mạn nhất mà tôi có thể nghĩ tới (4800)"
+    },
+    {
+      "num": 673,
+      "title": "Còn nhớ Cao Nhữ Tuyết không?"
+    },
+    {
+      "num": 674,
+      "title": "Món quà tôi tặng ngươi"
+    },
+    {
+      "num": 675,
+      "title": "Bác sĩ Cao đáng sợ"
+    },
+    {
+      "num": 676,
+      "title": "Năng lực đặc biệt của Trương Nhã"
+    },
+    {
+      "num": 677,
+      "title": "Vượt ải! (4000)"
+    },
+    {
+      "num": 678,
+      "title": "Nhân viên mới vào làm"
+    },
+    {
+      "num": 679,
+      "title": "Cậu bé"
+    },
+    {
+      "num": 680,
+      "title": "Di thư của trưởng trấn"
+    },
+    {
+      "num": 681,
+      "title": "Bối cảnh ba sao rưỡi mở ra"
+    },
+    {
+      "num": 682,
+      "title": "Vai của ngươi là kẻ giết người cuồng loạn"
+    },
+    {
+      "num": 683,
+      "title": "Thị trấn không người"
+    },
+    {
+      "num": 684,
+      "title": "Đối thủ không tầm thường"
+    },
+    {
+      "num": 685,
+      "title": "Khai Thang Thủ và Bác Sĩ Vỡ Sọ (4000)"
+    },
+    {
+      "num": 686,
+      "title": "Chia nhau hành động"
+    },
+    {
+      "num": 687,
+      "title": "Hình như có chỗ nào không ổn"
+    },
+    {
+      "num": 688,
+      "title": "Thật khiến người ta chẳng hiểu ra sao (4000)"
+    },
+    {
+      "num": 689,
+      "title": "Thật khiến người ta chẳng hiểu ra sao! (4000)"
+    },
+    {
+      "num": 690,
+      "title": "Mày cái thằng khốn này dám tính kế tao! (4000)"
+    },
+    {
+      "num": 691,
+      "title": "Mức nguy hiểm bùng nổ (4000)"
+    },
+    {
+      "num": 692,
+      "title": "Sao cảm giác như có người ngồi trên cổ vậy"
+    },
+    {
+      "num": 693,
+      "title": "Chúng tôi sẽ phối hợp diễn với anh (4000)"
+    },
+    {
+      "num": 694,
+      "title": "Tôi cũng từng làm streamer"
+    },
+    {
+      "num": 695,
+      "title": "Cuối cùng cũng có người thưởng thức tôi rồi! (4000)"
+    },
+    {
+      "num": 696,
+      "title": "Chúc mừng cậu, bạn của tôi"
+    },
+    {
+      "num": 697,
+      "title": "Anh tưởng tôi sẽ tin lời ma quỷ của anh sao!"
+    },
+    {
+      "num": 698,
+      "title": "Chuông gió"
+    },
+    {
+      "num": 700,
+      "title": "Tôi sẽ không dễ dàng bỏ mạng đâu"
+    },
+    {
+      "num": 701,
+      "title": "Tôi và sự bướng bỉnh cuối cùng của mình"
+    },
+    {
+      "num": 702,
+      "title": "Trạm tiếp theo có phải thiên đường không"
+    },
+    {
+      "num": 703,
+      "title": "Nó trông như thế này sao?"
+    },
+    {
+      "num": 704,
+      "title": "Tiến thoái lưỡng nan"
+    },
+    {
+      "num": 705,
+      "title": "Bệnh cũng bị tôi dọa cho khỏi luôn"
+    },
+    {
+      "num": 706,
+      "title": "Tất cả đã có tôi"
+    },
+    {
+      "num": 707,
+      "title": "Diêm Đại Niên: Năng lực mạnh nhất dưới áo đỏ"
+    },
+    {
+      "num": 708,
+      "title": "Ông chủ Trần giữ lời hứa"
+    },
+    {
+      "num": 709,
+      "title": "Phim kinh dị có được không?"
+    },
+    {
+      "num": 710,
+      "title": "Đối chất trực diện"
+    },
+    {
+      "num": 711,
+      "title": "Anh đã không còn cô đơn nữa (6000)"
+    },
+    {
+      "num": 712,
+      "title": "Bánh sinh nhật"
+    },
+    {
+      "num": 713,
+      "title": "Lại kích hoạt nhiệm vụ đặc biệt!"
+    },
+    {
+      "num": 714,
+      "title": "Phòng chiếu phim tư nhân"
+    },
+    {
+      "num": 715,
+      "title": "Bạn cùng bàn"
+    },
+    {
+      "num": 716,
+      "title": "Điểm giao nhau của các thế giới"
+    },
+    {
+      "num": 717,
+      "title": "Mắt trái có thể nhìn thấy"
+    },
+    {
+      "num": 718,
+      "title": "Đến chơi đi!"
+    },
+    {
+      "num": 719,
+      "title": "Một trong những phúc lợi của nhân viên (4000)"
+    },
+    {
+      "num": 720,
+      "title": "Người không tồn tại"
+    },
+    {
+      "num": 721,
+      "title": "Trong phòng có người"
+    },
+    {
+      "num": 722,
+      "title": "Tên của hắn"
+    },
+    {
+      "num": 723,
+      "title": "Lời nói dối"
+    },
+    {
+      "num": 724,
+      "title": "Con mắt hoán đổi"
+    },
+    {
+      "num": 725,
+      "title": "Rốt cuộc ngươi có ra hay không?"
+    },
+    {
+      "num": 726,
+      "title": "Người dịu dàng như cô"
+    },
+    {
+      "num": 727,
+      "title": "Nhân viên loại hiếm"
+    },
+    {
+      "num": 728,
+      "title": "Tôi đi nói chuyện với bọn họ"
+    },
+    {
+      "num": 729,
+      "title": "Hắn đến rồi (phần một)"
+    },
+    {
+      "num": 730,
+      "title": "Mang máy nhắc lại đi chơi thoát khỏi phòng kín? (phần hai)"
+    },
+    {
+      "num": 731,
+      "title": "Ban nhiếp ảnh (canh thứ ba)"
+    },
+    {
+      "num": 732,
+      "title": "Sự sợ hãi liên hoàn (canh thứ tư)"
+    },
+    {
+      "num": 733,
+      "title": "Đàn anh bị quái vật bắt đi (canh thứ năm)"
+    },
+    {
+      "num": 734,
+      "title": "Tôi nên sắp xếp cho mình vai gì đây?"
+    },
+    {
+      "num": 735,
+      "title": "Đừng chơi trò chơi trong lớp học"
+    },
+    {
+      "num": 736,
+      "title": "Cái này không giống viết trong kịch bản chút nào!"
+    },
+    {
+      "num": 737,
+      "title": "Sao cậu lại chạy ra sau lưng tôi thế?"
+    },
+    {
+      "num": 738,
+      "title": "Đồng phục học sinh cô ấy mặc không giống của chúng ta"
+    },
+    {
+      "num": 739,
+      "title": "Ba người?! (4000 chữ)"
+    },
+    {
+      "num": 740,
+      "title": "Nào, cùng tôi đọc (4000 chữ)"
+    },
+    {
+      "num": 741,
+      "title": "Ngươi trêu chọc nàng làm gì?"
+    },
+    {
+      "num": 742,
+      "title": "Tôi nhất định khiến hắn đi vào, bò ra ngoài"
+    },
+    {
+      "num": 743,
+      "title": "Cảm giác quen thuộc này (cảm ơn Uông Tiểu Nam"
+    },
+    {
+      "num": 744,
+      "title": "Dáng vẻ ngươi cố sống cố chết hòa nhập với mọi người, trông lại càng thêm cô độc"
+    },
+    {
+      "num": 745,
+      "title": "Nếu ngươi nở rộ"
+    },
+    {
+      "num": 746,
+      "title": "Bậc thang"
+    },
+    {
+      "num": 747,
+      "title": "Tình cha như núi, đất trời sụp đổ"
+    },
+    {
+      "num": 748,
+      "title": "Chị em"
+    },
+    {
+      "num": 749,
+      "title": "Chơi không nổi à!"
+    },
+    {
+      "num": 750,
+      "title": "Tôi chỉ nhớ ngày hôm đó, mọi thứ đều thay đổi"
+    },
+    {
+      "num": 751,
+      "title": "Hóa ra truyền thuyết là thật"
+    },
+    {
+      "num": 752,
+      "title": "Đau quá……"
+    },
+    {
+      "num": 753,
+      "title": "Này! Tôi muốn báo cảnh sát!"
+    },
+    {
+      "num": 754,
+      "title": "Phòng bệnh chuyên dụng của Lạc Viên số 514 (4000)"
+    },
+    {
+      "num": 755,
+      "title": "Ai? Anh nói lại lần nữa xem?"
+    },
+    {
+      "num": 756,
+      "title": "Thu hoạch bất ngờ"
+    },
+    {
+      "num": 757,
+      "title": "Đừng nói chứ, WiFi của bệnh viện nhanh thật đấy (40"
+    },
+    {
+      "num": 758,
+      "title": "Được rồi, giờ chỉ còn hai chúng ta thôi"
+    },
+    {
+      "num": 759,
+      "title": "Đêm trước"
+    },
+    {
+      "num": 760,
+      "title": "Bọn họ"
+    },
+    {
+      "num": 761,
+      "title": "Bốn giờ cuối cùng (5000)"
+    },
+    {
+      "num": 762,
+      "title": "Vào đêm (4000)"
+    },
+    {
+      "num": 763,
+      "title": "Học đêm (canh đầu tiên)"
+    },
+    {
+      "num": 764,
+      "title": "Tiểu Lâm (canh thứ hai)"
+    },
+    {
+      "num": 765,
+      "title": "Không thừa một người, không thiếu một người (canh thứ ba)"
+    },
+    {
+      "num": 766,
+      "title": "Tiếng gõ cửa (4000)"
+    },
+    {
+      "num": 767,
+      "title": "Cuộc sống thường ngày trong trường của Trần Ca"
+    },
+    {
+      "num": 768,
+      "title": "Tôi cần công cụ (4000)"
+    },
+    {
+      "num": 769,
+      "title": "Có nạn cùng chịu"
+    },
+    {
+      "num": 770,
+      "title": "Độ khó cấp ác mộng thật sự"
+    },
+    {
+      "num": 771,
+      "title": "Tôi nuôi một con chó lớn"
+    },
+    {
+      "num": 772,
+      "title": "giáo viên Bạch (canh thứ nhất)"
+    },
+    {
+      "num": 773,
+      "title": "Học sinh thừa ra (canh thứ hai)"
+    },
+    {
+      "num": 774,
+      "title": "Phòng sửa chữa (canh thứ ba)"
+    },
+    {
+      "num": 775,
+      "title": "Tấm gương màu đỏ"
+    },
+    {
+      "num": 776,
+      "title": "Đồng đội đang yên lành, nói mất là mất"
+    },
+    {
+      "num": 777,
+      "title": "Ai đang theo tôi?"
+    },
+    {
+      "num": 778,
+      "title": "Phòng trực"
+    },
+    {
+      "num": 779,
+      "title": "Đầu chúc xuống"
+    },
+    {
+      "num": 780,
+      "title": "Lầu ba"
+    },
+    {
+      "num": 781,
+      "title": "Lầu bốn"
+    },
+    {
+      "num": 782,
+      "title": "Tính đặc biệt của bối cảnh bốn sao"
+    },
+    {
+      "num": 783,
+      "title": "Nắm tay nhau trên Hoàng Tuyền Lộ"
+    },
+    {
+      "num": 784,
+      "title": "Đây chính là mối ràng buộc giữa chúng ta"
+    },
+    {
+      "num": 785,
+      "title": "Bức tường bao"
+    },
+    {
+      "num": 786,
+      "title": "“Người” thầy dẫn lối cuộc đời"
+    },
+    {
+      "num": 787,
+      "title": "Sao chúng ta thế này lại gọi là thừa lúc người gặp nạn chứ?"
+    },
+    {
+      "num": 788,
+      "title": "Không sao, tôi có thể dạy cậu"
+    },
+    {
+      "num": 789,
+      "title": "Bản năng và vượt trên bản năng"
+    },
+    {
+      "num": 790,
+      "title": "Số điện thoại và manh mối về hung thủ"
+    },
+    {
+      "num": 791,
+      "title": "Cửa sổ"
+    },
+    {
+      "num": 792,
+      "title": "Phân loại rác"
+    },
+    {
+      "num": 793,
+      "title": "Khu trường phía đông và khu trường phía tây (1)"
+    },
+    {
+      "num": 794,
+      "title": "Câu lạc bộ mỹ thuật (cập nhật lần hai)"
+    },
+    {
+      "num": 795,
+      "title": "Các em có thể gọi tôi là giáo viên Bạch (cập nhật lần ba)"
+    },
+    {
+      "num": 796,
+      "title": "Câu lạc bộ của giáo viên Bạch"
+    },
+    {
+      "num": 797,
+      "title": "Đứa trẻ ngoan và đứa trẻ hư"
+    },
+    {
+      "num": 798,
+      "title": "Tôi có thể dẫn em qua đó"
+    },
+    {
+      "num": 799,
+      "title": "Cơn ác mộng do tất cả mọi người cùng dệt nên"
+    },
+    {
+      "num": 800,
+      "title": "Đồng hồ cát đảo ngược"
+    },
+    {
+      "num": 801,
+      "title": "Giống nhau mà khác nhau"
+    },
+    {
+      "num": 802,
+      "title": "Cái chết của cô ấy có liên quan đến tôi"
+    },
+    {
+      "num": 803,
+      "title": "Tha cho tôi!"
+    },
+    {
+      "num": 804,
+      "title": "Ký ức về cái chết"
+    },
+    {
+      "num": 805,
+      "title": "Hy vọng ẩn giấu ở nơi sâu nhất của tuyệt vọng"
+    },
+    {
+      "num": 806,
+      "title": "Ánh mắt hiền hòa"
+    },
+    {
+      "num": 807,
+      "title": "Câu chuyện cuối cùng"
+    },
+    {
+      "num": 808,
+      "title": "Ngoại truyện Trương Nhã: Chúng ta đi đăng ký kết hôn đi (chương miễn phí đặc biệt mừng sinh nhật"
+    },
+    {
+      "num": 809,
+      "title": "Cánh cửa có thể tồn tại"
+    },
+    {
+      "num": 810,
+      "title": "Đôi giày da đen"
+    },
+    {
+      "num": 811,
+      "title": "Bạn cùng phòng"
+    },
+    {
+      "num": 812,
+      "title": "Là bọn họ ép tôi!"
+    },
+    {
+      "num": 813,
+      "title": "Phía bên kia bức tường"
+    },
+    {
+      "num": 814,
+      "title": "Ký ức của Trương Cự"
+    },
+    {
+      "num": 815,
+      "title": "Chân dung bác sĩ"
+    },
+    {
+      "num": 816,
+      "title": "Cậu dám không?"
+    },
+    {
+      "num": 817,
+      "title": "“Cánh cửa” có thể di chuyển"
+    },
+    {
+      "num": 818,
+      "title": "Đây chỉ là một suy đoán"
+    },
+    {
+      "num": 819,
+      "title": "Cậu bé không có mặt"
+    },
+    {
+      "num": 820,
+      "title": "Cậu có muốn làm bạn với tôi không?"
+    },
+    {
+      "num": 821,
+      "title": "Tôi và hắn chưa chắc là kẻ thù"
+    },
+    {
+      "num": 822,
+      "title": "Chúng đến rồi"
+    },
+    {
+      "num": 823,
+      "title": "Phòng hồ sơ"
+    },
+    {
+      "num": 824,
+      "title": "Đám cháy lớn!"
+    },
+    {
+      "num": 825,
+      "title": "Không ngừng tìm kiếm những đứa trẻ tuyệt vọng"
+    },
+    {
+      "num": 826,
+      "title": "Câu lạc bộ hồng y"
+    },
+    {
+      "num": 827,
+      "title": "Tôi nhìn thấy chính mình"
+    },
+    {
+      "num": 828,
+      "title": "Người thứ mười bốn cuối cùng cũng đến"
+    },
+    {
+      "num": 829,
+      "title": "Thợ tháo dỡ"
+    },
+    {
+      "num": 830,
+      "title": "Số một"
+    },
+    {
+      "num": 831,
+      "title": "Trên người cậu có hơi thở của cô ấy"
+    },
+    {
+      "num": 832,
+      "title": "Lựa chọn của Trần Ca"
+    },
+    {
+      "num": 833,
+      "title": "Gặp gỡ"
+    },
+    {
+      "num": 834,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 835,
+      "title": "Vào trong"
+    },
+    {
+      "num": 836,
+      "title": "Tôi đến rồi"
+    },
+    {
+      "num": 837,
+      "title": "Xin lỗi, tôi cũng không cố ý"
+    },
+    {
+      "num": 838,
+      "title": "Tôi cảm thấy hắn có ý muốn bắt nạt tôi"
+    },
+    {
+      "num": 839,
+      "title": "Không ai sinh ra đã kiên cường"
+    },
+    {
+      "num": 840,
+      "title": "Hoa của cái ác"
+    },
+    {
+      "num": 841,
+      "title": "Bác sĩ trường học"
+    },
+    {
+      "num": 842,
+      "title": "Gầy trơ xương"
+    },
+    {
+      "num": 843,
+      "title": "Quá khứ của lão hiệu trưởng"
+    },
+    {
+      "num": 844,
+      "title": "Vậy tôi sẽ làm tia sáng đó"
+    },
+    {
+      "num": 845,
+      "title": "Dụ dỗ"
+    },
+    {
+      "num": 846,
+      "title": "Phản kích của nạn nhân"
+    },
+    {
+      "num": 847,
+      "title": "Bầu trời trong sắc máu"
+    },
+    {
+      "num": 848,
+      "title": "Con đường thứ ba"
+    },
+    {
+      "num": 849,
+      "title": "Anh Trắng, Anh Đỏ (4000)"
+    },
+    {
+      "num": 850,
+      "title": "Bí mật của bác sĩ"
+    },
+    {
+      "num": 851,
+      "title": "Không cười"
+    },
+    {
+      "num": 852,
+      "title": "Liên tục van xin, nhẫn nhịn chịu đựng, chưa từng chạm tới"
+    },
+    {
+      "num": 853,
+      "title": "Nhân cách của Anh Hồng"
+    },
+    {
+      "num": 854,
+      "title": "Bóng dáng thành phố đỏ như máu"
+    },
+    {
+      "num": 855,
+      "title": "Ngươi khiến ta tìm kiếm thật khổ sở"
+    },
+    {
+      "num": 856,
+      "title": "Anh nỡ lòng nào bỏ mặc chúng tôi sao?"
+    },
+    {
+      "num": 857,
+      "title": "Mưu tính sâu xa?"
+    },
+    {
+      "num": 858,
+      "title": "Ta có một cách giải quyết khác"
+    },
+    {
+      "num": 859,
+      "title": "Lại là một lời ám chỉ nữa sao?"
+    },
+    {
+      "num": 860,
+      "title": "Vì sao “tôi” lại xuất hiện (Canh một)"
+    },
+    {
+      "num": 861,
+      "title": "Ta đã từng nhìn thấy thứ gì? (Canh hai)"
+    },
+    {
+      "num": 862,
+      "title": "Sắc đỏ sâu thẳm trong lòng người (Canh ba)"
+    },
+    {
+      "num": 863,
+      "title": "Phạm Uất!"
+    },
+    {
+      "num": 864,
+      "title": "Kế hoạch của Trần Ca"
+    },
+    {
+      "num": 865,
+      "title": "Dùng cách của tôi để cứu rỗi"
+    },
+    {
+      "num": 866,
+      "title": "Hàn Tùng"
+    },
+    {
+      "num": 867,
+      "title": "Dạy dỗ tùy theo từng người"
+    },
+    {
+      "num": 868,
+      "title": "Ta muốn biết họ đã đi đâu?"
+    },
+    {
+      "num": 869,
+      "title": "Mười ba vùng cấm địa"
+    },
+    {
+      "num": 870,
+      "title": "Mùi hôi thối của Áo Đỏ!"
+    },
+    {
+      "num": 871,
+      "title": "Tiếp theo sẽ là ai đây?"
+    },
+    {
+      "num": 872,
+      "title": "Ta càng mong con được sống vui vẻ"
+    },
+    {
+      "num": 873,
+      "title": "Đi theo"
+    },
+    {
+      "num": 874,
+      "title": "Người đầu tiên đứng ra chính là tôi"
+    },
+    {
+      "num": 875,
+      "title": "Tiến vào ký túc xá nữ (Chương 1)"
+    },
+    {
+      "num": 876,
+      "title": "Cô gái kia đã nhìn thấy thứ gì? (Phần 2)"
+    },
+    {
+      "num": 877,
+      "title": "Món quà của Trương Nhã (Canh ba)"
+    },
+    {
+      "num": 878,
+      "title": "Nói xấu người khác sau lưng là không tốt đâu"
+    },
+    {
+      "num": 879,
+      "title": "Bí mật của Trương Nhã"
+    },
+    {
+      "num": 880,
+      "title": "Điểm yếu duy nhất"
+    },
+    {
+      "num": 881,
+      "title": "Văn phòng hiệu trưởng"
+    },
+    {
+      "num": 882,
+      "title": "Kinh biến!"
+    },
+    {
+      "num": 883,
+      "title": "Đôi mắt nứt vỡ"
+    },
+    {
+      "num": 884,
+      "title": "Ý nghĩa của tấm gương, thế giới đảo ngược"
+    },
+    {
+      "num": 885,
+      "title": "Vận mệnh có màu gì?"
+    },
+    {
+      "num": 886,
+      "title": "Hồng"
+    },
+    {
+      "num": 887,
+      "title": "Bảng vẽ của tôi vỡ rồi"
+    },
+    {
+      "num": 888,
+      "title": "Ba cái đầu"
+    },
+    {
+      "num": 889,
+      "title": "Các ngươi có thể gọi ta là họa sĩ"
+    },
+    {
+      "num": 890,
+      "title": "Màu đen"
+    },
+    {
+      "num": 891,
+      "title": "Để tôi vẽ cho anh một bức tranh"
+    },
+    {
+      "num": 892,
+      "title": "Ta nhìn thấy ngươi rồi"
+    },
+    {
+      "num": 893,
+      "title": "Mấy Hồng Y"
+    },
+    {
+      "num": 894,
+      "title": "Máu đen"
+    },
+    {
+      "num": 895,
+      "title": "Sắp xảy ra chuyện lớn rồi"
+    },
+    {
+      "num": 896,
+      "title": "Cánh cửa vỡ nát"
+    },
+    {
+      "num": 897,
+      "title": "Đây chính là cơ hội của tôi"
+    },
+    {
+      "num": 898,
+      "title": "Bức tranh cuối cùng"
+    },
+    {
+      "num": 899,
+      "title": "Hình vẽ trên cánh cửa"
+    },
+    {
+      "num": 900,
+      "title": "Không một ai có thể rời đi"
+    },
+    {
+      "num": 901,
+      "title": "Trong cái bóng của ngươi đang giấu thứ gì?!"
+    },
+    {
+      "num": 902,
+      "title": "Cú lừa kinh thiên?"
+    },
+    {
+      "num": 903,
+      "title": "Những người ở lại"
+    },
+    {
+      "num": 904,
+      "title": "Hung thần!"
+    },
+    {
+      "num": 905,
+      "title": "Sắc đỏ rực rỡ nhất"
+    },
+    {
+      "num": 906,
+      "title": "Lời từ biệt của họa sĩ"
+    },
+    {
+      "num": 907,
+      "title": "Điện thoại đen"
+    },
+    {
+      "num": 908,
+      "title": "Chúng ta về nhà thôi (4600 chữ, chúc mừng năm mới)"
+    },
+    {
+      "num": 909,
+      "title": "Cuốn sách kể chuyện trước giờ đi ngủ"
+    },
+    {
+      "num": 910,
+      "title": "Lâu rồi không gặp!"
+    },
+    {
+      "num": 911,
+      "title": "Thế giới sau khi chết?"
+    },
+    {
+      "num": 912,
+      "title": "Mở khóa bối cảnh bốn sao"
+    },
+    {
+      "num": 913,
+      "title": "Nhiệm vụ có độ khó cao nhất"
+    },
+    {
+      "num": 914,
+      "title": "Lên hot search rồi!"
+    },
+    {
+      "num": 915,
+      "title": "Tôi thích nhất những du khách cứng đầu"
+    },
+    {
+      "num": 916,
+      "title": "Toàn là những tay diễn lão luyện"
+    },
+    {
+      "num": 917,
+      "title": "Anh Khiêng đúng là đàn ông đích thực! (4000 chữ)"
+    },
+    {
+      "num": 918,
+      "title": "Chúc các người chơi vui vẻ"
+    },
+    {
+      "num": 919,
+      "title": "Chúng ta là một đội"
+    },
+    {
+      "num": 920,
+      "title": "Cao trào bắt đầu"
+    },
+    {
+      "num": 921,
+      "title": "Câu lạc bộ mỹ thuật không hề tồn tại"
+    },
+    {
+      "num": 922,
+      "title": "Ba trò chơi nhỏ"
+    },
+    {
+      "num": 923,
+      "title": "Trên dưới đảo lộn"
+    },
+    {
+      "num": 924,
+      "title": "Cục Giấy Vò"
+    },
+    {
+      "num": 925,
+      "title": "Ký túc xá 413"
+    },
+    {
+      "num": 926,
+      "title": "Trong cuộc đời tuổi trẻ bỗng xuất hiện một vệt u ám"
+    },
+    {
+      "num": 927,
+      "title": "Người ngay thẳng chẳng sợ bóng nghiêng"
+    },
+    {
+      "num": 928,
+      "title": "Người trưởng thành sụp đổ chỉ trong khoảnh khắc (3000"
+    },
+    {
+      "num": 929,
+      "title": "Ta sẽ dẫn đầu xông lên"
+    },
+    {
+      "num": 930,
+      "title": "Là nó ra tay trước!"
+    },
+    {
+      "num": 931,
+      "title": "Khi chúng tôi đến nơi, hiện trường chỉ còn lại chiếc máy quay này"
+    },
+    {
+      "num": 932,
+      "title": "Cả người toàn là diễn xuất"
+    },
+    {
+      "num": 933,
+      "title": "Phòng học quái đàm (Cảm ơn ngài Mục của Gia Mễ Nhĩ đã ủng hộ)"
+    },
+    {
+      "num": 934,
+      "title": "Chúng ta làm bạn nhé"
+    },
+    {
+      "num": 935,
+      "title": "Này, tỉnh dậy đi! (Chương 3)"
+    },
+    {
+      "num": 936,
+      "title": "Phòng livestream của anh đã bị tôi tiếp quản"
+    },
+    {
+      "num": 937,
+      "title": "Ngươi hỏi ta, ta biết hỏi ai đây?"
+    },
+    {
+      "num": 938,
+      "title": "Người lạ trong thang máy"
+    },
+    {
+      "num": 939,
+      "title": "Quái đàm của ngươi và quái đàm của ta"
+    },
+    {
+      "num": 940,
+      "title": "Đẩy cánh cửa hy vọng ấy ra!"
+    },
+    {
+      "num": 941,
+      "title": "A A A A A A A A!"
+    },
+    {
+      "num": 942,
+      "title": "Chỉ là hơi đáng sợ một chút thôi"
+    },
+    {
+      "num": 943,
+      "title": "Trong thành phố luôn có những đứa trẻ không nơi nương tựa"
+    },
+    {
+      "num": 944,
+      "title": "Nhiệm vụ hằng ngày cấp ác mộng mới"
+    },
+    {
+      "num": 945,
+      "title": "Ngươi là đôi mắt của ta"
+    },
+    {
+      "num": 946,
+      "title": "Đầu ngón tay chạm phải thứ gì đó"
+    },
+    {
+      "num": 947,
+      "title": "Ai đang nắm lấy tay tôi?"
+    },
+    {
+      "num": 948,
+      "title": "Lạnh quá"
+    },
+    {
+      "num": 949,
+      "title": "Âm thanh từ hai mươi năm trước"
+    },
+    {
+      "num": 950,
+      "title": "Kẻ giết tôi"
+    },
+    {
+      "num": 951,
+      "title": "Tâm trạng không tốt thì cứ sang nhà người khác mà quậy"
+    },
+    {
+      "num": 952,
+      "title": "Hoạt động tập thể của câu lạc bộ Hồng Y"
+    },
+    {
+      "num": 953,
+      "title": "Ta muốn độ khó cao nhất! (3000)"
+    },
+    {
+      "num": 954,
+      "title": "Để tôi dạy cho ông chủ trẻ tuổi một bài học"
+    },
+    {
+      "num": 955,
+      "title": "Khá thú vị"
+    },
+    {
+      "num": 956,
+      "title": "Vừa bắt đầu đã loạn hết cả lên"
+    },
+    {
+      "num": 957,
+      "title": "Mười Hai Giờ Đêm Của Vòng Lặp Luân Hồi"
+    },
+    {
+      "num": 958,
+      "title": "Điểm yếu của hình chiếu"
+    },
+    {
+      "num": 959,
+      "title": "Anh nên tự kiểm điểm lại mình đi"
+    },
+    {
+      "num": 960,
+      "title": "Vùng đất chẳng lành"
+    },
+    {
+      "num": 961,
+      "title": "Ta đã luân hồi trong vòng luân hồi của ngươi"
+    },
+    {
+      "num": 962,
+      "title": "Khám thờ"
+    },
+    {
+      "num": 963,
+      "title": "Ngôi Nhà Nguyền Rủa"
+    },
+    {
+      "num": 964,
+      "title": "Lời chúc tốt đẹp"
+    },
+    {
+      "num": 965,
+      "title": "Ta không tin thứ trong khám thờ có thể đi theo chúng ta mãi"
+    },
+    {
+      "num": 966,
+      "title": "Nhện Và Bướm"
+    },
+    {
+      "num": 967,
+      "title": "Bọn họ biến những câu chuyện ma có thật thành bối cảnh nhà ma"
+    },
+    {
+      "num": 968,
+      "title": "Nguyên nhân và kết quả, lời nguyền tiếp nối trong hận thù"
+    },
+    {
+      "num": 969,
+      "title": "Đồng đội tế trời"
+    },
+    {
+      "num": 970,
+      "title": "Một đường tiến về phía trước"
+    },
+    {
+      "num": 971,
+      "title": "Hoàng Đạo Thập Nhị Cung"
+    },
+    {
+      "num": 972,
+      "title": "Bác Sĩ Vỡ Sọ xuất hiện"
+    },
+    {
+      "num": 973,
+      "title": "Nhịp độ của hắn quá nhanh"
+    },
+    {
+      "num": 974,
+      "title": "Ngươi là ai?"
+    },
+    {
+      "num": 975,
+      "title": "Thế nào mới là trải nghiệm đến tận cùng?"
+    },
+    {
+      "num": 976,
+      "title": "Thứ Trương Nhã muốn"
+    },
+    {
+      "num": 977,
+      "title": "Chín người"
+    },
+    {
+      "num": 978,
+      "title": "Người duy nhất vượt ải"
+    },
+    {
+      "num": 979,
+      "title": "Nghề ẩn – Tình nguyện viên"
+    },
+    {
+      "num": 980,
+      "title": "Người được áo đỏ chiếu cố"
+    },
+    {
+      "num": 981,
+      "title": "Ta đã khắc tên ngươi"
+    },
+    {
+      "num": 982,
+      "title": "Con cá chỉ có ký ức trong một ngày"
+    },
+    {
+      "num": 983,
+      "title": "Dù thế nào cũng không muốn quên"
+    },
+    {
+      "num": 984,
+      "title": "Quá khứ đan xen"
+    },
+    {
+      "num": 985,
+      "title": "Quái vật cõng khám thờ"
+    },
+    {
+      "num": 986,
+      "title": "Năng lực đặc biệt"
+    },
+    {
+      "num": 987,
+      "title": "Tượng đất thứ hai"
+    },
+    {
+      "num": 988,
+      "title": "Nàng đã quên tên mình, nhưng không quên hắn"
+    },
+    {
+      "num": 989,
+      "title": "Một lựa chọn rất sáng suốt"
+    },
+    {
+      "num": 990,
+      "title": "Xin hỏi, cô có quen Phương Ngư không?"
+    },
+    {
+      "num": 991,
+      "title": "Trò chơi trốn tìm giữa sự sống và cái chết"
+    },
+    {
+      "num": 992,
+      "title": "Giang Minh"
+    },
+    {
+      "num": 993,
+      "title": "Manh mối bị che giấu"
+    },
+    {
+      "num": 994,
+      "title": "Tôi biết dáng vẻ của hắn khi còn là trẻ sơ sinh"
+    },
+    {
+      "num": 995,
+      "title": "Cái bẫy hay cơ hội"
+    },
+    {
+      "num": 996,
+      "title": "Các người còn không giúp ta, sau này sẽ chẳng còn cơ hội đâu"
+    },
+    {
+      "num": 997,
+      "title": "Tề tụ!"
+    },
+    {
+      "num": 998,
+      "title": "Cánh cửa bên giường"
+    },
+    {
+      "num": 999,
+      "title": "Phần lớn thời gian, tôi vẫn là người biết nói lý lẽ"
+    },
+    {
+      "num": 1000,
+      "title": "Điện thoại cũng có suy nghĩ riêng"
+    },
+    {
+      "num": 1001,
+      "title": "Mỗi người đều khiếm khuyết một thứ gì đó"
+    },
+    {
+      "num": 1002,
+      "title": "Nhận nuôi"
+    },
+    {
+      "num": 1003,
+      "title": "Thế giới không tiếng động"
+    },
+    {
+      "num": 1004,
+      "title": "Thế giới hoang đường được dệt nên từ ký ức"
+    },
+    {
+      "num": 1005,
+      "title": "Ta đã nghe thấy giọng nói của ngươi"
+    },
+    {
+      "num": 1006,
+      "title": "Cậu bé đi tìm chú ốc sên"
+    },
+    {
+      "num": 1007,
+      "title": "Tỉnh giấc khỏi ác mộng (4000 chữ)"
+    },
+    {
+      "num": 1008,
+      "title": "Ai đã từng đến nhà tôi"
+    },
+    {
+      "num": 1009,
+      "title": "Trừng phạt bằng chính cách đó"
+    },
+    {
+      "num": 1010,
+      "title": "Người trả ước nguyện"
+    },
+    {
+      "num": 1011,
+      "title": "Ngô Kim Bằng"
+    },
+    {
+      "num": 1012,
+      "title": "Nhân viên mới được nhắm trước"
+    },
+    {
+      "num": 1013,
+      "title": "Thế giới của Ngô Thanh"
+    },
+    {
+      "num": 1014,
+      "title": "Cái miệng bị khâu kín"
+    },
+    {
+      "num": 1015,
+      "title": "Người phụ nữ không mặt đeo chiếc kẹp tóc đỏ"
+    },
+    {
+      "num": 1016,
+      "title": "Bố đang chơi trò chơi với mọi người (4500)"
+    },
+    {
+      "num": 1017,
+      "title": "Bệnh viện tư ở góc phố"
+    },
+    {
+      "num": 1018,
+      "title": "Anh đang oán hận tôi sao?"
+    },
+    {
+      "num": 1019,
+      "title": "Phải để cả thế giới nghe thấy tiếng nói của con"
+    },
+    {
+      "num": 1020,
+      "title": "Nhân viên sống thứ năm"
+    },
+    {
+      "num": 1021,
+      "title": "Người hàng xóm đáng sợ ở khu phố cũ"
+    },
+    {
+      "num": 1022,
+      "title": "Kẻ được tạo thành từ lời nguyền (4000)"
+    },
+    {
+      "num": 1023,
+      "title": "Có đường lên thiên đường mà ngươi không đi"
+    },
+    {
+      "num": 1024,
+      "title": "Màn ra mắt đầu tiên của Ngô Kim Bằng"
+    },
+    {
+      "num": 1025,
+      "title": "Lén xem “nhật ký” là không đúng"
+    },
+    {
+      "num": 1026,
+      "title": "Sơ suất rồi!"
+    },
+    {
+      "num": 1027,
+      "title": "Khóc nữa là tôi lấy búa nghiền sọ đập vào ngực cô đấy nhé"
+    },
+    {
+      "num": 1028,
+      "title": "Có lẽ ngươi chưa từng nghĩ sẽ có ngày hôm nay đâu nhỉ"
+    },
+    {
+      "num": 1029,
+      "title": "Chạm mặt cảnh sát, nảy sinh tình cảm"
+    },
+    {
+      "num": 1030,
+      "title": "Minh Thai Và Sự Lựa Chọn Chung Của Minh Thai Với Điện Thoại Đen"
+    },
+    {
+      "num": 1031,
+      "title": "Tiểu Bố, ta đã bắt được kẻ đó giúp ngươi rồi"
+    },
+    {
+      "num": 1032,
+      "title": "Thế giới mất trí nhớ xám trắng"
+    },
+    {
+      "num": 1033,
+      "title": "Cuộc trò chuyện đầu tiên giữa hắn và nó"
+    },
+    {
+      "num": 1034,
+      "title": "Cái bóng tự chơi một mình"
+    },
+    {
+      "num": 1035,
+      "title": "Đứa trẻ hư"
+    },
+    {
+      "num": 1036,
+      "title": "Bắt đầu từ cuộc gặp gỡ"
+    },
+    {
+      "num": 1037,
+      "title": "Đứa trẻ được minh thai lựa chọn"
+    },
+    {
+      "num": 1038,
+      "title": "Trong lòng cậu ta có một con quỷ dữ"
+    },
+    {
+      "num": 1039,
+      "title": "Giáo viên mới đến tên là Trương Nhã"
+    },
+    {
+      "num": 1040,
+      "title": "Cậu thật sự coi tôi là trẻ con đấy à?"
+    },
+    {
+      "num": 1041,
+      "title": "Đây có lẽ chính là hạnh phúc (Chương 1)"
+    },
+    {
+      "num": 1042,
+      "title": "Tại sao không về nhà? (Chương thứ hai)"
+    },
+    {
+      "num": 1043,
+      "title": "Những người thân của tôi (Chương thứ ba, hôm nay vẫn còn)"
+    },
+    {
+      "num": 1044,
+      "title": "Trong ba lô của cậu đựng thứ gì vậy? (Bốn chương)"
+    },
+    {
+      "num": 1045,
+      "title": "Ta biết phải kể với ai đây (Năm chương, đừng hỏi)"
+    },
+    {
+      "num": 1046,
+      "title": "Bến xe của hai người (Sáu chương liên tiếp)"
+    },
+    {
+      "num": 1047,
+      "title": "Một việc tôi vẫn luôn muốn làm (4000)"
+    },
+    {
+      "num": 1048,
+      "title": "Tai ương như một bàn tay vô hình (4000)"
+    },
+    {
+      "num": 1049,
+      "title": "Nàng có người luôn kề cận bên mình, còn ta chỉ có bóng tối"
+    },
+    {
+      "num": 1050,
+      "title": "Khoảng cách giữa sự sống và cái chết (4600)"
+    },
+    {
+      "num": 1051,
+      "title": "Tình yêu bị Minh Thai tước đoạt (5200)"
+    },
+    {
+      "num": 1052,
+      "title": "Hồng Y Trương Nhã (4600)"
+    },
+    {
+      "num": 1053,
+      "title": "Đứa trẻ thứ bảy (4000)"
+    },
+    {
+      "num": 1054,
+      "title": "Mèo (4000)"
+    },
+    {
+      "num": 1055,
+      "title": "Đêm Vĩnh Hằng"
+    },
+    {
+      "num": 1056,
+      "title": "Tôi trong bóng tối (4000)"
+    },
+    {
+      "num": 1057,
+      "title": "Đối đầu với kẻ không rõ mặt (4000)"
+    },
+    {
+      "num": 1058,
+      "title": "Tiếng mèo kêu chói tai (4000)"
+    },
+    {
+      "num": 1059,
+      "title": "Nỗi sợ vật sắc nhọn (4000)"
+    },
+    {
+      "num": 1060,
+      "title": "Quý Cô Váy Dài, Ông Chú Gỗ Và Cô Hồng（"
+    },
+    {
+      "num": 1061,
+      "title": "Hai người giúp đỡ (4000)"
+    },
+    {
+      "num": 1062,
+      "title": "Người mù xách đèn (4000)"
+    },
+    {
+      "num": 1063,
+      "title": "Câu chuyện về ánh sáng (4000)"
+    },
+    {
+      "num": 1064,
+      "title": "Đối Mặt Với Nỗi Sợ (4000)"
+    },
+    {
+      "num": 1065,
+      "title": "Thoát khỏi thứ Hai! (4000)"
+    },
+    {
+      "num": 1066,
+      "title": "Mở mắt ra! (4000)"
+    },
+    {
+      "num": 1067,
+      "title": "Đến lượt tôi rồi (4000)"
+    },
+    {
+      "num": 1068,
+      "title": "Mơ thấy Trần Ca (4000)"
+    },
+    {
+      "num": 1069,
+      "title": "Tôi, Trần Ca, lại trở về rồi (4000)"
+    },
+    {
+      "num": 1070,
+      "title": "Quan tài chôn vùi quá khứ (4000)"
+    },
+    {
+      "num": 1071,
+      "title": "Đứa trẻ thứ chín (4000)"
+    },
+    {
+      "num": 1072,
+      "title": "Bí mật biến mất trong phần giới thiệu (4000)"
+    },
+    {
+      "num": 1073,
+      "title": "Khu dân cư ác mộng (4000)"
+    },
+    {
+      "num": 1074,
+      "title": "Đêm cuối cùng (4000)"
+    },
+    {
+      "num": 1075,
+      "title": "Tờ thông báo (4000)"
+    },
+    {
+      "num": 1076,
+      "title": "Tòa nhà ma (4000)"
+    },
+    {
+      "num": 1077,
+      "title": "Người hàng xóm kỳ lạ (4000)"
+    },
+    {
+      "num": 1078,
+      "title": "Mỗi căn phòng đều ẩn giấu bí mật (4000"
+    },
+    {
+      "num": 1079,
+      "title": "Căn phòng bốc mùi kinh khủng nhất (4000)"
+    },
+    {
+      "num": 1080,
+      "title": "Hung thủ là ai? (4000)"
+    },
+    {
+      "num": 1081,
+      "title": "Ác và cực ác"
+    },
+    {
+      "num": 1082,
+      "title": "Người tốt thì không được phép gây sóng gió sao?（"
+    },
+    {
+      "num": 1083,
+      "title": "Ngươi đang sợ điều gì sao? (4000)"
+    },
+    {
+      "num": 1084,
+      "title": "Tự giết lẫn nhau（4000）"
+    },
+    {
+      "num": 1085,
+      "title": "Tiếp theo sẽ đến lượt ai đây? (4000)"
+    },
+    {
+      "num": 1086,
+      "title": "Sương Đen (4700)"
+    },
+    {
+      "num": 1087,
+      "title": "Hòn đảo cô độc của nhân tính (5000)"
+    },
+    {
+      "num": 1088,
+      "title": "Những bệnh nhân từng được tôi chữa trị đều rất kính trọng tôi"
+    },
+    {
+      "num": 1089,
+      "title": "Trông có giống một biển đen không? (4000)"
+    },
+    {
+      "num": 1090,
+      "title": "Cơm trắng, đũa, người giấy, nến đỏ (40"
+    },
+    {
+      "num": 1091,
+      "title": "Tòa Nhà Nghĩa Địa (4000)"
+    },
+    {
+      "num": 1092,
+      "title": "Xuất hiện hết lần này đến lần khác (4000)"
+    },
+    {
+      "num": 1093,
+      "title": "Tại sao lại khóc? (4000)"
+    },
+    {
+      "num": 1094,
+      "title": "Không hạnh phúc cũng là một căn bệnh (4000)"
+    },
+    {
+      "num": 1095,
+      "title": "Bệnh nhân số 0004 (4000)"
+    },
+    {
+      "num": 1096,
+      "title": "Mèo của tôi đâu rồi?! (4000)"
+    },
+    {
+      "num": 1097,
+      "title": "Ký ức về bệnh viện (4000)"
+    },
+    {
+      "num": 1098,
+      "title": "Năng lực đặc biệt (4000)"
+    },
+    {
+      "num": 1099,
+      "title": "Con quái vật gánh chịu mọi oán niệm (4000)"
+    },
+    {
+      "num": 1100,
+      "title": "Mục đích thật sự của điện thoại đen? (4000"
+    },
+    {
+      "num": 1101,
+      "title": "Thế giới đỏ và đen (4000)"
+    },
+    {
+      "num": 1102,
+      "title": "Nhân viên đầu tiên tỉnh lại (4000)"
+    },
+    {
+      "num": 1103,
+      "title": "Trong bóng của tôi đã có người khác rồi (ngồi bên giường ， Trần Ca tựa nghiêng vào tường ， một tay thò vào ba lô ， ngẩng đầu nhìn con quái vật trên trần nhà。"
+    },
+    {
+      "num": 1104,
+      "title": "Ta và những nhân viên của ta"
+    },
+    {
+      "num": 1105,
+      "title": "Giết chết quá khứ (5000)"
+    },
+    {
+      "num": 1106,
+      "title": "Nàng giẫm lên một tòa thành nhuốm máu (4000)"
+    },
+    {
+      "num": 1107,
+      "title": "Chỉ còn thiếu một chút nữa thôi"
+    },
+    {
+      "num": 1108,
+      "title": "Hắn có tên, hắn tên là Hướng Noãn"
+    },
+    {
+      "num": 1109,
+      "title": "Lựa chọn cuối cùng"
+    },
+    {
+      "num": 1110,
+      "title": "Thế giới sau cánh cửa này, vốn dĩ không có cô (40)"
+    },
+    {
+      "num": 1111,
+      "title": "Hung thần nuốt chửng hung thần (4000)"
+    },
+    {
+      "num": 1112,
+      "title": "Tổng kết phần thưởng nhiệm vụ (4000)"
+    },
+    {
+      "num": 1113,
+      "title": "Hồng Y ở bên ngoài, nhất định phải bảo vệ bản thân thật tốt"
+    },
+    {
+      "num": 1114,
+      "title": "Ngươi đang nói chuyện với ai vậy? (4000)"
+    },
+    {
+      "num": 1115,
+      "title": "Cô ấy chính là nữ chính của bộ phim này! (40"
+    },
+    {
+      "num": 1116,
+      "title": "Cuộc sống thường ngày “ấm áp hòa thuận” (4000)"
+    },
+    {
+      "num": 1117,
+      "title": "Vì sao phim hài của anh lại phá kỷ lục phim kinh dị?"
+    },
+    {
+      "num": 1118,
+      "title": "Các người chắc chắn muốn khiêu chiến cảnh khó nhất sao?"
+    },
+    {
+      "num": 1119,
+      "title": "Người như ta trước nay chẳng bao giờ tin vào tà ma (4000)"
+    },
+    {
+      "num": 1120,
+      "title": "Suy đoán đảo lộn mọi nhận thức của tôi (4000"
+    },
+    {
+      "num": 1121,
+      "title": "Thị Trấn Không Lời (4000)"
+    },
+    {
+      "num": 1122,
+      "title": "Tôi thật sự không cố ý đâu! (4000)"
+    },
+    {
+      "num": 1123,
+      "title": "Độ khó trò chơi không ngừng tăng vọt (4000)"
+    },
+    {
+      "num": 1124,
+      "title": "Còn cách bao xa nữa thì toàn bộ thành viên sẽ mất kiểm soát? (4000 chữ)"
+    },
+    {
+      "num": 1125,
+      "title": "Trại trẻ mồ côi màu trắng (4000)"
+    },
+    {
+      "num": 1126,
+      "title": "Đừng trách anh em không làm người (4000)"
+    },
+    {
+      "num": 1127,
+      "title": "Ngươi có một sân khấu rộng lớn hơn (4000)"
+    },
+    {
+      "num": 1128,
+      "title": "Hung ác tột độ, khí thế ngông cuồng (40"
+    },
+    {
+      "num": 1129,
+      "title": "Sự ra đời của một diễn viên (4000)"
+    },
+    {
+      "num": 1130,
+      "title": "Trò chơi nhỏ trong bóng tối (4000)"
+    },
+    {
+      "num": 1131,
+      "title": "Đối mặt (4000)"
+    },
+    {
+      "num": 1132,
+      "title": "Mau làm tôi ngất đi, tôi xin cậu đấy! (4000 chữ)"
+    },
+    {
+      "num": 1133,
+      "title": "Có những người bạn, định sẵn chỉ có thể sống trong ký ức"
+    },
+    {
+      "num": 1134,
+      "title": "Kết duyên, Học viện Pháp y Hàm Giang"
+    },
+    {
+      "num": 1135,
+      "title": "Gừng càng già càng cay (5200)"
+    },
+    {
+      "num": 1136,
+      "title": "Trong thoáng chốc, tôi ngỡ như đã nhìn thấy người thầy năm xưa"
+    },
+    {
+      "num": 1137,
+      "title": "Chi nhánh ở thành phố Tân Hải"
+    },
+    {
+      "num": 1138,
+      "title": "Ba mươi lượt quay liên tiếp, món quà dành cho các nhân viên"
+    },
+    {
+      "num": 1139,
+      "title": "Tôi hy vọng mỗi người trong các bạn đều có thể được hạnh phúc"
+    },
+    {
+      "num": 1140,
+      "title": "Mời anh nhìn vào mắt mười Hồng Y rồi hãy nói"
+    },
+    {
+      "num": 1141,
+      "title": "Chào mừng các bạn gia nhập"
+    },
+    {
+      "num": 1142,
+      "title": "Kẻ trốn khỏi bệnh viện bị nguyền rủa"
+    },
+    {
+      "num": 1143,
+      "title": "Tân Hải, ta đến đây!"
+    },
+    {
+      "num": 1144,
+      "title": "Người tốt?"
+    },
+    {
+      "num": 1145,
+      "title": "Ta đáng sợ, hay lời nguyền đáng sợ hơn?"
+    },
+    {
+      "num": 1146,
+      "title": "Góc nhìn của “nạn nhân”"
+    },
+    {
+      "num": 1147,
+      "title": "Từ hôm nay, chúng ta chính thức là bạn bè!"
+    },
+    {
+      "num": 1148,
+      "title": "Hai vị hung thần"
+    },
+    {
+      "num": 1149,
+      "title": "Người thẩm định quái đàm — Trần Ca"
+    },
+    {
+      "num": 1150,
+      "title": "Hồng y đỉnh cấp thức tỉnh"
+    },
+    {
+      "num": 1151,
+      "title": "Ngài Trần, một công dân vô tội"
+    },
+    {
+      "num": 1152,
+      "title": "Người chết mang tên Trần Ca từ hai mươi năm trước"
+    },
+    {
+      "num": 1153,
+      "title": "Chẳng lẽ đây chính là sự thật?"
+    },
+    {
+      "num": 1154,
+      "title": "Đến giờ ăn tối rồi"
+    },
+    {
+      "num": 1155,
+      "title": "Ta đã bắt cóc con trai của hung thần"
+    },
+    {
+      "num": 1156,
+      "title": "Nhiệm vụ hằng ngày cấp ác mộng cuối cùng"
+    },
+    {
+      "num": 1157,
+      "title": "Xin anh nhất định phải tìm thấy tôi"
+    },
+    {
+      "num": 1158,
+      "title": "Thành phố máu không ngừng mở rộng"
+    },
+    {
+      "num": 1159,
+      "title": "Bạn là người bạn thứ bảy của tôi"
+    },
+    {
+      "num": 1160,
+      "title": "Nhiệm vụ thử luyện bốn sao: Bệnh viện bị nguyền rủa!"
+    },
+    {
+      "num": 1161,
+      "title": "Khi nhìn thấy bóng tối, tôi lập tức bỏ đi"
+    },
+    {
+      "num": 1162,
+      "title": "Tôi vẫn là tôi sao?"
+    },
+    {
+      "num": 1163,
+      "title": "Hiện thực tàn khốc?"
+    },
+    {
+      "num": 1164,
+      "title": "Thế giới bệnh hoạn?"
+    },
+    {
+      "num": 1165,
+      "title": "Chìa khóa của khả năng tự nhận thức"
+    },
+    {
+      "num": 1166,
+      "title": "Một con mèo to quá!"
+    },
+    {
+      "num": 1167,
+      "title": "Tôi cần thêm kích thích"
+    },
+    {
+      "num": 1168,
+      "title": "Thân phận bị đánh tráo"
+    },
+    {
+      "num": 1169,
+      "title": "Nghịch lý của thế giới"
+    },
+    {
+      "num": 1170,
+      "title": "Ý nghĩa sự tồn tại của Tả Hàn (Cảm ơn bạn đã thúc chương)"
+    },
+    {
+      "num": 1171,
+      "title": "Sự ăn ý giữa những người cùng phòng bệnh"
+    },
+    {
+      "num": 1172,
+      "title": "Bọn họ đều là Trương Văn Vũ"
+    },
+    {
+      "num": 1173,
+      "title": "Bác sĩ Phương"
+    },
+    {
+      "num": 1174,
+      "title": "Bác sĩ trực đêm mới đến họ Tôn"
+    },
+    {
+      "num": 1175,
+      "title": "Trò chơi nguyền rủa"
+    },
+    {
+      "num": 1176,
+      "title": "Quá trình điều trị mất kiểm soát"
+    },
+    {
+      "num": 1177,
+      "title": "Mê cung trong não bộ"
+    },
+    {
+      "num": 1178,
+      "title": "Bệnh viện bị nguyền rủa"
+    },
+    {
+      "num": 1179,
+      "title": "Trong chiếc bình chứa trái tim của ai"
+    },
+    {
+      "num": 1180,
+      "title": "Kẻ điên dùng quái đàm để chống lại lời nguyền"
+    },
+    {
+      "num": 1181,
+      "title": "Cách Trần Ca xuất viện"
+    },
+    {
+      "num": 1182,
+      "title": "Tất cả đều nằm trong kế hoạch của ông sao? Bác sĩ Tôn"
+    },
+    {
+      "num": 1183,
+      "title": "Giết chết quá khứ, đón lấy cuộc đời mới?"
+    },
+    {
+      "num": 1184,
+      "title": "Khi tôi có được tất cả những điều tốt đẹp (Thượng)"
+    },
+    {
+      "num": 1185,
+      "title": "Khi tôi có được tất cả những điều tốt đẹp (Trung)"
+    },
+    {
+      "num": 1186,
+      "title": "Khi ta có được tất cả những điều tốt đẹp (Hạ)"
+    },
+    {
+      "num": 1187,
+      "title": "Bạn có sẵn lòng tự tay phá hủy giấc mơ của chính mình không?"
+    },
+    {
+      "num": 1188,
+      "title": "Đưa ra quyết định"
+    },
+    {
+      "num": 1189,
+      "title": "Trở Lại Điểm Khởi Đầu"
+    },
+    {
+      "num": 1190,
+      "title": "Độc Nhãn, Cô Gái Nguyền Rủa, Huyết Hồng"
+    },
+    {
+      "num": 1191,
+      "title": "Tai ương, sụp đổ, cuộc giao dịch nguy hiểm"
+    },
+    {
+      "num": 1192,
+      "title": "Bệnh nhân số hai"
+    },
+    {
+      "num": 1193,
+      "title": "Sự phán đoán sai lầm của Bệnh viện Nguyền Rủa"
+    },
+    {
+      "num": 1194,
+      "title": "Hãy moi trái tim tôi ra"
+    },
+    {
+      "num": 1195,
+      "title": "Lần này, tôi sẽ làm cái bóng của cô ấy（300 vạn chữ ）"
+    },
+    {
+      "num": 1196,
+      "title": "Chương 1194"
+    },
+    {
+      "num": 1197,
+      "title": "Ta tên là Trần Ca"
+    },
+    {
+      "num": 1198,
+      "title": "Con của các người đến tìm các người rồi"
+    },
+    {
+      "num": 1199,
+      "title": "Bác sĩ Cao!"
+    },
+    {
+      "num": 1200,
+      "title": "Hãy để tôi vẽ cho anh một bức tranh"
+    },
+    {
+      "num": 1201,
+      "title": "Cuối cùng tôi cũng tìm được mọi người rồi"
+    },
+    {
+      "num": 1202,
+      "title": "Người nhà và “người nhà”"
+    },
+    {
+      "num": 1203,
+      "title": "Ta sẽ khiến tất cả những đôi mắt đã quen nhìn bóng tối đều nhìn thấy ánh sáng"
+    },
+    {
+      "num": 1204,
+      "title": "Tương lai trong chín giây"
+    },
+    {
+      "num": 1205,
+      "title": "Lời thề không bao giờ rời xa nhau"
+    },
+    {
+      "num": 1206,
+      "title": "Lấy Ca Đáp Lại"
+    },
+    {
+      "num": 1207,
+      "title": "Hạ màn"
+    },
+    {
+      "num": 1208,
+      "title": "Con Số Đặc Biệt"
+    },
+    {
+      "num": 1209,
+      "title": "Thành phố ác mộng"
+    },
+    {
+      "num": 1210,
+      "title": "Tâm nguyện duy nhất"
+    },
+    {
+      "num": 1211,
+      "title": "Bên ngoài cánh cửa chính là nhân gian"
+    },
+    {
+      "num": 1212,
+      "title": "Chuyện con dâu là hung thần"
+    },
+    {
+      "num": 1213,
+      "title": "Ta Có Một Nhà Ma (Đại Kết Cục)"
+    },
+    {
+      "num": 1214,
+      "title": "Ngoại truyện – Giọng nói của anh"
+    }
+  ],
+  "slug": "ta_co_mot_toa_khung_bo_oc",
+  "title": "Ta Có Một Tòa Nhà Ma",
+  "synopsis": "Trần Ca nghỉ việc để tiếp quản nhà kinh dị do cha mẹ mất tích để lại, nhưng nơi này sắp phải đóng cửa vì vắng khách và nhân viên lần lượt nghỉ việc. Một chiếc điện thoại đen bí ẩn xuất hiện, liên tục giao cho anh những nhiệm vụ rùng rợn liên quan đến các vụ án và linh hồn oán hận. Từ đó, nhà ma bình thường dần biến thành nơi tụ tập của những điều kỳ dị thật sự, còn Trần Ca phải đối mặt với nỗi sợ hãi để cứu lấy cơ nghiệp của gia đình và tìm ra sự thật về cha mẹ.",
+  "author": "Ta Hội Tu Không Điều",
+  "coverColor": "#3a3a46"
+}

@@ -1,0 +1,4306 @@
+{
+  "totalChapters": 1074,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Ván Cờ"
+    },
+    {
+      "num": 2,
+      "title": "Giày vò tinh thần"
+    },
+    {
+      "num": 3,
+      "title": "Vạn vật đua nở"
+    },
+    {
+      "num": 4,
+      "title": "Chẳng lẽ mình xuyên không rồi?"
+    },
+    {
+      "num": 5,
+      "title": "Bất thường"
+    },
+    {
+      "num": 6,
+      "title": "Đừng đi theo hắn!"
+    },
+    {
+      "num": 7,
+      "title": "Nửa mù"
+    },
+    {
+      "num": 8,
+      "title": "Làm trành cho hổ"
+    },
+    {
+      "num": 9,
+      "title": "Nước giếng không phạm nước sông"
+    },
+    {
+      "num": 10,
+      "title": "Cuối cùng cũng không bị dọa chết"
+    },
+    {
+      "num": 11,
+      "title": "Chưa từng văng tục, nhưng lần này không nhịn nổi"
+    },
+    {
+      "num": 12,
+      "title": "Cáo đỏ"
+    },
+    {
+      "num": 13,
+      "title": "Thiếu hiệp, thiếu hiệp"
+    },
+    {
+      "num": 14,
+      "title": "Không khuyên nổi"
+    },
+    {
+      "num": 15,
+      "title": "Khoảng cách giữa người phàm và yêu vật"
+    },
+    {
+      "num": 16,
+      "title": "Kỳ nhân Kế tiên sinh"
+    },
+    {
+      "num": 17,
+      "title": "Lời hẹn nghĩa hiệp"
+    },
+    {
+      "num": 18,
+      "title": "Kế Duyên đau đầu"
+    },
+    {
+      "num": 19,
+      "title": "Chân thực mà mơ hồ"
+    },
+    {
+      "num": 20,
+      "title": "Ngôi nhà nhỏ xinh xắn"
+    },
+    {
+      "num": 21,
+      "title": "Cầm quân cờ trong tay, dẫn khí xanh vào trong"
+    },
+    {
+      "num": 22,
+      "title": "Âm sai dương thác"
+    },
+    {
+      "num": 23,
+      "title": "Cũng phải sắm một bộ tương tự mới được"
+    },
+    {
+      "num": 24,
+      "title": "Cư dân mới của Cư An Tiểu Các"
+    },
+    {
+      "num": 25,
+      "title": "Ta đệt, sao mình xui xẻo thế này!"
+    },
+    {
+      "num": 26,
+      "title": "Trốn tránh chỉ có đường chết"
+    },
+    {
+      "num": 27,
+      "title": "Trận thế thật lớn"
+    },
+    {
+      "num": 28,
+      "title": "Kích thích quá mức"
+    },
+    {
+      "num": 29,
+      "title": "Cậu bé Doãn Thanh"
+    },
+    {
+      "num": 30,
+      "title": "Thành hoàng đại nhân cho mời"
+    },
+    {
+      "num": 31,
+      "title": "Lão Thành Hoàng"
+    },
+    {
+      "num": 32,
+      "title": "Ngọn ngành sự việc"
+    },
+    {
+      "num": 33,
+      "title": "Trong mơ thoáng chốc, chẳng hay biết!"
+    },
+    {
+      "num": 34,
+      "title": "Hình như... hình như..."
+    },
+    {
+      "num": 35,
+      "title": "Quân cờ đen"
+    },
+    {
+      "num": 36,
+      "title": "Thiên địa hóa sinh"
+    },
+    {
+      "num": 37,
+      "title": "Chưa học đạo pháp, cứ luyện võ trước"
+    },
+    {
+      "num": 38,
+      "title": "Coi trọng đức hạnh và tài học"
+    },
+    {
+      "num": 39,
+      "title": "Sắp thành hình thành thế"
+    },
+    {
+      "num": 40,
+      "title": "Món quà không hề tầm thường"
+    },
+    {
+      "num": 41,
+      "title": "Chuyện lạ đầu phố"
+    },
+    {
+      "num": 42,
+      "title": "Cứu hồ ly đỏ, chợt thấy rồng bay"
+    },
+    {
+      "num": 43,
+      "title": "Chuyện phiếm thú vị trong huyện"
+    },
+    {
+      "num": 44,
+      "title": "Rồng lượn đưa hoa"
+    },
+    {
+      "num": 45,
+      "title": "Cáo hoang nhớ quê"
+    },
+    {
+      "num": 46,
+      "title": "Quân cờ thứ hai"
+    },
+    {
+      "num": 47,
+      "title": "Giang hồ hiểm ác"
+    },
+    {
+      "num": 48,
+      "title": "Mờ mịt tìm kiếm"
+    },
+    {
+      "num": 49,
+      "title": "Đàn ông đến chết vẫn mãi là thiếu niên nổi loạn"
+    },
+    {
+      "num": 50,
+      "title": "Không hổ danh kẻ cuồng ngạo"
+    },
+    {
+      "num": 51,
+      "title": "Tìm đến tận nơi"
+    },
+    {
+      "num": 52,
+      "title": "Một lời nói toạc thiên cơ"
+    },
+    {
+      "num": 53,
+      "title": "Gió thu chợt đến trong một đêm"
+    },
+    {
+      "num": 54,
+      "title": "Chỉ có một mình huynh Doãn mà thôi"
+    },
+    {
+      "num": 55,
+      "title": "Chuyện lạ khiến người ta bật cười?"
+    },
+    {
+      "num": 56,
+      "title": "Nghỉ chân qua đêm ở một ngôi làng nhỏ"
+    },
+    {
+      "num": 57,
+      "title": "Kế Duyên Có Chút Hoảng Hốt"
+    },
+    {
+      "num": 58,
+      "title": "Đại Xà Làm Ác"
+    },
+    {
+      "num": 59,
+      "title": "Như lửa như rồng"
+    },
+    {
+      "num": 60,
+      "title": "Đền tội"
+    },
+    {
+      "num": 61,
+      "title": "Lặng lẽ chờ đợi trong rừng"
+    },
+    {
+      "num": 62,
+      "title": "Tạp Thư Thiên Lục"
+    },
+    {
+      "num": 63,
+      "title": "Duyên phận, một chữ ấy thật diệu kỳ"
+    },
+    {
+      "num": 64,
+      "title": "Bình sách luận đạo"
+    },
+    {
+      "num": 65,
+      "title": "Tiên phủ có rượu ngon, nhân gian có hoa điêu, uống thứ nào cũng say"
+    },
+    {
+      "num": 66,
+      "title": "Thèm đến chết mất thôi!"
+    },
+    {
+      "num": 67,
+      "title": "Đoán mò"
+    },
+    {
+      "num": 68,
+      "title": "Một quẻ mất nửa mạng"
+    },
+    {
+      "num": 69,
+      "title": "Chứng bệnh lạ ở đôi mắt"
+    },
+    {
+      "num": 70,
+      "title": "Thật hiếm có biết bao"
+    },
+    {
+      "num": 71,
+      "title": "Sự khéo léo vô tình"
+    },
+    {
+      "num": 72,
+      "title": "Có thứ khiến ngươi phải ngưỡng mộ"
+    },
+    {
+      "num": 73,
+      "title": "Quân cờ lén hút đan"
+    },
+    {
+      "num": 74,
+      "title": "Khí tượng muôn vẻ"
+    },
+    {
+      "num": 75,
+      "title": "Nửa bầu rượu gạo gửi giữa lòng sông"
+    },
+    {
+      "num": 76,
+      "title": "Hai bên cùng thành cảnh"
+    },
+    {
+      "num": 77,
+      "title": "Uống không nổi"
+    },
+    {
+      "num": 78,
+      "title": "Cầu Rùa Cũng Là Cầu Người"
+    },
+    {
+      "num": 79,
+      "title": "Chỉ đành chịu vậy"
+    },
+    {
+      "num": 80,
+      "title": "Có hợp hay không, đương nhiên là hợp"
+    },
+    {
+      "num": 81,
+      "title": "Muốn bán thì có người muốn mua"
+    },
+    {
+      "num": 82,
+      "title": "Chuồn thôi, chuồn thôi!"
+    },
+    {
+      "num": 83,
+      "title": "Mong cầu chẳng được"
+    },
+    {
+      "num": 84,
+      "title": "Bất chợt thấy sát khí"
+    },
+    {
+      "num": 85,
+      "title": "Ngươi tưởng ta chết rồi chắc?"
+    },
+    {
+      "num": 86,
+      "title": "Lại thấy quân đen"
+    },
+    {
+      "num": 87,
+      "title": "Hạo Nhiên Hạo Nhiên"
+    },
+    {
+      "num": 88,
+      "title": "Thật sự thần kỳ đến vậy sao?"
+    },
+    {
+      "num": 89,
+      "title": "Khách giữa khói mây"
+    },
+    {
+      "num": 90,
+      "title": "Di vật của Tả Ly"
+    },
+    {
+      "num": 91,
+      "title": "Niềm vui ngập tràn"
+    },
+    {
+      "num": 92,
+      "title": "Quyển Sách Giấy Vàng"
+    },
+    {
+      "num": 93,
+      "title": "Rốt cuộc vì sao lại sinh con"
+    },
+    {
+      "num": 94,
+      "title": "Chân Hỏa Và Sắc Lệnh"
+    },
+    {
+      "num": 95,
+      "title": "Được thì là may, mất đi cũng là số mệnh"
+    },
+    {
+      "num": 96,
+      "title": "Chính không áp được tà"
+    },
+    {
+      "num": 97,
+      "title": "Manh mối chuyện xưa"
+    },
+    {
+      "num": 98,
+      "title": "Kiếm Tiên"
+    },
+    {
+      "num": 99,
+      "title": "Hai lựa chọn"
+    },
+    {
+      "num": 100,
+      "title": "Khí phách sắc bén của nhà họ Tả"
+    },
+    {
+      "num": 101,
+      "title": "Chỗ dựa của thế cờ"
+    },
+    {
+      "num": 102,
+      "title": "Khó có dịp phán quan nổi hứng trẻ con"
+    },
+    {
+      "num": 103,
+      "title": "Ta không trả tiền đâu"
+    },
+    {
+      "num": 104,
+      "title": "Một lần nhìn thấu thiên cơ"
+    },
+    {
+      "num": 105,
+      "title": "Người diễn giải thế cờ"
+    },
+    {
+      "num": 106,
+      "title": "Một chén say nơi tiểu các, đêm nay chẳng muốn về"
+    },
+    {
+      "num": 107,
+      "title": "Một ván cờ diễn ra trong mộng, chớp mắt đã ba năm"
+    },
+    {
+      "num": 108,
+      "title": "Âm Dương Trong Đạo Cờ"
+    },
+    {
+      "num": 109,
+      "title": "Món hàng kỳ lạ"
+    },
+    {
+      "num": 110,
+      "title": "Biết đủ thường vui"
+    },
+    {
+      "num": 111,
+      "title": "Hồng phu nhân"
+    },
+    {
+      "num": 112,
+      "title": "Động đến bạn bè của Kế mỗ?"
+    },
+    {
+      "num": 113,
+      "title": "Vụ án kỳ lạ"
+    },
+    {
+      "num": 114,
+      "title": "Sắc lệnh “Trảm yêu”"
+    },
+    {
+      "num": 115,
+      "title": "Tiên kiếm lơ lửng giữa không trung, gió đen run rẩy"
+    },
+    {
+      "num": 116,
+      "title": "Kiếm có linh, giúp quỷ thần"
+    },
+    {
+      "num": 117,
+      "title": "Giấc mộng nơi âm ty"
+    },
+    {
+      "num": 118,
+      "title": "Gặp chuyện rồi"
+    },
+    {
+      "num": 119,
+      "title": "Đêm mưa trên núi Chuối"
+    },
+    {
+      "num": 120,
+      "title": "Trong miếu gặp lại, quả nhiên là tiên"
+    },
+    {
+      "num": 121,
+      "title": "Câu Thần và định thân pháp (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 122,
+      "title": "Chẳng qua chỉ là ma khí mà thôi (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 123,
+      "title": "Ông lão câu cá (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 124,
+      "title": "Hai bên đều không tìm thấy nhau"
+    },
+    {
+      "num": 125,
+      "title": "Thuyền đâu? (Cầu nguyệt phiếu, chương thứ năm!)"
+    },
+    {
+      "num": 126,
+      "title": "Chú Kế?"
+    },
+    {
+      "num": 127,
+      "title": "Tiệc mừng thọ của chân long"
+    },
+    {
+      "num": 128,
+      "title": "Món quà mừng thọ này hơi nặng rồi"
+    },
+    {
+      "num": 129,
+      "title": "Đến lúc tự khắc có người dâng hương"
+    },
+    {
+      "num": 130,
+      "title": "Một quân cờ thực thụ"
+    },
+    {
+      "num": 131,
+      "title": "Chuyện phiếm trên lâu thuyền"
+    },
+    {
+      "num": 132,
+      "title": "Khách đến"
+    },
+    {
+      "num": 133,
+      "title": "Gặp lại bạn cũ"
+    },
+    {
+      "num": 134,
+      "title": "Tử Vi sáng tỏ"
+    },
+    {
+      "num": 135,
+      "title": "Chuyện lạ ở nhà họ Chu"
+    },
+    {
+      "num": 136,
+      "title": "Mối tình hiếm thấy giữa người và yêu"
+    },
+    {
+      "num": 137,
+      "title": "Bản lĩnh cũng nhỉnh hơn một chút"
+    },
+    {
+      "num": 138,
+      "title": "Chỉ nguyện làm uyên ương, chẳng cầu thành tiên"
+    },
+    {
+      "num": 139,
+      "title": "Tráo mận đổi đào"
+    },
+    {
+      "num": 140,
+      "title": "Phép không thể vượt, nhưng vẫn có thể xét tình"
+    },
+    {
+      "num": 141,
+      "title": "Nhà họ Ngụy đón thêm thành viên"
+    },
+    {
+      "num": 142,
+      "title": "Có người vẻ vang, có người buồn tủi"
+    },
+    {
+      "num": 143,
+      "title": "Hổ Mặt Cười"
+    },
+    {
+      "num": 144,
+      "title": "Đại hiệp một tay"
+    },
+    {
+      "num": 145,
+      "title": "Đứa con xuất hiện chẳng hiểu vì sao"
+    },
+    {
+      "num": 146,
+      "title": "Tụ họp đông đủ"
+    },
+    {
+      "num": 147,
+      "title": "Tiệc nhà vương gia"
+    },
+    {
+      "num": 148,
+      "title": "Vị khách bất ngờ"
+    },
+    {
+      "num": 149,
+      "title": "Điềm lành"
+    },
+    {
+      "num": 150,
+      "title": "Nghĩ gì thế"
+    },
+    {
+      "num": 151,
+      "title": "Người kể chuyện truyền mộng"
+    },
+    {
+      "num": 152,
+      "title": "Vài chuyện bình thường"
+    },
+    {
+      "num": 153,
+      "title": "Một sớm vang danh"
+    },
+    {
+      "num": 154,
+      "title": "Thiên hạ đều hay"
+    },
+    {
+      "num": 155,
+      "title": "Gặp lại Thanh Tùng đạo nhân"
+    },
+    {
+      "num": 156,
+      "title": "Chứng nào tật nấy"
+    },
+    {
+      "num": 157,
+      "title": "Chỉ nếm thử thôi"
+    },
+    {
+      "num": 158,
+      "title": "Cứ quyết định ở đây đi"
+    },
+    {
+      "num": 159,
+      "title": "Một tờ giấy như thế này"
+    },
+    {
+      "num": 160,
+      "title": "Ở nhờ Vân Sơn"
+    },
+    {
+      "num": 161,
+      "title": "Cao nhân đạo trưởng"
+    },
+    {
+      "num": 162,
+      "title": "Tai họa do người gây ra chuyển thành biến cố khác"
+    },
+    {
+      "num": 163,
+      "title": "Sẽ không khoanh tay đứng nhìn"
+    },
+    {
+      "num": 164,
+      "title": "Thổ Địa trốn tránh"
+    },
+    {
+      "num": 165,
+      "title": "Kiêng dè lẫn nhau"
+    },
+    {
+      "num": 166,
+      "title": "Đại Trinh ẩn tiên"
+    },
+    {
+      "num": 167,
+      "title": "Thời khắc nguy hiểm nhất"
+    },
+    {
+      "num": 168,
+      "title": "Kết quả này đã tốt lắm rồi"
+    },
+    {
+      "num": 169,
+      "title": "Chuyện đã xong, ở lại Vân Sơn"
+    },
+    {
+      "num": 170,
+      "title": "Ngươi thiên vị!"
+    },
+    {
+      "num": 171,
+      "title": "Hồ ly tên là Hồ Vân"
+    },
+    {
+      "num": 172,
+      "title": "Lời hồ ly, tiếng hồ ly, đứa trẻ Ngụy Nguyên Sinh"
+    },
+    {
+      "num": 173,
+      "title": "Kế Duyên xuống núi"
+    },
+    {
+      "num": 174,
+      "title": "Khách quý của phủ họ Ngụy"
+    },
+    {
+      "num": 175,
+      "title": "Những mối quan hệ chằng chịt"
+    },
+    {
+      "num": 176,
+      "title": "Chuyện ở Ngọc Hoài"
+    },
+    {
+      "num": 177,
+      "title": "Mọi thứ vẫn như thuở ban đầu"
+    },
+    {
+      "num": 178,
+      "title": "Lời nói nhẹ nhàng, tình nghĩa sâu nặng"
+    },
+    {
+      "num": 179,
+      "title": "Tuân theo lời sư phụ"
+    },
+    {
+      "num": 180,
+      "title": "Lại đến tiết Mang Chủng"
+    },
+    {
+      "num": 181,
+      "title": "Cha con họ Ngụy vào núi Ngọc Hoài"
+    },
+    {
+      "num": 182,
+      "title": "Tiên Hạc Và Hạc Giấy"
+    },
+    {
+      "num": 183,
+      "title": "Hạc giấy"
+    },
+    {
+      "num": 184,
+      "title": "Chỉ mong được xem một lần"
+    },
+    {
+      "num": 185,
+      "title": "Người mang nỗi cảm thương trước đất trời"
+    },
+    {
+      "num": 186,
+      "title": "Cảm giác không thể nói thành lời"
+    },
+    {
+      "num": 187,
+      "title": "Tâm trạng đổi thay theo sự việc"
+    },
+    {
+      "num": 188,
+      "title": "Gặp lại Tần Tử Chu"
+    },
+    {
+      "num": 189,
+      "title": "Một con đường khác"
+    },
+    {
+      "num": 190,
+      "title": "Hai vị chính thần của hai con sông lớn cùng đến"
+    },
+    {
+      "num": 191,
+      "title": "Chuyển âm thành dương, biến hư thành thực"
+    },
+    {
+      "num": 192,
+      "title": "Phép nay, phép xưa"
+    },
+    {
+      "num": 193,
+      "title": "Trốn được mùng Một, không trốn được ngày Rằm"
+    },
+    {
+      "num": 194,
+      "title": "Canh cá ngân khiếu"
+    },
+    {
+      "num": 195,
+      "title": "Thật sự có Thủy Công sao? (Cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 196,
+      "title": "Cá ăn canh cá (Mặt dày xin vé tháng)"
+    },
+    {
+      "num": 197,
+      "title": "Nuôi dưỡng linh lung"
+    },
+    {
+      "num": 198,
+      "title": "Hóa ra là ngươi!"
+    },
+    {
+      "num": 199,
+      "title": "Sao có thể sống đến tận bây giờ"
+    },
+    {
+      "num": 200,
+      "title": "Tiên nhân chỉ lối"
+    },
+    {
+      "num": 201,
+      "title": "Khí chất trong sáng, chính trực"
+    },
+    {
+      "num": 202,
+      "title": "Chuyện cũ năm xưa"
+    },
+    {
+      "num": 203,
+      "title": "Chiếc bình rượu cũ"
+    },
+    {
+      "num": 204,
+      "title": "Thời vận xoay vần"
+    },
+    {
+      "num": 205,
+      "title": "Ý tưởng về chân hỏa"
+    },
+    {
+      "num": 206,
+      "title": "Chân hỏa hiện thân, tin từ phương xa gửi đến"
+    },
+    {
+      "num": 207,
+      "title": "Hiệp sĩ lâm vào cảnh khốn cùng"
+    },
+    {
+      "num": 208,
+      "title": "Cũng coi như đã coi trọng các ngươi rồi"
+    },
+    {
+      "num": 209,
+      "title": "Quả thật chạy nhanh thật"
+    },
+    {
+      "num": 210,
+      "title": "Thuật pháp giao phong"
+    },
+    {
+      "num": 211,
+      "title": "Thần thông trời ban"
+    },
+    {
+      "num": 212,
+      "title": "Hà tất phải khổ sở như vậy"
+    },
+    {
+      "num": 213,
+      "title": "Cuối cùng cũng có thể ngủ ngon một giấc"
+    },
+    {
+      "num": 214,
+      "title": "Khai hết mọi chuyện"
+    },
+    {
+      "num": 215,
+      "title": "Giấc Mộng Dài"
+    },
+    {
+      "num": 216,
+      "title": "Đêm mưa ở trạm dịch hoang"
+    },
+    {
+      "num": 217,
+      "title": "Một bức thư từ năm xưa"
+    },
+    {
+      "num": 218,
+      "title": "Bài ca đao pháp dân gian"
+    },
+    {
+      "num": 219,
+      "title": "Người còn hung dữ hơn yêu quái"
+    },
+    {
+      "num": 220,
+      "title": "Mổ ba cái"
+    },
+    {
+      "num": 221,
+      "title": "Bái Sơn"
+    },
+    {
+      "num": 222,
+      "title": "Chính sự dị dạng ở Uyển Châu"
+    },
+    {
+      "num": 223,
+      "title": "Đã chẳng còn là kẻ non nớt chốn quan trường"
+    },
+    {
+      "num": 224,
+      "title": "Rồng rơi xuống hồ Quảng Động"
+    },
+    {
+      "num": 225,
+      "title": "Khí đầm nước tuôn trào dữ dội"
+    },
+    {
+      "num": 226,
+      "title": "Trừ tà, trói yêu"
+    },
+    {
+      "num": 227,
+      "title": "Nước lũ dâng tràn"
+    },
+    {
+      "num": 228,
+      "title": "Long Quân nổi giận"
+    },
+    {
+      "num": 229,
+      "title": "Chết rồi vẫn có thể “đi nước”"
+    },
+    {
+      "num": 230,
+      "title": "Nơi rồng rơi xuống (Còn nợ 11/194)"
+    },
+    {
+      "num": 231,
+      "title": "Pháp hội không bình thường"
+    },
+    {
+      "num": 232,
+      "title": "Đây tuyệt đối không phải một người mù bình thường"
+    },
+    {
+      "num": 233,
+      "title": "Đúng là cao nhân tụ hội"
+    },
+    {
+      "num": 234,
+      "title": "Cười Sở Phủ hay cười “cao nhân”"
+    },
+    {
+      "num": 235,
+      "title": "Người thường trái lại an toàn"
+    },
+    {
+      "num": 236,
+      "title": "Ánh trăng và kiếm thư"
+    },
+    {
+      "num": 237,
+      "title": "Trăng dưới nước, cuối cùng cũng chỉ là hư không"
+    },
+    {
+      "num": 238,
+      "title": "Pháp hội khai màn"
+    },
+    {
+      "num": 239,
+      "title": "Dùng thế áp đảo “người”"
+    },
+    {
+      "num": 240,
+      "title": "Tất cả đều biến mất"
+    },
+    {
+      "num": 241,
+      "title": "Người hưởng trọn vinh hoa phú quý chốn nhân gian"
+    },
+    {
+      "num": 242,
+      "title": "Duyên đã tận"
+    },
+    {
+      "num": 243,
+      "title": "Ngẩn ngơ hụt hẫng"
+    },
+    {
+      "num": 244,
+      "title": "Quả thật không đáng"
+    },
+    {
+      "num": 245,
+      "title": "Nợ một món ân tình"
+    },
+    {
+      "num": 246,
+      "title": "Chuyện ở Vân Châu nổi lên"
+    },
+    {
+      "num": 247,
+      "title": "Thám tử đầu trọc"
+    },
+    {
+      "num": 248,
+      "title": "Tơ máu"
+    },
+    {
+      "num": 249,
+      "title": "Lột xác đổi đời"
+    },
+    {
+      "num": 250,
+      "title": "Trong tay áo chứa cả càn khôn, trong bầu có tháng ngày dài"
+    },
+    {
+      "num": 251,
+      "title": "Ngoan ngoãn ở lại đi"
+    },
+    {
+      "num": 252,
+      "title": "Mười năm mưa khói giang hồ"
+    },
+    {
+      "num": 253,
+      "title": "Cầu được vào U Minh"
+    },
+    {
+      "num": 254,
+      "title": "Chỉ là một giấc mộng làm thay đổi tất cả mà thôi"
+    },
+    {
+      "num": 255,
+      "title": "Động tĩnh sau những ngày tháng bình lặng"
+    },
+    {
+      "num": 256,
+      "title": "Người kể chuyện"
+    },
+    {
+      "num": 257,
+      "title": "Nữ thần áo trắng (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 258,
+      "title": "Vẫn phải căn cứ vào sự thật"
+    },
+    {
+      "num": 259,
+      "title": "Một nhành Hồng Tú"
+    },
+    {
+      "num": 260,
+      "title": "Không hề đơn giản"
+    },
+    {
+      "num": 261,
+      "title": "Rốt cuộc là ai"
+    },
+    {
+      "num": 262,
+      "title": "Địa vị cứ thế mà được nâng lên"
+    },
+    {
+      "num": 263,
+      "title": "Hồ Ly Mê Kiếm"
+    },
+    {
+      "num": 264,
+      "title": "Pháp Thiên Tượng Địa ở tầng hư ảo"
+    },
+    {
+      "num": 265,
+      "title": "Hồng Tú Bưu Hãn"
+    },
+    {
+      "num": 266,
+      "title": "Mong rằng sẽ mãi được như thế"
+    },
+    {
+      "num": 267,
+      "title": "Kẻ đòi nợ"
+    },
+    {
+      "num": 268,
+      "title": "Long nữ nổi giận"
+    },
+    {
+      "num": 269,
+      "title": "Chính thần và yêu tà"
+    },
+    {
+      "num": 270,
+      "title": "Hoàng đế sắp băng hà, lời nói lúc lâm chung sẽ thế nào?"
+    },
+    {
+      "num": 271,
+      "title": "Lòng người khó dò"
+    },
+    {
+      "num": 272,
+      "title": "Ván cược thứ hai"
+    },
+    {
+      "num": 273,
+      "title": "Cơ hội duy nhất"
+    },
+    {
+      "num": 274,
+      "title": "Mưu sâu kế hiểm"
+    },
+    {
+      "num": 275,
+      "title": "Thiên ý hay họa do người gây ra?"
+    },
+    {
+      "num": 276,
+      "title": "Đêm náo loạn ở Kinh Kỳ Phủ"
+    },
+    {
+      "num": 277,
+      "title": "Lại thêm một người thú vị"
+    },
+    {
+      "num": 278,
+      "title": "Lão hoàng đế gặp lại lão ăn mày"
+    },
+    {
+      "num": 279,
+      "title": "Có thể hay không"
+    },
+    {
+      "num": 280,
+      "title": "Cảnh tượng ấy không dám nghĩ tới"
+    },
+    {
+      "num": 281,
+      "title": "Ông già cô độc họ Kế"
+    },
+    {
+      "num": 282,
+      "title": "Kim Giáp Lực Sĩ"
+    },
+    {
+      "num": 283,
+      "title": "Gặp lại Nguyên Sinh"
+    },
+    {
+      "num": 284,
+      "title": "Niềm vui của người giàu"
+    },
+    {
+      "num": 285,
+      "title": "Ra ngoài đi dạo"
+    },
+    {
+      "num": 286,
+      "title": "Thôn hoang"
+    },
+    {
+      "num": 287,
+      "title": "Có quái vật"
+    },
+    {
+      "num": 288,
+      "title": "Cách chết quái dị"
+    },
+    {
+      "num": 289,
+      "title": "Hôm nay không trừ, sau này sinh họa"
+    },
+    {
+      "num": 290,
+      "title": "Tà thi"
+    },
+    {
+      "num": 291,
+      "title": "Lấy sức phá sức"
+    },
+    {
+      "num": 292,
+      "title": "Kẻ đến gần phải chết"
+    },
+    {
+      "num": 293,
+      "title": "Hậu quả của việc bị cơn giận làm mờ đầu óc"
+    },
+    {
+      "num": 294,
+      "title": "Ta, Kế Duyên, nói là giữ lời"
+    },
+    {
+      "num": 295,
+      "title": "Làm sai thì phải chịu trách nhiệm"
+    },
+    {
+      "num": 296,
+      "title": "Phi kiếm khách"
+    },
+    {
+      "num": 297,
+      "title": "Nơi tốt “dân phong thuần phác”"
+    },
+    {
+      "num": 298,
+      "title": "Gặp gỡ ở bãi đá"
+    },
+    {
+      "num": 299,
+      "title": "Xem ngươi chết hay không"
+    },
+    {
+      "num": 300,
+      "title": "Trâu khờ"
+    },
+    {
+      "num": 301,
+      "title": "Người anh em họ Yến và anh Trâu"
+    },
+    {
+      "num": 302,
+      "title": "Không có bữa trưa miễn phí"
+    },
+    {
+      "num": 303,
+      "title": "Thành quỷ dị"
+    },
+    {
+      "num": 304,
+      "title": "Thay trời đổi đất"
+    },
+    {
+      "num": 305,
+      "title": "Lại là người sống!"
+    },
+    {
+      "num": 306,
+      "title": "Rốt cuộc là nhân vật thế nào"
+    },
+    {
+      "num": 307,
+      "title": "Kế tiên sinh sâu không lường được"
+    },
+    {
+      "num": 308,
+      "title": "Chướng khí mù mịt"
+    },
+    {
+      "num": 309,
+      "title": "Mấy kẻ này đang tự tìm chết"
+    },
+    {
+      "num": 310,
+      "title": "Suýt nữa đã xóa sổ"
+    },
+    {
+      "num": 311,
+      "title": "Sắc lệnh lôi chú"
+    },
+    {
+      "num": 312,
+      "title": "Lên một tầng nữa"
+    },
+    {
+      "num": 313,
+      "title": "Nơi tốt"
+    },
+    {
+      "num": 314,
+      "title": "Không phải oan gia không tụ đầu"
+    },
+    {
+      "num": 315,
+      "title": "Mặc kệ đầu đồng xương sắt"
+    },
+    {
+      "num": 316,
+      "title": "Phàm nhân thật sự bất lực đến vậy sao? (cầu phiếu tháng"
+    },
+    {
+      "num": 317,
+      "title": "Cuối đường võ đạo, đường ở phương nào"
+    },
+    {
+      "num": 318,
+      "title": "Vân Trung Du Mộng"
+    },
+    {
+      "num": 319,
+      "title": "Chân tiên để lại sách"
+    },
+    {
+      "num": 320,
+      "title": "Dạo chơi nơi vô cùng"
+    },
+    {
+      "num": 321,
+      "title": "Lặng gió tan mây"
+    },
+    {
+      "num": 322,
+      "title": "Không chê đâu, không chê đâu"
+    },
+    {
+      "num": 323,
+      "title": "Không thể xem thường người trong thiên hạ"
+    },
+    {
+      "num": 324,
+      "title": "Không chịu nổi một đòn"
+    },
+    {
+      "num": 325,
+      "title": "Thân béo gan nhỏ, tướng quân cá voi khổng lồ"
+    },
+    {
+      "num": 326,
+      "title": "Ai cũng có lúc nhát gan"
+    },
+    {
+      "num": 327,
+      "title": "Nguyên do"
+    },
+    {
+      "num": 328,
+      "title": "Bút thần nở hoa"
+    },
+    {
+      "num": 329,
+      "title": "Cười không nổi nữa"
+    },
+    {
+      "num": 330,
+      "title": "Đò giới vực"
+    },
+    {
+      "num": 331,
+      "title": "Rửa bút luyện pháp"
+    },
+    {
+      "num": 332,
+      "title": "Cảnh trong tiên chu"
+    },
+    {
+      "num": 333,
+      "title": "Chẳng có gì lọt vào mắt"
+    },
+    {
+      "num": 334,
+      "title": "Tiếng trống và tiếng đáp lại"
+    },
+    {
+      "num": 335,
+      "title": "Ngươi sợ vợ!"
+    },
+    {
+      "num": 336,
+      "title": "Lại là chuyện này nữa"
+    },
+    {
+      "num": 337,
+      "title": "Về nhà đi"
+    },
+    {
+      "num": 338,
+      "title": "Kẻ xướng người họa"
+    },
+    {
+      "num": 339,
+      "title": "Lửa cháy dầu sôi"
+    },
+    {
+      "num": 340,
+      "title": "Không cần quản là tốt nhất"
+    },
+    {
+      "num": 341,
+      "title": "Mùa thu hoạch của thợ săn Ngưu Khuê Sơn"
+    },
+    {
+      "num": 342,
+      "title": "Truyền thuyết hổ yêu"
+    },
+    {
+      "num": 343,
+      "title": "Thay sư phụ hỏi trời xanh"
+    },
+    {
+      "num": 344,
+      "title": "Ngươi là Lục Sơn Quân?"
+    },
+    {
+      "num": 345,
+      "title": "Ân sư sống ngay tại đây"
+    },
+    {
+      "num": 346,
+      "title": "Thay sư phụ trả duyên"
+    },
+    {
+      "num": 347,
+      "title": "Thân sáu giáp vẫn còn ba phần hiệp khí"
+    },
+    {
+      "num": 348,
+      "title": "Bắt đầu từ xưa, trở về với xưa"
+    },
+    {
+      "num": 349,
+      "title": "Ẩn mình chờ thời, Lục Thừa Phong"
+    },
+    {
+      "num": 350,
+      "title": "Các hạ cũng xứng sao?"
+    },
+    {
+      "num": 351,
+      "title": "Thế này mà cũng gọi là Hổ Quyền à?"
+    },
+    {
+      "num": 352,
+      "title": "Tiềm năng không biết xấu hổ"
+    },
+    {
+      "num": 353,
+      "title": "Đừng để bản thân trở nên bẩn thỉu"
+    },
+    {
+      "num": 354,
+      "title": "Cao nhân của Lục Thị"
+    },
+    {
+      "num": 355,
+      "title": "Người giữ lời hứa và kẻ hổ thẹn"
+    },
+    {
+      "num": 356,
+      "title": "Cầm chữ “Ngục” trong tay, phân định âm dương"
+    },
+    {
+      "num": 357,
+      "title": "Triệu Long đâu rồi?"
+    },
+    {
+      "num": 358,
+      "title": "Hiện Nguyên Hình"
+    },
+    {
+      "num": 359,
+      "title": "Giác Minh chẳng sáng"
+    },
+    {
+      "num": 360,
+      "title": "Quả nhiên vẫn còn nước cờ dự phòng"
+    },
+    {
+      "num": 361,
+      "title": "Tứ Tý Nâng Trời, Diệu Pháp Vô Lượng"
+    },
+    {
+      "num": 362,
+      "title": "Xin thí chủ ban cho ta cái chết"
+    },
+    {
+      "num": 363,
+      "title": "Tất Cả Đều Phải Đến U Minh"
+    },
+    {
+      "num": 364,
+      "title": "Pháp tiền của Kế tiên sinh"
+    },
+    {
+      "num": 365,
+      "title": "Giúp một việc nhỏ"
+    },
+    {
+      "num": 366,
+      "title": "Nỗi lòng chua xót của Lan Ninh Khắc"
+    },
+    {
+      "num": 367,
+      "title": "Chỉ còn lại một người"
+    },
+    {
+      "num": 368,
+      "title": "Lão Ngưu Ta Giật Mí Mắt"
+    },
+    {
+      "num": 369,
+      "title": "Các ngươi gọi thứ này là hổ à?"
+    },
+    {
+      "num": 370,
+      "title": "Hai yêu quái tử chiến (Cuối tháng cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 371,
+      "title": "Đủ rồi!"
+    },
+    {
+      "num": 372,
+      "title": "Chữ mà cũng chạy được"
+    },
+    {
+      "num": 373,
+      "title": "Ngươi là yêu quái sảng khoái"
+    },
+    {
+      "num": 374,
+      "title": "Có lẽ đã bỏ sót điều gì đó"
+    },
+    {
+      "num": 375,
+      "title": "Đoán chữ"
+    },
+    {
+      "num": 376,
+      "title": "Sao trời khởi lên ở Vân Sơn quán"
+    },
+    {
+      "num": 377,
+      "title": "Diệu Pháp Thiên Địa"
+    },
+    {
+      "num": 378,
+      "title": "Tổ sư truyền pháp"
+    },
+    {
+      "num": 379,
+      "title": "Ồn ào náo nhiệt"
+    },
+    {
+      "num": 380,
+      "title": "Đại lão gia Kế tiên sinh"
+    },
+    {
+      "num": 381,
+      "title": "Sau này sẽ náo nhiệt lắm"
+    },
+    {
+      "num": 382,
+      "title": "Mỗi chữ đều có nét thần kỳ riêng"
+    },
+    {
+      "num": 383,
+      "title": "Tin tức về vị hòa thượng tuấn tú"
+    },
+    {
+      "num": 384,
+      "title": "Chữ luyện qua chín lượt, lên Đại Lương"
+    },
+    {
+      "num": 385,
+      "title": "Đúng là đến thật đúng lúc"
+    },
+    {
+      "num": 386,
+      "title": "Pháp đàn Phật môn sắp hình thành"
+    },
+    {
+      "num": 387,
+      "title": "Chân thân Minh Vương"
+    },
+    {
+      "num": 388,
+      "title": "Ngồi trò chuyện dưới gốc cây"
+    },
+    {
+      "num": 389,
+      "title": "Đại Lương Tự xảy ra chuyện lớn rồi!"
+    },
+    {
+      "num": 390,
+      "title": "Nghe Đạo Sinh Ảo"
+    },
+    {
+      "num": 391,
+      "title": "Đạo âm dứt, tiếng chuông vang"
+    },
+    {
+      "num": 392,
+      "title": "Diệu Pháp Ra Đời"
+    },
+    {
+      "num": 393,
+      "title": "Lôi kiếp kinh người"
+    },
+    {
+      "num": 394,
+      "title": "Mưa giông như tiếng khóc, như tiếng cười"
+    },
+    {
+      "num": 395,
+      "title": "Đòi món nợ rượu"
+    },
+    {
+      "num": 396,
+      "title": "Vân Sơn quán vui mừng đón khách"
+    },
+    {
+      "num": 397,
+      "title": "Đến cả trời xanh cũng muốn cướp đi"
+    },
+    {
+      "num": 398,
+      "title": "Cứ gọi là Đại Lão Gia đi"
+    },
+    {
+      "num": 399,
+      "title": "Giăng sẵn những nước cờ quanh núi Vân"
+    },
+    {
+      "num": 400,
+      "title": "Trẻ thơ gặp lại chẳng nhận ra"
+    },
+    {
+      "num": 401,
+      "title": "Nhà vẫn là nhà"
+    },
+    {
+      "num": 402,
+      "title": "Truyền tin, lấy lòng tin"
+    },
+    {
+      "num": 403,
+      "title": "Lão Chu đại nhân"
+    },
+    {
+      "num": 404,
+      "title": "Ý nghĩa của hai chữ Cư An"
+    },
+    {
+      "num": 405,
+      "title": "Đồng Tử Hạc Giấy"
+    },
+    {
+      "num": 406,
+      "title": "Bí ẩn về sự chuyển kiếp"
+    },
+    {
+      "num": 407,
+      "title": "Lời nhờ cậy của Tần Tử Chu"
+    },
+    {
+      "num": 408,
+      "title": "Ngọc Hoài Sơn đến thăm"
+    },
+    {
+      "num": 409,
+      "title": "Trà Mật Tinh Và Kẻ Lắm Chuyện"
+    },
+    {
+      "num": 410,
+      "title": "Cư Nguyên Tử tâm trạng cực tốt"
+    },
+    {
+      "num": 411,
+      "title": "Sửa lại phù lực sĩ"
+    },
+    {
+      "num": 412,
+      "title": "Sức mạnh mang theo thế"
+    },
+    {
+      "num": 413,
+      "title": "Đã hiểu chuyện hơn nhiều"
+    },
+    {
+      "num": 414,
+      "title": "Mặt Nạ Hồ Ly Đỏ"
+    },
+    {
+      "num": 415,
+      "title": "Vị khách chúc Tết đặc biệt"
+    },
+    {
+      "num": 416,
+      "title": "Bậc thần tiên"
+    },
+    {
+      "num": 417,
+      "title": "Tự Trận"
+    },
+    {
+      "num": 418,
+      "title": "Những lời tương tự"
+    },
+    {
+      "num": 419,
+      "title": "Sương lạ lại xuất hiện"
+    },
+    {
+      "num": 420,
+      "title": "Người ngoài cuộc sáng suốt"
+    },
+    {
+      "num": 421,
+      "title": "Tam công tử đến thăm"
+    },
+    {
+      "num": 422,
+      "title": "Doãn Thanh bị giục cưới"
+    },
+    {
+      "num": 423,
+      "title": "Ngươi cũng hiểu chuyện này à?"
+    },
+    {
+      "num": 424,
+      "title": "Hai nhà thông gia"
+    },
+    {
+      "num": 425,
+      "title": "Khéo thả thính ghê!"
+    },
+    {
+      "num": 426,
+      "title": "Giỏi đến thế sao?"
+    },
+    {
+      "num": 427,
+      "title": "Những người bạn của Hồ Vân"
+    },
+    {
+      "num": 428,
+      "title": "Muôn vàn tinh quái đều yếu ớt"
+    },
+    {
+      "num": 429,
+      "title": "Lại có người rơi xuống nước (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 430,
+      "title": "Một màn náo kịch"
+    },
+    {
+      "num": 431,
+      "title": "Lai lịch không tầm thường"
+    },
+    {
+      "num": 432,
+      "title": "Thuận nước đẩy thuyền"
+    },
+    {
+      "num": 433,
+      "title": "Thiên sư vẫn phải làm"
+    },
+    {
+      "num": 434,
+      "title": "Ráng chiều rực rỡ"
+    },
+    {
+      "num": 435,
+      "title": "Các tu sĩ Tiên Hà Đảo"
+    },
+    {
+      "num": 436,
+      "title": "Mây sâu chẳng thấy đảo Tiên Hà"
+    },
+    {
+      "num": 437,
+      "title": "Chính tà tranh phong"
+    },
+    {
+      "num": 438,
+      "title": "Mang trời đè đất, yêu ma rơi như mưa (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 439,
+      "title": "Địa Sát Tan Biến"
+    },
+    {
+      "num": 440,
+      "title": "Quỷ dịch"
+    },
+    {
+      "num": 441,
+      "title": "Đêm gặp gỡ"
+    },
+    {
+      "num": 442,
+      "title": "Cả làng cùng chung tay"
+    },
+    {
+      "num": 443,
+      "title": "Tiếng chém giết trong đêm"
+    },
+    {
+      "num": 444,
+      "title": "Tình thế nguy cấp, gấp rút chém giết dịch quỷ"
+    },
+    {
+      "num": 445,
+      "title": "Âm Dương Có Đức"
+    },
+    {
+      "num": 446,
+      "title": "Người tốt ắt có phúc lành"
+    },
+    {
+      "num": 447,
+      "title": "Nước mất vẫn có người tài"
+    },
+    {
+      "num": 448,
+      "title": "Sắp phải thất hứa với người ta rồi"
+    },
+    {
+      "num": 449,
+      "title": "Gặp được thần tiên rồi"
+    },
+    {
+      "num": 450,
+      "title": "Tiên hiệp dời đảo, Kế Duyên về nhà"
+    },
+    {
+      "num": 451,
+      "title": "Nỗi nghi hoặc về càn khôn"
+    },
+    {
+      "num": 452,
+      "title": "Quyết tâm học bản lĩnh"
+    },
+    {
+      "num": 453,
+      "title": "Để ta dạy ngươi"
+    },
+    {
+      "num": 454,
+      "title": "Tin vui của Doãn Thanh"
+    },
+    {
+      "num": 455,
+      "title": "Vợ chồng cùng nhau trở về nhà"
+    },
+    {
+      "num": 456,
+      "title": "Trưởng bối của Cư An Tiểu Các"
+    },
+    {
+      "num": 457,
+      "title": "Đã đến lúc lên đường"
+    },
+    {
+      "num": 458,
+      "title": "Ngày về chưa định, người đã rời đi"
+    },
+    {
+      "num": 459,
+      "title": "Đỉnh Phong Độ trên đỉnh núi Nguyệt Lộc"
+    },
+    {
+      "num": 460,
+      "title": "Chợ trên đỉnh núi, yêu thú khổng lồ nuốt trời"
+    },
+    {
+      "num": 461,
+      "title": "Người tốt kẻ xấu lẫn lộn"
+    },
+    {
+      "num": 462,
+      "title": "Lông Yêu Quái Đáng Sợ"
+    },
+    {
+      "num": 463,
+      "title": "Độ Kiếp Ở Đỉnh Núi Quá Nguy Hiểm"
+    },
+    {
+      "num": 464,
+      "title": "Cảm nhận của Tứ Thính Thú"
+    },
+    {
+      "num": 465,
+      "title": "Sao trời đổ xuống"
+    },
+    {
+      "num": 466,
+      "title": "Muôn vàn ánh sao đều quy về Kế tiên sinh"
+    },
+    {
+      "num": 467,
+      "title": "Cao nhân chỉ ở lại một ngày"
+    },
+    {
+      "num": 468,
+      "title": "Tiếng kêu cứu giữa cơn bão thiên cương"
+    },
+    {
+      "num": 469,
+      "title": "Tà vật đáng lẽ đã tuyệt diệt"
+    },
+    {
+      "num": 470,
+      "title": "Hải Các Kính Huyền"
+    },
+    {
+      "num": 471,
+      "title": "Thế này mà cũng làm được, ta sẽ bái ngươi làm thầy"
+    },
+    {
+      "num": 472,
+      "title": "Cái gì? Mang đi ăn á?"
+    },
+    {
+      "num": 473,
+      "title": "Tuyệt tác đạt đến đỉnh cao của nghệ thuật nấu nướng"
+    },
+    {
+      "num": 474,
+      "title": "Nguyễn Sơn Độ"
+    },
+    {
+      "num": 475,
+      "title": "Gặp lại người xưa nơi đất khách"
+    },
+    {
+      "num": 476,
+      "title": "Cửu Phong Động Thiên"
+    },
+    {
+      "num": 477,
+      "title": "Tiên Nhân Luận Đạo"
+    },
+    {
+      "num": 478,
+      "title": "Chủ nhà là người khổ nhất"
+    },
+    {
+      "num": 479,
+      "title": "Đại Tú Hoàng Triều"
+    },
+    {
+      "num": 480,
+      "title": "Oan gia ngõ hẹp"
+    },
+    {
+      "num": 482,
+      "title": "Hồ Yêu Tám Đuôi Đồ Tư Yên (Xin nguyệt phiếu!)"
+    },
+    {
+      "num": 483,
+      "title": "Cửu Vĩ Yêu Hồ? Đồ Tư Yên? (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 484,
+      "title": "Có thêm một ngọn núi lớn"
+    },
+    {
+      "num": 485,
+      "title": "Tiên trưởng ban pháp chỉ, trông coi ngọn núi này (Cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 486,
+      "title": "Cùng nhau trông coi ngọn núi này (Cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 487,
+      "title": "Hồ nữ xảo quyệt"
+    },
+    {
+      "num": 488,
+      "title": "Không được đến gần (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 489,
+      "title": "Kẻ này khó đối phó hơn (Cuối tháng đầu tháng, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 490,
+      "title": "Kiều Dũng, kẻ nhàn rỗi ở nhà"
+    },
+    {
+      "num": 491,
+      "title": "Đương nhiên có cách nhanh hơn"
+    },
+    {
+      "num": 492,
+      "title": "Chưa kịp nói với nhau được mấy câu"
+    },
+    {
+      "num": 493,
+      "title": "Yêu khí đáng sợ"
+    },
+    {
+      "num": 494,
+      "title": "Đối Đầu Một Đòn"
+    },
+    {
+      "num": 495,
+      "title": "Dây Tơ Vàng"
+    },
+    {
+      "num": 496,
+      "title": "Người càng quen biết lâu, càng khó nhìn thấu"
+    },
+    {
+      "num": 497,
+      "title": "Đúng là một món bảo bối"
+    },
+    {
+      "num": 498,
+      "title": "Thôi được rồi, ta hiểu rồi"
+    },
+    {
+      "num": 499,
+      "title": "Chén rượu trường sinh để lại"
+    },
+    {
+      "num": 500,
+      "title": "Nhất định có thể thoát khốn"
+    },
+    {
+      "num": 501,
+      "title": "Ngọc Sơn Thần, Như Ý Tiền"
+    },
+    {
+      "num": 502,
+      "title": "Hai người không đủ thì tìm năm người"
+    },
+    {
+      "num": 503,
+      "title": "Đã đủ người"
+    },
+    {
+      "num": 504,
+      "title": "Linh vật ngũ hành, mỗi người một phần"
+    },
+    {
+      "num": 505,
+      "title": "Chân Hỏa Ngút Trời"
+    },
+    {
+      "num": 506,
+      "title": "Lửa lò luyện vàng thật"
+    },
+    {
+      "num": 507,
+      "title": "Đã bắt đầu từ lâu"
+    },
+    {
+      "num": 508,
+      "title": "Đoán xem luyện ra thứ gì"
+    },
+    {
+      "num": 509,
+      "title": "Đâu mới là nơi diễn ra đại hội?"
+    },
+    {
+      "num": 510,
+      "title": "Không được phân tâm"
+    },
+    {
+      "num": 511,
+      "title": "Kim Giáp đứng sừng sững, ngọn núi này khó lòng bị phá hủy"
+    },
+    {
+      "num": 512,
+      "title": "Đánh Không Lại"
+    },
+    {
+      "num": 513,
+      "title": "Yêu nghiệt! Đứng lại!"
+    },
+    {
+      "num": 514,
+      "title": "Bảo vật thành hình, điềm lành xuất hiện"
+    },
+    {
+      "num": 515,
+      "title": "Dây Trói Tiên Và Lời Hẹn Đọc Sách"
+    },
+    {
+      "num": 516,
+      "title": "Tâm chính là linh căn của chúng sinh"
+    },
+    {
+      "num": 517,
+      "title": "Đạo Ca"
+    },
+    {
+      "num": 518,
+      "title": "Ơn nghĩa tái sinh"
+    },
+    {
+      "num": 519,
+      "title": "Ít va chạm với đời"
+    },
+    {
+      "num": 520,
+      "title": "Thiên giới trong động"
+    },
+    {
+      "num": 521,
+      "title": "Tiên giới đâu phải muốn đến là đến"
+    },
+    {
+      "num": 522,
+      "title": "Chữ vàng hóa thành sách, pháp tướng nhìn lại chính mình"
+    },
+    {
+      "num": 523,
+      "title": "Là cầu tiên hay cầu chết"
+    },
+    {
+      "num": 524,
+      "title": "Người đã chết không thể sống lại"
+    },
+    {
+      "num": 525,
+      "title": "Chỉ còn con đường trở về"
+    },
+    {
+      "num": 526,
+      "title": "Bí ẩn về ma niệm"
+    },
+    {
+      "num": 527,
+      "title": "Động Thiên “Tự Thanh Lọc”"
+    },
+    {
+      "num": 528,
+      "title": "Thế nào là vuông tròn"
+    },
+    {
+      "num": 529,
+      "title": "Ma niệm khó lòng kìm nén"
+    },
+    {
+      "num": 530,
+      "title": "Gặp nhau trong quỷ thành"
+    },
+    {
+      "num": 531,
+      "title": "Món bảo bối này còn chưa từng dùng đến"
+    },
+    {
+      "num": 532,
+      "title": "Trời có sập xuống, người cao lớn sẽ chống đỡ"
+    },
+    {
+      "num": 533,
+      "title": "Khói lửa nhân gian"
+    },
+    {
+      "num": 534,
+      "title": "Có kết quả rồi"
+    },
+    {
+      "num": 535,
+      "title": "Ồn ào"
+    },
+    {
+      "num": 536,
+      "title": "Có điều vướng bận"
+    },
+    {
+      "num": 537,
+      "title": "Lại một lần gặp mặt"
+    },
+    {
+      "num": 538,
+      "title": "Một lá phù lục thật lợi hại"
+    },
+    {
+      "num": 539,
+      "title": "Nồi lẩu ấm nóng"
+    },
+    {
+      "num": 540,
+      "title": "Dung mạo tựa như mới hôm qua"
+    },
+    {
+      "num": 541,
+      "title": "Con gái lớn lên thay đổi mười tám lần"
+    },
+    {
+      "num": 542,
+      "title": "Với cao chẳng tới?"
+    },
+    {
+      "num": 543,
+      "title": "Nét chữ tựa gợn sóng"
+    },
+    {
+      "num": 544,
+      "title": "Để nàng tự chọn một con đường (Các vị, cầu đăng ký, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 545,
+      "title": "Ngươi nhìn thấy ta sao? (Cầu đăng ký, cầu nguyệt phiếu)"
+    },
+    {
+      "num": 546,
+      "title": "Mượn gà đẻ trứng (Cảm ơn các vị độc giả đại lão đều"
+    },
+    {
+      "num": 547,
+      "title": "Bên nhau giữa mây trời (Ngày cuối cùng rồi, vé tháng có..."
+    },
+    {
+      "num": 548,
+      "title": "Đạo quán Vân Sơn náo nhiệt"
+    },
+    {
+      "num": 549,
+      "title": "Bảy người con của Vân Sơn (Mùng Một tháng Năm, cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 550,
+      "title": "Ngày hẹn đã đến"
+    },
+    {
+      "num": 551,
+      "title": "Hoàn cảnh kỳ lạ của người kể chuyện (Xin nguyệt phiếu nào!)"
+    },
+    {
+      "num": 552,
+      "title": "Tai Họa Đổ Máu"
+    },
+    {
+      "num": 553,
+      "title": "Kẻ nhỏ bé (Xin chút phiếu đề cử)"
+    },
+    {
+      "num": 554,
+      "title": "Phát điên"
+    },
+    {
+      "num": 555,
+      "title": "Dạo Chơi Trong Mộng"
+    },
+    {
+      "num": 556,
+      "title": "Cảm giác như đã từng gặp"
+    },
+    {
+      "num": 557,
+      "title": "Giải Trãi đại gia"
+    },
+    {
+      "num": 558,
+      "title": "Tiếc rằng chẳng thể vẹn toàn (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 559,
+      "title": "Tâm nguyện đã trọn, theo tiên mà đi"
+    },
+    {
+      "num": 560,
+      "title": "Mối duyên hiếm có"
+    },
+    {
+      "num": 561,
+      "title": "Ý du thần trong mộng, cũng có thể rút kiếm"
+    },
+    {
+      "num": 562,
+      "title": "Nhân gian thật đáng sống"
+    },
+    {
+      "num": 563,
+      "title": "Trong hồ lô bán thuốc gì"
+    },
+    {
+      "num": 564,
+      "title": "Quyền lựa chọn và quyền quyết định"
+    },
+    {
+      "num": 565,
+      "title": "Ma thịnh, đạo suy"
+    },
+    {
+      "num": 566,
+      "title": "Khó thật đấy!"
+    },
+    {
+      "num": 567,
+      "title": "Không thể trùng hợp đến thế chứ?"
+    },
+    {
+      "num": 568,
+      "title": "Trách nhiệm của thiên sư"
+    },
+    {
+      "num": 569,
+      "title": "Thể diện của tiên sinh"
+    },
+    {
+      "num": 570,
+      "title": "Đỗ Trường Sinh thi triển phép thuật"
+    },
+    {
+      "num": 571,
+      "title": "Thần kỳ quá!"
+    },
+    {
+      "num": 572,
+      "title": "Tâm tư đổi thay"
+    },
+    {
+      "num": 573,
+      "title": "Dắt một tia thần niệm cùng dạo chơi"
+    },
+    {
+      "num": 574,
+      "title": "Đèn hoa trên sông"
+    },
+    {
+      "num": 575,
+      "title": "Bí mật trong gia tộc"
+    },
+    {
+      "num": 576,
+      "title": "Quốc sư Đại Trinh"
+    },
+    {
+      "num": 577,
+      "title": "Đã gây ra bao nhiêu món nợ rồi?"
+    },
+    {
+      "num": 578,
+      "title": "Trực tiếp nói chuyện với chính chủ"
+    },
+    {
+      "num": 579,
+      "title": "Cơ Hội Duy Nhất Của Nhà Họ Tiêu"
+    },
+    {
+      "num": 580,
+      "title": "Những gì đã nợ, nay phải trả"
+    },
+    {
+      "num": 581,
+      "title": "Biến động"
+    },
+    {
+      "num": 582,
+      "title": "Giải vây"
+    },
+    {
+      "num": 583,
+      "title": "Tiên nhân ngay trước mắt"
+    },
+    {
+      "num": 584,
+      "title": "Đời này chẳng có thú vui gì đặc biệt"
+    },
+    {
+      "num": 585,
+      "title": "Thế nào là mộng, thế nào là thật?"
+    },
+    {
+      "num": 586,
+      "title": "Người trong sách, chuyện trong sách"
+    },
+    {
+      "num": 587,
+      "title": "Tri kỷ nơi đất khách"
+    },
+    {
+      "num": 588,
+      "title": "Sơ suất đôi chút"
+    },
+    {
+      "num": 589,
+      "title": "Cốt truyện ngoài dự liệu"
+    },
+    {
+      "num": 590,
+      "title": "Tiên diệu đến nhường này"
+    },
+    {
+      "num": 591,
+      "title": "Yên tĩnh mà vẫn náo nhiệt"
+    },
+    {
+      "num": 592,
+      "title": "Hẹn ngày sau gặp lại"
+    },
+    {
+      "num": 593,
+      "title": "Có vấn đề lớn"
+    },
+    {
+      "num": 594,
+      "title": "Là người, nhưng lại chẳng giống người"
+    },
+    {
+      "num": 595,
+      "title": "Chân thành đến thế sao?"
+    },
+    {
+      "num": 596,
+      "title": "Đáng thương, đáng giận"
+    },
+    {
+      "num": 597,
+      "title": "Ngươi muốn cứu, vậy thì cứu đi"
+    },
+    {
+      "num": 598,
+      "title": "Không mời mà đến (Cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 599,
+      "title": "Người đời tự xét mình"
+    },
+    {
+      "num": 600,
+      "title": "Tiền góp sức"
+    },
+    {
+      "num": 601,
+      "title": "Với trí khôn của lão Ngưu ta"
+    },
+    {
+      "num": 602,
+      "title": "Đãi ngộ vẫn có đôi chút khác biệt"
+    },
+    {
+      "num": 603,
+      "title": "Có được người bạn như thế này, đời này còn mong gì hơn"
+    },
+    {
+      "num": 604,
+      "title": "Võ Sát Nguyên Cương (Cầu nguyệt phiếu, cầu đăng ký)"
+    },
+    {
+      "num": 605,
+      "title": "Hồ Thiên Thủy đầy sức sống"
+    },
+    {
+      "num": 606,
+      "title": "Lời răn dạy của pháp sư trừ tà"
+    },
+    {
+      "num": 607,
+      "title": "Đạo nhân"
+    },
+    {
+      "num": 608,
+      "title": "Cùng chung một nguồn gốc"
+    },
+    {
+      "num": 609,
+      "title": "Hai lá phướn gặp nhau"
+    },
+    {
+      "num": 610,
+      "title": "Mỗi người một cảnh ngộ"
+    },
+    {
+      "num": 611,
+      "title": "Cả Bốn Người Đều Muốn"
+    },
+    {
+      "num": 612,
+      "title": "Những giấc mơ kỳ lạ nối tiếp nhau"
+    },
+    {
+      "num": 613,
+      "title": "Bí ẩn của Vô Lượng Sơn"
+    },
+    {
+      "num": 614,
+      "title": "Vô Lượng Sơn, Lưỡng Giới Sơn"
+    },
+    {
+      "num": 615,
+      "title": "Tiên nhân phải trải qua bao kiếp mới có thể giáng trần"
+    },
+    {
+      "num": 616,
+      "title": "Chỉ cảm thấy may mắn biết bao"
+    },
+    {
+      "num": 617,
+      "title": "Núi Mộ Gò của Thiên Bảo Quốc"
+    },
+    {
+      "num": 618,
+      "title": "Sư đồ gặp mặt"
+    },
+    {
+      "num": 619,
+      "title": "Một Chỉ Đáng Sợ"
+    },
+    {
+      "num": 620,
+      "title": "Tiếc rằng chẳng say"
+    },
+    {
+      "num": 621,
+      "title": "Người quen cũ"
+    },
+    {
+      "num": 622,
+      "title": "Không được động đậy"
+    },
+    {
+      "num": 623,
+      "title": "Xem kịch"
+    },
+    {
+      "num": 624,
+      "title": "Yết kiến"
+    },
+    {
+      "num": 625,
+      "title": "Kẻ gây loạn là hồ ly"
+    },
+    {
+      "num": 626,
+      "title": "Không chạy mất rồi chứ?"
+    },
+    {
+      "num": 627,
+      "title": "Kẻ ác bên gối"
+    },
+    {
+      "num": 628,
+      "title": "Đã đánh giá quá thấp"
+    },
+    {
+      "num": 629,
+      "title": "Quân sát hóa thành lửa, Phật ấn thu yêu"
+    },
+    {
+      "num": 630,
+      "title": "Ngôi Sao Ẩn"
+    },
+    {
+      "num": 631,
+      "title": "Khách áo trắng"
+    },
+    {
+      "num": 632,
+      "title": "Chạm trán ngắn ngủi"
+    },
+    {
+      "num": 633,
+      "title": "Cửa ải quỷ đạo"
+    },
+    {
+      "num": 634,
+      "title": "Chí hướng của U Minh"
+    },
+    {
+      "num": 635,
+      "title": "Không thể dễ dàng đóng dấu"
+    },
+    {
+      "num": 636,
+      "title": "Long nữ gây họa"
+    },
+    {
+      "num": 637,
+      "title": "Táo Nương"
+    },
+    {
+      "num": 638,
+      "title": "Mượn bóng ngộ hình, ngưng tụ tinh linh"
+    },
+    {
+      "num": 639,
+      "title": "Lão long đến nơi"
+    },
+    {
+      "num": 640,
+      "title": "Máu quỷ dị"
+    },
+    {
+      "num": 641,
+      "title": "Biến cố ở bức tranh và kẻ thù lớn của long tộc"
+    },
+    {
+      "num": 642,
+      "title": "Trăm rồng ra biển hoang"
+    },
+    {
+      "num": 643,
+      "title": "Biển hoang tám phương"
+    },
+    {
+      "num": 644,
+      "title": "Dị thú đánh úp bầy rồng"
+    },
+    {
+      "num": 645,
+      "title": "Nhìn mà tim đập mạnh, thấy mà thần hồn chấn động"
+    },
+    {
+      "num": 646,
+      "title": "Hoảng hốt tháo chạy"
+    },
+    {
+      "num": 647,
+      "title": "Trời có hai mặt trời ư? (Xin phiếu tháng nhé)"
+    },
+    {
+      "num": 648,
+      "title": "Không thể nói"
+    },
+    {
+      "num": 649,
+      "title": "Trở về"
+    },
+    {
+      "num": 650,
+      "title": "Hai việc trong ba năm"
+    },
+    {
+      "num": 651,
+      "title": "Lòng dân Đại Trinh"
+    },
+    {
+      "num": 652,
+      "title": "Đại nghĩa thiên thời"
+    },
+    {
+      "num": 653,
+      "title": "Anh hùng đương thời"
+    },
+    {
+      "num": 654,
+      "title": "Vẫn cố đối đầu"
+    },
+    {
+      "num": 655,
+      "title": "Hoàng bảng lại xuất hiện"
+    },
+    {
+      "num": 656,
+      "title": "Mạng mỏng nơi chiến khu"
+    },
+    {
+      "num": 657,
+      "title": "Đại Trinh ta cũng có cao nhân"
+    },
+    {
+      "num": 658,
+      "title": "Mẹ kiếp yêu tinh nhện (cầu vé tháng)"
+    },
+    {
+      "num": 659,
+      "title": "Lời thật khó nghe"
+    },
+    {
+      "num": 660,
+      "title": "Có phong cốt như vậy"
+    },
+    {
+      "num": 661,
+      "title": "Không thể yên ổn bên nhau"
+    },
+    {
+      "num": 662,
+      "title": "Bạch phu nhân giữ cửa ải, kiếm khởi thế rồng rắn"
+    },
+    {
+      "num": 663,
+      "title": "Thiên Táng"
+    },
+    {
+      "num": 664,
+      "title": "Một bản tin thắng trận"
+    },
+    {
+      "num": 665,
+      "title": "Việc chính đạo nên làm"
+    },
+    {
+      "num": 666,
+      "title": "Văn trên giấy vàng"
+    },
+    {
+      "num": 667,
+      "title": "Quân quỷ chinh phạt"
+    },
+    {
+      "num": 668,
+      "title": "Văn vàng sắc phong?"
+    },
+    {
+      "num": 669,
+      "title": "Lời thề nặng của Tân Vô Nhai"
+    },
+    {
+      "num": 670,
+      "title": "Giải Trãi tỉnh rồi sao?"
+    },
+    {
+      "num": 671,
+      "title": "Sức ăn lớn"
+    },
+    {
+      "num": 672,
+      "title": "Chỉ cho một con đường sáng"
+    },
+    {
+      "num": 673,
+      "title": "Kim Giáp Ất Bính Đinh Mậu Kỷ"
+    },
+    {
+      "num": 674,
+      "title": "Sâu quái nhỏ"
+    },
+    {
+      "num": 675,
+      "title": "Mối họa ngầm"
+    },
+    {
+      "num": 676,
+      "title": "Dịch sâu"
+    },
+    {
+      "num": 677,
+      "title": "Sư huynh đệ"
+    },
+    {
+      "num": 678,
+      "title": "Chân hỏa như biển, kiếm khởi cửu thiên"
+    },
+    {
+      "num": 679,
+      "title": "Đúng là một kẻ tàn nhẫn"
+    },
+    {
+      "num": 680,
+      "title": "Sư huynh đệ thê thảm"
+    },
+    {
+      "num": 681,
+      "title": "Đòi lại một vật"
+    },
+    {
+      "num": 682,
+      "title": "Thứ này cũng ăn được sao?"
+    },
+    {
+      "num": 683,
+      "title": "Giáng thành người phàm"
+    },
+    {
+      "num": 684,
+      "title": "Thân tiên có trước hay tâm tiên có trước"
+    },
+    {
+      "num": 685,
+      "title": "Tiệc đêm trong nhà hoang"
+    },
+    {
+      "num": 686,
+      "title": "Đáng liều một phen"
+    },
+    {
+      "num": 687,
+      "title": "Lòng cáo, lòng người"
+    },
+    {
+      "num": 688,
+      "title": "Nhưng tôi là yêu mà"
+    },
+    {
+      "num": 689,
+      "title": "Đại Hắc"
+    },
+    {
+      "num": 690,
+      "title": "Đừng làm kẻ quỵt nợ"
+    },
+    {
+      "num": 691,
+      "title": "Bóng trong ao"
+    },
+    {
+      "num": 692,
+      "title": "Rắn quái trắng"
+    },
+    {
+      "num": 693,
+      "title": "Bạn cáo, bạn chó"
+    },
+    {
+      "num": 694,
+      "title": "Bỗng thêm một đứa con cháu"
+    },
+    {
+      "num": 695,
+      "title": "Có duyên gặp lại (xin phiếu tháng)"
+    },
+    {
+      "num": 696,
+      "title": "Viết chữ trên sông"
+    },
+    {
+      "num": 697,
+      "title": "Cơ hội lựa chọn"
+    },
+    {
+      "num": 698,
+      "title": "Mỗi con cáo một chí hướng"
+    },
+    {
+      "num": 699,
+      "title": "Tượng thần quân"
+    },
+    {
+      "num": 700,
+      "title": "Cành đào"
+    },
+    {
+      "num": 701,
+      "title": "Lão trâu ngoài một đằng trong một nẻo"
+    },
+    {
+      "num": 702,
+      "title": "Ưu thế trời ban của lão trâu"
+    },
+    {
+      "num": 703,
+      "title": "Về là tốt rồi"
+    },
+    {
+      "num": 704,
+      "title": "Khách đến"
+    },
+    {
+      "num": 705,
+      "title": "Ông già fan cuồng"
+    },
+    {
+      "num": 706,
+      "title": "Cố gây chú ý"
+    },
+    {
+      "num": 707,
+      "title": "Tay nghề tuyệt diệu"
+    },
+    {
+      "num": 708,
+      "title": "Tiên sinh chẳng phải ở ngay kia sao"
+    },
+    {
+      "num": 709,
+      "title": "Không phải giả"
+    },
+    {
+      "num": 710,
+      "title": "Thần điểu phượng hoàng"
+    },
+    {
+      "num": 711,
+      "title": "Đã xảy ra chuyện gì"
+    },
+    {
+      "num": 712,
+      "title": "Phượng cầu hoàng"
+    },
+    {
+      "num": 713,
+      "title": "Còn có việc tiên sinh không biết làm à?"
+    },
+    {
+      "num": 714,
+      "title": "Kinh điển"
+    },
+    {
+      "num": 715,
+      "title": "Không phải đã nói là không biết sao?"
+    },
+    {
+      "num": 716,
+      "title": "Khúc nhạc chưa dứt"
+    },
+    {
+      "num": 717,
+      "title": "Chỉ lấy một cây tiêu"
+    },
+    {
+      "num": 718,
+      "title": "Sách đã hoàn thành"
+    },
+    {
+      "num": 719,
+      "title": "Chuyến riêng"
+    },
+    {
+      "num": 720,
+      "title": "Ấu Niên Thôn Thiên Thú"
+    },
+    {
+      "num": 721,
+      "title": "Phòng thứ một trăm lẻ tám của Linh Bảo Hiên"
+    },
+    {
+      "num": 722,
+      "title": "Tổ Việt diệt vong"
+    },
+    {
+      "num": 723,
+      "title": "Khởi hành"
+    },
+    {
+      "num": 724,
+      "title": "Thế càn khôn gần ngay trước mắt đến thế"
+    },
+    {
+      "num": 725,
+      "title": "Có người bán phúc"
+    },
+    {
+      "num": 726,
+      "title": "Hai đồng tiền đồng"
+    },
+    {
+      "num": 727,
+      "title": "Thắng chưa chắc đã là phúc (Xin nguyệt phiếu)"
+    },
+    {
+      "num": 728,
+      "title": "Trở về nơi vốn thuộc về (Cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 729,
+      "title": "Càn Khôn Trong Tay (Cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 730,
+      "title": "Mở rộng càn khôn, kéo sao thành sợi"
+    },
+    {
+      "num": 731,
+      "title": "Người đàn ông dệt vải"
+    },
+    {
+      "num": 732,
+      "title": "Một giấc mộng, một lần tỉnh giấc"
+    },
+    {
+      "num": 733,
+      "title": "Đói đến mức ăn cả đất"
+    },
+    {
+      "num": 734,
+      "title": "Cái bẫy dẫn dụ con mồi"
+    },
+    {
+      "num": 735,
+      "title": "Yêu vương Nam Hoang"
+    },
+    {
+      "num": 736,
+      "title": "Đối đầu"
+    },
+    {
+      "num": 737,
+      "title": "Tình cảnh khó xử"
+    },
+    {
+      "num": 738,
+      "title": "Sự thay đổi của yêu tộc Nam Hoang"
+    },
+    {
+      "num": 739,
+      "title": "Dùng ngón tay đỡ kiếm"
+    },
+    {
+      "num": 740,
+      "title": "Lục Sơn Quân đào hố chôn yêu ma"
+    },
+    {
+      "num": 741,
+      "title": "Gió càng mạnh, lửa càng bùng"
+    },
+    {
+      "num": 742,
+      "title": "Bàn chuyện dừng binh"
+    },
+    {
+      "num": 743,
+      "title": "Suy đoán của Bắc Ma"
+    },
+    {
+      "num": 744,
+      "title": "Ai cũng muốn ăn"
+    },
+    {
+      "num": 745,
+      "title": "Thiên Khải Minh Rốt Cuộc Muốn Làm Gì"
+    },
+    {
+      "num": 746,
+      "title": "Thiên Cơ Điện mở cửa"
+    },
+    {
+      "num": 747,
+      "title": "Trong Thiên Cơ Điện Ẩn Chứa Thiên Cơ"
+    },
+    {
+      "num": 748,
+      "title": "Lồng giam"
+    },
+    {
+      "num": 749,
+      "title": "Thiên Khải Minh đầy dã tâm"
+    },
+    {
+      "num": 750,
+      "title": "Mời hộ pháp"
+    },
+    {
+      "num": 751,
+      "title": "Bốn vị hộ pháp nhà họ Kim"
+    },
+    {
+      "num": 752,
+      "title": "Không chịu nổi, không chịu nổi"
+    },
+    {
+      "num": 753,
+      "title": "Còn quái dị hơn cả quái vật"
+    },
+    {
+      "num": 754,
+      "title": "Có lai lịch thế nào"
+    },
+    {
+      "num": 755,
+      "title": "Chí khí chẳng nhỏ"
+    },
+    {
+      "num": 756,
+      "title": "Mượn bếp ở quán trà"
+    },
+    {
+      "num": 757,
+      "title": "Trong lòng bất an"
+    },
+    {
+      "num": 758,
+      "title": "Căn nguyên chẳng lành"
+    },
+    {
+      "num": 759,
+      "title": "Thai khí ở phủ họ Lê"
+    },
+    {
+      "num": 760,
+      "title": "Muốn sống"
+    },
+    {
+      "num": 761,
+      "title": "Cao nhân chân chính ở ngay trước mắt"
+    },
+    {
+      "num": 762,
+      "title": "Thai Động Tà Linh"
+    },
+    {
+      "num": 763,
+      "title": "Đùa giỡn lòng người hay đùa giỡn ma tâm?"
+    },
+    {
+      "num": 764,
+      "title": "Trúng kế"
+    },
+    {
+      "num": 765,
+      "title": "Tranh đấu trong nội tâm"
+    },
+    {
+      "num": 766,
+      "title": "So võ công, ngươi không phải đối thủ của ta"
+    },
+    {
+      "num": 767,
+      "title": "Ta không vào địa ngục thì ai vào địa ngục"
+    },
+    {
+      "num": 768,
+      "title": "Trên trời xuất hiện một quân cờ"
+    },
+    {
+      "num": 769,
+      "title": "Người cầm cờ không chỉ có một"
+    },
+    {
+      "num": 770,
+      "title": "Lão ăn mày quay về cứu viện"
+    },
+    {
+      "num": 771,
+      "title": "Ăn mày ra oai"
+    },
+    {
+      "num": 772,
+      "title": "Địa long yên lặng"
+    },
+    {
+      "num": 773,
+      "title": "Xác rồng đất hóa xác sống"
+    },
+    {
+      "num": 774,
+      "title": "Núi mưa sắp đến"
+    },
+    {
+      "num": 775,
+      "title": "Chính là nhắm thẳng vào trời đất"
+    },
+    {
+      "num": 776,
+      "title": "Phá bàn, giữ bàn"
+    },
+    {
+      "num": 777,
+      "title": "Mới Có Mấy Tháng Thôi Mà"
+    },
+    {
+      "num": 778,
+      "title": "Lê Phong"
+    },
+    {
+      "num": 779,
+      "title": "Thiên tượng khác thường"
+    },
+    {
+      "num": 780,
+      "title": "Cảnh loạn lạc ở Thiên Vũ Châu"
+    },
+    {
+      "num": 781,
+      "title": "Lục Ngô, ngươi đúng là đồ sao chổi!"
+    },
+    {
+      "num": 782,
+      "title": "Không thể nào"
+    },
+    {
+      "num": 783,
+      "title": "Không chịu nổi đến thế sao?"
+    },
+    {
+      "num": 784,
+      "title": "Bạch ngọc truyền tin"
+    },
+    {
+      "num": 785,
+      "title": "Không màng đến thiên số nữa"
+    },
+    {
+      "num": 786,
+      "title": "Nhân đạo chẳng hề yếu đuối"
+    },
+    {
+      "num": 787,
+      "title": "Thuận theo vận mệnh hay cưỡng cầu vận mệnh"
+    },
+    {
+      "num": 788,
+      "title": "Kế Duyên ra tay"
+    },
+    {
+      "num": 789,
+      "title": "Cây muốn vươn tận trời cao, ắt phải trải qua mưa gió"
+    },
+    {
+      "num": 790,
+      "title": "Tạo hóa của võ đạo"
+    },
+    {
+      "num": 791,
+      "title": "Không đáng trọng dụng?"
+    },
+    {
+      "num": 792,
+      "title": "Sát khí dấy lên, võ đạo hưng thịnh"
+    },
+    {
+      "num": 793,
+      "title": "Võ Đạo"
+    },
+    {
+      "num": 794,
+      "title": "Văn võ song toàn"
+    },
+    {
+      "num": 795,
+      "title": "Yêu ma bắt người"
+    },
+    {
+      "num": 796,
+      "title": "Phục kích"
+    },
+    {
+      "num": 797,
+      "title": "Không ngồi yên được nữa"
+    },
+    {
+      "num": 798,
+      "title": "“Người quen cũ” của Giải Trãi đại gia"
+    },
+    {
+      "num": 799,
+      "title": "Đội quân hành hình yêu vật"
+    },
+    {
+      "num": 800,
+      "title": "Tướng Mạo Khí Vận Song Sinh"
+    },
+    {
+      "num": 801,
+      "title": "Đủ một bàn mạt chược rồi"
+    },
+    {
+      "num": 802,
+      "title": "Kẻ dẫn đường"
+    },
+    {
+      "num": 803,
+      "title": "Sưởi ấm thân thể phu nhân"
+    },
+    {
+      "num": 804,
+      "title": "Kịch bản ngầm hiểu trong lòng"
+    },
+    {
+      "num": 805,
+      "title": "Tự để lại dấu vết, che giấu thiên cơ"
+    },
+    {
+      "num": 806,
+      "title": "Phật quốc Minh Vương ở Tây Vực Lam Châu"
+    },
+    {
+      "num": 807,
+      "title": "Băng qua núi Thiển Thương, xông vào Ngọc Hồ"
+    },
+    {
+      "num": 808,
+      "title": "Không muốn tha cho nàng nữa"
+    },
+    {
+      "num": 809,
+      "title": "Hưng sư vấn tội"
+    },
+    {
+      "num": 810,
+      "title": "Uống rượu luận kiếm"
+    },
+    {
+      "num": 811,
+      "title": "Kiếm Này Tặng Ngươi"
+    },
+    {
+      "num": 812,
+      "title": "Rốt cuộc đã làm được bằng cách nào?"
+    },
+    {
+      "num": 813,
+      "title": "Giết người trong mộng?"
+    },
+    {
+      "num": 814,
+      "title": "Tan rã liên minh tà đạo"
+    },
+    {
+      "num": 815,
+      "title": "Một mẻ câu được cá lớn"
+    },
+    {
+      "num": 816,
+      "title": "Thử một lần cũng chẳng phải không được"
+    },
+    {
+      "num": 817,
+      "title": "Vượt biển lớn, chinh phạt Hắc Hoang"
+    },
+    {
+      "num": 818,
+      "title": "Lẻn vào từ trước"
+    },
+    {
+      "num": 819,
+      "title": "Đất Nước Người Và Gia Súc"
+    },
+    {
+      "num": 820,
+      "title": "Huynh đệ lại tương phùng"
+    },
+    {
+      "num": 821,
+      "title": "Dùng gậy như dùng thương"
+    },
+    {
+      "num": 822,
+      "title": "Tuyệt đối không phải chỉ là ánh sao vụt sáng"
+    },
+    {
+      "num": 823,
+      "title": "Bậc Thánh Trong Võ Đạo"
+    },
+    {
+      "num": 824,
+      "title": "Khí vận nhân tộc"
+    },
+    {
+      "num": 825,
+      "title": "Thế giới xám xịt"
+    },
+    {
+      "num": 826,
+      "title": "Yêu Quái Hung Ác Giấu Mình Sâu Nhất"
+    },
+    {
+      "num": 827,
+      "title": "Vở kịch hay sắp mở màn"
+    },
+    {
+      "num": 828,
+      "title": "Lôi Pháp – Thiên Kiếp Giáng Thế"
+    },
+    {
+      "num": 829,
+      "title": "Đây là lôi pháp ư?"
+    },
+    {
+      "num": 830,
+      "title": "Không ai sánh bằng"
+    },
+    {
+      "num": 831,
+      "title": "Không để lọt một tên nào"
+    },
+    {
+      "num": 832,
+      "title": "Phong thái ngày sau"
+    },
+    {
+      "num": 833,
+      "title": "Long nữ sắp hóa rồng"
+    },
+    {
+      "num": 834,
+      "title": "Không thể không trở về"
+    },
+    {
+      "num": 835,
+      "title": "Chuyện nghiêm trọng đến mức ngay cả Kế tiên sinh cũng không nhìn ra"
+    },
+    {
+      "num": 836,
+      "title": "Chuyện cũ năm xưa"
+    },
+    {
+      "num": 837,
+      "title": "Bất ngờ khởi hành hóa rồng"
+    },
+    {
+      "num": 838,
+      "title": "Ngươi muốn chơi chết lão phu đấy à！"
+    },
+    {
+      "num": 839,
+      "title": "Rải cơm chó kiểu này đấy"
+    },
+    {
+      "num": 840,
+      "title": "Non sông vẫn còn đó"
+    },
+    {
+      "num": 841,
+      "title": "Chính Dương Thông Bảo"
+    },
+    {
+      "num": 842,
+      "title": "Tinh linh gặp tinh linh"
+    },
+    {
+      "num": 843,
+      "title": "Tro tàn nuôi linh căn, chữ linh thai nghén kiếm trận"
+    },
+    {
+      "num": 844,
+      "title": "Sư phụ của Hồ Vân"
+    },
+    {
+      "num": 845,
+      "title": "Sáu nơi không thể xem nhẹ"
+    },
+    {
+      "num": 846,
+      "title": "Món quà của Táo Nương"
+    },
+    {
+      "num": 847,
+      "title": "Dự tiệc"
+    },
+    {
+      "num": 848,
+      "title": "Sóng nước cuộn trào (Cầu nguyệt phiếu!)"
+    },
+    {
+      "num": 849,
+      "title": "Ôm Thanh Ảnh trong lòng thì không cần sợ (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 850,
+      "title": "Sứ thuyền (Cầu nguyệt phiếu)"
+    },
+    {
+      "num": 851,
+      "title": "Ngây Người Như Gà Gỗ"
+    },
+    {
+      "num": 852,
+      "title": "Đại thế đã định"
+    },
+    {
+      "num": 853,
+      "title": "May mà chỉ là hiểu lầm"
+    },
+    {
+      "num": 854,
+      "title": "Sư phụ gài bẫy đồ đệ"
+    },
+    {
+      "num": 855,
+      "title": "Có chút lấn át chủ nhà"
+    },
+    {
+      "num": 856,
+      "title": "Tranh nhau dâng bảo vật"
+    },
+    {
+      "num": 857,
+      "title": "Đợi huynh đến kính rượu"
+    },
+    {
+      "num": 858,
+      "title": "Long Đảm"
+    },
+    {
+      "num": 859,
+      "title": "Tạ Tiên Sinh bị gài bẫy"
+    },
+    {
+      "num": 860,
+      "title": "Ép cung"
+    },
+    {
+      "num": 861,
+      "title": "Có người sắp đặt quân cờ rồi"
+    },
+    {
+      "num": 862,
+      "title": "Không có ai đến sao?"
+    },
+    {
+      "num": 863,
+      "title": "Không ngờ lại là Kiếm Tiên?"
+    },
+    {
+      "num": 864,
+      "title": "Khó lòng nhìn thấu"
+    },
+    {
+      "num": 865,
+      "title": "Chuyện về chiếc lồng giam"
+    },
+    {
+      "num": 866,
+      "title": "Mời đấu"
+    },
+    {
+      "num": 867,
+      "title": "Dạo chơi cùng nhau"
+    },
+    {
+      "num": 868,
+      "title": "Bí ẩn thế giới trong sách"
+    },
+    {
+      "num": 869,
+      "title": "Nơi giao nhau giữa trời và biển"
+    },
+    {
+      "num": 870,
+      "title": "Một Quạt Nghịch Pháp, Một Kiếm Nghịch Pháp"
+    },
+    {
+      "num": 871,
+      "title": "Tri âm hòa khúc"
+    },
+    {
+      "num": 872,
+      "title": "Tiên ngạo xưa kia tiêu điều, nay đã khác"
+    },
+    {
+      "num": 873,
+      "title": "Được mất"
+    },
+    {
+      "num": 874,
+      "title": "Thành tâm thành ý"
+    },
+    {
+      "num": 875,
+      "title": "Khiến cả triều dã kinh ngạc"
+    },
+    {
+      "num": 876,
+      "title": "Văn Miếu, Võ Miếu"
+    },
+    {
+      "num": 877,
+      "title": "Đình Thu Sơn phong thiện"
+    },
+    {
+      "num": 878,
+      "title": "Tả Dữ Kim"
+    },
+    {
+      "num": 879,
+      "title": "Người cùng quê gặp nhau"
+    },
+    {
+      "num": 880,
+      "title": "Kẻ giết ngươi là Tả Vô Cực"
+    },
+    {
+      "num": 881,
+      "title": "Lột da, ăn thịt sói"
+    },
+    {
+      "num": 882,
+      "title": "Một nhân vật vô cùng lợi hại"
+    },
+    {
+      "num": 883,
+      "title": "Nhìn rõ tình thế"
+    },
+    {
+      "num": 884,
+      "title": "Niềm tin của nhân đạo"
+    },
+    {
+      "num": 885,
+      "title": "Kiến Xương"
+    },
+    {
+      "num": 886,
+      "title": "Các phương đều chấn động"
+    },
+    {
+      "num": 887,
+      "title": "Trong thiên hạ, ai mà chẳng biết đến ngài"
+    },
+    {
+      "num": 888,
+      "title": "Còn quá sớm"
+    },
+    {
+      "num": 889,
+      "title": "Vùng đất thất lạc"
+    },
+    {
+      "num": 890,
+      "title": "Thổ Địa Công Lo Lắng"
+    },
+    {
+      "num": 891,
+      "title": "Năm hổ giấu rồng ở thành Quỳ Nam"
+    },
+    {
+      "num": 892,
+      "title": "Bắt lại rồi tính"
+    },
+    {
+      "num": 893,
+      "title": "Đêm ghé thăm Đỗ Khuê Phong"
+    },
+    {
+      "num": 894,
+      "title": "Chu Yếm"
+    },
+    {
+      "num": 895,
+      "title": "Tiêu Dao Tiên"
+    },
+    {
+      "num": 896,
+      "title": "Chờ một kẻ bị buộc phải ra tay"
+    },
+    {
+      "num": 897,
+      "title": "Hiểu lầm ý nhau"
+    },
+    {
+      "num": 898,
+      "title": "Gặp gỡ"
+    },
+    {
+      "num": 899,
+      "title": "Con mồi của Chu Yếm"
+    },
+    {
+      "num": 900,
+      "title": "Không ngờ tới"
+    },
+    {
+      "num": 901,
+      "title": "Đánh cho khuất phục (Cuối tháng cầu nguyệt phiếu)"
+    },
+    {
+      "num": 902,
+      "title": "Đã không còn là chút phép thuật tầm thường nơi phàm trần"
+    },
+    {
+      "num": 903,
+      "title": "Cứng không được thì dùng mềm"
+    },
+    {
+      "num": 904,
+      "title": "Tưởng rằng mình đã thành công"
+    },
+    {
+      "num": 905,
+      "title": "Không thể không trừ khử!"
+    },
+    {
+      "num": 906,
+      "title": "Không có danh nghĩa thầy trò, nhưng đã có tình thầy trò"
+    },
+    {
+      "num": 907,
+      "title": "Lần này đã có chuẩn bị (Cầu nguyệt phiếu đầu năm mới!)"
+    },
+    {
+      "num": 908,
+      "title": "Mũi kiếm bốn phương, kiếm trận chém trời"
+    },
+    {
+      "num": 909,
+      "title": "Nỗi kinh hoàng tột độ"
+    },
+    {
+      "num": 910,
+      "title": "Dừng lại trong tranh, trở về với mực"
+    },
+    {
+      "num": 911,
+      "title": "Người người đều đã rời đi"
+    },
+    {
+      "num": 912,
+      "title": "Đạo của Kim Giáp"
+    },
+    {
+      "num": 913,
+      "title": "Bảy năm trong tranh chỉ là thoáng chốc"
+    },
+    {
+      "num": 914,
+      "title": "Khí vận lớn mạnh"
+    },
+    {
+      "num": 915,
+      "title": "Người cầu cứu Tử Ngọc"
+    },
+    {
+      "num": 916,
+      "title": "Tử Ngọc chuyên gây chuyện?"
+    },
+    {
+      "num": 917,
+      "title": "Ngươi là Kế Duyên?"
+    },
+    {
+      "num": 918,
+      "title": "Xin hãy dừng kiếm!"
+    },
+    {
+      "num": 919,
+      "title": "Lại thêm một người nữa"
+    },
+    {
+      "num": 920,
+      "title": "Bí mật động trời thật sự"
+    },
+    {
+      "num": 921,
+      "title": "Thần núi Hành Sơn"
+    },
+    {
+      "num": 922,
+      "title": "Lời nói dối động trời"
+    },
+    {
+      "num": 923,
+      "title": "Hoàng Tuyền"
+    },
+    {
+      "num": 924,
+      "title": "U Minh Đế Quân"
+    },
+    {
+      "num": 925,
+      "title": "Cảnh tượng Hoàng Tuyền"
+    },
+    {
+      "num": 926,
+      "title": "Gặp lại cũng là duyên"
+    },
+    {
+      "num": 927,
+      "title": "Chuyện xưa, sách, người"
+    },
+    {
+      "num": 928,
+      "title": "Thư Viện Hạo Nhiên"
+    },
+    {
+      "num": 929,
+      "title": "Tiên nhân, Văn Thánh, tiểu thuyết gia"
+    },
+    {
+      "num": 930,
+      "title": "Một quyển sách khó cầu"
+    },
+    {
+      "num": 931,
+      "title": "Nước cờ của Kế Duyên — Trăm nhà đua tiếng"
+    },
+    {
+      "num": 932,
+      "title": "Kiêu hãnh tranh đoạt tạo hóa"
+    },
+    {
+      "num": 933,
+      "title": "Ngụy Vô Úy, kẻ tu tiên chẳng giống ai"
+    },
+    {
+      "num": 934,
+      "title": "Truyền bá khắp thiên hạ"
+    },
+    {
+      "num": 935,
+      "title": "Hoàng Tuyền sắp đến"
+    },
+    {
+      "num": 936,
+      "title": "Không còn ai nhận ra"
+    },
+    {
+      "num": 937,
+      "title": "Đệ tử ghi danh"
+    },
+    {
+      "num": 938,
+      "title": "Chấp niệm"
+    },
+    {
+      "num": 939,
+      "title": "Một khắc cũng không muốn ở lại"
+    },
+    {
+      "num": 940,
+      "title": "Bỏ trốn"
+    },
+    {
+      "num": 941,
+      "title": "Thủy tộc khai hoang, muôn dòng nước cuộn trào"
+    },
+    {
+      "num": 942,
+      "title": "Có gì đó không ổn"
+    },
+    {
+      "num": 943,
+      "title": "Những người có liên quan đến Kế tiên sinh"
+    },
+    {
+      "num": 944,
+      "title": "Ma tâm gieo đạo"
+    },
+    {
+      "num": 945,
+      "title": "Tùy cơ ứng biến"
+    },
+    {
+      "num": 946,
+      "title": "Gan không nhỏ"
+    },
+    {
+      "num": 947,
+      "title": "Khiến người ta tức điên"
+    },
+    {
+      "num": 948,
+      "title": "Những người quen cũ của Kế Duyên"
+    },
+    {
+      "num": 949,
+      "title": "Ngươi cũng xứng sao?"
+    },
+    {
+      "num": 950,
+      "title": "Dọa ngươi một chút thì đã sao"
+    },
+    {
+      "num": 951,
+      "title": "Yêu vật đại họa"
+    },
+    {
+      "num": 952,
+      "title": "Mãnh hổ giận dữ, hồ ly nổi cơn thịnh nộ"
+    },
+    {
+      "num": 953,
+      "title": "Sóng nổi trên biển gương"
+    },
+    {
+      "num": 954,
+      "title": "Máu của yêu quái thượng cổ"
+    },
+    {
+      "num": 955,
+      "title": "Pháp tiền mở đường"
+    },
+    {
+      "num": 956,
+      "title": "Có cổ yêu đang trưởng thành"
+    },
+    {
+      "num": 957,
+      "title": "Ta trông giống kẻ ngốc lắm à?"
+    },
+    {
+      "num": 958,
+      "title": "Hắc ăn hắc?"
+    },
+    {
+      "num": 959,
+      "title": "Chạm mặt nhau"
+    },
+    {
+      "num": 960,
+      "title": "Dư âm chấn nhiếp tà ma"
+    },
+    {
+      "num": 961,
+      "title": "Ta không phải ma"
+    },
+    {
+      "num": 962,
+      "title": "Thế nào mới là ma?"
+    },
+    {
+      "num": 963,
+      "title": "Trò hề"
+    },
+    {
+      "num": 964,
+      "title": "Ma sinh từ tâm"
+    },
+    {
+      "num": 965,
+      "title": "Vở kịch hay đã bỏ lỡ"
+    },
+    {
+      "num": 966,
+      "title": "Phá thế cờ bằng cách nào?"
+    },
+    {
+      "num": 967,
+      "title": "Nơi an toàn"
+    },
+    {
+      "num": 968,
+      "title": "Ngươi cũng đến rồi"
+    },
+    {
+      "num": 969,
+      "title": "Cũng là dương mưu"
+    },
+    {
+      "num": 970,
+      "title": "Tiếp đón đạo hữu"
+    },
+    {
+      "num": 971,
+      "title": "Đúng lúc"
+    },
+    {
+      "num": 972,
+      "title": "Nỗi lo của Tiên Hà Đảo"
+    },
+    {
+      "num": 973,
+      "title": "Lần theo dấu vết, sóng ngầm nổi dậy"
+    },
+    {
+      "num": 974,
+      "title": "Quái vật hôi thối"
+    },
+    {
+      "num": 975,
+      "title": "Không ngờ lại chân thành đến thế"
+    },
+    {
+      "num": 976,
+      "title": "Ngửi thì thối, ăn vào còn thối hơn"
+    },
+    {
+      "num": 977,
+      "title": "Khúc nhạc này có tên là Phượng Cầu Hoàng"
+    },
+    {
+      "num": 978,
+      "title": "Một tia hy vọng sống, sao có thể không tranh?"
+    },
+    {
+      "num": 979,
+      "title": "Đương nhiên phải tranh một phen"
+    },
+    {
+      "num": 980,
+      "title": "Ngoại truyện: Ta vẫn còn cứu được! (1)"
+    },
+    {
+      "num": 981,
+      "title": "Ngoại truyện: Ta vẫn còn có thể cứu chữa một chút (Hai)"
+    },
+    {
+      "num": 982,
+      "title": "Giác Minh khai ngộ"
+    },
+    {
+      "num": 983,
+      "title": "Phật Quang Chợt Hiện"
+    },
+    {
+      "num": 984,
+      "title": "Nguyện cứu độ hết thảy khổ đau"
+    },
+    {
+      "num": 985,
+      "title": "Đại nguyện lay động đất trời"
+    },
+    {
+      "num": 986,
+      "title": "Kiếm thư và kiếm thư vốn chẳng giống nhau"
+    },
+    {
+      "num": 987,
+      "title": "Có chút không nhìn thấu nữa"
+    },
+    {
+      "num": 988,
+      "title": "Thần mộc xứng anh hùng"
+    },
+    {
+      "num": 989,
+      "title": "Hai vai gánh vác đại nghĩa"
+    },
+    {
+      "num": 990,
+      "title": "Đấu Kiếm"
+    },
+    {
+      "num": 991,
+      "title": "Sự im lặng chết chóc của Trường Kiếm Sơn"
+    },
+    {
+      "num": 992,
+      "title": "Ai thắng?"
+    },
+    {
+      "num": 993,
+      "title": "Trùng hợp thật!"
+    },
+    {
+      "num": 994,
+      "title": "Thanh lý môn hộ"
+    },
+    {
+      "num": 995,
+      "title": "Đánh giá sai Kế Duyên (cầu vé tháng!)"
+    },
+    {
+      "num": 996,
+      "title": "Thủy triều dâng"
+    },
+    {
+      "num": 997,
+      "title": "Chuẩn Bị Từ Sớm"
+    },
+    {
+      "num": 998,
+      "title": "Phù triệu sắc phong núi non"
+    },
+    {
+      "num": 999,
+      "title": "Thiên Giới"
+    },
+    {
+      "num": 1000,
+      "title": "Ngụy Vô Úy gặp khó xử"
+    },
+    {
+      "num": 1001,
+      "title": "Đạo lý lan xa, ngày sau hãy cùng vui hết mình"
+    },
+    {
+      "num": 1002,
+      "title": "Trời hiện hai mặt trời"
+    },
+    {
+      "num": 1003,
+      "title": "Biến đổi âm thầm nảy sinh"
+    },
+    {
+      "num": 1004,
+      "title": "Quân đội dũng mãnh"
+    },
+    {
+      "num": 1005,
+      "title": "Đừng đánh cược"
+    },
+    {
+      "num": 1006,
+      "title": "Huyết mạch thượng cổ đều thức tỉnh"
+    },
+    {
+      "num": 1007,
+      "title": "Nhân lực có hạn"
+    },
+    {
+      "num": 1008,
+      "title": "Thời đại thuộc về yêu ma quỷ quái"
+    },
+    {
+      "num": 1009,
+      "title": "Niềm tin mạnh mẽ"
+    },
+    {
+      "num": 1010,
+      "title": "Trưởng thành trong kiếp nạn"
+    },
+    {
+      "num": 1011,
+      "title": "Những yêu ma không quen biết"
+    },
+    {
+      "num": 1012,
+      "title": "Ván cuối cùng sẽ hạ quân cờ thế nào"
+    },
+    {
+      "num": 1013,
+      "title": "Lão Bò: Ta làm!"
+    },
+    {
+      "num": 1014,
+      "title": "Thiên hạ loạn chiến"
+    },
+    {
+      "num": 1015,
+      "title": "Điều kiện để chốt hạ dứt khoát"
+    },
+    {
+      "num": 1016,
+      "title": "Chính khí không mất"
+    },
+    {
+      "num": 1017,
+      "title": "Trong lượng kiếp mạng mỏng như giấy"
+    },
+    {
+      "num": 1018,
+      "title": "Kế tiên sinh đến rồi"
+    },
+    {
+      "num": 1019,
+      "title": "Thiên địa giãn nở"
+    },
+    {
+      "num": 1020,
+      "title": "Núi ngăn hai giới, không vật nào qua được"
+    },
+    {
+      "num": 1021,
+      "title": "Lại vỡ nát"
+    },
+    {
+      "num": 1022,
+      "title": "Chính khí trường tồn"
+    },
+    {
+      "num": 1023,
+      "title": "Tam hoa tụ đỉnh, pháp lực vô biên"
+    },
+    {
+      "num": 1024,
+      "title": "Bao nhiêu chuyện xưa nay (Cuối cùng xin vé tháng một lần nữa"
+    },
+    {
+      "num": 1026,
+      "title": "Ngoại truyện: Ma cao một thước, đạo cao một trượng (một)"
+    },
+    {
+      "num": 1027,
+      "title": "Ma cao một thước, đạo cao một trượng (hai)"
+    },
+    {
+      "num": 1028,
+      "title": "Ngoại truyện: Đỡ tốn thời gian công sức, ai cũng vui vẻ"
+    },
+    {
+      "num": 1029,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt một"
+    },
+    {
+      "num": 1030,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai"
+    },
+    {
+      "num": 1031,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba"
+    },
+    {
+      "num": 1032,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn"
+    },
+    {
+      "num": 1033,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt năm"
+    },
+    {
+      "num": 1034,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt sáu"
+    },
+    {
+      "num": 1035,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bảy"
+    },
+    {
+      "num": 1036,
+      "title": "Ngoại truyện: Vi Tằng Đoạn Tuyệt Đích Quá Vãng tám"
+    },
+    {
+      "num": 1037,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt chín"
+    },
+    {
+      "num": 1038,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt mười"
+    },
+    {
+      "num": 1039,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt mười một"
+    },
+    {
+      "num": 1040,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt mười hai"
+    },
+    {
+      "num": 1041,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt mười ba"
+    },
+    {
+      "num": 1042,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt mười bốn"
+    },
+    {
+      "num": 1043,
+      "title": "Ngoại truyện: Vi Tằng Đoạn Tuyệt Đích Quá Vãng mười lăm"
+    },
+    {
+      "num": 1044,
+      "title": "Ngoại truyện: Vi Tằng Đoạn Tuyệt Đích Quá Vãng mười sáu"
+    },
+    {
+      "num": 1045,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt mười bảy"
+    },
+    {
+      "num": 1046,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt mười tám"
+    },
+    {
+      "num": 1047,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt mười chín"
+    },
+    {
+      "num": 1048,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi"
+    },
+    {
+      "num": 1049,
+      "title": "Ngoại truyện: Vi Tằng Đoạn Tuyệt Đích Quá Vãng hai mươi mốt"
+    },
+    {
+      "num": 1050,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi hai"
+    },
+    {
+      "num": 1051,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi ba"
+    },
+    {
+      "num": 1052,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi bốn"
+    },
+    {
+      "num": 1053,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi lăm"
+    },
+    {
+      "num": 1054,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi sáu"
+    },
+    {
+      "num": 1055,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi bảy"
+    },
+    {
+      "num": 1056,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi tám"
+    },
+    {
+      "num": 1057,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt hai mươi chín"
+    },
+    {
+      "num": 1058,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi"
+    },
+    {
+      "num": 1059,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi mốt"
+    },
+    {
+      "num": 1060,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi hai"
+    },
+    {
+      "num": 1061,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi ba"
+    },
+    {
+      "num": 1062,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi bốn"
+    },
+    {
+      "num": 1063,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi lăm"
+    },
+    {
+      "num": 1064,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi sáu"
+    },
+    {
+      "num": 1065,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi bảy"
+    },
+    {
+      "num": 1066,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi tám"
+    },
+    {
+      "num": 1067,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt ba mươi chín"
+    },
+    {
+      "num": 1068,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi"
+    },
+    {
+      "num": 1069,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi mốt"
+    },
+    {
+      "num": 1070,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi hai"
+    },
+    {
+      "num": 1071,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi ba"
+    },
+    {
+      "num": 1072,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi bốn"
+    },
+    {
+      "num": 1073,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi lăm"
+    },
+    {
+      "num": 1074,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi sáu"
+    },
+    {
+      "num": 1075,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi bảy"
+    },
+    {
+      "num": 1076,
+      "title": "Ngoại truyện: Quá Khứ Chưa Từng Đoạn Tuyệt bốn mươi tám"
+    }
+  ],
+  "slug": "lan_kha_ky_duyen",
+  "title": "Lạn Kha Kỳ Duyên",
+  "synopsis": "Kế Duyên vốn là một nhân viên công ty phần mềm bình thường, trong chuyến cắm trại cùng đồng nghiệp lại vô tình bước vào một ván cờ kỳ lạ vượt ngoài nhân gian. Từ đó, anh dấn thân vào thế giới tiên hiệp thần thoại nhẹ nhàng, nơi yêu quái, thần tiên và người phàm cùng tồn tại trong ván cờ thiên địa. Với tâm thế ung dung và cách nhìn khác lạ, Kế Duyên từng bước khám phá những duyên kỳ ngộ, kết giao và đối mặt với muôn vàn biến hóa của trời đất. Đây là câu chuyện chậm rãi, thú vị về một người bình thường lạc vào cõi tiên yêu, lấy cờ làm duyên, lấy thiên địa làm bàn cờ.",
+  "author": "Chân Phí Sự",
+  "coverColor": "#35502f"
+}
