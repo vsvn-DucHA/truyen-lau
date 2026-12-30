@@ -1,0 +1,6266 @@
+{
+  "totalChapters": 1564,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Bắc Linh Viện"
+    },
+    {
+      "num": 2,
+      "title": "Thiếu niên bị đá khỏi Linh Lộ"
+    },
+    {
+      "num": 3,
+      "title": "Mục Vực"
+    },
+    {
+      "num": 4,
+      "title": "Đại Phù Đồ Quyết"
+    },
+    {
+      "num": 5,
+      "title": "Đại Thiên Thế Giới"
+    },
+    {
+      "num": 6,
+      "title": "Linh lực tăng phúc"
+    },
+    {
+      "num": 7,
+      "title": "Mộ Nguyên"
+    },
+    {
+      "num": 8,
+      "title": "Liễu Dương"
+    },
+    {
+      "num": 9,
+      "title": "Giằng co"
+    },
+    {
+      "num": 10,
+      "title": "Kỳ thi của viện"
+    },
+    {
+      "num": 11,
+      "title": "Đàm Thanh Sơn"
+    },
+    {
+      "num": 12,
+      "title": "Ra tay"
+    },
+    {
+      "num": 13,
+      "title": "Đấu với Liễu Dương"
+    },
+    {
+      "num": 14,
+      "title": "Linh Động cảnh trung kỳ"
+    },
+    {
+      "num": 15,
+      "title": "Phá Linh Châu"
+    },
+    {
+      "num": 16,
+      "title": "Bậc thiên"
+    },
+    {
+      "num": 17,
+      "title": "Tụ Linh Trận cấp 3"
+    },
+    {
+      "num": 18,
+      "title": "Trúc cơ"
+    },
+    {
+      "num": 19,
+      "title": "Sâm La Tử Ấn"
+    },
+    {
+      "num": 20,
+      "title": "Thành ấn"
+    },
+    {
+      "num": 21,
+      "title": "Sóng gió ở sân huấn luyện"
+    },
+    {
+      "num": 22,
+      "title": "Uy lực của tử ấn"
+    },
+    {
+      "num": 23,
+      "title": "Sức mạnh thật sự của Sâm La Tử Ấn"
+    },
+    {
+      "num": 24,
+      "title": "Lời hẹn"
+    },
+    {
+      "num": 25,
+      "title": "Tinh phách linh thú"
+    },
+    {
+      "num": 26,
+      "title": "Thợ săn lão luyện"
+    },
+    {
+      "num": 27,
+      "title": "Cướp bóc"
+    },
+    {
+      "num": 28,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 29,
+      "title": "Ngọc Linh Thụ"
+    },
+    {
+      "num": 30,
+      "title": "Săn vượn trong thung lũng"
+    },
+    {
+      "num": 31,
+      "title": "Xua hổ nuốt sói"
+    },
+    {
+      "num": 32,
+      "title": "Chia chiến lợi phẩm"
+    },
+    {
+      "num": 33,
+      "title": "Trở về doanh trại"
+    },
+    {
+      "num": 34,
+      "title": "Liễu Minh"
+    },
+    {
+      "num": 35,
+      "title": "Đạo Sâm La Tử Ấn thứ hai"
+    },
+    {
+      "num": 36,
+      "title": "Phiền phức"
+    },
+    {
+      "num": 37,
+      "title": "Gài bẫy"
+    },
+    {
+      "num": 38,
+      "title": "Giết ngược"
+    },
+    {
+      "num": 39,
+      "title": "Giới Tử Trạc"
+    },
+    {
+      "num": 40,
+      "title": "Thành tích"
+    },
+    {
+      "num": 41,
+      "title": "Gian lận"
+    },
+    {
+      "num": 42,
+      "title": "Gian lận"
+    },
+    {
+      "num": 43,
+      "title": "Chặn đường"
+    },
+    {
+      "num": 44,
+      "title": "Người trong mưa Kỷ Tông"
+    },
+    {
+      "num": 45,
+      "title": "Phá trận"
+    },
+    {
+      "num": 46,
+      "title": "Cửu U Tước"
+    },
+    {
+      "num": 47,
+      "title": "Phong ấn"
+    },
+    {
+      "num": 48,
+      "title": "Linh trận"
+    },
+    {
+      "num": 49,
+      "title": "Thiên phú"
+    },
+    {
+      "num": 50,
+      "title": "Hành động"
+    },
+    {
+      "num": 51,
+      "title": "Hắc Minh Uyên"
+    },
+    {
+      "num": 52,
+      "title": "Phệ Linh Phong"
+    },
+    {
+      "num": 53,
+      "title": "Linh Trùng Địch"
+    },
+    {
+      "num": 54,
+      "title": "Đối đầu"
+    },
+    {
+      "num": 55,
+      "title": "Hắc Độc Chiểu"
+    },
+    {
+      "num": 56,
+      "title": "Biện pháp"
+    },
+    {
+      "num": 57,
+      "title": "Thủ đoạn tàn nhẫn"
+    },
+    {
+      "num": 58,
+      "title": "Mượn thế"
+    },
+    {
+      "num": 59,
+      "title": "Dẫn ong"
+    },
+    {
+      "num": 60,
+      "title": "Đến nơi"
+    },
+    {
+      "num": 61,
+      "title": "Tảng đá kỳ lạ"
+    },
+    {
+      "num": 62,
+      "title": "Quả trứng đen thần bí"
+    },
+    {
+      "num": 63,
+      "title": "Dị biến"
+    },
+    {
+      "num": 64,
+      "title": "Mây sấm thần đen"
+    },
+    {
+      "num": 65,
+      "title": "Tiến hóa"
+    },
+    {
+      "num": 66,
+      "title": "Tự bạo"
+    },
+    {
+      "num": 67,
+      "title": "Biến cố trong cơ thể"
+    },
+    {
+      "num": 68,
+      "title": "Một trang giấy đen trấn áp linh tước"
+    },
+    {
+      "num": 69,
+      "title": "Hỏa Viêm Linh Trận"
+    },
+    {
+      "num": 70,
+      "title": "Tụ Linh Trận cấp 2"
+    },
+    {
+      "num": 71,
+      "title": "Tham dự"
+    },
+    {
+      "num": 72,
+      "title": "Cùng nhau bày trận"
+    },
+    {
+      "num": 73,
+      "title": "Trạng thái Tâm Trận"
+    },
+    {
+      "num": 74,
+      "title": "Suất hạt giống"
+    },
+    {
+      "num": 75,
+      "title": "Trần Phàm, Hoắc Vân"
+    },
+    {
+      "num": 76,
+      "title": "Tầng 3 của Linh Quyết Thất"
+    },
+    {
+      "num": 77,
+      "title": "2 bộ linh quyết"
+    },
+    {
+      "num": 78,
+      "title": "Khổ luyện"
+    },
+    {
+      "num": 79,
+      "title": "Hóa hình"
+    },
+    {
+      "num": 80,
+      "title": "Hiệu quả"
+    },
+    {
+      "num": 81,
+      "title": "Đối thủ luyện tập ở Thần Phách cảnh"
+    },
+    {
+      "num": 82,
+      "title": "Trận tranh giành suất"
+    },
+    {
+      "num": 83,
+      "title": "Đánh cho tơi tả"
+    },
+    {
+      "num": 84,
+      "title": "Trận tranh giành suất"
+    },
+    {
+      "num": 85,
+      "title": "Long tranh hổ đấu"
+    },
+    {
+      "num": 86,
+      "title": "Át chủ bài liên tiếp lộ diện"
+    },
+    {
+      "num": 87,
+      "title": "Thắng bại"
+    },
+    {
+      "num": 88,
+      "title": "Chọn linh viện"
+    },
+    {
+      "num": 89,
+      "title": "Kết quả"
+    },
+    {
+      "num": 90,
+      "title": "Đàm phán thất bại"
+    },
+    {
+      "num": 91,
+      "title": "Mang Âm Sơn"
+    },
+    {
+      "num": 92,
+      "title": "Thuyết phục"
+    },
+    {
+      "num": 93,
+      "title": "Liên thủ"
+    },
+    {
+      "num": 94,
+      "title": "Liều chết"
+    },
+    {
+      "num": 95,
+      "title": "Cửu Thiên Lôi Linh Trận"
+    },
+    {
+      "num": 96,
+      "title": "Quyển trục đen"
+    },
+    {
+      "num": 97,
+      "title": "Áp chế và đột phá"
+    },
+    {
+      "num": 98,
+      "title": "Linh Luân cảnh hậu kỳ"
+    },
+    {
+      "num": 99,
+      "title": "Bình yên bất an"
+    },
+    {
+      "num": 100,
+      "title": "Cửu Vực Đại Hội"
+    },
+    {
+      "num": 101,
+      "title": "Liễu Kinh Sơn"
+    },
+    {
+      "num": 102,
+      "title": "Dung Thiên cảnh"
+    },
+    {
+      "num": 103,
+      "title": "Giao dịch"
+    },
+    {
+      "num": 104,
+      "title": "Mượn sức mạnh"
+    },
+    {
+      "num": 105,
+      "title": "Đại chiến Liễu Kinh Sơn"
+    },
+    {
+      "num": 106,
+      "title": "Linh trận cấp 3"
+    },
+    {
+      "num": 107,
+      "title": "Yêu Liên Đồ Linh Trận"
+    },
+    {
+      "num": 108,
+      "title": "Chém giết"
+    },
+    {
+      "num": 109,
+      "title": "Hạ màn"
+    },
+    {
+      "num": 110,
+      "title": "Hồi phục"
+    },
+    {
+      "num": 111,
+      "title": "Rời đi"
+    },
+    {
+      "num": 112,
+      "title": "Bắc Thương Giới"
+    },
+    {
+      "num": 113,
+      "title": "Thiếu nữ váy đen"
+    },
+    {
+      "num": 114,
+      "title": "Bị theo dõi"
+    },
+    {
+      "num": 115,
+      "title": "Giết gà dọa khỉ"
+    },
+    {
+      "num": 116,
+      "title": "Đạo Sâm La Tử Ấn thứ 3"
+    },
+    {
+      "num": 117,
+      "title": "Duẩn Nhi"
+    },
+    {
+      "num": 118,
+      "title": "Ba người cùng đi"
+    },
+    {
+      "num": 119,
+      "title": "Diệp Khinh Linh"
+    },
+    {
+      "num": 120,
+      "title": "Cát Hải"
+    },
+    {
+      "num": 121,
+      "title": "Kẻ gây họa máu"
+    },
+    {
+      "num": 122,
+      "title": "Đã từng, hiện tại, vẫn mạnh mẽ"
+    },
+    {
+      "num": 123,
+      "title": "Điều kiện"
+    },
+    {
+      "num": 124,
+      "title": "Đoạt bảo"
+    },
+    {
+      "num": 125,
+      "title": "Kim Luân Liệt Linh Trận"
+    },
+    {
+      "num": 126,
+      "title": "Thần Phách Âm Dương Chi"
+    },
+    {
+      "num": 127,
+      "title": "Thần Phách cảnh!"
+    },
+    {
+      "num": 128,
+      "title": "Áp đảo hoàn toàn"
+    },
+    {
+      "num": 129,
+      "title": "Chiến lợi phẩm"
+    },
+    {
+      "num": 130,
+      "title": "Tin tức lan truyền"
+    },
+    {
+      "num": 131,
+      "title": "Long Tượng Trận"
+    },
+    {
+      "num": 132,
+      "title": "Sở Kỳ"
+    },
+    {
+      "num": 133,
+      "title": "Bích Nhãn Kim Tinh Thú"
+    },
+    {
+      "num": 134,
+      "title": "Kim Cương Phù Đồ Thủ"
+    },
+    {
+      "num": 135,
+      "title": "Băng Huyền Linh Giao"
+    },
+    {
+      "num": 136,
+      "title": "Đội hình"
+    },
+    {
+      "num": 137,
+      "title": "Vạn người chém Băng Giao"
+    },
+    {
+      "num": 138,
+      "title": "Địa Tâm Viêm Long Tích"
+    },
+    {
+      "num": 139,
+      "title": "Đoạt lấy"
+    },
+    {
+      "num": 140,
+      "title": "Cuộc truy sát lớn"
+    },
+    {
+      "num": 141,
+      "title": "Biến cố trong cơ thể"
+    },
+    {
+      "num": 142,
+      "title": "Liên kết huyết mạch"
+    },
+    {
+      "num": 143,
+      "title": "Gặp lại"
+    },
+    {
+      "num": 144,
+      "title": "Giải quyết"
+    },
+    {
+      "num": 145,
+      "title": "Uy lực của Long Tượng Trận"
+    },
+    {
+      "num": 146,
+      "title": "Kẻ địch cũ"
+    },
+    {
+      "num": 147,
+      "title": "Điểm tập hợp"
+    },
+    {
+      "num": 148,
+      "title": "Huynh đệ Thạch Gia"
+    },
+    {
+      "num": 149,
+      "title": "Đấu với Thạch Kinh Thiên"
+    },
+    {
+      "num": 150,
+      "title": "Lửa Đen"
+    },
+    {
+      "num": 151,
+      "title": "Bắc Thương Điện"
+    },
+    {
+      "num": 152,
+      "title": "Thử thách cuối cùng"
+    },
+    {
+      "num": 153,
+      "title": "An Nhiên"
+    },
+    {
+      "num": 154,
+      "title": "Tân sinh phản kích"
+    },
+    {
+      "num": 155,
+      "title": "Linh tước trấn băng ưng"
+    },
+    {
+      "num": 156,
+      "title": "Bắc Thương Linh Viện"
+    },
+    {
+      "num": 157,
+      "title": "Dương Hoằng"
+    },
+    {
+      "num": 158,
+      "title": "Bàn về tầm quan trọng của linh trị"
+    },
+    {
+      "num": 159,
+      "title": "Linh Trị Điện"
+    },
+    {
+      "num": 160,
+      "title": "Xung kích Thần Phách Bảng"
+    },
+    {
+      "num": 161,
+      "title": "Thần Phách Bảng hạng 3"
+    },
+    {
+      "num": 162,
+      "title": "Thần Phách Đan"
+    },
+    {
+      "num": 163,
+      "title": "Mạch Luân"
+    },
+    {
+      "num": 164,
+      "title": "Lôi Vực đột phá"
+    },
+    {
+      "num": 165,
+      "title": "Ta đến nắm giữ huyền hoàng"
+    },
+    {
+      "num": 166,
+      "title": "Phù Đồ Tháp"
+    },
+    {
+      "num": 167,
+      "title": "Phong tỏa"
+    },
+    {
+      "num": 168,
+      "title": "Mạch Luân"
+    },
+    {
+      "num": 169,
+      "title": "Uy thế của Phù Đồ Tháp"
+    },
+    {
+      "num": 170,
+      "title": "Hội đoàn"
+    },
+    {
+      "num": 171,
+      "title": "Gian lận"
+    },
+    {
+      "num": 172,
+      "title": "Lạc Thần Hội"
+    },
+    {
+      "num": 173,
+      "title": "So tài"
+    },
+    {
+      "num": 174,
+      "title": "Hạng hai Thiên Bảng, Lý Huyền Thông"
+    },
+    {
+      "num": 175,
+      "title": "Đối đầu"
+    },
+    {
+      "num": 176,
+      "title": "Đại hội tân sinh"
+    },
+    {
+      "num": 177,
+      "title": "Bắc Linh sơn"
+    },
+    {
+      "num": 178,
+      "title": "Xông lên đỉnh núi"
+    },
+    {
+      "num": 179,
+      "title": "Thạch đài"
+    },
+    {
+      "num": 180,
+      "title": "Đỉnh núi"
+    },
+    {
+      "num": 181,
+      "title": "Sức mạnh thật sự của Dương Hoằng"
+    },
+    {
+      "num": 182,
+      "title": "Mục Trần chiến Dương Hoằng"
+    },
+    {
+      "num": 183,
+      "title": "Đại Viêm Ma Chi Trận"
+    },
+    {
+      "num": 184,
+      "title": "Cửu U hiện thân"
+    },
+    {
+      "num": 185,
+      "title": "Sức mạnh của liên kết huyết mạch"
+    },
+    {
+      "num": 186,
+      "title": "Tháp đen trấn áp Thượng Cổ Hổ Giao"
+    },
+    {
+      "num": 187,
+      "title": "Ai là đệ nhất tân sinh?"
+    },
+    {
+      "num": 188,
+      "title": "Trò chuyện"
+    },
+    {
+      "num": 189,
+      "title": "Dung hợp linh lực"
+    },
+    {
+      "num": 190,
+      "title": "Đệ nhất"
+    },
+    {
+      "num": 191,
+      "title": "Linh Quyết Điện"
+    },
+    {
+      "num": 192,
+      "title": "Chọn linh quyết"
+    },
+    {
+      "num": 193,
+      "title": "Tứ Thần Tinh Tú Kinh"
+    },
+    {
+      "num": 194,
+      "title": "Người trấn giữ"
+    },
+    {
+      "num": 195,
+      "title": "Dùng mẹo"
+    },
+    {
+      "num": 196,
+      "title": "Tụ Linh Trận cấp 6"
+    },
+    {
+      "num": 197,
+      "title": "Lặn sâu dưới đáy hồ tu luyện"
+    },
+    {
+      "num": 198,
+      "title": "Tô Linh Nhi"
+    },
+    {
+      "num": 199,
+      "title": "Giao thủ giữa thần phách đệ nhất cũ và mới"
+    },
+    {
+      "num": 200,
+      "title": "Thủ đoạn"
+    },
+    {
+      "num": 201,
+      "title": "Đột phá"
+    },
+    {
+      "num": 202,
+      "title": "Dung Thiên cảnh"
+    },
+    {
+      "num": 203,
+      "title": "Hoắc Phong"
+    },
+    {
+      "num": 204,
+      "title": "Giao phong"
+    },
+    {
+      "num": 205,
+      "title": "Thiên Linh Liên"
+    },
+    {
+      "num": 206,
+      "title": "Từ Thanh Thanh"
+    },
+    {
+      "num": 207,
+      "title": "Phù Đồ Tháp chín cấp"
+    },
+    {
+      "num": 208,
+      "title": "Đoạt lấy hạt sen linh"
+    },
+    {
+      "num": 209,
+      "title": "Cao thủ Thiên Bảng"
+    },
+    {
+      "num": 210,
+      "title": "Tu luyện thần quyết"
+    },
+    {
+      "num": 211,
+      "title": "Cảm ngộ"
+    },
+    {
+      "num": 212,
+      "title": "Hai cái tát"
+    },
+    {
+      "num": 213,
+      "title": "Hai cường giả"
+    },
+    {
+      "num": 214,
+      "title": "Mời chiến"
+    },
+    {
+      "num": 215,
+      "title": "Linh Đấu Trường"
+    },
+    {
+      "num": 216,
+      "title": "Hẹn ước ba chiêu"
+    },
+    {
+      "num": 217,
+      "title": "Tân sinh hạng 1 đấu Thiên Bảng hạng 2"
+    },
+    {
+      "num": 218,
+      "title": "Tứ Thần Tinh Tú Kinh vs Thiên Huyền Thần Quyết"
+    },
+    {
+      "num": 219,
+      "title": "Đến lượt ta tấn công"
+    },
+    {
+      "num": 220,
+      "title": "Yêu Liên lại xuất hiện"
+    },
+    {
+      "num": 221,
+      "title": "Lạc Thần Tộc"
+    },
+    {
+      "num": 222,
+      "title": "Tây Thiên giới"
+    },
+    {
+      "num": 223,
+      "title": "Viêm Đế"
+    },
+    {
+      "num": 224,
+      "title": "Nhiệm vụ cấp thiên"
+    },
+    {
+      "num": 225,
+      "title": "Linh tàng"
+    },
+    {
+      "num": 226,
+      "title": "Bắc Thương Đại Lục"
+    },
+    {
+      "num": 227,
+      "title": "Bạch Long Thành"
+    },
+    {
+      "num": 228,
+      "title": "Linh Trận Tử"
+    },
+    {
+      "num": 229,
+      "title": "Bạch Long Ngọc Trụ"
+    },
+    {
+      "num": 230,
+      "title": "Tranh đoạt"
+    },
+    {
+      "num": 231,
+      "title": "Bạch Hiên"
+    },
+    {
+      "num": 232,
+      "title": "Bạch Long Chi Khâu"
+    },
+    {
+      "num": 233,
+      "title": "Tập kích đêm"
+    },
+    {
+      "num": 234,
+      "title": "Phản sát"
+    },
+    {
+      "num": 235,
+      "title": "Không chừa một ai"
+    },
+    {
+      "num": 236,
+      "title": "Long Ma Cung"
+    },
+    {
+      "num": 237,
+      "title": "Sư Hổ Đoàn"
+    },
+    {
+      "num": 238,
+      "title": "Linh tàng xuất thế"
+    },
+    {
+      "num": 239,
+      "title": "Hỏa Viêm Linh Liên"
+    },
+    {
+      "num": 240,
+      "title": "Chạm mặt"
+    },
+    {
+      "num": 241,
+      "title": "Hỏa Linh Tiên Liên"
+    },
+    {
+      "num": 242,
+      "title": "Luyện hóa hạt sen"
+    },
+    {
+      "num": 243,
+      "title": "Đột phá"
+    },
+    {
+      "num": 244,
+      "title": "Long Giao Linh Hoàn"
+    },
+    {
+      "num": 245,
+      "title": "Song long trấn áp"
+    },
+    {
+      "num": 246,
+      "title": "Trao đổi"
+    },
+    {
+      "num": 247,
+      "title": "Tượng đá canh giữ"
+    },
+    {
+      "num": 248,
+      "title": "Bồn địa đen"
+    },
+    {
+      "num": 249,
+      "title": "Sức mạnh tượng đá"
+    },
+    {
+      "num": 250,
+      "title": "Ép lộ diện"
+    },
+    {
+      "num": 251,
+      "title": "Chí tôn hiện thân"
+    },
+    {
+      "num": 252,
+      "title": "Chí tôn hiện thân"
+    },
+    {
+      "num": 253,
+      "title": "Hắc Long và Bạch Long"
+    },
+    {
+      "num": 254,
+      "title": "Trọng Thủy Linh Châu"
+    },
+    {
+      "num": 255,
+      "title": "Ma trụ đen"
+    },
+    {
+      "num": 256,
+      "title": "Thực lực thật sự của Bạch Hiên"
+    },
+    {
+      "num": 257,
+      "title": "Không gian vỡ nát"
+    },
+    {
+      "num": 258,
+      "title": "Hung khí thái cổ"
+    },
+    {
+      "num": 259,
+      "title": "Sẽ không chết"
+    },
+    {
+      "num": 260,
+      "title": "Sức mạnh hung sát"
+    },
+    {
+      "num": 261,
+      "title": "Huyết đấu"
+    },
+    {
+      "num": 262,
+      "title": "Viện binh"
+    },
+    {
+      "num": 263,
+      "title": "Thẩm Thương Sinh"
+    },
+    {
+      "num": 264,
+      "title": "Về viện"
+    },
+    {
+      "num": 265,
+      "title": "Bàn giao nhiệm vụ"
+    },
+    {
+      "num": 266,
+      "title": "Xa luân"
+    },
+    {
+      "num": 267,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 268,
+      "title": "Đến tận cửa"
+    },
+    {
+      "num": 269,
+      "title": "10 đạo linh trận"
+    },
+    {
+      "num": 270,
+      "title": "Linh trận vây Yêu Môn"
+    },
+    {
+      "num": 271,
+      "title": "Tiếp trận"
+    },
+    {
+      "num": 272,
+      "title": "Uy lực của 10 trận"
+    },
+    {
+      "num": 273,
+      "title": "Ẩn giấu"
+    },
+    {
+      "num": 274,
+      "title": "Lại vào Lôi Vực"
+    },
+    {
+      "num": 275,
+      "title": "Lôi Vực tầng 7"
+    },
+    {
+      "num": 276,
+      "title": "Phá phong ấn"
+    },
+    {
+      "num": 277,
+      "title": "Vực Ngoại Tà Tộc"
+    },
+    {
+      "num": 278,
+      "title": "Chuẩn Hóa Thiên cảnh"
+    },
+    {
+      "num": 279,
+      "title": "Long Đằng Thuật"
+    },
+    {
+      "num": 280,
+      "title": "Tầng 8"
+    },
+    {
+      "num": 281,
+      "title": "Ông lão hói đầu"
+    },
+    {
+      "num": 282,
+      "title": "Một chiêu"
+    },
+    {
+      "num": 283,
+      "title": "13 nghìn viên"
+    },
+    {
+      "num": 284,
+      "title": "Tinh huyết đến tay"
+    },
+    {
+      "num": 285,
+      "title": "Hắc thần lôi kiếp lại xuất hiện"
+    },
+    {
+      "num": 286,
+      "title": "Độ kiếp thành công"
+    },
+    {
+      "num": 287,
+      "title": "Ngủ say"
+    },
+    {
+      "num": 288,
+      "title": "Sôi trào"
+    },
+    {
+      "num": 289,
+      "title": "Thái Thương Viện Trưởng"
+    },
+    {
+      "num": 290,
+      "title": "Mở ra"
+    },
+    {
+      "num": 291,
+      "title": "Linh Quang Giới"
+    },
+    {
+      "num": 292,
+      "title": "Điểm tập hợp"
+    },
+    {
+      "num": 293,
+      "title": "Liên thủ"
+    },
+    {
+      "num": 294,
+      "title": "Tiêu diệt"
+    },
+    {
+      "num": 295,
+      "title": "Một mình nuốt trọn"
+    },
+    {
+      "num": 296,
+      "title": "Ba anh em Vương Gia"
+    },
+    {
+      "num": 297,
+      "title": "Cái giá"
+    },
+    {
+      "num": 298,
+      "title": "Chiến ba người họ Vương"
+    },
+    {
+      "num": 299,
+      "title": "Uy thế của Lôi Thần Thể"
+    },
+    {
+      "num": 300,
+      "title": "Cấp độ cực kỳ nguy hiểm"
+    },
+    {
+      "num": 301,
+      "title": "Hắc Hội"
+    },
+    {
+      "num": 302,
+      "title": "Doanh trại"
+    },
+    {
+      "num": 303,
+      "title": "Đoán Khí Thần Thạch"
+    },
+    {
+      "num": 304,
+      "title": "Mộ Phong Dương"
+    },
+    {
+      "num": 305,
+      "title": "Đến nơi"
+    },
+    {
+      "num": 306,
+      "title": "Tụ hội"
+    },
+    {
+      "num": 307,
+      "title": "Linh vương"
+    },
+    {
+      "num": 308,
+      "title": "Vây quét linh vương"
+    },
+    {
+      "num": 309,
+      "title": "Dưới lòng đất"
+    },
+    {
+      "num": 310,
+      "title": "Đoạt lấy linh tinh"
+    },
+    {
+      "num": 311,
+      "title": "Linh vương truy sát"
+    },
+    {
+      "num": 312,
+      "title": "Tâm nhãn"
+    },
+    {
+      "num": 313,
+      "title": "Uy lực song liên"
+    },
+    {
+      "num": 314,
+      "title": "Chém giết linh vương"
+    },
+    {
+      "num": 315,
+      "title": "Chấn động"
+    },
+    {
+      "num": 316,
+      "title": "Đột phá"
+    },
+    {
+      "num": 317,
+      "title": "Linh Quang Sơn"
+    },
+    {
+      "num": 318,
+      "title": "Vị trí thứ ba"
+    },
+    {
+      "num": 319,
+      "title": "Kịch chiến Hạc Yêu"
+    },
+    {
+      "num": 320,
+      "title": "Hạc Thần Giáng"
+    },
+    {
+      "num": 321,
+      "title": "Đá văng khỏi Thú Liệp Trường"
+    },
+    {
+      "num": 322,
+      "title": "Áp lực"
+    },
+    {
+      "num": 323,
+      "title": "Trận chiến cuối cùng"
+    },
+    {
+      "num": 324,
+      "title": "Ba vị đại tướng"
+    },
+    {
+      "num": 325,
+      "title": "Chiến Cổ Thiên Viêm"
+    },
+    {
+      "num": 326,
+      "title": "Hai trận cùng ra"
+    },
+    {
+      "num": 327,
+      "title": "Thúc động Hắc Thần Lôi"
+    },
+    {
+      "num": 328,
+      "title": "Huyết đấu"
+    },
+    {
+      "num": 329,
+      "title": "Thắng"
+    },
+    {
+      "num": 330,
+      "title": "Hạ màn"
+    },
+    {
+      "num": 331,
+      "title": "Nghỉ ngơi chỉnh đốn"
+    },
+    {
+      "num": 332,
+      "title": "Hạng ba Thiên Bảng mới"
+    },
+    {
+      "num": 333,
+      "title": "Hình Điện"
+    },
+    {
+      "num": 334,
+      "title": "Lôi độc"
+    },
+    {
+      "num": 335,
+      "title": "Lôi Thần Đan"
+    },
+    {
+      "num": 336,
+      "title": "Phiên bản hoàn chỉnh của Lôi Thần Thể"
+    },
+    {
+      "num": 337,
+      "title": "Hắc Thần Lôi Độc Chỉ"
+    },
+    {
+      "num": 338,
+      "title": "Lẻn vào Lôi Hải"
+    },
+    {
+      "num": 339,
+      "title": "Đã lấy được"
+    },
+    {
+      "num": 340,
+      "title": "Tiếp nhận quán đỉnh linh quang"
+    },
+    {
+      "num": 341,
+      "title": "Hội giao lưu"
+    },
+    {
+      "num": 342,
+      "title": "Liễu Tranh"
+    },
+    {
+      "num": 343,
+      "title": "Uy lực một kiếm"
+    },
+    {
+      "num": 344,
+      "title": "Huyết Thí"
+    },
+    {
+      "num": 345,
+      "title": "Xuất hiện"
+    },
+    {
+      "num": 346,
+      "title": "Chu Tước Thần Ấn"
+    },
+    {
+      "num": 347,
+      "title": "Huyết Thần Giáp"
+    },
+    {
+      "num": 348,
+      "title": "Một đấm vỡ giáp"
+    },
+    {
+      "num": 349,
+      "title": "Chương 350"
+    },
+    {
+      "num": 350,
+      "title": "Linh Khê"
+    },
+    {
+      "num": 351,
+      "title": "Chỉ điểm"
+    },
+    {
+      "num": 352,
+      "title": "Phá trận"
+    },
+    {
+      "num": 353,
+      "title": "Linh Khê bí ẩn"
+    },
+    {
+      "num": 354,
+      "title": "Linh Trận Ốc"
+    },
+    {
+      "num": 355,
+      "title": "Áp bức sinh tử"
+    },
+    {
+      "num": 356,
+      "title": "Bức họa"
+    },
+    {
+      "num": 357,
+      "title": "Mối quan hệ"
+    },
+    {
+      "num": 358,
+      "title": "Huyết Minh Chung"
+    },
+    {
+      "num": 359,
+      "title": "Cứu viện"
+    },
+    {
+      "num": 360,
+      "title": "Tây Hoang Cảnh"
+    },
+    {
+      "num": 361,
+      "title": "Xích Ngư và Mâu Tướng"
+    },
+    {
+      "num": 362,
+      "title": "Cặp đôi hung hãn"
+    },
+    {
+      "num": 363,
+      "title": "Cứu người"
+    },
+    {
+      "num": 364,
+      "title": "Tìm lửa"
+    },
+    {
+      "num": 365,
+      "title": "Giải độc"
+    },
+    {
+      "num": 366,
+      "title": "Hội tụ"
+    },
+    {
+      "num": 367,
+      "title": "Giao phong trực diện"
+    },
+    {
+      "num": 368,
+      "title": "Tây Hoang Thành"
+    },
+    {
+      "num": 369,
+      "title": "4 người đối quyết"
+    },
+    {
+      "num": 370,
+      "title": "Đối trận Ngô Giáp"
+    },
+    {
+      "num": 371,
+      "title": "Cửu Trùng Sơn Nhạc Trận"
+    },
+    {
+      "num": 372,
+      "title": "Tâm nhãn phá trận"
+    },
+    {
+      "num": 373,
+      "title": "Ma Long Tử cường hãn"
+    },
+    {
+      "num": 374,
+      "title": "Át chủ bài liên tiếp xuất hiện"
+    },
+    {
+      "num": 375,
+      "title": "Thần Đỉnh Luyện Thiên Trận"
+    },
+    {
+      "num": 376,
+      "title": "Hóa Long Huyết Quyết"
+    },
+    {
+      "num": 377,
+      "title": "Lại mượn hung sát"
+    },
+    {
+      "num": 378,
+      "title": "Xem ai hung dữ hơn"
+    },
+    {
+      "num": 379,
+      "title": "Uy lực của ma trụ"
+    },
+    {
+      "num": 380,
+      "title": "Ba vị Chí Tôn"
+    },
+    {
+      "num": 381,
+      "title": "Tiểu tam nạn Chí Tôn"
+    },
+    {
+      "num": 382,
+      "title": "Long Ma Lạc Ấn"
+    },
+    {
+      "num": 383,
+      "title": "Trận chiến của Chí Tôn"
+    },
+    {
+      "num": 384,
+      "title": "Cách"
+    },
+    {
+      "num": 385,
+      "title": "Tĩnh Di"
+    },
+    {
+      "num": 386,
+      "title": "Ký ức"
+    },
+    {
+      "num": 387,
+      "title": "Mơ hồ"
+    },
+    {
+      "num": 388,
+      "title": "Trộm linh khí"
+    },
+    {
+      "num": 389,
+      "title": "Niềm kiêu hãnh của học trưởng"
+    },
+    {
+      "num": 390,
+      "title": "Thông Thiên cảnh"
+    },
+    {
+      "num": 391,
+      "title": "Hình Linh Chiến Ngẫu"
+    },
+    {
+      "num": 392,
+      "title": "Ma trụ xuất hiện trở lại"
+    },
+    {
+      "num": 393,
+      "title": "Lời của viện trưởng"
+    },
+    {
+      "num": 394,
+      "title": "Bắc Thương Môn"
+    },
+    {
+      "num": 395,
+      "title": "Lên đường"
+    },
+    {
+      "num": 396,
+      "title": "Thánh Linh Thành"
+    },
+    {
+      "num": 397,
+      "title": "Rồng rắn lẫn lộn"
+    },
+    {
+      "num": 398,
+      "title": "Ma Hình Thiên"
+    },
+    {
+      "num": 399,
+      "title": "Chuẩn bị"
+    },
+    {
+      "num": 400,
+      "title": "Thánh Linh Sơn mở ra"
+    },
+    {
+      "num": 401,
+      "title": "Rung động từ tờ giấy đen thần bí"
+    },
+    {
+      "num": 402,
+      "title": "Đoạt bảo trong cơn bão"
+    },
+    {
+      "num": 403,
+      "title": "Ngô Đồng"
+    },
+    {
+      "num": 404,
+      "title": "Ngón tay độc"
+    },
+    {
+      "num": 405,
+      "title": "Cụt tay"
+    },
+    {
+      "num": 406,
+      "title": "Xương của Thiên Chí Tôn"
+    },
+    {
+      "num": 407,
+      "title": "Tinh huyết Thiên Chí Tôn"
+    },
+    {
+      "num": 408,
+      "title": "Chí Tôn Pháp Thân"
+    },
+    {
+      "num": 409,
+      "title": "Vạn Cổ Bất Hủ Thân"
+    },
+    {
+      "num": 410,
+      "title": "Cửu Thiên Thê"
+    },
+    {
+      "num": 411,
+      "title": "Lên đài"
+    },
+    {
+      "num": 412,
+      "title": "Tư cách"
+    },
+    {
+      "num": 413,
+      "title": "Đấu Liễu Ảnh"
+    },
+    {
+      "num": 414,
+      "title": "Chấn nhiếp"
+    },
+    {
+      "num": 415,
+      "title": "Ma Hình Thiên bá đạo"
+    },
+    {
+      "num": 416,
+      "title": "Chiến Ma Hình Thiên"
+    },
+    {
+      "num": 417,
+      "title": "Dốc hết thủ đoạn"
+    },
+    {
+      "num": 418,
+      "title": "Ma phù"
+    },
+    {
+      "num": 419,
+      "title": "Ai thắng ai thua"
+    },
+    {
+      "num": 420,
+      "title": "Xóa sổ"
+    },
+    {
+      "num": 421,
+      "title": "Biến động"
+    },
+    {
+      "num": 422,
+      "title": "Chấn động"
+    },
+    {
+      "num": 423,
+      "title": "Vô Lượng Lão Tổ"
+    },
+    {
+      "num": 424,
+      "title": "Hoàn thành tẩy lễ"
+    },
+    {
+      "num": 425,
+      "title": "Nguy cơ"
+    },
+    {
+      "num": 426,
+      "title": "Sức mạnh của ma trụ, uy thế của thần kiếm"
+    },
+    {
+      "num": 427,
+      "title": "Bóng người ấy"
+    },
+    {
+      "num": 428,
+      "title": "Bắt nạt con ta"
+    },
+    {
+      "num": 429,
+      "title": "Tĩnh Di"
+    },
+    {
+      "num": 430,
+      "title": "Thực lực đáng sợ"
+    },
+    {
+      "num": 431,
+      "title": "Dọa lui, hạ màn"
+    },
+    {
+      "num": 432,
+      "title": "Lại chia xa"
+    },
+    {
+      "num": 433,
+      "title": "Không gian u ám"
+    },
+    {
+      "num": 434,
+      "title": "Diệt Long Ma Cung"
+    },
+    {
+      "num": 435,
+      "title": "Chuẩn bị cho Linh Viện Đại Tái"
+    },
+    {
+      "num": 436,
+      "title": "Tân sinh của bốn viện lớn"
+    },
+    {
+      "num": 437,
+      "title": "Bắc Thương Môn mở ra"
+    },
+    {
+      "num": 438,
+      "title": "Huấn luyện đặc biệt"
+    },
+    {
+      "num": 439,
+      "title": "Khổ tu"
+    },
+    {
+      "num": 440,
+      "title": "Tích tụ rồi bùng phát"
+    },
+    {
+      "num": 441,
+      "title": "4 văn lôi thể"
+    },
+    {
+      "num": 442,
+      "title": "Giai đoạn 1"
+    },
+    {
+      "num": 443,
+      "title": "Tâm sự"
+    },
+    {
+      "num": 444,
+      "title": "Thích"
+    },
+    {
+      "num": 445,
+      "title": "Tu luyện quyển âm của Đại Phù Đồ Quyết"
+    },
+    {
+      "num": 446,
+      "title": "Lại đột phá"
+    },
+    {
+      "num": 447,
+      "title": "Thảnh thơi"
+    },
+    {
+      "num": 448,
+      "title": "Tân sinh nhập viện"
+    },
+    {
+      "num": 449,
+      "title": "Có gì không dám"
+    },
+    {
+      "num": 450,
+      "title": "Bá chủ cũ mới đổi ngôi"
+    },
+    {
+      "num": 451,
+      "title": "Bạn cũ gặp lại"
+    },
+    {
+      "num": 452,
+      "title": "Quy tắc"
+    },
+    {
+      "num": 453,
+      "title": "Đại hội Linh Viện, khai mạc!"
+    },
+    {
+      "num": 454,
+      "title": "Gió mây hội tụ"
+    },
+    {
+      "num": 455,
+      "title": "Đại lục di tích vỡ nát"
+    },
+    {
+      "num": 456,
+      "title": "Xếp hạng"
+    },
+    {
+      "num": 457,
+      "title": "Chọn mục tiêu"
+    },
+    {
+      "num": 458,
+      "title": "Đối thủ cũ"
+    },
+    {
+      "num": 459,
+      "title": "Khâu Bắc Hải"
+    },
+    {
+      "num": 460,
+      "title": "Trấn áp mạnh mẽ"
+    },
+    {
+      "num": 461,
+      "title": "Bàn tay Lôi Thần"
+    },
+    {
+      "num": 462,
+      "title": "Miệng hổ"
+    },
+    {
+      "num": 463,
+      "title": "Tình báo"
+    },
+    {
+      "num": 464,
+      "title": "Di tích"
+    },
+    {
+      "num": 465,
+      "title": "Bốn viện tề tụ"
+    },
+    {
+      "num": 466,
+      "title": "Đường Mị Nhi"
+    },
+    {
+      "num": 467,
+      "title": "Tư cách"
+    },
+    {
+      "num": 468,
+      "title": "Khu rừng đen tối"
+    },
+    {
+      "num": 469,
+      "title": "Cây ma"
+    },
+    {
+      "num": 470,
+      "title": "Bổ sung độc chỉ"
+    },
+    {
+      "num": 471,
+      "title": "Giải cứu"
+    },
+    {
+      "num": 472,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 473,
+      "title": "Tiên Linh Thụ"
+    },
+    {
+      "num": 474,
+      "title": "Cung điện"
+    },
+    {
+      "num": 475,
+      "title": "Lấy bảo vật"
+    },
+    {
+      "num": 476,
+      "title": "Mộc Linh Viện"
+    },
+    {
+      "num": 477,
+      "title": "Chủ điện"
+    },
+    {
+      "num": 478,
+      "title": "Vạn Mộc Chi Giới"
+    },
+    {
+      "num": 479,
+      "title": "Chấn nhiếp"
+    },
+    {
+      "num": 480,
+      "title": "Chiến Hạ Hầu"
+    },
+    {
+      "num": 481,
+      "title": "Tinh Thần Đại Pháp"
+    },
+    {
+      "num": 482,
+      "title": "Uy thế sấm sét"
+    },
+    {
+      "num": 483,
+      "title": "Ân oán"
+    },
+    {
+      "num": 484,
+      "title": "Bị nhắm tới"
+    },
+    {
+      "num": 485,
+      "title": "Mộc Thần Vệ"
+    },
+    {
+      "num": 486,
+      "title": "Liên thủ"
+    },
+    {
+      "num": 487,
+      "title": "Lạc Thần Kiếm Liên"
+    },
+    {
+      "num": 488,
+      "title": "Vác đi"
+    },
+    {
+      "num": 489,
+      "title": "Chiến lợi phẩm"
+    },
+    {
+      "num": 490,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 491,
+      "title": "Độ nhục thân nan"
+    },
+    {
+      "num": 492,
+      "title": "Khổ nạn"
+    },
+    {
+      "num": 493,
+      "title": "Kẻ địch kéo đến"
+    },
+    {
+      "num": 494,
+      "title": "Xuất quan"
+    },
+    {
+      "num": 495,
+      "title": "Ôn Thanh Tuyền"
+    },
+    {
+      "num": 496,
+      "title": "Hai mỹ nhân"
+    },
+    {
+      "num": 497,
+      "title": "Kẻ gieo họa máu và nhà vô địch Linh Lộ"
+    },
+    {
+      "num": 498,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 499,
+      "title": "Tình địch?"
+    },
+    {
+      "num": 500,
+      "title": "Huyết Thần tộc lại xuất hiện"
+    },
+    {
+      "num": 501,
+      "title": "Huyết Thiên Đô"
+    },
+    {
+      "num": 502,
+      "title": "Giao Dịch Trấn"
+    },
+    {
+      "num": 503,
+      "title": "Linh đan"
+    },
+    {
+      "num": 504,
+      "title": "Tiểu Thiên Kiếm Linh Trận"
+    },
+    {
+      "num": 505,
+      "title": "Vào tay"
+    },
+    {
+      "num": 506,
+      "title": "Mộc Thần Sơn"
+    },
+    {
+      "num": 507,
+      "title": "Vương Chung"
+    },
+    {
+      "num": 508,
+      "title": "Võ Doanh Doanh"
+    },
+    {
+      "num": 509,
+      "title": "Tên háo sắc"
+    },
+    {
+      "num": 510,
+      "title": "Mộc Thần Sơn mở ra"
+    },
+    {
+      "num": 511,
+      "title": "Linh Bảo Sơn"
+    },
+    {
+      "num": 512,
+      "title": "Cạm bẫy"
+    },
+    {
+      "num": 513,
+      "title": "Quy tắc"
+    },
+    {
+      "num": 514,
+      "title": "Nhuệ khí"
+    },
+    {
+      "num": 515,
+      "title": "Ba trọng thần phách nan"
+    },
+    {
+      "num": 516,
+      "title": "Đấu với chiến ngẫu"
+    },
+    {
+      "num": 517,
+      "title": "Thiên Mộc Thần Luân"
+    },
+    {
+      "num": 518,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 519,
+      "title": "Đầy bồn đầy bát"
+    },
+    {
+      "num": 520,
+      "title": "Tàng Linh Viện"
+    },
+    {
+      "num": 521,
+      "title": "Lẻn vào"
+    },
+    {
+      "num": 522,
+      "title": "Xông vào"
+    },
+    {
+      "num": 523,
+      "title": "Tần Phong"
+    },
+    {
+      "num": 524,
+      "title": "Ngươi xong rồi"
+    },
+    {
+      "num": 525,
+      "title": "Ngọc bàn"
+    },
+    {
+      "num": 526,
+      "title": "Cơn giận của Ôn Thanh Tuyền"
+    },
+    {
+      "num": 527,
+      "title": "Viện linh"
+    },
+    {
+      "num": 528,
+      "title": "Người kế thừa"
+    },
+    {
+      "num": 529,
+      "title": "Mở ra"
+    },
+    {
+      "num": 530,
+      "title": "Chí tôn linh dịch"
+    },
+    {
+      "num": 531,
+      "title": "Mỗi người một thủ đoạn"
+    },
+    {
+      "num": 532,
+      "title": "Tụ Linh Uyển"
+    },
+    {
+      "num": 533,
+      "title": "Răn đe bằng bạo lực"
+    },
+    {
+      "num": 534,
+      "title": "Bóng máu"
+    },
+    {
+      "num": 535,
+      "title": "Mộc Thần Viện"
+    },
+    {
+      "num": 536,
+      "title": "Lên núi"
+    },
+    {
+      "num": 537,
+      "title": "Biển sấm"
+    },
+    {
+      "num": 538,
+      "title": "Thần mộc cương lôi"
+    },
+    {
+      "num": 539,
+      "title": "Dùng nhục thân vượt sấm sét"
+    },
+    {
+      "num": 540,
+      "title": "10 món bảo bối"
+    },
+    {
+      "num": 541,
+      "title": "Tranh đoạt Huyền Quy Ấn"
+    },
+    {
+      "num": 542,
+      "title": "Khó nhằn"
+    },
+    {
+      "num": 543,
+      "title": "2 nàng"
+    },
+    {
+      "num": 544,
+      "title": "Uy thế của 2 nàng"
+    },
+    {
+      "num": 545,
+      "title": "Tự bạo"
+    },
+    {
+      "num": 546,
+      "title": "Uy thế của Tiểu Thiên Kiếm Linh Trận"
+    },
+    {
+      "num": 547,
+      "title": "Gom đủ Mộc Thần Bi"
+    },
+    {
+      "num": 548,
+      "title": "Chia tay"
+    },
+    {
+      "num": 549,
+      "title": "Mộc Thần Kinh"
+    },
+    {
+      "num": 550,
+      "title": "Linh Viện Đại Tái bước vào giai đoạn gay cấn"
+    },
+    {
+      "num": 551,
+      "title": "Lại xuất quan"
+    },
+    {
+      "num": 552,
+      "title": "Tiêu Hoàng"
+    },
+    {
+      "num": 553,
+      "title": "Nhận lời mời"
+    },
+    {
+      "num": 554,
+      "title": "Cá cược"
+    },
+    {
+      "num": 555,
+      "title": "Đấu trận"
+    },
+    {
+      "num": 556,
+      "title": "Lấy trận đấu trận"
+    },
+    {
+      "num": 557,
+      "title": "Lo đầu này, hở đầu kia"
+    },
+    {
+      "num": 558,
+      "title": "Cứu mỹ nhân"
+    },
+    {
+      "num": 559,
+      "title": "Phá trận"
+    },
+    {
+      "num": 560,
+      "title": "Chiêu sau"
+    },
+    {
+      "num": 561,
+      "title": "Sự thăm dò của Cơ Huyền"
+    },
+    {
+      "num": 562,
+      "title": "Chương 564"
+    },
+    {
+      "num": 563,
+      "title": "Uy lực của Mộc Thần Kinh"
+    },
+    {
+      "num": 564,
+      "title": "Nghiền ép"
+    },
+    {
+      "num": 565,
+      "title": "Điểm số"
+    },
+    {
+      "num": 566,
+      "title": "Hồi ức"
+    },
+    {
+      "num": 567,
+      "title": "Hành động nhổ răng"
+    },
+    {
+      "num": 568,
+      "title": "Vây giết"
+    },
+    {
+      "num": 569,
+      "title": "Lữ Thiên"
+    },
+    {
+      "num": 570,
+      "title": "Huyền Quy Lực Trường"
+    },
+    {
+      "num": 571,
+      "title": "Lôi Thần Thể VS Bạch Cốt Thần Thể"
+    },
+    {
+      "num": 572,
+      "title": "Thu hoạch lớn"
+    },
+    {
+      "num": 573,
+      "title": "Nhắm vào"
+    },
+    {
+      "num": 574,
+      "title": "Bão tố sắp đến"
+    },
+    {
+      "num": 575,
+      "title": "Phản kích"
+    },
+    {
+      "num": 576,
+      "title": "Truy đuổi và trốn chạy"
+    },
+    {
+      "num": 577,
+      "title": "Thảm khốc"
+    },
+    {
+      "num": 578,
+      "title": "Song vương gặp nhau"
+    },
+    {
+      "num": 579,
+      "title": "Ra bài"
+    },
+    {
+      "num": 580,
+      "title": "Hai phe đối đầu"
+    },
+    {
+      "num": 581,
+      "title": "Va chạm kinh thiên"
+    },
+    {
+      "num": 582,
+      "title": "3 trọng thần phách nạn vs 7 văn lôi thể"
+    },
+    {
+      "num": 583,
+      "title": "Phản kích"
+    },
+    {
+      "num": 584,
+      "title": "Át chủ bài ẩn giấu"
+    },
+    {
+      "num": 585,
+      "title": "Tạm thời khép lại"
+    },
+    {
+      "num": 586,
+      "title": "Cơ Huyền sâu không lường được"
+    },
+    {
+      "num": 587,
+      "title": "Tranh đoạt hạng nhất"
+    },
+    {
+      "num": 588,
+      "title": "Chia quân hai đường"
+    },
+    {
+      "num": 589,
+      "title": "Cái giá của việc thứ hạng tăng vọt"
+    },
+    {
+      "num": 590,
+      "title": "Long Hổ Đỉnh"
+    },
+    {
+      "num": 591,
+      "title": "Xông qua"
+    },
+    {
+      "num": 592,
+      "title": "Kiếp nạn thần phách"
+    },
+    {
+      "num": 593,
+      "title": "Lạc Vương phô bày uy thế"
+    },
+    {
+      "num": 594,
+      "title": "Vượt nạn thành công"
+    },
+    {
+      "num": 595,
+      "title": "Đốt thẻ viện"
+    },
+    {
+      "num": 596,
+      "title": "Kho điểm"
+    },
+    {
+      "num": 597,
+      "title": "Trận quyết chiến mở ra"
+    },
+    {
+      "num": 598,
+      "title": "Bắc Thương Linh Viện sau nửa năm"
+    },
+    {
+      "num": 599,
+      "title": "Chiến Giới"
+    },
+    {
+      "num": 600,
+      "title": "Hoàng Kim Chiến Thê"
+    },
+    {
+      "num": 601,
+      "title": "Ba hạng đầu"
+    },
+    {
+      "num": 602,
+      "title": "Trận quyết chiến"
+    },
+    {
+      "num": 603,
+      "title": "Tám đội mạnh đối đầu"
+    },
+    {
+      "num": 604,
+      "title": "Chiến Liễu Thanh Vân"
+    },
+    {
+      "num": 605,
+      "title": "Phong Thần Ảnh"
+    },
+    {
+      "num": 606,
+      "title": "Trận chiến của đội trưởng"
+    },
+    {
+      "num": 607,
+      "title": "Tháp đen luyện linh ảnh"
+    },
+    {
+      "num": 608,
+      "title": "Chương 611"
+    },
+    {
+      "num": 609,
+      "title": "Ba đội mạnh lọt vào vòng trong"
+    },
+    {
+      "num": 610,
+      "title": "Huyết Ma Thú và Chiến Thần Viên"
+    },
+    {
+      "num": 611,
+      "title": "Thẩm Phán Chi Kính"
+    },
+    {
+      "num": 612,
+      "title": "Thẩm Phán Hải"
+    },
+    {
+      "num": 613,
+      "title": "Tổn thất nặng nề"
+    },
+    {
+      "num": 614,
+      "title": "Vòng xoáy siêu cấp"
+    },
+    {
+      "num": 615,
+      "title": "Tứ cường"
+    },
+    {
+      "num": 616,
+      "title": "Bốn người mạnh nhất bắt đầu giao chiến"
+    },
+    {
+      "num": 617,
+      "title": "Lạc Ly đấu với Huyết Thiên Hà"
+    },
+    {
+      "num": 618,
+      "title": "Lá bài tẩy của Ôn Thanh Tuyền"
+    },
+    {
+      "num": 619,
+      "title": "Hình thái thật sự của Lạc Thần Kiếm"
+    },
+    {
+      "num": 620,
+      "title": "Biến cố"
+    },
+    {
+      "num": 621,
+      "title": "Tóc bạc hóa tóc đen"
+    },
+    {
+      "num": 622,
+      "title": "Lạc Hà Chi Linh"
+    },
+    {
+      "num": 623,
+      "title": "Lá bài tẩy thật sự"
+    },
+    {
+      "num": 624,
+      "title": "Chí Tôn hải"
+    },
+    {
+      "num": 625,
+      "title": "Mục Trần xuất hiện"
+    },
+    {
+      "num": 626,
+      "title": "Chí Tôn hải của Mục Trần"
+    },
+    {
+      "num": 627,
+      "title": "Cú đấm Chí Tôn"
+    },
+    {
+      "num": 628,
+      "title": "Lá bài tẩy cuối cùng của Cơ Huyền"
+    },
+    {
+      "num": 629,
+      "title": "Cửu U lại xuất hiện"
+    },
+    {
+      "num": 630,
+      "title": "Sức mạnh của Cửu U"
+    },
+    {
+      "num": 631,
+      "title": "Cửu U Minh Tước"
+    },
+    {
+      "num": 632,
+      "title": "Mạn Đà La"
+    },
+    {
+      "num": 633,
+      "title": "Nhổ cỏ tận gốc"
+    },
+    {
+      "num": 634,
+      "title": "Quán quân"
+    },
+    {
+      "num": 635,
+      "title": "Hạ màn"
+    },
+    {
+      "num": 636,
+      "title": "Trước lúc chia xa"
+    },
+    {
+      "num": 637,
+      "title": "Lạc Thiên Thần"
+    },
+    {
+      "num": 638,
+      "title": "Trò chuyện"
+    },
+    {
+      "num": 639,
+      "title": "Chia ly"
+    },
+    {
+      "num": 640,
+      "title": "Nguyên Thủy Pháp Thân"
+    },
+    {
+      "num": 641,
+      "title": "Thăng lên Chí Tôn"
+    },
+    {
+      "num": 642,
+      "title": "Mượn gương"
+    },
+    {
+      "num": 643,
+      "title": "Tranh chấp"
+    },
+    {
+      "num": 644,
+      "title": "Thăm dò Bất Hủ Đồ Lục"
+    },
+    {
+      "num": 645,
+      "title": "Thượng Cổ Thiên Cung"
+    },
+    {
+      "num": 646,
+      "title": "Rời đi"
+    },
+    {
+      "num": 647,
+      "title": "Linh tính của linh lực"
+    },
+    {
+      "num": 648,
+      "title": "Hành trình dài đằng đẵng"
+    },
+    {
+      "num": 649,
+      "title": "Dung hợp Bất Tử Hỏa"
+    },
+    {
+      "num": 650,
+      "title": "Thương Chi Đại Lục"
+    },
+    {
+      "num": 651,
+      "title": "Thương Thành"
+    },
+    {
+      "num": 652,
+      "title": "Lâm Tĩnh"
+    },
+    {
+      "num": 653,
+      "title": "Đấu giá"
+    },
+    {
+      "num": 654,
+      "title": "Đại Nhật Hư Không Quả"
+    },
+    {
+      "num": 655,
+      "title": "Tranh đoạt"
+    },
+    {
+      "num": 656,
+      "title": "Bất Diệt Thần Diệp"
+    },
+    {
+      "num": 657,
+      "title": "Cửu Long Cửu Tượng Thuật"
+    },
+    {
+      "num": 658,
+      "title": "Chặn giết"
+    },
+    {
+      "num": 659,
+      "title": "Trận chiến đầu tiên ở Đại Thiên Thế Giới"
+    },
+    {
+      "num": 660,
+      "title": "Chiến với Liễu Minh"
+    },
+    {
+      "num": 661,
+      "title": "Hình thái 3 sen"
+    },
+    {
+      "num": 662,
+      "title": "Biến cố"
+    },
+    {
+      "num": 663,
+      "title": "Người phụ nữ áo trắng bí ẩn"
+    },
+    {
+      "num": 664,
+      "title": "Chủ mẫu Võ Cảnh, Lăng Thanh Trúc"
+    },
+    {
+      "num": 665,
+      "title": "Liễu Thiên Đạo"
+    },
+    {
+      "num": 666,
+      "title": "Đại La Thiên"
+    },
+    {
+      "num": 667,
+      "title": "Cửu U Cung"
+    },
+    {
+      "num": 668,
+      "title": "Bốn đại thống lĩnh"
+    },
+    {
+      "num": 669,
+      "title": "Chư vương"
+    },
+    {
+      "num": 670,
+      "title": "Hội nghị chín vương"
+    },
+    {
+      "num": 671,
+      "title": "Tư cách"
+    },
+    {
+      "num": 672,
+      "title": "Chấn nhiếp"
+    },
+    {
+      "num": 673,
+      "title": "Đánh chết"
+    },
+    {
+      "num": 674,
+      "title": "Tu luyện Đại Nhật Bất Diệt Thân"
+    },
+    {
+      "num": 675,
+      "title": "Chín dương làm thể, đại nhật tôi thân"
+    },
+    {
+      "num": 676,
+      "title": "Pháp thân thành!"
+    },
+    {
+      "num": 677,
+      "title": "Cửu U Vệ"
+    },
+    {
+      "num": 678,
+      "title": "Thống suất Cửu U Vệ"
+    },
+    {
+      "num": 679,
+      "title": "Thành phục"
+    },
+    {
+      "num": 680,
+      "title": "Cửu Long Cửu Tượng Thuật kỳ quái"
+    },
+    {
+      "num": 681,
+      "title": "Kim Trì Phong"
+    },
+    {
+      "num": 682,
+      "title": "Tranh đoạt Đại La Kim Trì"
+    },
+    {
+      "num": 683,
+      "title": "Trận chiến lên đỉnh"
+    },
+    {
+      "num": 684,
+      "title": "Chiến 4 Chí Tôn"
+    },
+    {
+      "num": 685,
+      "title": "Thủ đoạn sấm sét"
+    },
+    {
+      "num": 686,
+      "title": "Đại La Kim Đài"
+    },
+    {
+      "num": 687,
+      "title": "Khí phách"
+    },
+    {
+      "num": 688,
+      "title": "Khiêu chiến Tào Phong"
+    },
+    {
+      "num": 689,
+      "title": "Cuộc đấu giữa thống lĩnh mới và thống lĩnh cũ"
+    },
+    {
+      "num": 690,
+      "title": "Huyết Ảnh Pháp Thân"
+    },
+    {
+      "num": 691,
+      "title": "Uy thế của Đại Nhật Bất Diệt Thân"
+    },
+    {
+      "num": 692,
+      "title": "Thế như chẻ tre"
+    },
+    {
+      "num": 693,
+      "title": "Lên đỉnh"
+    },
+    {
+      "num": 694,
+      "title": "Vào Đại La Kim Trì"
+    },
+    {
+      "num": 695,
+      "title": "2000 trượng"
+    },
+    {
+      "num": 696,
+      "title": "Người ở đáy hồ"
+    },
+    {
+      "num": 697,
+      "title": "Mạn Đà La"
+    },
+    {
+      "num": 698,
+      "title": "Chương 697: Kim Trì khép màn"
+    },
+    {
+      "num": 699,
+      "title": "Đại Thú Liệp Chiến"
+    },
+    {
+      "num": 700,
+      "title": "Dựa vào nắm đấm"
+    },
+    {
+      "num": 701,
+      "title": "2 lựa chọn"
+    },
+    {
+      "num": 702,
+      "title": "kim thân"
+    },
+    {
+      "num": 703,
+      "title": "Bãi miễn"
+    },
+    {
+      "num": 704,
+      "title": "Cửu U chiến ý"
+    },
+    {
+      "num": 705,
+      "title": "Thế như chẻ tre"
+    },
+    {
+      "num": 706,
+      "title": "Đánh cược chiến đấu"
+    },
+    {
+      "num": 707,
+      "title": "Chiến trận sư"
+    },
+    {
+      "num": 708,
+      "title": "Giản tre tàn vỡ"
+    },
+    {
+      "num": 709,
+      "title": "Cảm ngộ chiến ý"
+    },
+    {
+      "num": 710,
+      "title": "Cuộc đấu giữa hai vệ"
+    },
+    {
+      "num": 711,
+      "title": "So kè chiến ý"
+    },
+    {
+      "num": 712,
+      "title": "Huyết tế chiến ý"
+    },
+    {
+      "num": 713,
+      "title": "Giành thắng lợi"
+    },
+    {
+      "num": 714,
+      "title": "Cuộc chiến chinh phạt"
+    },
+    {
+      "num": 715,
+      "title": "Chí Thiên Đan"
+    },
+    {
+      "num": 716,
+      "title": "Chí Tôn nhị phẩm"
+    },
+    {
+      "num": 717,
+      "title": "Trấn áp lời nguyền"
+    },
+    {
+      "num": 718,
+      "title": "Cửu Dương Chi Lực"
+    },
+    {
+      "num": 719,
+      "title": "Chiến sự khởi đầu"
+    },
+    {
+      "num": 720,
+      "title": "Quét ngang"
+    },
+    {
+      "num": 721,
+      "title": "Lôi Ma Tông"
+    },
+    {
+      "num": 722,
+      "title": "Lôi Ma chiến ý"
+    },
+    {
+      "num": 723,
+      "title": "Quấy nhiễu"
+    },
+    {
+      "num": 724,
+      "title": "Nhị phẩm đối tam phẩm"
+    },
+    {
+      "num": 725,
+      "title": "Lôi Ma Kiếp"
+    },
+    {
+      "num": 726,
+      "title": "Thắng lợi"
+    },
+    {
+      "num": 727,
+      "title": "Tâm Ma Lôi Liên"
+    },
+    {
+      "num": 728,
+      "title": "Lôi Ma Uyên"
+    },
+    {
+      "num": 729,
+      "title": "Dò tìm"
+    },
+    {
+      "num": 730,
+      "title": "Vô Thượng Tâm Ma Kinh"
+    },
+    {
+      "num": 731,
+      "title": "Trấn ma"
+    },
+    {
+      "num": 732,
+      "title": "Bia đá tàn phá"
+    },
+    {
+      "num": 733,
+      "title": "Tay phải bất tử, tay trái tâm ma"
+    },
+    {
+      "num": 734,
+      "title": "Rèn luyện Cửu U Vệ"
+    },
+    {
+      "num": 735,
+      "title": "Hạt giống tâm ma"
+    },
+    {
+      "num": 736,
+      "title": "Tam Thiên Kiếm Thị"
+    },
+    {
+      "num": 737,
+      "title": "Quyết chiến"
+    },
+    {
+      "num": 738,
+      "title": "Các ông lớn"
+    },
+    {
+      "num": 739,
+      "title": "Một trận đấu cược"
+    },
+    {
+      "num": 740,
+      "title": "Bát phẩm Chí Tôn"
+    },
+    {
+      "num": 741,
+      "title": "Thụy Hoàng sâu không lường được"
+    },
+    {
+      "num": 742,
+      "title": "Thi Cốt Oa Oa"
+    },
+    {
+      "num": 743,
+      "title": "Long tranh hổ đấu"
+    },
+    {
+      "num": 744,
+      "title": "La Hán Pháp Thân"
+    },
+    {
+      "num": 745,
+      "title": "Huyết Tu La Chi Thủ"
+    },
+    {
+      "num": 746,
+      "title": "Liều mạng tranh đấu"
+    },
+    {
+      "num": 747,
+      "title": "Bại lộ"
+    },
+    {
+      "num": 748,
+      "title": "Chân thân của Đại La vực chủ"
+    },
+    {
+      "num": 749,
+      "title": "Đối đầu"
+    },
+    {
+      "num": 750,
+      "title": "Huấn luyện"
+    },
+    {
+      "num": 751,
+      "title": "Đại La Thiên Quân"
+    },
+    {
+      "num": 752,
+      "title": "Linh Viêm Tủy"
+    },
+    {
+      "num": 753,
+      "title": "Chế độ địa ngục"
+    },
+    {
+      "num": 754,
+      "title": "Khổ tu trong dung nham"
+    },
+    {
+      "num": 755,
+      "title": "Cuộc săn giết lớn"
+    },
+    {
+      "num": 756,
+      "title": "Sự chuyển biến thân phận"
+    },
+    {
+      "num": 757,
+      "title": "Hỏa Mị Nhi"
+    },
+    {
+      "num": 758,
+      "title": "Cò trai tranh nhau"
+    },
+    {
+      "num": 759,
+      "title": "Quyết đoán"
+    },
+    {
+      "num": 760,
+      "title": "Hoàn thành tu luyện"
+    },
+    {
+      "num": 761,
+      "title": "Cửu Cửu Viêm Long Trận"
+    },
+    {
+      "num": 762,
+      "title": "Nhiên Thiên Phù"
+    },
+    {
+      "num": 763,
+      "title": "Tinh huyết của Thượng Cổ Viêm Long"
+    },
+    {
+      "num": 764,
+      "title": "Trạng thái tiểu tâm ma"
+    },
+    {
+      "num": 765,
+      "title": "Long Phượng Lục"
+    },
+    {
+      "num": 766,
+      "title": "Mạn Đà La Diệt Thiên Quang"
+    },
+    {
+      "num": 767,
+      "title": "Lên đường"
+    },
+    {
+      "num": 768,
+      "title": "Gặp gỡ nơi núi sâu"
+    },
+    {
+      "num": 769,
+      "title": "Thiếu nữ và thanh niên"
+    },
+    {
+      "num": 770,
+      "title": "Đồng hành"
+    },
+    {
+      "num": 771,
+      "title": "Long Phượng Các"
+    },
+    {
+      "num": 772,
+      "title": "Thủ đoạn sấm sét"
+    },
+    {
+      "num": 773,
+      "title": "Tô Bích Nguyệt và Hồng Ngư"
+    },
+    {
+      "num": 774,
+      "title": "Long Phượng Trì"
+    },
+    {
+      "num": 775,
+      "title": "Người đàn ông áo trắng"
+    },
+    {
+      "num": 776,
+      "title": "Biển trùng"
+    },
+    {
+      "num": 777,
+      "title": "Núi xương trắng"
+    },
+    {
+      "num": 778,
+      "title": "Lên đỉnh"
+    },
+    {
+      "num": 779,
+      "title": "Hai cường giả"
+    },
+    {
+      "num": 780,
+      "title": "Chiến Liễu Viêm"
+    },
+    {
+      "num": 781,
+      "title": "Phần Thiên Chi Vũ"
+    },
+    {
+      "num": 782,
+      "title": "Thiên Dương Hoàng Kim Ấn"
+    },
+    {
+      "num": 783,
+      "title": "Giành miếng ăn"
+    },
+    {
+      "num": 784,
+      "title": "U Minh Hoàng Tử"
+    },
+    {
+      "num": 785,
+      "title": "Ngụy Long Thể"
+    },
+    {
+      "num": 786,
+      "title": "Long Phượng Thần Quả"
+    },
+    {
+      "num": 787,
+      "title": "Kẻ thủ hộ giáp vàng"
+    },
+    {
+      "num": 788,
+      "title": "Một chỉ nuốt trời"
+    },
+    {
+      "num": 789,
+      "title": "Long Phượng Kim Giáp"
+    },
+    {
+      "num": 790,
+      "title": "Luyện hóa"
+    },
+    {
+      "num": 791,
+      "title": "Long Phượng Thể"
+    },
+    {
+      "num": 792,
+      "title": "8 tòa Long Phượng Trì"
+    },
+    {
+      "num": 793,
+      "title": "Các cường giả tụ tập"
+    },
+    {
+      "num": 794,
+      "title": "Long Phượng Đài hiện thế"
+    },
+    {
+      "num": 795,
+      "title": "Lên đài"
+    },
+    {
+      "num": 796,
+      "title": "Tranh đoạt mở màn"
+    },
+    {
+      "num": 797,
+      "title": "Nhuệ khí lộ rõ"
+    },
+    {
+      "num": 798,
+      "title": "1 nén hương"
+    },
+    {
+      "num": 799,
+      "title": "Tái chiến Liễu Viêm"
+    },
+    {
+      "num": 800,
+      "title": "Uy thế của Long Phượng Thể"
+    },
+    {
+      "num": 801,
+      "title": "Đánh bại Liễu Viêm"
+    },
+    {
+      "num": 802,
+      "title": "U Minh Hoàng Tử"
+    },
+    {
+      "num": 803,
+      "title": "2 chiến trường"
+    },
+    {
+      "num": 804,
+      "title": "Mỗi người thi triển thần thông"
+    },
+    {
+      "num": 805,
+      "title": "Trận quyết chiến cuối cùng"
+    },
+    {
+      "num": 806,
+      "title": "Thắng!"
+    },
+    {
+      "num": 807,
+      "title": "Truyền thừa thuộc về ai"
+    },
+    {
+      "num": 808,
+      "title": "Long Phượng Thê"
+    },
+    {
+      "num": 809,
+      "title": "Long Phượng Huyết Dục"
+    },
+    {
+      "num": 810,
+      "title": "Long Phượng Chân Kinh"
+    },
+    {
+      "num": 811,
+      "title": "Ba vị cự đầu"
+    },
+    {
+      "num": 812,
+      "title": "Đế Diễm"
+    },
+    {
+      "num": 813,
+      "title": "Uy thế của Viêm Đế"
+    },
+    {
+      "num": 814,
+      "title": "Phong Vương Tế"
+    },
+    {
+      "num": 815,
+      "title": "Đoạt vương"
+    },
+    {
+      "num": 816,
+      "title": "Song hùng hội"
+    },
+    {
+      "num": 817,
+      "title": "Tần Chung đấu Khâu Thái Âm"
+    },
+    {
+      "num": 818,
+      "title": "Ngũ phẩm Chí Tôn"
+    },
+    {
+      "num": 819,
+      "title": "Lên đài đoạt vương"
+    },
+    {
+      "num": 820,
+      "title": "Đột phá"
+    },
+    {
+      "num": 821,
+      "title": "Kịch chiến Khâu Thái Âm"
+    },
+    {
+      "num": 822,
+      "title": "Lá bài tẩy của Mục Trần"
+    },
+    {
+      "num": 823,
+      "title": "Thắng hiểm"
+    },
+    {
+      "num": 824,
+      "title": "Phong Vương"
+    },
+    {
+      "num": 825,
+      "title": "Chuẩn bị chiến đấu"
+    },
+    {
+      "num": 826,
+      "title": "Linh Thần Dịch"
+    },
+    {
+      "num": 827,
+      "title": "Luyện thân bằng thần huyết"
+    },
+    {
+      "num": 828,
+      "title": "Thần thú hình người"
+    },
+    {
+      "num": 829,
+      "title": "Vẫn Lạc Nguyên Đan"
+    },
+    {
+      "num": 830,
+      "title": "Đại Thú Liệp Chiến khai mở!"
+    },
+    {
+      "num": 831,
+      "title": "Mở màn chiến cuộc"
+    },
+    {
+      "num": 832,
+      "title": "Di tích cấp ba"
+    },
+    {
+      "num": 833,
+      "title": "Long Xà Tông"
+    },
+    {
+      "num": 834,
+      "title": "Xà Vệ"
+    },
+    {
+      "num": 835,
+      "title": "Khoảng cách giữa chiến ý"
+    },
+    {
+      "num": 836,
+      "title": "Linh chiến ý"
+    },
+    {
+      "num": 837,
+      "title": "Lấy mạng đổi mạng"
+    },
+    {
+      "num": 838,
+      "title": "Tinh luyện Vẫn Lạc Nguyên Đan"
+    },
+    {
+      "num": 839,
+      "title": "Bóng người áo xám"
+    },
+    {
+      "num": 840,
+      "title": "Tiêu Thanh Vân"
+    },
+    {
+      "num": 841,
+      "title": "Cầu cứu"
+    },
+    {
+      "num": 842,
+      "title": "Cứu viện cách 0 dặm"
+    },
+    {
+      "num": 843,
+      "title": "Từ Bá"
+    },
+    {
+      "num": 844,
+      "title": "Thiên Ngạc Quân"
+    },
+    {
+      "num": 845,
+      "title": "Ra tay với giá 500"
+    },
+    {
+      "num": 846,
+      "title": "Ngựa ô đối đầu bá chủ"
+    },
+    {
+      "num": 847,
+      "title": "Chu Thiên Thần Kinh"
+    },
+    {
+      "num": 848,
+      "title": "Ai nấy thi triển thần thông"
+    },
+    {
+      "num": 849,
+      "title": "Viễn Cổ Tinh Thần Pháp Thân"
+    },
+    {
+      "num": 850,
+      "title": "Khai ba dương!"
+    },
+    {
+      "num": 851,
+      "title": "Cả hai cùng bại"
+    },
+    {
+      "num": 852,
+      "title": "Viện quân"
+    },
+    {
+      "num": 853,
+      "title": "Cục diện đảo ngược"
+    },
+    {
+      "num": 854,
+      "title": "Đánh chó rơi xuống nước"
+    },
+    {
+      "num": 855,
+      "title": "Truy sát ngàn dặm"
+    },
+    {
+      "num": 856,
+      "title": "Kéo thêm tay đấm"
+    },
+    {
+      "num": 857,
+      "title": "Động tĩnh khắp nơi"
+    },
+    {
+      "num": 858,
+      "title": "Tu luyện chiến ý"
+    },
+    {
+      "num": 859,
+      "title": "Linh chiến ý của Huyết Ưng"
+    },
+    {
+      "num": 860,
+      "title": "Ngụy linh chiến ý"
+    },
+    {
+      "num": 861,
+      "title": "Di tích tử vong"
+    },
+    {
+      "num": 862,
+      "title": "Chiêm Đài Lưu Ly"
+    },
+    {
+      "num": 863,
+      "title": "Tiêu Thiên"
+    },
+    {
+      "num": 864,
+      "title": "Huyền Thiên Bộ"
+    },
+    {
+      "num": 865,
+      "title": "Mượn quân dùng một lát"
+    },
+    {
+      "num": 866,
+      "title": "Tiến vào"
+    },
+    {
+      "num": 867,
+      "title": "Quân đội mục nát"
+    },
+    {
+      "num": 868,
+      "title": "Năm vương ra tay"
+    },
+    {
+      "num": 869,
+      "title": "Đại quân tụ tập"
+    },
+    {
+      "num": 870,
+      "title": "Cách phá trận"
+    },
+    {
+      "num": 871,
+      "title": "Liên quân khổng lồ"
+    },
+    {
+      "num": 872,
+      "title": "Năng lực của Chiêm Đài Lưu Ly"
+    },
+    {
+      "num": 873,
+      "title": "Tứ Linh Chiến Trận"
+    },
+    {
+      "num": 874,
+      "title": "5 quân!"
+    },
+    {
+      "num": 875,
+      "title": "Tiêu Thiên bị lừa"
+    },
+    {
+      "num": 876,
+      "title": "Huyền Vũ Trận"
+    },
+    {
+      "num": 877,
+      "title": "5 linh cùng xuất hiện"
+    },
+    {
+      "num": 878,
+      "title": "Thảm liệt"
+    },
+    {
+      "num": 879,
+      "title": "Tụ 5 linh"
+    },
+    {
+      "num": 880,
+      "title": "Phá trận!"
+    },
+    {
+      "num": 881,
+      "title": "Sự hợp tác mong manh"
+    },
+    {
+      "num": 882,
+      "title": "Thiên Trận Hoàng"
+    },
+    {
+      "num": 883,
+      "title": "Tin tưởng"
+    },
+    {
+      "num": 884,
+      "title": "Hợp lực phá tà"
+    },
+    {
+      "num": 885,
+      "title": "Thiên Trận Hoàng bản tôn"
+    },
+    {
+      "num": 886,
+      "title": "Phương pháp ý niệm"
+    },
+    {
+      "num": 887,
+      "title": "Cửu Kiếp Lôi Ngục Quan Tưởng Pháp"
+    },
+    {
+      "num": 888,
+      "title": "Cửu Kiếp Chiến Đế"
+    },
+    {
+      "num": 889,
+      "title": "Vây công"
+    },
+    {
+      "num": 890,
+      "title": "Sát thần trở về"
+    },
+    {
+      "num": 891,
+      "title": "Chỉ cách gang tấc"
+    },
+    {
+      "num": 892,
+      "title": "Con tin"
+    },
+    {
+      "num": 894,
+      "title": "Thế như chẻ tre"
+    },
+    {
+      "num": 895,
+      "title": "Tống tiền"
+    },
+    {
+      "num": 896,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 897,
+      "title": "Dốc sức đột phá ngũ phẩm"
+    },
+    {
+      "num": 898,
+      "title": "Gần trong gang tấc"
+    },
+    {
+      "num": 899,
+      "title": "Quán tưởng lôi ngục"
+    },
+    {
+      "num": 900,
+      "title": "Ý niệm tinh tiến"
+    },
+    {
+      "num": 901,
+      "title": "Kết thúc bế quan"
+    },
+    {
+      "num": 902,
+      "title": "Vạn văn chiến trận sư"
+    },
+    {
+      "num": 903,
+      "title": "Vẫn Lạc Chiến Trường rung chuyển"
+    },
+    {
+      "num": 904,
+      "title": "Lâm Minh"
+    },
+    {
+      "num": 905,
+      "title": "Chư vương hội hợp"
+    },
+    {
+      "num": 906,
+      "title": "Bị bắt"
+    },
+    {
+      "num": 907,
+      "title": "Hội quần hùng"
+    },
+    {
+      "num": 908,
+      "title": "Các phương tụ hội"
+    },
+    {
+      "num": 909,
+      "title": "Quần hùng đối đầu"
+    },
+    {
+      "num": 910,
+      "title": "Chơi lớn hơn nữa"
+    },
+    {
+      "num": 911,
+      "title": "Cuộc đối đầu giữa các chiến trận sư"
+    },
+    {
+      "num": 912,
+      "title": "Phương pháp nuốt ma"
+    },
+    {
+      "num": 913,
+      "title": "Bá đạo"
+    },
+    {
+      "num": 914,
+      "title": "Cửu Kiếp Lôi Long Văn"
+    },
+    {
+      "num": 915,
+      "title": "Trở về"
+    },
+    {
+      "num": 916,
+      "title": "Ý niệm tăng vọt"
+    },
+    {
+      "num": 917,
+      "title": "Mớ bòng bong"
+    },
+    {
+      "num": 918,
+      "title": "Minh Hỏa Lão Nhân"
+    },
+    {
+      "num": 919,
+      "title": "Tiếp dẫn"
+    },
+    {
+      "num": 920,
+      "title": "Không gian vỡ nát"
+    },
+    {
+      "num": 921,
+      "title": "Tan chảy phù văn"
+    },
+    {
+      "num": 922,
+      "title": "Tìm bảo"
+    },
+    {
+      "num": 923,
+      "title": "Vật kỳ lạ"
+    },
+    {
+      "num": 924,
+      "title": "Tiến vào bí tàng địa chí tôn"
+    },
+    {
+      "num": 925,
+      "title": "Thượng Cổ Thiên Cung, 10 đại hung thú"
+    },
+    {
+      "num": 926,
+      "title": "Tu La Vương vs Thôn Thiên Ma Giao"
+    },
+    {
+      "num": 927,
+      "title": "Thảm bại"
+    },
+    {
+      "num": 928,
+      "title": "Cửu U ra tay"
+    },
+    {
+      "num": 929,
+      "title": "Trận cuối cùng"
+    },
+    {
+      "num": 930,
+      "title": "10 hung thú, Thiên Long Hổ"
+    },
+    {
+      "num": 931,
+      "title": "Đốt cháy huyết mạch"
+    },
+    {
+      "num": 932,
+      "title": "Phá trận"
+    },
+    {
+      "num": 933,
+      "title": "Trung tâm bí tàng"
+    },
+    {
+      "num": 934,
+      "title": "7 vị Địa Chí Tôn"
+    },
+    {
+      "num": 935,
+      "title": "Điện chủ thứ 4"
+    },
+    {
+      "num": 936,
+      "title": "Linh khôi mạnh mẽ"
+    },
+    {
+      "num": 937,
+      "title": "Hỗn chiến"
+    },
+    {
+      "num": 938,
+      "title": "3 kẻ mạnh đối đầu"
+    },
+    {
+      "num": 939,
+      "title": "Nước cờ dự phòng"
+    },
+    {
+      "num": 940,
+      "title": "3 tòa Chí Tôn Pháp Thân"
+    },
+    {
+      "num": 941,
+      "title": "Ngũ Dương Thương"
+    },
+    {
+      "num": 942,
+      "title": "Chấn nhiếp quần hùng"
+    },
+    {
+      "num": 943,
+      "title": "Nam Các chủ"
+    },
+    {
+      "num": 944,
+      "title": "Chiến Ý Thần Bàn"
+    },
+    {
+      "num": 945,
+      "title": "Bình gốm"
+    },
+    {
+      "num": 946,
+      "title": "Chủ Thần Các lỗ mãng"
+    },
+    {
+      "num": 947,
+      "title": "Linh Thần Dịch thành hình!"
+    },
+    {
+      "num": 948,
+      "title": "Linh Thần Dịch cấp hoàn mỹ"
+    },
+    {
+      "num": 949,
+      "title": "Nỗi lo thầm kín"
+    },
+    {
+      "num": 950,
+      "title": "Nửa bước thượng vị Địa Chí Tôn"
+    },
+    {
+      "num": 951,
+      "title": "Hậu chiêu của chủ Thần Các"
+    },
+    {
+      "num": 952,
+      "title": "Nguy cục"
+    },
+    {
+      "num": 953,
+      "title": "Đệ Tứ Điện Chủ xuất hiện"
+    },
+    {
+      "num": 954,
+      "title": "Tinh Thần Trấn Ma Tháp"
+    },
+    {
+      "num": 955,
+      "title": "Ngã xuống"
+    },
+    {
+      "num": 956,
+      "title": "Bất Hủ kim thân"
+    },
+    {
+      "num": 957,
+      "title": "Đầu tư"
+    },
+    {
+      "num": 958,
+      "title": "Chia nhau Thần Các"
+    },
+    {
+      "num": 959,
+      "title": "Cửu U Cung lớn mạnh"
+    },
+    {
+      "num": 960,
+      "title": "Trưởng lão Thiên Tước"
+    },
+    {
+      "num": 961,
+      "title": "Liễu Thanh"
+    },
+    {
+      "num": 962,
+      "title": "Cửu U Viêm Tước"
+    },
+    {
+      "num": 963,
+      "title": "Kịch chiến Liễu Thanh"
+    },
+    {
+      "num": 964,
+      "title": "Uy áp chân phượng"
+    },
+    {
+      "num": 965,
+      "title": "Thần Thú Chi Nguyên"
+    },
+    {
+      "num": 966,
+      "title": "Bốn suất"
+    },
+    {
+      "num": 967,
+      "title": "Hai tháng chuẩn bị"
+    },
+    {
+      "num": 968,
+      "title": "Lục phẩm Chí Tôn"
+    },
+    {
+      "num": 969,
+      "title": "Linh trận thiên phẩm"
+    },
+    {
+      "num": 970,
+      "title": "Cửu U Giới"
+    },
+    {
+      "num": 971,
+      "title": "2 lựa chọn"
+    },
+    {
+      "num": 972,
+      "title": "Va chạm thân xác"
+    },
+    {
+      "num": 973,
+      "title": "Thiên La Trận"
+    },
+    {
+      "num": 974,
+      "title": "Hai linh trận chồng lên nhau"
+    },
+    {
+      "num": 975,
+      "title": "Suất đã vào tay"
+    },
+    {
+      "num": 976,
+      "title": "Mặc Phong Mặc Linh"
+    },
+    {
+      "num": 977,
+      "title": "Tiến vào Thần Thú Chi Nguyên"
+    },
+    {
+      "num": 978,
+      "title": "Huyết linh nê"
+    },
+    {
+      "num": 979,
+      "title": "Gã khổng lồ"
+    },
+    {
+      "num": 980,
+      "title": "Lôi Nha Tộc"
+    },
+    {
+      "num": 981,
+      "title": "Huyết Linh Nê Thai"
+    },
+    {
+      "num": 982,
+      "title": "Luyện hóa"
+    },
+    {
+      "num": 983,
+      "title": "Thân thể càng thêm mạnh mẽ"
+    },
+    {
+      "num": 984,
+      "title": "Viễn Cổ Luyện Thể Tháp"
+    },
+    {
+      "num": 985,
+      "title": "Thiên Bằng Tộc"
+    },
+    {
+      "num": 986,
+      "title": "Quần hùng hội tụ"
+    },
+    {
+      "num": 987,
+      "title": "10 tòa đài tiếp dẫn"
+    },
+    {
+      "num": 988,
+      "title": "Thiên Sơn Thần Ấn"
+    },
+    {
+      "num": 989,
+      "title": "Uy lực của thiên phẩm linh trận"
+    },
+    {
+      "num": 990,
+      "title": "Tiến vào"
+    },
+    {
+      "num": 991,
+      "title": "Trong tháp"
+    },
+    {
+      "num": 992,
+      "title": "Ánh đỏ rèn thân"
+    },
+    {
+      "num": 993,
+      "title": "Đuổi ngược lên"
+    },
+    {
+      "num": 994,
+      "title": "Tầng 2 của Luyện Thể Tháp"
+    },
+    {
+      "num": 995,
+      "title": "Tích lũy dày, bộc phát mỏng"
+    },
+    {
+      "num": 996,
+      "title": "Ra sức"
+    },
+    {
+      "num": 997,
+      "title": "Đào thải tàn khốc"
+    },
+    {
+      "num": 998,
+      "title": "Quyền chân long"
+    },
+    {
+      "num": 999,
+      "title": "Uy lực của quyền chân long"
+    },
+    {
+      "num": 1000,
+      "title": "Ắt chiếm một suất"
+    },
+    {
+      "num": 1001,
+      "title": "5 suất"
+    },
+    {
+      "num": 1002,
+      "title": "Tẩy lễ tủy sấm"
+    },
+    {
+      "num": 1003,
+      "title": "Thu hoạch"
+    },
+    {
+      "num": 1004,
+      "title": "Bia đá đen"
+    },
+    {
+      "num": 1005,
+      "title": "Thắp sáng đèn đồng xanh"
+    },
+    {
+      "num": 1006,
+      "title": "Bảy ngọn đèn"
+    },
+    {
+      "num": 1007,
+      "title": "Mục Trần ra tay"
+    },
+    {
+      "num": 1008,
+      "title": "Chín ngọn đèn cùng cháy"
+    },
+    {
+      "num": 1009,
+      "title": "Đánh lén"
+    },
+    {
+      "num": 1010,
+      "title": "Bỏ tiền tránh họa"
+    },
+    {
+      "num": 1011,
+      "title": "Huyết Chiến Vương"
+    },
+    {
+      "num": 1012,
+      "title": "Đột phá!"
+    },
+    {
+      "num": 1013,
+      "title": "Nôn ra?"
+    },
+    {
+      "num": 1014,
+      "title": "Một quyền"
+    },
+    {
+      "num": 1015,
+      "title": "Thử quyền"
+    },
+    {
+      "num": 1016,
+      "title": "Thượng Cổ Đa Bảo Thú"
+    },
+    {
+      "num": 1017,
+      "title": "Lên đường"
+    },
+    {
+      "num": 1018,
+      "title": "Điểm giao dịch tự do"
+    },
+    {
+      "num": 1019,
+      "title": "Phượng Viêm Tinh"
+    },
+    {
+      "num": 1020,
+      "title": "Xích Hồng Vũ"
+    },
+    {
+      "num": 1021,
+      "title": "Bảo chắc rồi"
+    },
+    {
+      "num": 1022,
+      "title": "Thêm 3 viên nữa"
+    },
+    {
+      "num": 1023,
+      "title": "Sừng trâu, tim sấm"
+    },
+    {
+      "num": 1024,
+      "title": "Vạn Thú Mộ"
+    },
+    {
+      "num": 1025,
+      "title": "Thiên Lang Tộc"
+    },
+    {
+      "num": 1026,
+      "title": "Kim Liệt"
+    },
+    {
+      "num": 1027,
+      "title": "Ám toán"
+    },
+    {
+      "num": 1028,
+      "title": "Mất hiệu lực"
+    },
+    {
+      "num": 1029,
+      "title": "Tru Thần Trận"
+    },
+    {
+      "num": 1030,
+      "title": "Cỏ rác"
+    },
+    {
+      "num": 1031,
+      "title": "Kim Kình Thiên"
+    },
+    {
+      "num": 1032,
+      "title": "Kịch chiến"
+    },
+    {
+      "num": 1033,
+      "title": "Sư Hoàng Tam Thôn"
+    },
+    {
+      "num": 1034,
+      "title": "Thất Dương Tiệt Thiên Trượng"
+    },
+    {
+      "num": 1035,
+      "title": "Thua trận bồi thường"
+    },
+    {
+      "num": 1036,
+      "title": "Đa Bảo Hồ"
+    },
+    {
+      "num": 1037,
+      "title": "Lấy bảo vật"
+    },
+    {
+      "num": 1038,
+      "title": "Diệt Sinh Đồng"
+    },
+    {
+      "num": 1039,
+      "title": "Thu hoạch đầy ắp"
+    },
+    {
+      "num": 1040,
+      "title": "Nơi thần bí"
+    },
+    {
+      "num": 1041,
+      "title": "Thần Mộ Viên"
+    },
+    {
+      "num": 1042,
+      "title": "Quần hùng tụ họp"
+    },
+    {
+      "num": 1043,
+      "title": "Bạch Minh"
+    },
+    {
+      "num": 1044,
+      "title": "Tư cách"
+    },
+    {
+      "num": 1045,
+      "title": "Săn giết"
+    },
+    {
+      "num": 1046,
+      "title": "Thú linh bát phẩm"
+    },
+    {
+      "num": 1047,
+      "title": "Vây săn"
+    },
+    {
+      "num": 1048,
+      "title": "Linh trận vây giết"
+    },
+    {
+      "num": 1049,
+      "title": "Uy lực của Diệt Sinh Đồng"
+    },
+    {
+      "num": 1050,
+      "title": "Cửu Chuyển Thanh Liên"
+    },
+    {
+      "num": 1051,
+      "title": "Xông vào thung lũng"
+    },
+    {
+      "num": 1052,
+      "title": "Hủy diệt"
+    },
+    {
+      "num": 1053,
+      "title": "Thất phẩm Chí Tôn"
+    },
+    {
+      "num": 1054,
+      "title": "Nội vực"
+    },
+    {
+      "num": 1055,
+      "title": "3 đạo tinh huyết truyền thừa"
+    },
+    {
+      "num": 1056,
+      "title": "Chiến Bạch Minh"
+    },
+    {
+      "num": 1057,
+      "title": "Rồng tranh hổ đấu"
+    },
+    {
+      "num": 1058,
+      "title": "Diệt Sinh Đồng đối đầu Hàn Hoàng Linh Phiến"
+    },
+    {
+      "num": 1059,
+      "title": "Hoàng Huyết Tế Linh"
+    },
+    {
+      "num": 1060,
+      "title": "Quạt máu phô uy"
+    },
+    {
+      "num": 1061,
+      "title": "Uy lực ma quyền"
+    },
+    {
+      "num": 1062,
+      "title": "Gần trong gang tấc"
+    },
+    {
+      "num": 1063,
+      "title": "Tinh huyết truyền thừa"
+    },
+    {
+      "num": 1064,
+      "title": "Ma biến"
+    },
+    {
+      "num": 1065,
+      "title": "Ba vị thú tôn"
+    },
+    {
+      "num": 1066,
+      "title": "Thiên Thú Quân"
+    },
+    {
+      "num": 1067,
+      "title": "Mâu thú chém ma"
+    },
+    {
+      "num": 1068,
+      "title": "Tạo hóa lớn"
+    },
+    {
+      "num": 1069,
+      "title": "Khổ tu nơi thần hải"
+    },
+    {
+      "num": 1070,
+      "title": "Khép lại"
+    },
+    {
+      "num": 1071,
+      "title": "Cửu U Tước tộc chấn động"
+    },
+    {
+      "num": 1072,
+      "title": "Thiên Cung lần đầu hiện thế"
+    },
+    {
+      "num": 1073,
+      "title": "Thực lực tiến mạnh"
+    },
+    {
+      "num": 1074,
+      "title": "Nửa bước cửu phẩm"
+    },
+    {
+      "num": 1075,
+      "title": "Trở về"
+    },
+    {
+      "num": 1076,
+      "title": "Cục diện của Đại La Thiên Vực"
+    },
+    {
+      "num": 1077,
+      "title": "Thanh trừng"
+    },
+    {
+      "num": 1078,
+      "title": "Các vị vương mới"
+    },
+    {
+      "num": 1079,
+      "title": "Tranh đoạt tân hoàng"
+    },
+    {
+      "num": 1080,
+      "title": "Đến với khí thế mạnh mẽ"
+    },
+    {
+      "num": 1081,
+      "title": "Bất Diệt Hỏa Thần Tráo"
+    },
+    {
+      "num": 1082,
+      "title": "Sức mạnh cánh tay rồng"
+    },
+    {
+      "num": 1083,
+      "title": "Chiến cửu phẩm"
+    },
+    {
+      "num": 1084,
+      "title": "Một quyền đoạt ngôi hoàng"
+    },
+    {
+      "num": 1085,
+      "title": "Di tích"
+    },
+    {
+      "num": 1086,
+      "title": "Sức mạnh của Thượng Cổ Thiên Cung"
+    },
+    {
+      "num": 1087,
+      "title": "Ca Lâu La"
+    },
+    {
+      "num": 1088,
+      "title": "Tây Thành"
+    },
+    {
+      "num": 1089,
+      "title": "Hạ Hoằng"
+    },
+    {
+      "num": 1090,
+      "title": "Lệnh bài"
+    },
+    {
+      "num": 1091,
+      "title": "Đấu giá"
+    },
+    {
+      "num": 1092,
+      "title": "Cửu Long Thí Tiên Trận"
+    },
+    {
+      "num": 1093,
+      "title": "Tranh đoạt"
+    },
+    {
+      "num": 1094,
+      "title": "Cô gái thần bí"
+    },
+    {
+      "num": 1095,
+      "title": "Lâm Tĩnh lại xuất hiện"
+    },
+    {
+      "num": 1096,
+      "title": "Quan sát trận rồng"
+    },
+    {
+      "num": 1097,
+      "title": "Mượn đầu"
+    },
+    {
+      "num": 1098,
+      "title": "Dương uy"
+    },
+    {
+      "num": 1099,
+      "title": "Đào hố"
+    },
+    {
+      "num": 1100,
+      "title": "Chiến Hạ Hoằng"
+    },
+    {
+      "num": 1101,
+      "title": "Cửu Hung Thiên Thú Thân"
+    },
+    {
+      "num": 1102,
+      "title": "Khai 8 dương!"
+    },
+    {
+      "num": 1103,
+      "title": "Bát Dương Thiên Luân, công phòng một thể"
+    },
+    {
+      "num": 1104,
+      "title": "Băng Linh Ngẫu"
+    },
+    {
+      "num": 1105,
+      "title": "Thu hoạch khá nhiều"
+    },
+    {
+      "num": 1106,
+      "title": "Bảng cường giả"
+    },
+    {
+      "num": 1107,
+      "title": "Truyền kỳ"
+    },
+    {
+      "num": 1108,
+      "title": "Một đóa hoa"
+    },
+    {
+      "num": 1109,
+      "title": "Binh phù"
+    },
+    {
+      "num": 1110,
+      "title": "Vào thiên cung"
+    },
+    {
+      "num": 1111,
+      "title": "Ám đấu không gian"
+    },
+    {
+      "num": 1112,
+      "title": "Lên Long Môn"
+    },
+    {
+      "num": 1113,
+      "title": "Tô Khinh Ngâm"
+    },
+    {
+      "num": 1114,
+      "title": "Lần đầu giao phong"
+    },
+    {
+      "num": 1115,
+      "title": "Đệ tử kim giao"
+    },
+    {
+      "num": 1116,
+      "title": "3 vị đệ tử kim long"
+    },
+    {
+      "num": 1117,
+      "title": "Tư cách thách đấu"
+    },
+    {
+      "num": 1118,
+      "title": "Chu Thiên Tinh Thần Trận"
+    },
+    {
+      "num": 1119,
+      "title": "Đột phá"
+    },
+    {
+      "num": 1120,
+      "title": "Xa luân chiến"
+    },
+    {
+      "num": 1121,
+      "title": "Đệ tử kim long thứ 4"
+    },
+    {
+      "num": 1122,
+      "title": "Tiến vào nội vực"
+    },
+    {
+      "num": 1123,
+      "title": "9 phủ"
+    },
+    {
+      "num": 1124,
+      "title": "Phá trận mà vào"
+    },
+    {
+      "num": 1125,
+      "title": "Chủ nhân Phong Phủ"
+    },
+    {
+      "num": 1126,
+      "title": "Cách ra tay của Lâm Tĩnh"
+    },
+    {
+      "num": 1127,
+      "title": "Thánh vật phản phệ"
+    },
+    {
+      "num": 1128,
+      "title": "Có duyên với ta"
+    },
+    {
+      "num": 1129,
+      "title": "Chúc Diễm"
+    },
+    {
+      "num": 1130,
+      "title": "Lần đầu giao đấu"
+    },
+    {
+      "num": 1131,
+      "title": "Thu hoạch khá phong phú"
+    },
+    {
+      "num": 1132,
+      "title": "Long Đảo"
+    },
+    {
+      "num": 1133,
+      "title": "Hai nàng tranh tài"
+    },
+    {
+      "num": 1134,
+      "title": "Cơ duyên của Cửu U"
+    },
+    {
+      "num": 1135,
+      "title": "Gặp lại Tiêu Tiêu"
+    },
+    {
+      "num": 1136,
+      "title": "Thôn Thiên Mãng"
+    },
+    {
+      "num": 1137,
+      "title": "Oan gia ngõ hẹp"
+    },
+    {
+      "num": 1138,
+      "title": "Khí thế áp đảo"
+    },
+    {
+      "num": 1139,
+      "title": "Lần đầu gặp Ca Lâu La"
+    },
+    {
+      "num": 1140,
+      "title": "Ân oán"
+    },
+    {
+      "num": 1141,
+      "title": "Thiên Hà mở ra"
+    },
+    {
+      "num": 1142,
+      "title": "Thiên Hà Chi Linh"
+    },
+    {
+      "num": 1143,
+      "title": "Bắt giữ"
+    },
+    {
+      "num": 1144,
+      "title": "Thu hoạch kha khá"
+    },
+    {
+      "num": 1145,
+      "title": "Chiến Hạ Vũ"
+    },
+    {
+      "num": 1146,
+      "title": "Đại Thiên Vương Pháp Thân"
+    },
+    {
+      "num": 1147,
+      "title": "Kịch chiến"
+    },
+    {
+      "num": 1148,
+      "title": "Sơn Hà Tỷ"
+    },
+    {
+      "num": 1149,
+      "title": "Uy thế của ma quyền"
+    },
+    {
+      "num": 1150,
+      "title": "Hạ Vũ ngã xuống"
+    },
+    {
+      "num": 1151,
+      "title": "Viên Thiên Hà Chi Tinh thứ 100?"
+    },
+    {
+      "num": 1152,
+      "title": "Đỡ nồi"
+    },
+    {
+      "num": 1153,
+      "title": "Cảm ứng"
+    },
+    {
+      "num": 1154,
+      "title": "Đấu pháp thân"
+    },
+    {
+      "num": 1155,
+      "title": "Tẩy lễ hoàn mỹ"
+    },
+    {
+      "num": 1156,
+      "title": "Thực lực tinh tiến"
+    },
+    {
+      "num": 1157,
+      "title": "Không viên mãn?"
+    },
+    {
+      "num": 1158,
+      "title": "Tàng Kinh Lâu kỳ lạ"
+    },
+    {
+      "num": 1159,
+      "title": "Đệ Nhị Điện"
+    },
+    {
+      "num": 1160,
+      "title": "Hoàng Trùng"
+    },
+    {
+      "num": 1161,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 1162,
+      "title": "Khôi phục Đồ Linh Vệ"
+    },
+    {
+      "num": 1163,
+      "title": "chiến văn"
+    },
+    {
+      "num": 1164,
+      "title": "Thu phục Đồ Linh Vệ"
+    },
+    {
+      "num": 1165,
+      "title": "Oan gia ngõ hẹp"
+    },
+    {
+      "num": 1166,
+      "title": "Tả Trưởng Lão"
+    },
+    {
+      "num": 1167,
+      "title": "Lần đầu giao chiến với Địa Chí Tôn"
+    },
+    {
+      "num": 1168,
+      "title": "Chí Tôn Pháp Tướng"
+    },
+    {
+      "num": 1169,
+      "title": "Cách phá trận"
+    },
+    {
+      "num": 1170,
+      "title": "Một chưởng"
+    },
+    {
+      "num": 1171,
+      "title": "Tàng Kinh Lâu xuất hiện"
+    },
+    {
+      "num": 1172,
+      "title": "Tìm kiếm Bất Hủ Kim Thân!"
+    },
+    {
+      "num": 1173,
+      "title": "Chiến Ca Lâu La"
+    },
+    {
+      "num": 1174,
+      "title": "Kịch chiến"
+    },
+    {
+      "num": 1175,
+      "title": "Trận chiến thánh vật"
+    },
+    {
+      "num": 1176,
+      "title": "Trận chiến Đại Nhật Bất Diệt Thân"
+    },
+    {
+      "num": 1177,
+      "title": "Thập Dương Thần Ma Thủ"
+    },
+    {
+      "num": 1178,
+      "title": "Người thắng cuối cùng"
+    },
+    {
+      "num": 1179,
+      "title": "Bất Hủ Kim Thân"
+    },
+    {
+      "num": 1180,
+      "title": "Thiên Đế Lăng Viên"
+    },
+    {
+      "num": 1181,
+      "title": "Cường giả đỉnh cao giáng lâm"
+    },
+    {
+      "num": 1182,
+      "title": "Đại viên mãn"
+    },
+    {
+      "num": 1183,
+      "title": "Mạn Đà La đại viên mãn"
+    },
+    {
+      "num": 1184,
+      "title": "Biến cố"
+    },
+    {
+      "num": 1185,
+      "title": "Ma đế? Thiên Đế?"
+    },
+    {
+      "num": 1186,
+      "title": "Ma đế hồi sinh"
+    },
+    {
+      "num": 1187,
+      "title": "Viêm Đế, Tiêu Viêm"
+    },
+    {
+      "num": 1188,
+      "title": "Phật Nộ Hỏa Liên"
+    },
+    {
+      "num": 1189,
+      "title": "Vương gặp vương"
+    },
+    {
+      "num": 1190,
+      "title": "Võ Tổ"
+    },
+    {
+      "num": 1191,
+      "title": "Dọn dẹp"
+    },
+    {
+      "num": 1192,
+      "title": "Thuộc về ai"
+    },
+    {
+      "num": 1193,
+      "title": "Thiên Đế ban cơ duyên"
+    },
+    {
+      "num": 1194,
+      "title": "Đây, chính là Địa Chí Tôn"
+    },
+    {
+      "num": 1195,
+      "title": "Linh Kiếp"
+    },
+    {
+      "num": 1196,
+      "title": "Phô bày thủ đoạn, vượt linh kiếp"
+    },
+    {
+      "num": 1197,
+      "title": "Đột phá! Địa Chí Tôn!"
+    },
+    {
+      "num": 1198,
+      "title": "Sự dạy bảo của Thiên Đế"
+    },
+    {
+      "num": 1199,
+      "title": "Phù Đồ Cổ Tộc"
+    },
+    {
+      "num": 1200,
+      "title": "Thế lực mới dựng"
+    },
+    {
+      "num": 1201,
+      "title": "Lấy ai làm tôn?"
+    },
+    {
+      "num": 1202,
+      "title": "Tư cách đứng đầu"
+    },
+    {
+      "num": 1203,
+      "title": "Linh trận phô uy"
+    },
+    {
+      "num": 1204,
+      "title": "Mục Phủ"
+    },
+    {
+      "num": 1205,
+      "title": "Lạc Thần"
+    },
+    {
+      "num": 1206,
+      "title": "Sáng lập Mục Phủ!"
+    },
+    {
+      "num": 1207,
+      "title": "Tiểu Tây Thiên Giới"
+    },
+    {
+      "num": 1208,
+      "title": "Cô gái ấy"
+    },
+    {
+      "num": 1209,
+      "title": "Lễ tế Lạc Thần"
+    },
+    {
+      "num": 1210,
+      "title": "Lạc Thần Hoa"
+    },
+    {
+      "num": 1211,
+      "title": "Kỵ sĩ của nàng"
+    },
+    {
+      "num": 1212,
+      "title": "Gặp lại"
+    },
+    {
+      "num": 1213,
+      "title": "Giết cho ngươi xem"
+    },
+    {
+      "num": 1214,
+      "title": "Thế nào mới gọi là khủng bố"
+    },
+    {
+      "num": 1215,
+      "title": "Hoàng Tuyền Huyết Hải"
+    },
+    {
+      "num": 1216,
+      "title": "Cũng đến lúc tuyệt vọng rồi"
+    },
+    {
+      "num": 1217,
+      "title": "Ngã xuống"
+    },
+    {
+      "num": 1218,
+      "title": "Chiến tích"
+    },
+    {
+      "num": 1219,
+      "title": "Ta không biết sao?"
+    },
+    {
+      "num": 1220,
+      "title": "Đông Lão"
+    },
+    {
+      "num": 1221,
+      "title": "Đệ nhất mỹ nhân của Đại Thiên Thế Giới"
+    },
+    {
+      "num": 1222,
+      "title": "Thánh nữ?"
+    },
+    {
+      "num": 1223,
+      "title": "Chiến Hoàng giáng lâm"
+    },
+    {
+      "num": 1224,
+      "title": "Viêm Đế lại xuất hiện"
+    },
+    {
+      "num": 1225,
+      "title": "Viêm Đế vs Chiến Hoàng"
+    },
+    {
+      "num": 1226,
+      "title": "Nguồn gốc sâu xa"
+    },
+    {
+      "num": 1227,
+      "title": "Con của đại lục"
+    },
+    {
+      "num": 1228,
+      "title": "Mục Hoàng"
+    },
+    {
+      "num": 1229,
+      "title": "Thủ đoạn của Lạc Ly"
+    },
+    {
+      "num": 1230,
+      "title": "Bốn đại thánh tử"
+    },
+    {
+      "num": 1231,
+      "title": "Nơi chốn cổ xưa"
+    },
+    {
+      "num": 1232,
+      "title": "Tổ khí"
+    },
+    {
+      "num": 1233,
+      "title": "Chặn giết và viện thủ"
+    },
+    {
+      "num": 1234,
+      "title": "Tòa tháp Phù Đồ thủy tinh mạnh mẽ"
+    },
+    {
+      "num": 1235,
+      "title": "Tranh đoạt sắp đến"
+    },
+    {
+      "num": 1236,
+      "title": "Ứng cử viên sáng giá giành ngôi quán quân"
+    },
+    {
+      "num": 1237,
+      "title": "Tám mươi triệu một quyền"
+    },
+    {
+      "num": 1238,
+      "title": "Một quyền"
+    },
+    {
+      "num": 1239,
+      "title": "Đặt cược"
+    },
+    {
+      "num": 1240,
+      "title": "Cuộc tranh đoạt đến"
+    },
+    {
+      "num": 1241,
+      "title": "Phúc lợi của Chiến Hoàng"
+    },
+    {
+      "num": 1242,
+      "title": "Tam Linh Chiến Trận"
+    },
+    {
+      "num": 1243,
+      "title": "Gã áo lửa"
+    },
+    {
+      "num": 1244,
+      "title": "Trận đầu tiên"
+    },
+    {
+      "num": 1245,
+      "title": "Vang danh"
+    },
+    {
+      "num": 1246,
+      "title": "Quỷ Đại Sư"
+    },
+    {
+      "num": 1247,
+      "title": "??Đủ chưa?"
+    },
+    {
+      "num": 1248,
+      "title": "Phục Ma Vệ"
+    },
+    {
+      "num": 1249,
+      "title": "Linh chiến Huyền Vũ"
+    },
+    {
+      "num": 1250,
+      "title": "Cái chết của Huyết Linh Tử"
+    },
+    {
+      "num": 1251,
+      "title": "Chiến trận đến tay"
+    },
+    {
+      "num": 1252,
+      "title": "Càn quét"
+    },
+    {
+      "num": 1253,
+      "title": "Liễu Tinh Thần"
+    },
+    {
+      "num": 1254,
+      "title": "Lang Gia Kiếm Tiên, Bá Đao"
+    },
+    {
+      "num": 1255,
+      "title": "Quyết chiến"
+    },
+    {
+      "num": 1256,
+      "title": "Uy thế của Linh Chiến Tử"
+    },
+    {
+      "num": 1257,
+      "title": "Đỉnh phong đối quyết"
+    },
+    {
+      "num": 1258,
+      "title": "Thượng Cổ Chiến Đế Pháp Thân"
+    },
+    {
+      "num": 1259,
+      "title": "Yêu nghiệt"
+    },
+    {
+      "num": 1260,
+      "title": "Hiện thế!"
+    },
+    {
+      "num": 1261,
+      "title": "tuyệt thế thần thông hiển lộ uy năng"
+    },
+    {
+      "num": 1262,
+      "title": "Người thắng cuối cùng"
+    },
+    {
+      "num": 1263,
+      "title": "Chiến trường của hai người phụ nữ"
+    },
+    {
+      "num": 1264,
+      "title": "Hai người phụ nữ tranh tài"
+    },
+    {
+      "num": 1265,
+      "title": "Lạc Ly thể hiện uy thế"
+    },
+    {
+      "num": 1266,
+      "title": "Lạc Ly đoạt ngôi đầu"
+    },
+    {
+      "num": 1267,
+      "title": "Phân bổ tẩy lễ"
+    },
+    {
+      "num": 1268,
+      "title": "Tranh giành phần chia"
+    },
+    {
+      "num": 1269,
+      "title": "Một kiếm"
+    },
+    {
+      "num": 1270,
+      "title": "Tẩy lễ đại lục"
+    },
+    {
+      "num": 1271,
+      "title": "Chấn Động"
+    },
+    {
+      "num": 1272,
+      "title": "Long Tượng"
+    },
+    {
+      "num": 1273,
+      "title": "Thăng cấp, thượng vị Địa Chí Tôn!"
+    },
+    {
+      "num": 1274,
+      "title": "Thiếu chủ"
+    },
+    {
+      "num": 1275,
+      "title": "Tự chui vào lưới"
+    },
+    {
+      "num": 1276,
+      "title": "Mặn nồng"
+    },
+    {
+      "num": 1277,
+      "title": "Ba vị Địa Chí Tôn đại viên mãn"
+    },
+    {
+      "num": 1278,
+      "title": "Đoạt trận"
+    },
+    {
+      "num": 1279,
+      "title": "Đại chiến đại viên mãn"
+    },
+    {
+      "num": 1280,
+      "title": "Sát tâm"
+    },
+    {
+      "num": 1281,
+      "title": "Sư Tử Trời Ngày Tận Thế"
+    },
+    {
+      "num": 1282,
+      "title": "Hồ Lô Đỏ"
+    },
+    {
+      "num": 1283,
+      "title": "Xích Viêm Lão Tiên"
+    },
+    {
+      "num": 1284,
+      "title": "Bát Bộ Phù Đồ"
+    },
+    {
+      "num": 1285,
+      "title": "Mẹ con gặp lại"
+    },
+    {
+      "num": 1286,
+      "title": "Bí mật của Thánh Uyên"
+    },
+    {
+      "num": 1287,
+      "title": "2 quyển trận đồ"
+    },
+    {
+      "num": 1288,
+      "title": "Thánh Uyên Đại Lục"
+    },
+    {
+      "num": 1289,
+      "title": "Đại Thiên Cung, Tru Ma Vương"
+    },
+    {
+      "num": 1290,
+      "title": "Người quen cũ"
+    },
+    {
+      "num": 1291,
+      "title": "Gặp lại Ôn Thanh Tuyền"
+    },
+    {
+      "num": 1292,
+      "title": "Phù Đồ Cổ Tộc đã đến"
+    },
+    {
+      "num": 1293,
+      "title": "Trưởng lão Thanh Huyên"
+    },
+    {
+      "num": 1294,
+      "title": "Gặp trong đêm"
+    },
+    {
+      "num": 1295,
+      "title": "Cảnh giới tông sư cao giai"
+    },
+    {
+      "num": 1296,
+      "title": "Tiến vào Thượng Cổ Thánh Uyên"
+    },
+    {
+      "num": 1297,
+      "title": "Hóa Linh Phong"
+    },
+    {
+      "num": 1298,
+      "title": "Thu phục"
+    },
+    {
+      "num": 1299,
+      "title": "Đổng Sơn"
+    },
+    {
+      "num": 1300,
+      "title": "Linh Điệp Đan Tiên"
+    },
+    {
+      "num": 1301,
+      "title": "Võ Thông"
+    },
+    {
+      "num": 1302,
+      "title": "Đan Thú"
+    },
+    {
+      "num": 1303,
+      "title": "Đoạt đan"
+    },
+    {
+      "num": 1304,
+      "title": "Tung hết lá bài tẩy"
+    },
+    {
+      "num": 1305,
+      "title": "Đại chiến trong hang đá vôi"
+    },
+    {
+      "num": 1306,
+      "title": "Lao vào lò"
+    },
+    {
+      "num": 1307,
+      "title": "Huyền Long Quân"
+    },
+    {
+      "num": 1308,
+      "title": "Huyền Long Không Gian"
+    },
+    {
+      "num": 1309,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 1310,
+      "title": "Trận đấu chiến ý"
+    },
+    {
+      "num": 1311,
+      "title": "Lại điểm binh!"
+    },
+    {
+      "num": 1312,
+      "title": "Huyền Long Chiến Linh"
+    },
+    {
+      "num": 1313,
+      "title": "Thi Ma Tộc"
+    },
+    {
+      "num": 1314,
+      "title": "Thi Thiên U"
+    },
+    {
+      "num": 1315,
+      "title": "Hố không đáy"
+    },
+    {
+      "num": 1316,
+      "title": "Thăng Hoa Đan"
+    },
+    {
+      "num": 1317,
+      "title": "Đột phá cảnh giới"
+    },
+    {
+      "num": 1318,
+      "title": "Khu giao dịch"
+    },
+    {
+      "num": 1319,
+      "title": "Mặc Tâm thiếu chủ"
+    },
+    {
+      "num": 1320,
+      "title": "Thị uy"
+    },
+    {
+      "num": 1321,
+      "title": "Xung đột"
+    },
+    {
+      "num": 1322,
+      "title": "Tần Bất Bại"
+    },
+    {
+      "num": 1323,
+      "title": "Tứ Thánh Tháp"
+    },
+    {
+      "num": 1324,
+      "title": "Viêm Ma Tộc"
+    },
+    {
+      "num": 1325,
+      "title": "Thống lĩnh Viêm Ma Tộc"
+    },
+    {
+      "num": 1326,
+      "title": "Đại chiến Viêm Ma"
+    },
+    {
+      "num": 1327,
+      "title": "Tin tức của Thanh Diễn Tĩnh"
+    },
+    {
+      "num": 1328,
+      "title": "Sức mạnh của Mặc Tâm và Huyền La"
+    },
+    {
+      "num": 1329,
+      "title": "Thi Thiên U lại xuất hiện"
+    },
+    {
+      "num": 1330,
+      "title": "Lại chiến với xác ma đế"
+    },
+    {
+      "num": 1331,
+      "title": "Hóa Linh Phong thể hiện uy lực"
+    },
+    {
+      "num": 1332,
+      "title": "Thi Thần Tam Khấu Thủ"
+    },
+    {
+      "num": 1333,
+      "title": "Thi Thần Kỹ"
+    },
+    {
+      "num": 1334,
+      "title": "Bất Hủ Kim Liên"
+    },
+    {
+      "num": 1335,
+      "title": "Huyết Cương Thiên Ma Đế"
+    },
+    {
+      "num": 1336,
+      "title": "Phù Đồ chiến Huyết Cương"
+    },
+    {
+      "num": 1337,
+      "title": "Tru Ma Vương mới"
+    },
+    {
+      "num": 1338,
+      "title": "Chấn động"
+    },
+    {
+      "num": 1339,
+      "title": "Truyền Thừa Thuộc Về Ai"
+    },
+    {
+      "num": 1340,
+      "title": "Truyền thừa Bát Bộ Phù Đồ!"
+    },
+    {
+      "num": 1341,
+      "title": "Cách đánh thức"
+    },
+    {
+      "num": 1342,
+      "title": "Thái Linh Thông Thiên Quang"
+    },
+    {
+      "num": 1343,
+      "title": "Ngoại truyện, phần Băng Linh Tộc 1."
+    },
+    {
+      "num": 1344,
+      "title": "Ngoại truyện Băng Linh Tộc 2"
+    },
+    {
+      "num": 1345,
+      "title": "Nửa bước đại viên mãn"
+    },
+    {
+      "num": 1346,
+      "title": "Cản trở"
+    },
+    {
+      "num": 1347,
+      "title": "Một đám Thiên Chí Tôn giằng co"
+    },
+    {
+      "num": 1348,
+      "title": "Vị Tru Ma Vương thứ 2"
+    },
+    {
+      "num": 1349,
+      "title": "Điểm tru ma"
+    },
+    {
+      "num": 1350,
+      "title": "Chia ly"
+    },
+    {
+      "num": 1351,
+      "title": "Tử Vân Tông"
+    },
+    {
+      "num": 1352,
+      "title": "Chủ nhân của Mục Phủ"
+    },
+    {
+      "num": 1353,
+      "title": "Trấn phục"
+    },
+    {
+      "num": 1354,
+      "title": "Tranh bá Bắc Vực"
+    },
+    {
+      "num": 1355,
+      "title": "Mục Phủ hưng thịnh phồn vinh"
+    },
+    {
+      "num": 1356,
+      "title": "Mục Phủ hưng thịnh phồn vinh"
+    },
+    {
+      "num": 1357,
+      "title": "Giao dịch với Tàng Kinh Lâu"
+    },
+    {
+      "num": 1358,
+      "title": "Đại hội đến gần"
+    },
+    {
+      "num": 1359,
+      "title": "Bắc Vực Nguyên"
+    },
+    {
+      "num": 1360,
+      "title": "Thủ đoạn sấm sét"
+    },
+    {
+      "num": 1361,
+      "title": "Phô bày hung uy"
+    },
+    {
+      "num": 1362,
+      "title": "Ba vị bá chủ"
+    },
+    {
+      "num": 1363,
+      "title": "Đại chiến Tử Vân Chân Quân"
+    },
+    {
+      "num": 1364,
+      "title": "Uy lực của mũi tên vàng"
+    },
+    {
+      "num": 1365,
+      "title": "Áp đảo"
+    },
+    {
+      "num": 1366,
+      "title": "Mục Chủ chiến 3 bá"
+    },
+    {
+      "num": 1367,
+      "title": "Đột phá ngay giữa trận"
+    },
+    {
+      "num": 1368,
+      "title": "Bát Bộ Phù Đồ hiển uy"
+    },
+    {
+      "num": 1369,
+      "title": "Phân chia địa bàn"
+    },
+    {
+      "num": 1370,
+      "title": "Bá chủ mới trỗi dậy"
+    },
+    {
+      "num": 1371,
+      "title": "Mục Phủ phô bày uy thế"
+    },
+    {
+      "num": 1372,
+      "title": "Con đường Thiên Chí Tôn"
+    },
+    {
+      "num": 1373,
+      "title": "Cơ duyên Bạch Long"
+    },
+    {
+      "num": 1374,
+      "title": "Điểm nút không gian"
+    },
+    {
+      "num": 1375,
+      "title": "Hạ vị diện"
+    },
+    {
+      "num": 1376,
+      "title": "Huyết ma tướng"
+    },
+    {
+      "num": 1377,
+      "title": "Nữ vương áo trắng"
+    },
+    {
+      "num": 1378,
+      "title": "Huyết ma vương"
+    },
+    {
+      "num": 1379,
+      "title": "Thế như chẻ tre"
+    },
+    {
+      "num": 1380,
+      "title": "Trấn Ma"
+    },
+    {
+      "num": 1381,
+      "title": "Yêu Cầu"
+    },
+    {
+      "num": 1382,
+      "title": "Huyết Ma Sơn"
+    },
+    {
+      "num": 1383,
+      "title": "Thánh Long Tông"
+    },
+    {
+      "num": 1384,
+      "title": "Diệt Sạch"
+    },
+    {
+      "num": 1385,
+      "title": "Đại chiến sắp bùng nổ"
+    },
+    {
+      "num": 1386,
+      "title": "Một mình đấu ba huyết ma"
+    },
+    {
+      "num": 1387,
+      "title": "Thúc đẩy"
+    },
+    {
+      "num": 1388,
+      "title": "Huyết Hoàng xuất thế"
+    },
+    {
+      "num": 1389,
+      "title": "Uy thế của ma đế"
+    },
+    {
+      "num": 1390,
+      "title": "Mục chủ chiến huyết hoàng"
+    },
+    {
+      "num": 1391,
+      "title": "Nhất Khí Hóa Tam Thanh, cảnh giới tam hợp"
+    },
+    {
+      "num": 1392,
+      "title": "Thủ đoạn cuối cùng"
+    },
+    {
+      "num": 1393,
+      "title": "Nơi cơ duyên ở"
+    },
+    {
+      "num": 1394,
+      "title": "Thiên chướng"
+    },
+    {
+      "num": 1395,
+      "title": "Kiếp Thiên Tôn"
+    },
+    {
+      "num": 1396,
+      "title": "Tuổi trẻ rời Bắc Linh, hôm nay bước lên cổng trời"
+    },
+    {
+      "num": 1397,
+      "title": "Sức mạnh của Thiên Chí Tôn"
+    },
+    {
+      "num": 1398,
+      "title": "Hắc Thi Thiên Ma Đế"
+    },
+    {
+      "num": 1399,
+      "title": "Võ Tổ đấu Thi Đế"
+    },
+    {
+      "num": 1400,
+      "title": "Chủ của vị diện"
+    },
+    {
+      "num": 1401,
+      "title": "Huyền Thiên lão tổ"
+    },
+    {
+      "num": 1402,
+      "title": "Uy Thế Trở Về"
+    },
+    {
+      "num": 1403,
+      "title": "Bí mật của linh mạch"
+    },
+    {
+      "num": 1404,
+      "title": "Mạnh mẽ trấn áp"
+    },
+    {
+      "num": 1405,
+      "title": "Cứng rắn"
+    },
+    {
+      "num": 1406,
+      "title": "Uy nhiếp bốn phương"
+    },
+    {
+      "num": 1407,
+      "title": "Thu phục Huyền Thiên"
+    },
+    {
+      "num": 1408,
+      "title": "Thần mạch"
+    },
+    {
+      "num": 1409,
+      "title": "Hôm nay hiện thế"
+    },
+    {
+      "num": 1410,
+      "title": "Linh Mạch Điện"
+    },
+    {
+      "num": 1411,
+      "title": "Thần mạch làm Huyền Thiên chấn động"
+    },
+    {
+      "num": 1412,
+      "title": "Phù Đồ Thành"
+    },
+    {
+      "num": 1413,
+      "title": "Ma Ha U"
+    },
+    {
+      "num": 1414,
+      "title": "Phù Đồ Giới"
+    },
+    {
+      "num": 1415,
+      "title": "Thế của Thanh Mạch"
+    },
+    {
+      "num": 1416,
+      "title": "Tranh Giành Ghế Ngồi"
+    },
+    {
+      "num": 1417,
+      "title": "Phù Đồ Huyền"
+    },
+    {
+      "num": 1418,
+      "title": "Đứng đầu 3 mạch"
+    },
+    {
+      "num": 1419,
+      "title": "Thất bại của Thanh Mạch"
+    },
+    {
+      "num": 1420,
+      "title": "Mẹ ta, Thanh Diễn Tĩnh"
+    },
+    {
+      "num": 1421,
+      "title": "Mạch thủ mới của Thanh Mạch"
+    },
+    {
+      "num": 1422,
+      "title": "Một mình chiến Huyền Mạch"
+    },
+    {
+      "num": 1423,
+      "title": "Một chiêu một người"
+    },
+    {
+      "num": 1424,
+      "title": "Lại đấu Hắc Quang"
+    },
+    {
+      "num": 1425,
+      "title": "Đánh Tơi Bời"
+    },
+    {
+      "num": 1426,
+      "title": "Tiên phẩm ra tay"
+    },
+    {
+      "num": 1427,
+      "title": "Kịch chiến tiên phẩm"
+    },
+    {
+      "num": 1428,
+      "title": "Đối quyết thần mạch"
+    },
+    {
+      "num": 1429,
+      "title": "Thần quang chấn động cổ tộc"
+    },
+    {
+      "num": 1430,
+      "title": "Tranh chấp lại bùng lên"
+    },
+    {
+      "num": 1431,
+      "title": "1 người chiến Phù Đồ"
+    },
+    {
+      "num": 1432,
+      "title": "Một mình chống cả một tộc"
+    },
+    {
+      "num": 1433,
+      "title": "Phù Đồ Huyền ra tay"
+    },
+    {
+      "num": 1434,
+      "title": "Thanh Diễn Tĩnh hiện thân"
+    },
+    {
+      "num": 1435,
+      "title": "Trận chiến thánh phẩm"
+    },
+    {
+      "num": 1436,
+      "title": "Đại trưởng lão mới"
+    },
+    {
+      "num": 1437,
+      "title": "Phù Đồ Cổ Tộc đổi trời"
+    },
+    {
+      "num": 1438,
+      "title": "Lễ gặp mặt"
+    },
+    {
+      "num": 1439,
+      "title": "Thánh Phù Đồ Tháp thăng cấp"
+    },
+    {
+      "num": 1440,
+      "title": "Linh Linh Đại Lục"
+    },
+    {
+      "num": 1441,
+      "title": "Bách Linh Vương"
+    },
+    {
+      "num": 1442,
+      "title": "Ngươi thật sự là một tên phế vật"
+    },
+    {
+      "num": 1447,
+      "title": "Đi gọi cứu viện"
+    },
+    {
+      "num": 1448,
+      "title": "Vợ chồng gặp lại"
+    },
+    {
+      "num": 1449,
+      "title": "Liễu Linh Hoa"
+    },
+    {
+      "num": 1450,
+      "title": "Tần Bắc Huyền"
+    },
+    {
+      "num": 1451,
+      "title": "Bối cảnh"
+    },
+    {
+      "num": 1452,
+      "title": "Xử trí"
+    },
+    {
+      "num": 1453,
+      "title": "Trận truyền tống đường xa"
+    },
+    {
+      "num": 1454,
+      "title": "Huyết mạch bất tử khơi tranh chấp"
+    },
+    {
+      "num": 1455,
+      "title": "Cửu U gặp nạn"
+    },
+    {
+      "num": 1456,
+      "title": "Nguyên do"
+    },
+    {
+      "num": 1457,
+      "title": "Chèn Ép"
+    },
+    {
+      "num": 1458,
+      "title": "Đối đầu gay gắt"
+    },
+    {
+      "num": 1459,
+      "title": "Huyết tinh"
+    },
+    {
+      "num": 1460,
+      "title": "Trấn Áp"
+    },
+    {
+      "num": 1461,
+      "title": "Kẻ đến không rõ lai lịch"
+    },
+    {
+      "num": 1462,
+      "title": "Hợp tác"
+    },
+    {
+      "num": 1463,
+      "title": "Mai phục chặn giết"
+    },
+    {
+      "num": 1464,
+      "title": "3 anh chiến Hoàng"
+    },
+    {
+      "num": 1465,
+      "title": "Chuẩn Thánh Huyết Tinh"
+    },
+    {
+      "num": 1466,
+      "title": "Chim sẻ rình sau"
+    },
+    {
+      "num": 1467,
+      "title": "Cuộc chiến thiên kiêu"
+    },
+    {
+      "num": 1468,
+      "title": "Đấu long hoàng"
+    },
+    {
+      "num": 1469,
+      "title": "Cửu Chuyển Nhập Thánh Quyết"
+    },
+    {
+      "num": 1470,
+      "title": "Tam hợp cảnh"
+    },
+    {
+      "num": 1471,
+      "title": "Thắng bại"
+    },
+    {
+      "num": 1472,
+      "title": "Chuẩn Thánh Huyết Tinh đã vào tay"
+    },
+    {
+      "num": 1473,
+      "title": "Tiến hóa, chim bất tử thượng cổ"
+    },
+    {
+      "num": 1474,
+      "title": "Chân long và chân phượng"
+    },
+    {
+      "num": 1475,
+      "title": "Thế cục của Mục Phủ"
+    },
+    {
+      "num": 1476,
+      "title": "Thiên La Minh"
+    },
+    {
+      "num": 1477,
+      "title": "Tranh giành bá chủ"
+    },
+    {
+      "num": 1478,
+      "title": "Thiên La đối đầu Mục Phủ"
+    },
+    {
+      "num": 1479,
+      "title": "Một chọi năm"
+    },
+    {
+      "num": 1480,
+      "title": "50 triệu chiến văn"
+    },
+    {
+      "num": 1481,
+      "title": "Bộc lộ phong mang"
+    },
+    {
+      "num": 1482,
+      "title": "Bồi thường"
+    },
+    {
+      "num": 1483,
+      "title": "Bế quan trong sơn động"
+    },
+    {
+      "num": 1484,
+      "title": "Những ứng cử viên sáng giá"
+    },
+    {
+      "num": 1485,
+      "title": "Vạn Cổ Thành"
+    },
+    {
+      "num": 1486,
+      "title": "Điều kiện"
+    },
+    {
+      "num": 1487,
+      "title": "Vạn Cổ Tháp"
+    },
+    {
+      "num": 1488,
+      "title": "Cuộc tranh đoạt vạn cổ"
+    },
+    {
+      "num": 1489,
+      "title": "Tần Đông Hải"
+    },
+    {
+      "num": 1490,
+      "title": "Chiến Thích La"
+    },
+    {
+      "num": 1491,
+      "title": "Thánh Phật Thủ"
+    },
+    {
+      "num": 1492,
+      "title": "Tam linh lại xuất hiện"
+    },
+    {
+      "num": 1493,
+      "title": "68 triệu"
+    },
+    {
+      "num": 1494,
+      "title": "Tầng cuối cùng"
+    },
+    {
+      "num": 1495,
+      "title": "Đột phá"
+    },
+    {
+      "num": 1496,
+      "title": "Ma Ha Vô Lượng Kiếp"
+    },
+    {
+      "num": 1497,
+      "title": "Vạn Cổ Bất Hủ Thân hiện thế"
+    },
+    {
+      "num": 1498,
+      "title": "Bóng vàng sẫm bí ẩn"
+    },
+    {
+      "num": 1499,
+      "title": "Đao Thánh ngã xuống"
+    },
+    {
+      "num": 1500,
+      "title": "Tự bạo kim thân bất hủ"
+    },
+    {
+      "num": 1501,
+      "title": "Thế giới tử kim"
+    },
+    {
+      "num": 1502,
+      "title": "Kiểm soát và đánh thức"
+    },
+    {
+      "num": 1503,
+      "title": "Trở lại thế gian"
+    },
+    {
+      "num": 1504,
+      "title": "Hàng thật và hàng giả"
+    },
+    {
+      "num": 1505,
+      "title": "Vạn Cổ Tân Chủ"
+    },
+    {
+      "num": 1506,
+      "title": "Thân thể bất hủ"
+    },
+    {
+      "num": 1507,
+      "title": "5 năm khổ tu, đúc thành bất hủ"
+    },
+    {
+      "num": 1508,
+      "title": "Hiện thân"
+    },
+    {
+      "num": 1509,
+      "title": "Hắc Thiên Cổ Tộc"
+    },
+    {
+      "num": 1510,
+      "title": "Gặp lại Lạc Ly"
+    },
+    {
+      "num": 1513,
+      "title": "Đối quyết Ma Ha Thiên"
+    },
+    {
+      "num": 1514,
+      "title": "Cuộc chiến thánh phẩm"
+    },
+    {
+      "num": 1515,
+      "title": "Trận chiến hiện thế"
+    },
+    {
+      "num": 1516,
+      "title": "Ma Ha Âm Dương Bình"
+    },
+    {
+      "num": 1517,
+      "title": "Tháp cổ trấn áp bình ngọc"
+    },
+    {
+      "num": 1518,
+      "title": "Gửi thiếp"
+    },
+    {
+      "num": 1519,
+      "title": "Đại Thiên Minh Ước"
+    },
+    {
+      "num": 1520,
+      "title": "Vạn Ma Điện"
+    },
+    {
+      "num": 1521,
+      "title": "Bình yên"
+    },
+    {
+      "num": 1522,
+      "title": "Dấu vết ma xuất hiện"
+    },
+    {
+      "num": 1523,
+      "title": "Bắc Hoang Chi Khâu"
+    },
+    {
+      "num": 1524,
+      "title": "Quần hùng tụ họp"
+    },
+    {
+      "num": 1525,
+      "title": "Di mệnh"
+    },
+    {
+      "num": 1526,
+      "title": "Chư Tôn Luyện Ma Thần"
+    },
+    {
+      "num": 1527,
+      "title": "Viện quân"
+    },
+    {
+      "num": 1528,
+      "title": "Người đó"
+    },
+    {
+      "num": 1529,
+      "title": "Hạt giống tâm ma"
+    },
+    {
+      "num": 1530,
+      "title": "Tà Linh Tộc"
+    },
+    {
+      "num": 1531,
+      "title": "Khương Nhai"
+    },
+    {
+      "num": 1532,
+      "title": "Nhân pháp hợp nhất"
+    },
+    {
+      "num": 1533,
+      "title": "Một quyền"
+    },
+    {
+      "num": 1534,
+      "title": "Huyết tế"
+    },
+    {
+      "num": 1535,
+      "title": "Tà thần xuất thế"
+    },
+    {
+      "num": 1536,
+      "title": "Họ, đã đến."
+    },
+    {
+      "num": 1537,
+      "title": "Ý chí thế giới"
+    },
+    {
+      "num": 1538,
+      "title": "Thương Khung Bảng"
+    },
+    {
+      "num": 1539,
+      "title": "Một Đế Một Tổ đại chiến Thiên Tà Thần (phần trên)"
+    },
+    {
+      "num": 1540,
+      "title": "1 Đế 1 Tổ chiến Tà Thần (trung)"
+    },
+    {
+      "num": 1541,
+      "title": "Sự áp chế của thế giới"
+    },
+    {
+      "num": 1542,
+      "title": "1 Đế 1 Tổ chiến Tà Thần (hạ)"
+    },
+    {
+      "num": 1543,
+      "title": "Tà Thần 9 mắt"
+    },
+    {
+      "num": 1544,
+      "title": "Người thứ ba"
+    },
+    {
+      "num": 1545,
+      "title": "Di sản của đại đế"
+    },
+    {
+      "num": 1546,
+      "title": "Tiếp nhận truyền thừa"
+    },
+    {
+      "num": 1547,
+      "title": "Càn quét và khổ tu"
+    },
+    {
+      "num": 1548,
+      "title": "3 Thần Cảnh"
+    },
+    {
+      "num": 1549,
+      "title": "Dấu vết của ma và 8 mắt"
+    },
+    {
+      "num": 1550,
+      "title": "Chiến tranh ập đến"
+    },
+    {
+      "num": 1551,
+      "title": "Đao và kiếm, máu và lửa"
+    },
+    {
+      "num": 1552,
+      "title": "Họa ma"
+    },
+    {
+      "num": 1553,
+      "title": "Bắc Thương loạn"
+    },
+    {
+      "num": 1554,
+      "title": "Linh viện lâm nạn"
+    },
+    {
+      "num": 1555,
+      "title": "Hắc Thi lại hiện thân"
+    },
+    {
+      "num": 1556,
+      "title": "Đã từng hỏi qua chưa"
+    },
+    {
+      "num": 1557,
+      "title": "Tái chiến Hắc Thi"
+    },
+    {
+      "num": 1558,
+      "title": "Búng tay diệt ma"
+    },
+    {
+      "num": 1559,
+      "title": "Khi gặp lại, đã quân lâm Đại Thiên"
+    },
+    {
+      "num": 1560,
+      "title": "Phần thưởng"
+    },
+    {
+      "num": 1561,
+      "title": "Chương 1541:"
+    },
+    {
+      "num": 1562,
+      "title": "Có tên của ta"
+    },
+    {
+      "num": 1563,
+      "title": "Người thứ ba trên bảng"
+    },
+    {
+      "num": 1564,
+      "title": "Tái chiến Thiên Tà Thần"
+    },
+    {
+      "num": 1565,
+      "title": "Sức mạnh mạnh nhất"
+    },
+    {
+      "num": 1566,
+      "title": "Mắt thứ mười"
+    },
+    {
+      "num": 1567,
+      "title": "Lá bài tẩy cuối cùng"
+    },
+    {
+      "num": 1568,
+      "title": "Đại Chúa Tể"
+    },
+    {
+      "num": 1569,
+      "title": "Trận chiến cuối cùng"
+    },
+    {
+      "num": 1570,
+      "title": "Sức mạnh của muôn loài"
+    },
+    {
+      "num": 1571,
+      "title": "Tà thần ngã xuống (Đại kết cục)"
+    }
+  ],
+  "slug": "dai_chu_te",
+  "title": "Đại Chúa Tể",
+  "author": "Thiên Tàm Thổ Đậu",
+  "synopsis": "Tại Bắc Linh Viện, giữa hàng trăm thiếu niên còn đang cảm ứng linh khí thiên địa, thiếu niên họ Mục đã bước vào Linh Động cảnh và trở thành người đứng đầu khóa Địa của Đông Viện. Anh từng là người duy nhất của Bắc Linh Cảnh được chọn tham gia Linh Lộ, nơi những kẻ bước ra gần như đều được Ngũ Đại Viện đặt trước. Từ bệ đá tu luyện dưới nắng gắt, hành trình hướng tới giấc mơ Ngũ Đại Viện của anh Mục chính thức bắt đầu.",
+  "coverColor": "#7a3b2e"
+}
