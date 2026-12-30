@@ -1,0 +1,3494 @@
+{
+  "totalChapters": 871,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Khảo hạch kỵ sĩ thị tòng (1)"
+    },
+    {
+      "num": 2,
+      "title": "Khảo hạch kỵ sĩ thị tòng (2)"
+    },
+    {
+      "num": 3,
+      "title": "Khảo hạch kỵ sĩ thị tòng (3)"
+    },
+    {
+      "num": 4,
+      "title": "Khảo hạch kỵ sĩ thị tòng (4)"
+    },
+    {
+      "num": 5,
+      "title": "Giáo quan mới thần bí (1)"
+    },
+    {
+      "num": 6,
+      "title": "Giáo quan mới thần bí (2)"
+    },
+    {
+      "num": 7,
+      "title": "Giáo quan mới thần bí (3)"
+    },
+    {
+      "num": 8,
+      "title": "Giáo quan mới thần bí (4)"
+    },
+    {
+      "num": 9,
+      "title": "Người thầy đến từ địa ngục? (1)"
+    },
+    {
+      "num": 10,
+      "title": "Người thầy đến từ địa ngục? (2)"
+    },
+    {
+      "num": 11,
+      "title": "Người thầy đến từ địa ngục? (3)"
+    },
+    {
+      "num": 12,
+      "title": "Người thầy đến từ địa ngục? (4)"
+    },
+    {
+      "num": 13,
+      "title": "Khảo hạch chuẩn kỵ sĩ (1)"
+    },
+    {
+      "num": 14,
+      "title": "Khảo hạch chuẩn kỵ sĩ (2)"
+    },
+    {
+      "num": 15,
+      "title": "Khảo hạch chuẩn kỵ sĩ (3)"
+    },
+    {
+      "num": 16,
+      "title": "Khảo hạch chuẩn kỵ sĩ (4)"
+    },
+    {
+      "num": 17,
+      "title": "Kỵ Sĩ Thánh Sơn (1)"
+    },
+    {
+      "num": 18,
+      "title": "Kỵ Sĩ Thánh Sơn (2)"
+    },
+    {
+      "num": 19,
+      "title": "Kỵ Sĩ Thánh Sơn (3)"
+    },
+    {
+      "num": 20,
+      "title": "Kỵ Sĩ Thánh Sơn (4)"
+    },
+    {
+      "num": 21,
+      "title": "Thức Tỉnh Thần Thánh, Đứa Con Của Ánh Sáng (1)"
+    },
+    {
+      "num": 22,
+      "title": "Thức Tỉnh Thần Thánh, Đứa Con Của Ánh Sáng (2)"
+    },
+    {
+      "num": 23,
+      "title": "Thức Tỉnh Thần Thánh, Đứa Con Của Ánh Sáng (3)"
+    },
+    {
+      "num": 24,
+      "title": "Thức Tỉnh Thần Thánh, Đứa Con Của Ánh Sáng (4)"
+    },
+    {
+      "num": 25,
+      "title": "Thần Ấn Vương Tọa Ngày Tận Thế và Sát Lục (Phần Trên)"
+    },
+    {
+      "num": 26,
+      "title": "Thần Ấn Vương Tọa Ngày Tận Thế và Sát Lục (Phần Dưới)"
+    },
+    {
+      "num": 27,
+      "title": "Thánh Dẫn Linh Lô (1) Cầu đề cử, cầu lưu giữ"
+    },
+    {
+      "num": 28,
+      "title": "Thánh Dẫn Linh Lô (2)"
+    },
+    {
+      "num": 29,
+      "title": "Thánh Dẫn Linh Lô (3)"
+    },
+    {
+      "num": 30,
+      "title": "Thánh Dẫn Linh Lô (4)"
+    },
+    {
+      "num": 31,
+      "title": "Quang Diệu Chi Thuẫn (1)"
+    },
+    {
+      "num": 32,
+      "title": "Quang Diệu Chi Thuẫn (2)"
+    },
+    {
+      "num": 33,
+      "title": "Quang Diệu Chi Thuẫn (3)"
+    },
+    {
+      "num": 34,
+      "title": "Quang Diệu Chi Thuẫn (4)"
+    },
+    {
+      "num": 35,
+      "title": "Dạ Tu La (1)"
+    },
+    {
+      "num": 36,
+      "title": "Dạ Tu La (2)"
+    },
+    {
+      "num": 37,
+      "title": "Dạ Tu La (3)"
+    },
+    {
+      "num": 38,
+      "title": "Dạ Tu La (4)"
+    },
+    {
+      "num": 39,
+      "title": "Kỵ Sĩ Thánh Sơn (1)"
+    },
+    {
+      "num": 40,
+      "title": "Kỵ Sĩ Thánh Sơn (2)"
+    },
+    {
+      "num": 41,
+      "title": "Kỵ Sĩ Thánh Sơn (3)"
+    },
+    {
+      "num": 42,
+      "title": "Kỵ Sĩ Thánh Sơn (4)"
+    },
+    {
+      "num": 43,
+      "title": "Tinh Diệu Độc Giác Thú (1)"
+    },
+    {
+      "num": 44,
+      "title": "Tinh Diệu Độc Giác Thú (2)"
+    },
+    {
+      "num": 45,
+      "title": "Tinh Diệu Độc Giác Thú (3)"
+    },
+    {
+      "num": 46,
+      "title": "Tinh Diệu Độc Giác Thú (4)"
+    },
+    {
+      "num": 47,
+      "title": "Bạn đồng hành cưỡi của Long Hạo Thần (1)"
+    },
+    {
+      "num": 48,
+      "title": "Bạn đồng hành cưỡi của Long Hạo Thần (2)"
+    },
+    {
+      "num": 49,
+      "title": "Bạn đồng hành cưỡi của Long Hạo Thần (3)"
+    },
+    {
+      "num": 50,
+      "title": "Bạn đồng hành cưỡi của Long Hạo Thần (4)"
+    },
+    {
+      "num": 51,
+      "title": "Tiến hóa (thượng)"
+    },
+    {
+      "num": 52,
+      "title": "Tiến hóa (hạ)"
+    },
+    {
+      "num": 53,
+      "title": "Vé vào sân và trang bị (1)"
+    },
+    {
+      "num": 54,
+      "title": "Vé vào sân và trang bị (2)"
+    },
+    {
+      "num": 55,
+      "title": "Vé vào sân và trang bị (3)"
+    },
+    {
+      "num": 56,
+      "title": "Vé vào sân và trang bị (4)"
+    },
+    {
+      "num": 57,
+      "title": "Rồng cất cánh giương buồm (1)"
+    },
+    {
+      "num": 58,
+      "title": "Rồng cất cánh giương buồm (2)"
+    },
+    {
+      "num": 59,
+      "title": "Rồng cất cánh giương buồm (3)"
+    },
+    {
+      "num": 60,
+      "title": "Rồng cất cánh giương buồm (4)"
+    },
+    {
+      "num": 61,
+      "title": "Song Đao Ma xanh biếc (1)"
+    },
+    {
+      "num": 62,
+      "title": "Song Đao Ma xanh biếc (2)"
+    },
+    {
+      "num": 63,
+      "title": "Song Đao Ma xanh biếc (3)"
+    },
+    {
+      "num": 64,
+      "title": "Song Đao Ma xanh biếc (4)"
+    },
+    {
+      "num": 65,
+      "title": "Bí mật của đoàn Săn Ma (1)"
+    },
+    {
+      "num": 66,
+      "title": "Bí mật của đoàn Săn Ma (2)"
+    },
+    {
+      "num": 67,
+      "title": "Bí mật của đoàn Săn Ma (3)"
+    },
+    {
+      "num": 68,
+      "title": "Bí mật của đoàn Săn Ma (4)"
+    },
+    {
+      "num": 69,
+      "title": "Quả cầu đá thần bí (1)"
+    },
+    {
+      "num": 70,
+      "title": "Quả cầu đá thần bí (2)"
+    },
+    {
+      "num": 71,
+      "title": "Quả cầu đá thần bí (3)"
+    },
+    {
+      "num": 72,
+      "title": "Quả cầu đá thần bí (4)"
+    },
+    {
+      "num": 73,
+      "title": "Mục sư bạo lực (1)"
+    },
+    {
+      "num": 74,
+      "title": "Mục sư bạo lực (2)"
+    },
+    {
+      "num": 75,
+      "title": "Mục sư bạo lực (3)"
+    },
+    {
+      "num": 76,
+      "title": "Mục Sư Bạo Lực (4)"
+    },
+    {
+      "num": 77,
+      "title": "Trận đầu (phần trên)"
+    },
+    {
+      "num": 78,
+      "title": "Trận chiến đầu tiên (phần sau)"
+    },
+    {
+      "num": 79,
+      "title": "Cô gái mù Thải Nhi (1)"
+    },
+    {
+      "num": 80,
+      "title": "Cô gái mù Thải Nhi (2)"
+    },
+    {
+      "num": 81,
+      "title": "Cô gái mù Thải Nhi (3)"
+    },
+    {
+      "num": 82,
+      "title": "Cô gái mù Thải Nhi (4) (Tôi đã trở về)"
+    },
+    {
+      "num": 83,
+      "title": "Một kiếm kinh thiên (1)"
+    },
+    {
+      "num": 84,
+      "title": "Một kiếm kinh thiên (2)"
+    },
+    {
+      "num": 85,
+      "title": "Một kiếm kinh thiên (3)"
+    },
+    {
+      "num": 86,
+      "title": "Một kiếm kinh thiên (4)"
+    },
+    {
+      "num": 87,
+      "title": "Khả năng tiến hóa của linh lô (1)"
+    },
+    {
+      "num": 88,
+      "title": "Khả năng tiến hóa của linh lô (2)"
+    },
+    {
+      "num": 89,
+      "title": "Khả năng tiến hóa của linh lô (3)"
+    },
+    {
+      "num": 90,
+      "title": "Khả năng tiến hóa của linh lô (4)"
+    },
+    {
+      "num": 91,
+      "title": "Kỵ sĩ trừng phạt Long Hạo Thần (1)"
+    },
+    {
+      "num": 92,
+      "title": "Kỵ sĩ trừng phạt Long Hạo Thần (2)"
+    },
+    {
+      "num": 93,
+      "title": "Kỵ sĩ trừng phạt Long Hạo Thần (3)"
+    },
+    {
+      "num": 94,
+      "title": "Kỵ sĩ trừng phạt Long Hạo Thần (4)"
+    },
+    {
+      "num": 95,
+      "title": "Thực ra, ta rất xấu (1)"
+    },
+    {
+      "num": 96,
+      "title": "Thực ra, ta rất xấu (2)"
+    },
+    {
+      "num": 97,
+      "title": "Thực ra, ta rất xấu (3)"
+    },
+    {
+      "num": 98,
+      "title": "Thực ra, ta rất xấu (4)"
+    },
+    {
+      "num": 99,
+      "title": "Cuộc chiến trừng phạt (1)"
+    },
+    {
+      "num": 100,
+      "title": "Cuộc chiến trừng phạt (2)"
+    },
+    {
+      "num": 101,
+      "title": "Cuộc chiến trừng phạt (3)"
+    },
+    {
+      "num": 102,
+      "title": "Cơn giận của Thải Nhi (phần đầu)"
+    },
+    {
+      "num": 103,
+      "title": "Cơn giận của Thải Nhi (phần sau) (Chúc mừng năm mới)"
+    },
+    {
+      "num": 104,
+      "title": "Luân Hồi Thánh Nữ (phần trên) (đang bùng nổ liên tục…… ba)"
+    },
+    {
+      "num": 105,
+      "title": "Luân Hồi Thánh Nữ (phần giữa)"
+    },
+    {
+      "num": 106,
+      "title": "Luân Hồi Thánh Nữ (phần dưới)"
+    },
+    {
+      "num": 107,
+      "title": "Tiến hóa! Thánh Dẫn Linh Lô (phần trên)"
+    },
+    {
+      "num": 108,
+      "title": "Tiến hóa! Thánh Dẫn Linh Lô (phần giữa)"
+    },
+    {
+      "num": 109,
+      "title": "Tiến hóa! Thánh Dẫn Linh Lô (phần dưới)"
+    },
+    {
+      "num": 110,
+      "title": "Vòng chung kết bắt đầu (phần trên)"
+    },
+    {
+      "num": 111,
+      "title": "Vòng chung kết bắt đầu (phần giữa)"
+    },
+    {
+      "num": 112,
+      "title": "Vòng chung kết bắt đầu (phần dưới) Thêm chương khi đạt hai nghìn năm trăm phiếu"
+    },
+    {
+      "num": 113,
+      "title": "Trận chiến kỳ lạ (phần trên)"
+    },
+    {
+      "num": 114,
+      "title": "Trận chiến kỳ lạ (phần giữa)"
+    },
+    {
+      "num": 115,
+      "title": "Trận chiến kỳ lạ (phần dưới)"
+    },
+    {
+      "num": 116,
+      "title": "Hạo Nguyệt tiến hóa, cái đầu thứ 3 (phần trên)"
+    },
+    {
+      "num": 117,
+      "title": "Hạo Nguyệt tiến hóa, đầu thứ ba (trung)"
+    },
+    {
+      "num": 118,
+      "title": "Hạo Nguyệt tiến hóa, đầu thứ ba (phần dưới)"
+    },
+    {
+      "num": 119,
+      "title": "Hạo Nguyệt ba đầu (phần trên)"
+    },
+    {
+      "num": 120,
+      "title": "Hạo Nguyệt ba đầu (phần giữa)"
+    },
+    {
+      "num": 121,
+      "title": "3 đầu Hạo Nguyệt (phần dưới)"
+    },
+    {
+      "num": 122,
+      "title": "Hạo Nguyệt xuất chiến"
+    },
+    {
+      "num": 123,
+      "title": "Thải Nhi thật lợi hại (phần trên)"
+    },
+    {
+      "num": 124,
+      "title": "Thải Nhi thật lợi hại (phần giữa)"
+    },
+    {
+      "num": 125,
+      "title": "Thải Nhi thật lợi hại (phần dưới)"
+    },
+    {
+      "num": 126,
+      "title": "Cự Linh Thần Chi Thuẫn (phần trên)"
+    },
+    {
+      "num": 127,
+      "title": "Cự Linh Thần Chi Thuẫn (phần giữa)"
+    },
+    {
+      "num": 128,
+      "title": "Cự Linh Thần Chi Thuẫn (phần dưới)"
+    },
+    {
+      "num": 129,
+      "title": "Áp Chế Thiên Phú Dùng Chung (phần trên)"
+    },
+    {
+      "num": 130,
+      "title": "Áp Chế Thiên Phú Dùng Chung (phần giữa)"
+    },
+    {
+      "num": 131,
+      "title": "Áp Chế Thiên Phú Dùng Chung (phần dưới)"
+    },
+    {
+      "num": 132,
+      "title": "Lam Vũ, Quang Chi Phù Dung (phần trên)"
+    },
+    {
+      "num": 133,
+      "title": "Lam Vũ, Quang Chi Phù Dung (phần giữa)"
+    },
+    {
+      "num": 134,
+      "title": "Lam Vũ, Quang Chi Phù Dung (phần dưới)"
+    },
+    {
+      "num": 135,
+      "title": "Trận chiến mười sáu người mạnh nhất (phần trên)"
+    },
+    {
+      "num": 136,
+      "title": "Trận chiến mười sáu người mạnh nhất (phần giữa)"
+    },
+    {
+      "num": 137,
+      "title": "Trận chiến mười sáu người mạnh nhất (phần dưới)"
+    },
+    {
+      "num": 138,
+      "title": "Lạnh lùng vô song, nữ vương thích khách (phần trên)"
+    },
+    {
+      "num": 139,
+      "title": "Lạnh lùng vô song, nữ vương thích khách (phần giữa)"
+    },
+    {
+      "num": 140,
+      "title": "Sắc lạnh vô song, nữ vương thích khách (hạ)"
+    },
+    {
+      "num": 141,
+      "title": "Vì Thải Nhi mà chiến đấu!"
+    },
+    {
+      "num": 142,
+      "title": "Vì vinh quang của kỵ sĩ (thượng)"
+    },
+    {
+      "num": 143,
+      "title": "Vì vinh quang của kỵ sĩ (phần giữa)"
+    },
+    {
+      "num": 144,
+      "title": "Vì vinh quang của kỵ sĩ (hạ)"
+    },
+    {
+      "num": 145,
+      "title": "Chiến ý ngút trời (phần trên)"
+    },
+    {
+      "num": 146,
+      "title": "Chiến ý ngút trời (phần giữa)"
+    },
+    {
+      "num": 147,
+      "title": "Chiến ý ngút trời (phần dưới)"
+    },
+    {
+      "num": 148,
+      "title": "Quyết chiến với Dương Văn Chiêu! (phần trên)"
+    },
+    {
+      "num": 149,
+      "title": "Quyết chiến với Dương Văn Chiêu! (phần giữa)"
+    },
+    {
+      "num": 150,
+      "title": "Quyết chiến với Dương Văn Chiêu! (phần dưới)"
+    },
+    {
+      "num": 151,
+      "title": "Đây là cái ôm ngươi nợ ta (phần trên)"
+    },
+    {
+      "num": 152,
+      "title": "Đây là cái ôm ngươi nợ ta (Trung)"
+    },
+    {
+      "num": 153,
+      "title": "Đây là cái ôm ngươi nợ ta (phần dưới)"
+    },
+    {
+      "num": 154,
+      "title": "Đoàn Săn Ma của Long Hạo Thần (phần trên)"
+    },
+    {
+      "num": 155,
+      "title": "đoàn Săn Ma của Long Hạo Thần (phần giữa)"
+    },
+    {
+      "num": 156,
+      "title": "đoàn Săn Ma của Long Hạo Thần (phần dưới)"
+    },
+    {
+      "num": 157,
+      "title": "Thách thức cấp bảy (phần trên)"
+    },
+    {
+      "num": 158,
+      "title": "Thách thức cấp bảy (phần giữa)"
+    },
+    {
+      "num": 159,
+      "title": "Thách thức cấp bảy (phần dưới)"
+    },
+    {
+      "num": 160,
+      "title": "Đội nhóm"
+    },
+    {
+      "num": 161,
+      "title": "đế Mithril (phần trên)"
+    },
+    {
+      "num": 162,
+      "title": "Đế Mithril (Trung)"
+    },
+    {
+      "num": 163,
+      "title": "đế Mithril (phần sau)"
+    },
+    {
+      "num": 164,
+      "title": "Kỵ Thích Nhất Thể (Phần Trên)"
+    },
+    {
+      "num": 165,
+      "title": "Kỵ Thích Nhất Thể (Trung)"
+    },
+    {
+      "num": 166,
+      "title": "Kỵ Thích nhất thể (phần dưới)"
+    },
+    {
+      "num": 167,
+      "title": "Đồ ngốc của ta (phần trên)"
+    },
+    {
+      "num": 168,
+      "title": "Đồ ngốc của ta (phần giữa)"
+    },
+    {
+      "num": 169,
+      "title": "Đồ ngốc của ta (hạ)"
+    },
+    {
+      "num": 170,
+      "title": "Trận chiến đêm ở cửa ải hùng vĩ (phần trên)"
+    },
+    {
+      "num": 171,
+      "title": "Đêm chiến ở cửa ải hùng vĩ (trung)"
+    },
+    {
+      "num": 172,
+      "title": "Đêm chiến tại cửa ải hùng vĩ (hạ)"
+    },
+    {
+      "num": 173,
+      "title": "Sự ăn ý mới lộ (phần đầu)"
+    },
+    {
+      "num": 174,
+      "title": "Ăn Ý Lần Đầu Lộ Rõ (Trung)"
+    },
+    {
+      "num": 175,
+      "title": "Sự ăn ý mới hé lộ (phần dưới)"
+    },
+    {
+      "num": 176,
+      "title": "Công huân chia đều (thượng)"
+    },
+    {
+      "num": 177,
+      "title": "Chia đều công huân (trung)"
+    },
+    {
+      "num": 178,
+      "title": "Chia đều công huân (phần sau)"
+    },
+    {
+      "num": 179,
+      "title": "Mũi Nhọn Thiên Sứ"
+    },
+    {
+      "num": 180,
+      "title": "3 Đại Ma Thần (Thượng)"
+    },
+    {
+      "num": 181,
+      "title": "3 đại Ma Thần (trung)"
+    },
+    {
+      "num": 182,
+      "title": "3 Đại Ma Thần (Phần sau)"
+    },
+    {
+      "num": 183,
+      "title": "Thánh Linh Tâm thiêu đốt (thượng)"
+    },
+    {
+      "num": 184,
+      "title": "Thánh Linh Tâm bùng cháy (trung)"
+    },
+    {
+      "num": 185,
+      "title": "Sự thiêu đốt của Thánh Linh Tâm (phần sau)"
+    },
+    {
+      "num": 186,
+      "title": "Phản Đồng Linh Lô (phần trên)"
+    },
+    {
+      "num": 187,
+      "title": "Phản Đồng Linh Lô (Trung)"
+    },
+    {
+      "num": 188,
+      "title": "Phản Đồng Linh Lô (hạ)"
+    },
+    {
+      "num": 189,
+      "title": "Di Hoa Tiếp Mộc (thượng)"
+    },
+    {
+      "num": 190,
+      "title": "Di hoa tiếp mộc (Trung)"
+    },
+    {
+      "num": 191,
+      "title": "Dời hoa ghép cây (phần dưới)"
+    },
+    {
+      "num": 192,
+      "title": "Khát máu Beta và chiếc hộp thần bí (phần trên)"
+    },
+    {
+      "num": 193,
+      "title": "Beta Khát Máu Và Chiếc Hộp Bí Ẩn (Phần Giữa)"
+    },
+    {
+      "num": 194,
+      "title": "Beta khát máu và chiếc hộp thần bí (phần sau)"
+    },
+    {
+      "num": 195,
+      "title": "nhập thể! sự dung hợp của khế ước máu (phần trên)"
+    },
+    {
+      "num": 196,
+      "title": "Nhập Thể! Dung Hợp Khế Ước Máu (Trung)"
+    },
+    {
+      "num": 197,
+      "title": "Nhập thể! Dung hợp khế ước máu (phần dưới)"
+    },
+    {
+      "num": 198,
+      "title": "Linh lô nguyên tố ánh sáng và heo con"
+    },
+    {
+      "num": 199,
+      "title": "Kính Tượng Bảo Thần Trư (phần thượng)"
+    },
+    {
+      "num": 200,
+      "title": "Kính Tượng Bảo Thần Trư (phần giữa)"
+    },
+    {
+      "num": 201,
+      "title": "Kính Tượng Bảo Thần Trư (phần dưới)"
+    },
+    {
+      "num": 202,
+      "title": "tinh linh nguyên tố ánh sáng (phần trên)"
+    },
+    {
+      "num": 203,
+      "title": "tinh linh nguyên tố ánh sáng (trung)"
+    },
+    {
+      "num": 204,
+      "title": "Tinh linh nguyên tố ánh sáng (hạ)"
+    },
+    {
+      "num": 205,
+      "title": "Dung hợp hoàn mỹ, tiến hóa lần thứ hai (thượng)"
+    },
+    {
+      "num": 206,
+      "title": "Dung hợp hoàn mỹ, tiến hóa lần nữa (trung)"
+    },
+    {
+      "num": 207,
+      "title": "Dung hợp hoàn mỹ, tiến hóa lần nữa 2 (phần dưới)"
+    },
+    {
+      "num": 208,
+      "title": "Ma Thần Hoàng (phần trên)"
+    },
+    {
+      "num": 209,
+      "title": "Ma Thần Hoàng (trung)"
+    },
+    {
+      "num": 210,
+      "title": "Ma Thần Hoàng (hạ)"
+    },
+    {
+      "num": 211,
+      "title": "Ma Thần Chi Vẫn (thượng)"
+    },
+    {
+      "num": 212,
+      "title": "Ma Thần Chi Vẫn (phần dưới)"
+    },
+    {
+      "num": 213,
+      "title": "Sáng Mắt Trở Lại! Luân Hồi Của Thải Nhi"
+    },
+    {
+      "num": 214,
+      "title": "Chúng ta là quán quân! (1)"
+    },
+    {
+      "num": 215,
+      "title": "Chúng ta là nhà vô địch! (2)"
+    },
+    {
+      "num": 216,
+      "title": "Chúng ta là quán quân! (3)"
+    },
+    {
+      "num": 217,
+      "title": "Chúng ta là nhà vô địch! (4)"
+    },
+    {
+      "num": 218,
+      "title": "Thương đoàn Nguyệt Dạ (phần trên)"
+    },
+    {
+      "num": 219,
+      "title": "Nguyệt Dạ Thương Đoàn (Trung)"
+    },
+    {
+      "num": 220,
+      "title": "Nguyệt Dạ Thương Đoàn (phần sau)"
+    },
+    {
+      "num": 221,
+      "title": "Tuyệt cảnh! Cấm chú! (phần trên)"
+    },
+    {
+      "num": 222,
+      "title": "Tuyệt cảnh! Cấm chú! (Trung)"
+    },
+    {
+      "num": 223,
+      "title": "Tuyệt cảnh! Cấm chú! (Hạ)"
+    },
+    {
+      "num": 224,
+      "title": "Nóc xe! Sân khấu của Long Hạo Thần (thượng)"
+    },
+    {
+      "num": 225,
+      "title": "Nóc xe! Sân khấu của Long Hạo Thần (Trung)"
+    },
+    {
+      "num": 226,
+      "title": "Nóc xe! Sân khấu của Long Hạo Thần (hạ)"
+    },
+    {
+      "num": 227,
+      "title": "Huyết chiến! Hạch tâm chân chính (phần trên)"
+    },
+    {
+      "num": 228,
+      "title": "Huyết chiến! Hạt nhân thực sự (Trung)"
+    },
+    {
+      "num": 229,
+      "title": "Trận chiến đẫm máu! Hạt nhân thật sự (phần dưới)"
+    },
+    {
+      "num": 230,
+      "title": "Cấm chú! Nguyệt Ma Thần giáng lâm (thượng)"
+    },
+    {
+      "num": 231,
+      "title": "cấm chú! Nguyệt Ma Thần giáng lâm (giữa)"
+    },
+    {
+      "num": 232,
+      "title": "Cấm chú! Nguyệt Ma Thần giáng lâm (hạ)"
+    },
+    {
+      "num": 233,
+      "title": "Nguyệt Dạ công chúa (thượng)"
+    },
+    {
+      "num": 234,
+      "title": "Công chúa Nguyệt Dạ (Trung)"
+    },
+    {
+      "num": 235,
+      "title": "Công chúa Nguyệt Dạ (phần dưới)"
+    },
+    {
+      "num": 236,
+      "title": "Kỵ binh đại ác ma"
+    },
+    {
+      "num": 237,
+      "title": "Chém Ma (thượng)"
+    },
+    {
+      "num": 238,
+      "title": "Chém Ma (Giữa)"
+    },
+    {
+      "num": 239,
+      "title": "Trảm Ma (hạ)"
+    },
+    {
+      "num": 240,
+      "title": "Tự sáng tạo! Quang Chi Đãng Dạng (thượng)"
+    },
+    {
+      "num": 241,
+      "title": "Tự sáng tạo! Quang Chi Đãng Dạng (Phần giữa)"
+    },
+    {
+      "num": 242,
+      "title": "Tự Sáng Tạo! Quang Chi Đãng Dạng (Hạ)"
+    },
+    {
+      "num": 243,
+      "title": "Giấc ngủ vĩnh hằng (Phần trên)"
+    },
+    {
+      "num": 244,
+      "title": "Vĩnh Hằng Chi Trường Miên (giữa)"
+    },
+    {
+      "num": 245,
+      "title": "giấc ngủ vĩnh hằng bất tận (phần dưới)"
+    },
+    {
+      "num": 246,
+      "title": "Vĩnh Hằng Giai Điệu (phần trên)"
+    },
+    {
+      "num": 247,
+      "title": "Vĩnh Hằng Giai Điệu (Trung)"
+    },
+    {
+      "num": 248,
+      "title": "Vĩnh Hằng Giai Điệu (hạ)"
+    },
+    {
+      "num": 249,
+      "title": "Lãnh Chúa Ác Ma Cấp Bảy (Phần Trên)"
+    },
+    {
+      "num": 250,
+      "title": "Lãnh Chúa Ác Ma cấp bảy (Trung)"
+    },
+    {
+      "num": 251,
+      "title": "Lãnh Chúa Ác Ma cấp bảy (hạ)"
+    },
+    {
+      "num": 252,
+      "title": "6 đạo luân hồi (phần trên)"
+    },
+    {
+      "num": 253,
+      "title": "6 đạo luân hồi (phần giữa)"
+    },
+    {
+      "num": 254,
+      "title": "6 đạo luân hồi (phần dưới)"
+    },
+    {
+      "num": 255,
+      "title": "Bí mật của Lâm Hâm"
+    },
+    {
+      "num": 256,
+      "title": "Phẫn Nộ Giết Chóc! (Phần Trên)"
+    },
+    {
+      "num": 257,
+      "title": "Giận dữ giết chóc! (phần giữa)"
+    },
+    {
+      "num": 258,
+      "title": "Giận dữ chém giết! (Hạ)"
+    },
+    {
+      "num": 259,
+      "title": "Ma Đô Tâm Thành (phần trên)"
+    },
+    {
+      "num": 260,
+      "title": "Ma Đô Tâm Thành (trung)"
+    },
+    {
+      "num": 261,
+      "title": "Ma Đô Tâm Thành (hạ)"
+    },
+    {
+      "num": 262,
+      "title": "Thị nữ tuyệt sắc (phần trên)"
+    },
+    {
+      "num": 263,
+      "title": "Thị nữ tuyệt sắc (phần giữa)"
+    },
+    {
+      "num": 264,
+      "title": "Thị nữ tuyệt sắc (hạ)"
+    },
+    {
+      "num": 265,
+      "title": "Trở về! Nhiệm vụ hoàn thành? (thượng)"
+    },
+    {
+      "num": 266,
+      "title": "Trở về! Nhiệm vụ hoàn thành? (phần giữa)"
+    },
+    {
+      "num": 267,
+      "title": "Trở về! Nhiệm vụ hoàn thành? (hạ)"
+    },
+    {
+      "num": 268,
+      "title": "Màn phản kích của Lâm Hâm! (phần trên)"
+    },
+    {
+      "num": 269,
+      "title": "Sự phản công của Lâm Hâm! (phần giữa)"
+    },
+    {
+      "num": 270,
+      "title": "Lâm Hâm phản kích! (Hạ)"
+    },
+    {
+      "num": 271,
+      "title": "Ứng chiến (thượng)"
+    },
+    {
+      "num": 272,
+      "title": "Ứng chiến (giữa)"
+    },
+    {
+      "num": 273,
+      "title": "Ứng chiến (hạ)"
+    },
+    {
+      "num": 274,
+      "title": "Thu hoạch lớn"
+    },
+    {
+      "num": 275,
+      "title": "Cùng Nhau Bế Quan (Thượng)"
+    },
+    {
+      "num": 276,
+      "title": "Bế Quan Tập Thể (Phần Giữa)"
+    },
+    {
+      "num": 277,
+      "title": "Bế quan tập thể (phần sau)"
+    },
+    {
+      "num": 278,
+      "title": "Đổi trang bị, cấp Huy Hoàng! (Phần trên)"
+    },
+    {
+      "num": 279,
+      "title": "Đổi trang bị, cấp Huy Hoàng! (Trung)"
+    },
+    {
+      "num": 280,
+      "title": "Thay trang bị, cấp Huy Hoàng! (phần sau)"
+    },
+    {
+      "num": 281,
+      "title": "Huyết chiến Trấn Nam Quan (thượng)"
+    },
+    {
+      "num": 282,
+      "title": "Huyết chiến Trấn Nam Quan (phần giữa)"
+    },
+    {
+      "num": 283,
+      "title": "Huyết chiến Trấn Nam Quan (phần dưới)"
+    },
+    {
+      "num": 284,
+      "title": "Bẫy giết cấp bảy (phần trên)"
+    },
+    {
+      "num": 285,
+      "title": "Gài bẫy giết cấp bảy (Giữa)"
+    },
+    {
+      "num": 286,
+      "title": "Bẫy giết cấp bảy (phần dưới)"
+    },
+    {
+      "num": 287,
+      "title": "Nguyệt Ma cấp tám VS Huy Diệu Long Hạo Thần (Phần trên)"
+    },
+    {
+      "num": 288,
+      "title": "Nguyệt Ma cấp tám VS Long Hạo Thần Huy Diệu (Trung)"
+    },
+    {
+      "num": 289,
+      "title": "Nguyệt Ma cấp tám VS Huy Diệu Long Hạo Thần (phần dưới)"
+    },
+    {
+      "num": 290,
+      "title": "Anh hùng (phần trên)"
+    },
+    {
+      "num": 291,
+      "title": "Anh hùng (phần giữa)"
+    },
+    {
+      "num": 292,
+      "title": "Anh hùng (hạ)"
+    },
+    {
+      "num": 293,
+      "title": "Người thừa kế duy nhất"
+    },
+    {
+      "num": 294,
+      "title": "Mộng Huyễn Thiên Đường (thượng)"
+    },
+    {
+      "num": 295,
+      "title": "Mộng Huyễn Thiên Đường (Trung)"
+    },
+    {
+      "num": 296,
+      "title": "Mộng Huyễn Thiên Đường (phần dưới)"
+    },
+    {
+      "num": 297,
+      "title": "Sự thay đổi của Vĩnh Hằng Chi Tháp (phần trên)"
+    },
+    {
+      "num": 298,
+      "title": "Sự biến đổi của Vĩnh Hằng Chi Tháp (trung)"
+    },
+    {
+      "num": 299,
+      "title": "Sự biến hóa của Vĩnh Hằng Chi Tháp (hạ)"
+    },
+    {
+      "num": 300,
+      "title": "Nâng cao toàn thể (1)"
+    },
+    {
+      "num": 301,
+      "title": "Nâng cao toàn diện (giữa)"
+    },
+    {
+      "num": 302,
+      "title": "Nâng cao tổng thể (hạ)"
+    },
+    {
+      "num": 303,
+      "title": "Linh hồn cường giả (phần trên)"
+    },
+    {
+      "num": 304,
+      "title": "Hồn của cường giả (phần giữa)"
+    },
+    {
+      "num": 305,
+      "title": "Hồn của cường giả (hạ)"
+    },
+    {
+      "num": 306,
+      "title": "Võ kỹ thời viễn cổ (phần trên)"
+    },
+    {
+      "num": 307,
+      "title": "Võ kỹ thời viễn cổ (Trung)"
+    },
+    {
+      "num": 308,
+      "title": "Võ kỹ thời viễn cổ (hạ)"
+    },
+    {
+      "num": 309,
+      "title": "Cuộc thi tuyển chọn (phần trên)"
+    },
+    {
+      "num": 310,
+      "title": "Cuộc thi tuyển chọn (phần giữa)"
+    },
+    {
+      "num": 311,
+      "title": "Cuộc thi tuyển chọn (phần dưới)"
+    },
+    {
+      "num": 312,
+      "title": "Hạ gục hoàn hảo"
+    },
+    {
+      "num": 313,
+      "title": "Thần Điện Mộng Ảo (Thượng)"
+    },
+    {
+      "num": 314,
+      "title": "Thần Điện Mộng Ảo (Trung)"
+    },
+    {
+      "num": 315,
+      "title": "Thần Điện Mộng Ảo (Hạ)"
+    },
+    {
+      "num": 316,
+      "title": "Thiên Đường Mộng Ảo (Thượng)"
+    },
+    {
+      "num": 317,
+      "title": "Mộng Huyễn Thiên Đường (Trung)"
+    },
+    {
+      "num": 318,
+      "title": "Thiên Đường Ảo Mộng (Hạ)"
+    },
+    {
+      "num": 319,
+      "title": "Vương Miện Kế Thừa Và Linh Lô Thế Thân (Thượng)"
+    },
+    {
+      "num": 320,
+      "title": "Mũ Miện Truyền Thừa Và Linh Lô Thế Thân (Trung)"
+    },
+    {
+      "num": 321,
+      "title": "Mũ Miện Truyền Thừa Và Linh Lô Thế Thân (Hạ)"
+    },
+    {
+      "num": 322,
+      "title": "3 lò linh lực (Thượng)"
+    },
+    {
+      "num": 323,
+      "title": "3 Lò Linh Lực (Trung)"
+    },
+    {
+      "num": 324,
+      "title": "3 lò linh lực (Hạ)"
+    },
+    {
+      "num": 325,
+      "title": "Linh lô chưa từng xuất hiện (Thượng)"
+    },
+    {
+      "num": 326,
+      "title": "Linh lô chưa từng xuất hiện (Trung)"
+    },
+    {
+      "num": 327,
+      "title": "Linh Lô Chưa Từng Xuất Hiện (Hạ)"
+    },
+    {
+      "num": 328,
+      "title": "Đại Dự Ngôn Thuật (Thượng)"
+    },
+    {
+      "num": 329,
+      "title": "Đại Dự Ngôn Thuật (Trung)"
+    },
+    {
+      "num": 330,
+      "title": "Đại Dự Ngôn Thuật (Hạ)"
+    },
+    {
+      "num": 331,
+      "title": "Ma Thần Trụ thứ nhất?"
+    },
+    {
+      "num": 332,
+      "title": "Chân Thân Ma Long (Thượng)"
+    },
+    {
+      "num": 333,
+      "title": "Ma Long Chân Thân (Trung)"
+    },
+    {
+      "num": 334,
+      "title": "Chân thân Ma Long (Hạ)"
+    },
+    {
+      "num": 335,
+      "title": "Thể chất được thần ưu ái (Thượng)"
+    },
+    {
+      "num": 336,
+      "title": "Thể chất Thần Quyến Giả (Trung)"
+    },
+    {
+      "num": 337,
+      "title": "Thể chất Thần Quyến (Hạ)"
+    },
+    {
+      "num": 338,
+      "title": "Dung Hợp Linh Lô (Thượng)"
+    },
+    {
+      "num": 339,
+      "title": "Dung hợp linh lô (trung)"
+    },
+    {
+      "num": 340,
+      "title": "Dung Hợp Linh Lô (Hạ)"
+    },
+    {
+      "num": 341,
+      "title": "Khác biệt sao? Đôi chân... (Thượng)"
+    },
+    {
+      "num": 342,
+      "title": "Khác biệt sao? Đôi chân... (Trung)"
+    },
+    {
+      "num": 343,
+      "title": "Khác nhau? Đùi lớn…… (hạ)"
+    },
+    {
+      "num": 344,
+      "title": "10 viên ma tinh rồng (thượng)"
+    },
+    {
+      "num": 345,
+      "title": "10 viên ma tinh rồng (trung)"
+    },
+    {
+      "num": 346,
+      "title": "10 viên ma tinh rồng (hạ)"
+    },
+    {
+      "num": 347,
+      "title": "Đại chiến vong linh (thượng)"
+    },
+    {
+      "num": 348,
+      "title": "Đại chiến vong linh (trung)"
+    },
+    {
+      "num": 349,
+      "title": "Đại chiến vong linh (hạ)"
+    },
+    {
+      "num": 350,
+      "title": "Phượng Hoàng Tâm Diễm"
+    },
+    {
+      "num": 351,
+      "title": "Đầu thứ tư của Hạo Nguyệt, Bươm Bướm Xanh (Thượng)"
+    },
+    {
+      "num": 352,
+      "title": "Đầu thứ tư của Hạo Nguyệt, Cánh Bướm Xanh (Trung)"
+    },
+    {
+      "num": 353,
+      "title": "Đầu thứ tư của Hạo Nguyệt, Bướm Lam (Hạ)"
+    },
+    {
+      "num": 354,
+      "title": "Mười nghìn công huân (Thượng)"
+    },
+    {
+      "num": 355,
+      "title": "Mười vạn công huân (giữa)"
+    },
+    {
+      "num": 356,
+      "title": "0 vạn công huân (Hạ)"
+    },
+    {
+      "num": 357,
+      "title": "Buổi đấu giá dành cho khách quý (Thượng)"
+    },
+    {
+      "num": 358,
+      "title": "Buổi đấu giá dành cho khách quý (trung)"
+    },
+    {
+      "num": 359,
+      "title": "Buổi đấu giá dành cho khách quý (Hạ)"
+    },
+    {
+      "num": 360,
+      "title": "Khúc Ngâm Ca Tán Tụng Nữ Thần Ánh Sáng (Thượng)"
+    },
+    {
+      "num": 361,
+      "title": "Quang Minh Nữ Thần Vịnh Thán Điệu (Trung)"
+    },
+    {
+      "num": 362,
+      "title": "Khúc Ngâm Của Nữ Thần Ánh Sáng (Hạ)"
+    },
+    {
+      "num": 363,
+      "title": "Cuộc khảo hạch của Liệp Ma Đoàn cấp Soái (Thượng)"
+    },
+    {
+      "num": 364,
+      "title": "Khảo hạch Liệp Ma Đoàn cấp Soái (trung)"
+    },
+    {
+      "num": 365,
+      "title": "Cuộc khảo hạch của Liệp Ma Đoàn cấp Soái (Hạ)"
+    },
+    {
+      "num": 366,
+      "title": "Kỳ khảo hạch của kỵ sĩ thánh điện (Thượng)"
+    },
+    {
+      "num": 367,
+      "title": "Cuộc khảo hạch kỵ sĩ thánh điện (Trung)"
+    },
+    {
+      "num": 368,
+      "title": "Kỳ thi khảo hạch kỵ sĩ thánh điện (Hạ)"
+    },
+    {
+      "num": 369,
+      "title": "Hai món trang bị cấp truyền kỳ"
+    },
+    {
+      "num": 370,
+      "title": "Thánh Vệ số 12 (Thượng)"
+    },
+    {
+      "num": 371,
+      "title": "Thánh Vệ số 12 (trung)"
+    },
+    {
+      "num": 372,
+      "title": "Thánh Vệ số 12 (Hạ)"
+    },
+    {
+      "num": 373,
+      "title": "Tầng thứ 2 của Vĩnh Hằng Chi Tháp (Thượng)"
+    },
+    {
+      "num": 374,
+      "title": "Tầng thứ 2 của Vĩnh Hằng Chi Tháp (Trung)"
+    },
+    {
+      "num": 375,
+      "title": "Tầng thứ hai của Vĩnh Hằng Chi Tháp (Hạ)"
+    },
+    {
+      "num": 376,
+      "title": "16 nhiệm vụ tiêu diệt (Thượng)"
+    },
+    {
+      "num": 377,
+      "title": "16 nhiệm vụ giết chóc (Trung)"
+    },
+    {
+      "num": 378,
+      "title": "16 nhiệm vụ giết chóc (Hạ)"
+    },
+    {
+      "num": 379,
+      "title": "Thần Kiếm Trở Về (Thượng)"
+    },
+    {
+      "num": 380,
+      "title": "Thần Kiếm Trở Về (Trung)"
+    },
+    {
+      "num": 381,
+      "title": "Thần Kiếm Trở Về (Hạ)"
+    },
+    {
+      "num": 382,
+      "title": "Kiếm Ý Và Bí Mật (Thượng)"
+    },
+    {
+      "num": 383,
+      "title": "Kiếm Ý Và Bí Mật (Trung)"
+    },
+    {
+      "num": 384,
+      "title": "Kiếm Ý Và Bí Mật (Hạ)"
+    },
+    {
+      "num": 385,
+      "title": "Một đường giết thẳng về phía Nam (Thượng)"
+    },
+    {
+      "num": 386,
+      "title": "Một đường tiến về phía Nam giết địch (Trung)"
+    },
+    {
+      "num": 387,
+      "title": "Một đường tiến về phía Nam, giết thẳng một mạch (Hạ)"
+    },
+    {
+      "num": 388,
+      "title": "Số 64 mạnh mẽ"
+    },
+    {
+      "num": 389,
+      "title": "Long Hạo Thần ở trạng thái mạnh nhất (Thượng)"
+    },
+    {
+      "num": 390,
+      "title": "Trạng thái mạnh nhất của Long Hạo Thần (Trung)"
+    },
+    {
+      "num": 391,
+      "title": "Trạng thái mạnh nhất của Long Hạo Thần (Hạ)"
+    },
+    {
+      "num": 392,
+      "title": "Bên bờ cấp 7 (Thượng)"
+    },
+    {
+      "num": 393,
+      "title": "Bên bờ cấp bảy (Trung)"
+    },
+    {
+      "num": 394,
+      "title": "Bên bờ cấp bảy (Hạ)"
+    },
+    {
+      "num": 395,
+      "title": "Nỗi đau của Tổ Sao (Thượng)"
+    },
+    {
+      "num": 396,
+      "title": "Nỗi đau của tổ đội Tinh Ma (Trung)"
+    },
+    {
+      "num": 397,
+      "title": "Nỗi Đau Của Tổ Tinh Ma (Hạ)"
+    },
+    {
+      "num": 398,
+      "title": "Long Tổ (Thượng)"
+    },
+    {
+      "num": 399,
+      "title": "Long Tổ (Trung)"
+    },
+    {
+      "num": 400,
+      "title": "Long Tổ (Hạ)"
+    },
+    {
+      "num": 401,
+      "title": "Kỵ Sĩ Đế Tọa Bí Ngân Long Hạo Thần! (Thượng)"
+    },
+    {
+      "num": 402,
+      "title": "Kỵ Sĩ Đế Tọa Bí Ngân Long Hạo Thần! (Trung)"
+    },
+    {
+      "num": 403,
+      "title": "Kỵ Sĩ Đế Tọa Bí Ngân Long Hạo Thần! (Hạ)"
+    },
+    {
+      "num": 404,
+      "title": "Kiếm ý, kiếm tâm, kiếm kỹ (Thượng)"
+    },
+    {
+      "num": 405,
+      "title": "Kiếm ý, kiếm tâm, kiếm kỹ (trung)"
+    },
+    {
+      "num": 406,
+      "title": "Kiếm ý, kiếm tâm, kiếm kỹ (Hạ)"
+    },
+    {
+      "num": 407,
+      "title": "Sự thức tỉnh không đúng lúc"
+    },
+    {
+      "num": 408,
+      "title": "Thần ưu ái thức tỉnh, lưỡi hái tử thần! (Thượng)"
+    },
+    {
+      "num": 409,
+      "title": "Thần Quyến Giác Tỉnh, Lưỡi Hái Tử Thần! (Trung)"
+    },
+    {
+      "num": 410,
+      "title": "Thần Quyến Giả thức tỉnh, lưỡi hái tử thần! (Hạ)"
+    },
+    {
+      "num": 411,
+      "title": "Lấy thân mình làm khiên (Thượng)"
+    },
+    {
+      "num": 412,
+      "title": "Lấy thân mình làm khiên (Trung)"
+    },
+    {
+      "num": 413,
+      "title": "Lấy thân mình làm khiên (Hạ)"
+    },
+    {
+      "num": 414,
+      "title": "Trở Về (Thượng)"
+    },
+    {
+      "num": 415,
+      "title": "Trở về (Trung)"
+    },
+    {
+      "num": 416,
+      "title": "Trở về (Hạ)"
+    },
+    {
+      "num": 417,
+      "title": "Tập Kích! Ánh Sáng Vụt Tắt (Thượng)"
+    },
+    {
+      "num": 418,
+      "title": "Tập kích! Ánh Sáng Giáng Lâm (Trung)"
+    },
+    {
+      "num": 419,
+      "title": "Tập Kích! Ánh Sáng Vụt Tắt (Hạ)"
+    },
+    {
+      "num": 420,
+      "title": "U Ám Chiểu Trạch, vùng đất chết chóc (Thượng)"
+    },
+    {
+      "num": 421,
+      "title": "Đầm Lầy U Ám, Vùng Đất Chết Chóc (Trung)"
+    },
+    {
+      "num": 422,
+      "title": "U Ám Chiểu Trạch, Vùng Đất Chết (Hạ)"
+    },
+    {
+      "num": 423,
+      "title": "Ma Quỷ Hoa (Thượng)"
+    },
+    {
+      "num": 424,
+      "title": "Ma Quỷ Hoa (trung)"
+    },
+    {
+      "num": 425,
+      "title": "Ma Quỷ Hoa (Hạ)"
+    },
+    {
+      "num": 426,
+      "title": "Hạo Nguyệt bước vào giai đoạn hoàn thiện"
+    },
+    {
+      "num": 427,
+      "title": "Cá đuối cưa (Thượng)"
+    },
+    {
+      "num": 428,
+      "title": "Cá cưa (Trung)"
+    },
+    {
+      "num": 429,
+      "title": "Cá đuối cưa (Hạ)"
+    },
+    {
+      "num": 430,
+      "title": "Tuyệt kỹ Tử Thần thứ bảy của Thải Nhi (Thượng)"
+    },
+    {
+      "num": 431,
+      "title": "Tuyệt kỹ Tử Thần thứ 7 của Thải Nhi (Trung)"
+    },
+    {
+      "num": 432,
+      "title": "Thải Nhi và Tử Thần Thất Tuyệt (Hạ)"
+    },
+    {
+      "num": 433,
+      "title": "Vua Cá Đuối (Thượng)"
+    },
+    {
+      "num": 434,
+      "title": "Vua Cá Đao (Trung)"
+    },
+    {
+      "num": 435,
+      "title": "Vua Cá Đuối (Hạ)"
+    },
+    {
+      "num": 436,
+      "title": "Ma Thần Xà và Vua Trăn Nam Mỹ (Thượng)"
+    },
+    {
+      "num": 437,
+      "title": "Ma Thần Xà và Vua Trăn Nam Mỹ (trung)"
+    },
+    {
+      "num": 438,
+      "title": "Ma Thần Xà và Vua Trăn Nam Mỹ (Hạ)"
+    },
+    {
+      "num": 439,
+      "title": "Ma Thần Hóa (Thượng)"
+    },
+    {
+      "num": 440,
+      "title": "Ma Thần Hóa (trung)"
+    },
+    {
+      "num": 441,
+      "title": "Ma Thần Hóa (Hạ)"
+    },
+    {
+      "num": 442,
+      "title": "Lão gian xảo và lưỡng bại câu thương (Thượng)"
+    },
+    {
+      "num": 443,
+      "title": "Lão già gian xảo và kết cục lưỡng bại câu thương (Trung)"
+    },
+    {
+      "num": 444,
+      "title": "Lão cáo già và kết cục cả hai cùng trọng thương (Hạ)"
+    },
+    {
+      "num": 445,
+      "title": "Kết thúc của Ma Thần Xà"
+    },
+    {
+      "num": 446,
+      "title": "Bí mật của Quang Minh Nữ Thần Vịnh Thán Điệu (Thượng)"
+    },
+    {
+      "num": 447,
+      "title": "Bí mật của Quang Minh Nữ Thần Vịnh Thán Điệu (Trung)"
+    },
+    {
+      "num": 448,
+      "title": "Bí mật của Quang Minh Nữ Thần Vịnh Thán Điệu (Hạ)"
+    },
+    {
+      "num": 449,
+      "title": "Thần Thú Tinh Quang, Ốc Sên Thần Nhật Nguyệt (Thượng)"
+    },
+    {
+      "num": 450,
+      "title": "Thần Thú Ánh Sao, Ốc Sên Thần Mặt Trời Và Mặt Trăng (Trung)"
+    },
+    {
+      "num": 451,
+      "title": "Thần Thú Ánh Sao, Nhật Nguyệt Thần Oa (Hạ)"
+    },
+    {
+      "num": 452,
+      "title": "Khiên Ốc Sên Thần Mặt Trời Và Mặt Trăng (Thượng)"
+    },
+    {
+      "num": 453,
+      "title": "Nhật Nguyệt Thần Oa Thuẫn (trung)"
+    },
+    {
+      "num": 454,
+      "title": "Khiên Ốc Sên Thần Mặt Trời Và Mặt Trăng (Hạ)"
+    },
+    {
+      "num": 455,
+      "title": "Tinh nhuệ Ma tộc trong dãy núi Ngự Ma (Thượng)"
+    },
+    {
+      "num": 456,
+      "title": "Tinh nhuệ Ma tộc ở dãy núi Ngự Ma (trung)"
+    },
+    {
+      "num": 457,
+      "title": "Tinh nhuệ Ma tộc trong Ngự Ma Sơn Mạch (Hạ)"
+    },
+    {
+      "num": 458,
+      "title": "Tập Kích! (Thượng)"
+    },
+    {
+      "num": 459,
+      "title": "Đánh úp! (Trung)"
+    },
+    {
+      "num": 460,
+      "title": "Đánh úp! (Hạ)"
+    },
+    {
+      "num": 461,
+      "title": "Cấm Chú Hệ Thổ? Dời Núi Lấp Biển! (Thượng)"
+    },
+    {
+      "num": 462,
+      "title": "Cấm chú hệ Thổ? Dời núi lấp biển! (Trung)"
+    },
+    {
+      "num": 463,
+      "title": "Cấm chú hệ Thổ? Dời núi lấp biển! (Hạ)"
+    },
+    {
+      "num": 464,
+      "title": "Thánh chiến do Long Hạo Thần gây ra?"
+    },
+    {
+      "num": 465,
+      "title": "Lại đến Ải Khu Ma (Thượng)"
+    },
+    {
+      "num": 466,
+      "title": "Tái Ngộ Ở Ải Trừ Ma (Trung)"
+    },
+    {
+      "num": 467,
+      "title": "Trở Lại ải Trừ Ma (Hạ)"
+    },
+    {
+      "num": 468,
+      "title": "Khoảnh khắc ấm áp (Thượng)"
+    },
+    {
+      "num": 469,
+      "title": "Ấm áp (Trung)"
+    },
+    {
+      "num": 470,
+      "title": "Dịu dàng ấm áp (Hạ)"
+    },
+    {
+      "num": 471,
+      "title": "Mẹ (Thượng)"
+    },
+    {
+      "num": 472,
+      "title": "Mẹ (Trung)"
+    },
+    {
+      "num": 473,
+      "title": "Mẹ (Hạ)"
+    },
+    {
+      "num": 474,
+      "title": "Bức thư từ tiền tuyến (Thượng)"
+    },
+    {
+      "num": 475,
+      "title": "Bức thư từ tiền tuyến (Trung)"
+    },
+    {
+      "num": 476,
+      "title": "Bức thư từ tiền tuyến (Hạ)"
+    },
+    {
+      "num": 477,
+      "title": "Lời chỉ dẫn từ Đại Dự Ngôn Thuật (Thượng)"
+    },
+    {
+      "num": 478,
+      "title": "Lời tiên đoán của Đại Dự Ngôn Thuật (Trung)"
+    },
+    {
+      "num": 479,
+      "title": "Lời gợi mở của Đại Dự Ngôn Thuật (Hạ)"
+    },
+    {
+      "num": 480,
+      "title": "Sự lột xác trong quá trình thăng cấp Soái 64 (Thượng)"
+    },
+    {
+      "num": 481,
+      "title": "Sự lột xác của cấp Soái 64 (trung)"
+    },
+    {
+      "num": 482,
+      "title": "Lột Xác Giữa Cấp Soái 64 (Hạ)"
+    },
+    {
+      "num": 483,
+      "title": "Lâm Hâm muốn học ma pháp tấn công"
+    },
+    {
+      "num": 484,
+      "title": "Dám hay không? (Thượng)"
+    },
+    {
+      "num": 485,
+      "title": "Dám hay không? (Trung)"
+    },
+    {
+      "num": 486,
+      "title": "Có dám không? (Hạ)"
+    },
+    {
+      "num": 487,
+      "title": "Đóa Hoa Trắng Nhỏ Và Bốn Bức Thư (Thượng)"
+    },
+    {
+      "num": 488,
+      "title": "Đóa Hoa Trắng Nhỏ – Bức Thư Thứ Tư (Phần Giữa)"
+    },
+    {
+      "num": 489,
+      "title": "Bốn bức thư của đóa hoa trắng nhỏ (Hạ)"
+    },
+    {
+      "num": 490,
+      "title": "Khảo hạch Kỵ Sĩ Bệ Tọa Tinh Kim (Thượng)"
+    },
+    {
+      "num": 491,
+      "title": "Kỵ Sĩ Bệ Tọa Tinh Kim Khảo Hạch (Trung)"
+    },
+    {
+      "num": 492,
+      "title": "Khảo hạch Kỵ Sĩ Bệ Tọa Tinh Kim (Hạ)"
+    },
+    {
+      "num": 493,
+      "title": "Thần Ấn Vương Tọa của Trật Tự và Pháp Tắc (Thượng)"
+    },
+    {
+      "num": 494,
+      "title": "Thần Ấn Vương Tọa của Trật Tự và Pháp Tắc (Trung)"
+    },
+    {
+      "num": 495,
+      "title": "Thần Ấn Vương Tọa của Trật Tự và Pháp Tắc (Hạ)"
+    },
+    {
+      "num": 496,
+      "title": "Đế Tọa Tinh Kim (Thượng)"
+    },
+    {
+      "num": 497,
+      "title": "Đế Tọa Tinh Kim (Trung)"
+    },
+    {
+      "num": 498,
+      "title": "Đế Tọa Tinh Kim (Hạ)"
+    },
+    {
+      "num": 499,
+      "title": "Tinh Vương (Thượng)"
+    },
+    {
+      "num": 500,
+      "title": "Tinh Vương (Trung)"
+    },
+    {
+      "num": 501,
+      "title": "Tinh Vương (Hạ)"
+    },
+    {
+      "num": 502,
+      "title": "Rồng trở về"
+    },
+    {
+      "num": 503,
+      "title": "Nhật Nguyệt Thần Oa Thuẫn, Thần Khí? (Thượng)"
+    },
+    {
+      "num": 504,
+      "title": "Khiên Nhật Nguyệt Thần Oa, thần khí? (Trung)"
+    },
+    {
+      "num": 505,
+      "title": "Thuẫn Nhật Nguyệt Thần Oa, Thần Khí? (Hạ)"
+    },
+    {
+      "num": 506,
+      "title": "Thần Ấn Vương Tọa cấp Siêu Thần Khí (Thượng)"
+    },
+    {
+      "num": 507,
+      "title": "Thần Ấn Vương Tọa cấp Siêu Thần Khí (Trung)"
+    },
+    {
+      "num": 508,
+      "title": "Thần Ấn Vương Tọa cấp Siêu Thần Khí (Hạ)"
+    },
+    {
+      "num": 509,
+      "title": "Quyền Thánh Kỵ Sĩ Trưởng (Thượng)"
+    },
+    {
+      "num": 510,
+      "title": "Quyền Thánh Kỵ Sĩ Trưởng (Trung)"
+    },
+    {
+      "num": 511,
+      "title": "Quyền Thánh Kỵ Sĩ Trưởng (Hạ)"
+    },
+    {
+      "num": 512,
+      "title": "Đột Kích (Thượng)"
+    },
+    {
+      "num": 513,
+      "title": "Tập Kích (Trung)"
+    },
+    {
+      "num": 514,
+      "title": "Tập Kích (Hạ)"
+    },
+    {
+      "num": 515,
+      "title": "Tử Linh Ma Thần (Thượng)"
+    },
+    {
+      "num": 516,
+      "title": "Tử Linh Ma Thần (Trung)"
+    },
+    {
+      "num": 517,
+      "title": "Tử Linh Ma Thần (Hạ)"
+    },
+    {
+      "num": 518,
+      "title": "Giáng Lâm! Vĩnh Hằng Chi Tháp (Thượng)"
+    },
+    {
+      "num": 519,
+      "title": "Giáng Lâm! Vĩnh Hằng Chi Tháp (Trung)"
+    },
+    {
+      "num": 520,
+      "title": "Giáng Lâm! Vĩnh Hằng Chi Tháp (Hạ)"
+    },
+    {
+      "num": 521,
+      "title": "Hy vọng tái lập đoàn Săn Ma"
+    },
+    {
+      "num": 522,
+      "title": "Đánh lén! Nguy cơ của Thải Nhi (Thượng)"
+    },
+    {
+      "num": 523,
+      "title": "Tập kích! Nguy cơ của Thải Nhi (Trung)"
+    },
+    {
+      "num": 524,
+      "title": "Đánh Lén! Nguy Hiểm Của Thải Nhi (Hạ)"
+    },
+    {
+      "num": 525,
+      "title": "Phản Sát (Thượng)"
+    },
+    {
+      "num": 526,
+      "title": "Phản Sát (Trung)"
+    },
+    {
+      "num": 527,
+      "title": "Phản Sát (Hạ)"
+    },
+    {
+      "num": 528,
+      "title": "Ôm lấy Thải Nhi (Thượng)"
+    },
+    {
+      "num": 529,
+      "title": "Ôm lấy Thải Nhi (Trung) – Xin phiếu đề cử"
+    },
+    {
+      "num": 530,
+      "title": "Ôm ấp Thải Nhi (Hạ)"
+    },
+    {
+      "num": 531,
+      "title": "Đêm tối gió lớn (Thượng)"
+    },
+    {
+      "num": 532,
+      "title": "Đêm tối gió lớn (Trung)"
+    },
+    {
+      "num": 533,
+      "title": "Đêm đen gió lớn (Hạ)"
+    },
+    {
+      "num": 534,
+      "title": "Thanh Yêu Kỵ Ma (Thượng)"
+    },
+    {
+      "num": 535,
+      "title": "Thanh Yêu Kỵ Ma (trung)"
+    },
+    {
+      "num": 536,
+      "title": "Thanh Yêu Kỵ Ma (Hạ)"
+    },
+    {
+      "num": 537,
+      "title": "Hạo Nguyệt Hóa Giáp, Song Thần Kiếm! (Thượng)"
+    },
+    {
+      "num": 538,
+      "title": "Hạo Nguyệt Hóa Giáp, Song Thần Kiếm! (Trung)"
+    },
+    {
+      "num": 539,
+      "title": "Hạo Nguyệt hóa giáp, song thần kiếm! (Hạ)"
+    },
+    {
+      "num": 540,
+      "title": "Lĩnh Vực Ngôi Sao"
+    },
+    {
+      "num": 541,
+      "title": "Giáng Lâm! Thần Quang Bảy Màu (Thượng)"
+    },
+    {
+      "num": 542,
+      "title": "Giáng Lâm! Thần Quang Bảy Màu (Trung)"
+    },
+    {
+      "num": 543,
+      "title": "Giáng Lâm! Thần Quang Bảy Màu (Hạ)"
+    },
+    {
+      "num": 544,
+      "title": "Cấm Chú Khúc Xạ (Thượng)"
+    },
+    {
+      "num": 545,
+      "title": "Khúc xạ cấm chú (trung)"
+    },
+    {
+      "num": 546,
+      "title": "Cấm Chú Khúc Xạ (Hạ)"
+    },
+    {
+      "num": 547,
+      "title": "Thánh Điện Ma Pháp (Thượng)"
+    },
+    {
+      "num": 548,
+      "title": "Thánh Điện Ma Pháp (Trung)"
+    },
+    {
+      "num": 549,
+      "title": "Thánh Điện Ma Pháp (Hạ)"
+    },
+    {
+      "num": 550,
+      "title": "Điện chủ Thánh điện Ma pháp (Thượng)"
+    },
+    {
+      "num": 551,
+      "title": "Điện chủ Thánh điện Ma pháp (Trung)"
+    },
+    {
+      "num": 552,
+      "title": "Điện chủ Thánh điện Ma pháp (Hạ)"
+    },
+    {
+      "num": 553,
+      "title": "Địa Ngục Giáng Lâm (Thượng)"
+    },
+    {
+      "num": 554,
+      "title": "Địa Ngục Giáng Lâm (Trung)"
+    },
+    {
+      "num": 555,
+      "title": "Địa Ngục Giáng Lâm (Hạ)"
+    },
+    {
+      "num": 556,
+      "title": "Phong Thần (Thượng)"
+    },
+    {
+      "num": 557,
+      "title": "Phong Thần (Trung)"
+    },
+    {
+      "num": 558,
+      "title": "Phong Thần (Hạ)"
+    },
+    {
+      "num": 559,
+      "title": "Thách đấu"
+    },
+    {
+      "num": 560,
+      "title": "Nước mắt của nữ Chiến Thần đẫm máu (Thượng)"
+    },
+    {
+      "num": 561,
+      "title": "Nước mắt của nữ chiến thần đẫm máu (Trung)"
+    },
+    {
+      "num": 562,
+      "title": "Nước mắt của Nữ Chiến Thần Đẫm Máu (Hạ)"
+    },
+    {
+      "num": 563,
+      "title": "Thuật Dẫn Thần Thấu Thị (Thượng)"
+    },
+    {
+      "num": 564,
+      "title": "Thuật Dẫn Thần Thấu Thị (Trung)"
+    },
+    {
+      "num": 565,
+      "title": "Thuật Dẫn Thần Thấu Thị (Hạ)"
+    },
+    {
+      "num": 566,
+      "title": "Đây có tính là đánh hội đồng không? (Thượng)"
+    },
+    {
+      "num": 567,
+      "title": "Thế này có tính là đánh hội đồng không? (Trung)"
+    },
+    {
+      "num": 568,
+      "title": "Đây được tính là đánh hội đồng sao? (Hạ)"
+    },
+    {
+      "num": 569,
+      "title": "Vật ký sinh của Ma Thần Thăm Dò (Thượng)"
+    },
+    {
+      "num": 570,
+      "title": "Vật ký sinh của Ma Thần Thấu Thị (Trung)"
+    },
+    {
+      "num": 571,
+      "title": "Vật ký sinh của Ma Thần Thấu Thị (Hạ)"
+    },
+    {
+      "num": 572,
+      "title": "Trận chiến tiến hóa của Hạo Nguyệt (Thượng)"
+    },
+    {
+      "num": 573,
+      "title": "Trận chiến tiến hóa của Hạo Nguyệt (Trung)"
+    },
+    {
+      "num": 574,
+      "title": "Trận chiến tiến hóa của Hạo Nguyệt (Hạ)"
+    },
+    {
+      "num": 575,
+      "title": "Cơn thịnh nộ của Vua Lich (Thượng)"
+    },
+    {
+      "num": 576,
+      "title": "Cơn thịnh nộ của Vua Lich (Trung)"
+    },
+    {
+      "num": 577,
+      "title": "Cơn thịnh nộ của Vua Lich (Hạ)"
+    },
+    {
+      "num": 578,
+      "title": "Ánh Bình Minh"
+    },
+    {
+      "num": 579,
+      "title": "Đấu đơn (Thượng)"
+    },
+    {
+      "num": 580,
+      "title": "Đơn đấu (Trung)"
+    },
+    {
+      "num": 581,
+      "title": "Đơn đấu (Hạ)"
+    },
+    {
+      "num": 582,
+      "title": "Thực lực của Thánh Nữ Linh Hồn (Thượng)"
+    },
+    {
+      "num": 583,
+      "title": "Thực lực của Thánh Nữ Linh Hồn (Trung)"
+    },
+    {
+      "num": 584,
+      "title": "Thực lực của Thánh Nữ Linh Hồn (Hạ)"
+    },
+    {
+      "num": 585,
+      "title": "Thách thức Linh Thông Giả (Thượng)"
+    },
+    {
+      "num": 586,
+      "title": "Thách thức Thông Linh Giả (Trung)"
+    },
+    {
+      "num": 587,
+      "title": "Thách đấu người thông linh (Hạ)"
+    },
+    {
+      "num": 588,
+      "title": "Tương khắc? (Thượng)"
+    },
+    {
+      "num": 589,
+      "title": "Khắc chế lẫn nhau? (Trung)"
+    },
+    {
+      "num": 590,
+      "title": "Khắc chế lẫn nhau? (Hạ)"
+    },
+    {
+      "num": 591,
+      "title": "Chimera sáu đầu? (Thượng)"
+    },
+    {
+      "num": 592,
+      "title": "Chimera sáu đầu? (Trung)"
+    },
+    {
+      "num": 593,
+      "title": "Chimera sáu đầu? (Hạ)"
+    },
+    {
+      "num": 594,
+      "title": "Thiên la địa võng (Thượng)"
+    },
+    {
+      "num": 595,
+      "title": "Thiên La Địa Võng (Trung)"
+    },
+    {
+      "num": 596,
+      "title": "Thiên La Địa Võng (Hạ)"
+    },
+    {
+      "num": 597,
+      "title": "Lựa chọn của Long Hạo Thần"
+    },
+    {
+      "num": 598,
+      "title": "Long Kỵ Ma Thần Asmodeus (Thượng)"
+    },
+    {
+      "num": 599,
+      "title": "Long Kỵ Ma Thần Asmodeus (Trung)"
+    },
+    {
+      "num": 600,
+      "title": "Long Kỵ Ma Thần Asmodeus (Hạ)"
+    },
+    {
+      "num": 601,
+      "title": "Thần Kiếm Bảy Sắc (Thượng)"
+    },
+    {
+      "num": 602,
+      "title": "Thanh Thần Kiếm Bảy Màu (Trung)"
+    },
+    {
+      "num": 603,
+      "title": "Thất Sắc Thần Kiếm (Hạ)"
+    },
+    {
+      "num": 604,
+      "title": "Ma Thần Hoàng dò xét tinh thần (Thượng)"
+    },
+    {
+      "num": 605,
+      "title": "Dò xét tinh thần của Ma Thần Hoàng (Trung)"
+    },
+    {
+      "num": 606,
+      "title": "Dò Xét Tinh Thần Của Ma Thần Hoàng (Hạ)"
+    },
+    {
+      "num": 607,
+      "title": "Hạo Nguyệt giáng lâm (Thượng)"
+    },
+    {
+      "num": 608,
+      "title": "Hạo Nguyệt giáng lâm (Trung)"
+    },
+    {
+      "num": 609,
+      "title": "Hạo Nguyệt Giáng Lâm (Hạ)"
+    },
+    {
+      "num": 610,
+      "title": "Bao vây Báo Ma Thần (Thượng)"
+    },
+    {
+      "num": 611,
+      "title": "Vây công Báo Ma Thần (Trung)"
+    },
+    {
+      "num": 612,
+      "title": "Vây công Báo Ma Thần (Hạ)"
+    },
+    {
+      "num": 613,
+      "title": "Sức mạnh của Ánh Bình Minh! (Thượng)"
+    },
+    {
+      "num": 614,
+      "title": "Sức mạnh của Quang Chi Thần Hi! (Trung)"
+    },
+    {
+      "num": 615,
+      "title": "Sức mạnh của Quang Chi Thần Hi! (Hạ)"
+    },
+    {
+      "num": 616,
+      "title": "Dùng kiếm chém Ma Thần Trụ!"
+    },
+    {
+      "num": 617,
+      "title": "Kế hoạch táo bạo (Thượng)"
+    },
+    {
+      "num": 618,
+      "title": "Kế hoạch táo bạo (trung)"
+    },
+    {
+      "num": 619,
+      "title": "Kế hoạch táo bạo (Hạ)"
+    },
+    {
+      "num": 620,
+      "title": "Tổ chức của Nguyệt Dạ (Thượng)"
+    },
+    {
+      "num": 621,
+      "title": "Tổ chức của Nguyệt Dạ (Trung)"
+    },
+    {
+      "num": 622,
+      "title": "Tổ chức của Nguyệt Dạ (Hạ)"
+    },
+    {
+      "num": 623,
+      "title": "Địa Long Trở Mình (Thượng)"
+    },
+    {
+      "num": 624,
+      "title": "Địa Long Lật Mình (Trung)"
+    },
+    {
+      "num": 625,
+      "title": "Địa Long Lật Mình (Hạ)"
+    },
+    {
+      "num": 626,
+      "title": "Tháp Tinh Ma (Thượng)"
+    },
+    {
+      "num": 627,
+      "title": "Tháp Tinh Ma (Trung)"
+    },
+    {
+      "num": 628,
+      "title": "Tinh Ma Tháp (Hạ)"
+    },
+    {
+      "num": 629,
+      "title": "Ta trao cho ngươi vinh quang này (Thượng)"
+    },
+    {
+      "num": 630,
+      "title": "Ta trao cho ngươi vinh quang này (Trung)"
+    },
+    {
+      "num": 631,
+      "title": "Ta trao cho ngươi vinh quang này (Hạ)"
+    },
+    {
+      "num": 632,
+      "title": "Hy Vọng Duy Nhất (Thượng)"
+    },
+    {
+      "num": 633,
+      "title": "Hy Vọng Duy Nhất (Trung)"
+    },
+    {
+      "num": 634,
+      "title": "Hy vọng duy nhất (Hạ)"
+    },
+    {
+      "num": 635,
+      "title": "Kỵ Sĩ Bóng Tối"
+    },
+    {
+      "num": 636,
+      "title": "Rồng chết, uy vẫn còn (Thượng)"
+    },
+    {
+      "num": 637,
+      "title": "Long chết nhưng uy thế vẫn còn (trung)"
+    },
+    {
+      "num": 638,
+      "title": "Long chết uy vẫn còn (hạ)"
+    },
+    {
+      "num": 639,
+      "title": "Sự bùng cháy của Tư Mã Tiên! (Thượng)"
+    },
+    {
+      "num": 640,
+      "title": "Sự bùng nổ của Tư Mã Tiên! (Trung)"
+    },
+    {
+      "num": 641,
+      "title": "Sự bùng cháy của Tư Mã Tiên! (Hạ)"
+    },
+    {
+      "num": 642,
+      "title": "Cự Linh Thần Giáng Lâm (Thượng)"
+    },
+    {
+      "num": 643,
+      "title": "Cự Linh Thần Giáng Lâm (Trung)"
+    },
+    {
+      "num": 644,
+      "title": "Cự Linh Thần Giáng Lâm (Hạ)"
+    },
+    {
+      "num": 645,
+      "title": "Tử Thần, Thải Nhi! (Thượng)"
+    },
+    {
+      "num": 646,
+      "title": "Tử Thần, Thải Nhi! (Trung)"
+    },
+    {
+      "num": 647,
+      "title": "Tử Thần, Thải Nhi! (Hạ)"
+    },
+    {
+      "num": 648,
+      "title": "Tử Thần Thất Tuyệt Và Sáu Sắc Thần Quang (Thượng)"
+    },
+    {
+      "num": 649,
+      "title": "Tử Thần Thất Tuyệt Và Thần Quang Sáu Màu (Trung)"
+    },
+    {
+      "num": 650,
+      "title": "Tử Thần Thất Tuyệt Và Ánh Sáng Bảy Màu (Hạ)"
+    },
+    {
+      "num": 651,
+      "title": "Con Đường Thông Thiên Và Vết Máu (Thượng)"
+    },
+    {
+      "num": 652,
+      "title": "Con đường lên trời và những vệt máu (Trung)"
+    },
+    {
+      "num": 653,
+      "title": "Con đường lên trời và vết máu (Hạ)"
+    },
+    {
+      "num": 654,
+      "title": "Các ngươi thắng rồi"
+    },
+    {
+      "num": 655,
+      "title": "Lựa chọn của Long Hạo Thần (Thượng)"
+    },
+    {
+      "num": 656,
+      "title": "Lựa chọn của Long Hạo Thần (Trung)"
+    },
+    {
+      "num": 657,
+      "title": "Lựa chọn của Long Hạo Thần (Hạ)"
+    },
+    {
+      "num": 658,
+      "title": "Trái Tim Vĩnh Hằng (Thượng)"
+    },
+    {
+      "num": 659,
+      "title": "Trái Tim Vĩnh Hằng (Trung)"
+    },
+    {
+      "num": 660,
+      "title": "Trái Tim Vĩnh Hằng (Hạ)"
+    },
+    {
+      "num": 661,
+      "title": "Tay nắm nhật nguyệt, hái lấy sao trời, thế gian chẳng có người thứ hai như ta (Thượng)"
+    },
+    {
+      "num": 662,
+      "title": "Tay nắm mặt trời, mặt trăng, hái cả sao trời, trên đời này chẳng có ai sánh bằng ta (trung)"
+    },
+    {
+      "num": 663,
+      "title": "Tay nắm nhật nguyệt, hái lấy sao trời, thế gian này chẳng ai sánh bằng ta (Hạ)"
+    },
+    {
+      "num": 664,
+      "title": "Trái Tim Vĩnh Hằng Đập Rộn Ràng (Thượng)"
+    },
+    {
+      "num": 665,
+      "title": "Trái Tim Vĩnh Hằng Đập Nhịp (Trung)"
+    },
+    {
+      "num": 666,
+      "title": "Trái Tim Vĩnh Hằng Đập Rộn Ràng (Hạ)"
+    },
+    {
+      "num": 667,
+      "title": "Bọn họ đã trở về (Thượng)"
+    },
+    {
+      "num": 668,
+      "title": "Họ đã trở về (trung)"
+    },
+    {
+      "num": 669,
+      "title": "Bọn họ đã trở về (Hạ)"
+    },
+    {
+      "num": 670,
+      "title": "Lĩnh vực Thanh Tẩy của Thải Nhi (Thượng)"
+    },
+    {
+      "num": 671,
+      "title": "Thải Nhi và Tịnh Hóa Chi Vực (Trung)"
+    },
+    {
+      "num": 672,
+      "title": "Lĩnh Vực Thanh Tẩy của Thải Nhi (Hạ)"
+    },
+    {
+      "num": 673,
+      "title": "Đại Hội Tỉ Thí Thánh Điện (Thượng)"
+    },
+    {
+      "num": 674,
+      "title": "Đại Hội Tỉ Thí Thánh Điện (Hạ)"
+    },
+    {
+      "num": 675,
+      "title": "Tham gia thi đấu! Ánh Sáng Ban Mai (Thượng)"
+    },
+    {
+      "num": 676,
+      "title": "Dự thi! Quang Chi Thần Hi (Trung)"
+    },
+    {
+      "num": 677,
+      "title": "Tham chiến! Quang Chi Thần Hi (Hạ)"
+    },
+    {
+      "num": 678,
+      "title": "Sự cuồng dã của gã đầu trọc (Thượng)"
+    },
+    {
+      "num": 679,
+      "title": "Sự cuồng dã của gã đầu trọc (Trung)"
+    },
+    {
+      "num": 680,
+      "title": "Sự cuồng dã của cái đầu trọc (Hạ)"
+    },
+    {
+      "num": 681,
+      "title": "Quang Thần Chi Vực (Thượng)"
+    },
+    {
+      "num": 682,
+      "title": "Lĩnh Vực Thần Quang (Trung)"
+    },
+    {
+      "num": 683,
+      "title": "Lĩnh Vực Thần Quang (Hạ)"
+    },
+    {
+      "num": 684,
+      "title": "Cấm Chú! Bích Lạc Hoàng Tuyền (Thượng)"
+    },
+    {
+      "num": 685,
+      "title": "Cấm chú! Bích Lạc Hoàng Tuyền (Trung)"
+    },
+    {
+      "num": 686,
+      "title": "Cấm Chú! Bích Lạc Hoàng Tuyền (Hạ)"
+    },
+    {
+      "num": 687,
+      "title": "Huyết Vực và Cực Hàn Chi Vực (Thượng)"
+    },
+    {
+      "num": 688,
+      "title": "Huyết Vực Và Cực Hàn Chi Vực (Trung)"
+    },
+    {
+      "num": 689,
+      "title": "Huyết Vực và Cực Hàn Chi Vực (Hạ)"
+    },
+    {
+      "num": 690,
+      "title": "Kỵ Sĩ Thánh Thiêng Tinh Không (Thượng)"
+    },
+    {
+      "num": 691,
+      "title": "Kỵ Sĩ Thánh Quang Tinh Không (Trung)"
+    },
+    {
+      "num": 692,
+      "title": "Tinh Không Thánh Kỵ Sĩ (Hạ)"
+    },
+    {
+      "num": 693,
+      "title": "Quang Thần Chi Vực VS Tinh Vực (Thượng)"
+    },
+    {
+      "num": 694,
+      "title": "Quang Thần Chi Vực VS Tinh Vực (Hạ)"
+    },
+    {
+      "num": 695,
+      "title": "Hạo Nguyệt, khả năng có tám cái đầu (Thượng)"
+    },
+    {
+      "num": 696,
+      "title": "Hạo Nguyệt, khả năng xuất hiện cái đầu thứ tám (Trung)"
+    },
+    {
+      "num": 697,
+      "title": "Hạo Nguyệt, khả năng có tám đầu (Hạ)"
+    },
+    {
+      "num": 698,
+      "title": "Hạo Nguyệt, Ma Thần số một trên cả bầu trời sao? (Thượng)"
+    },
+    {
+      "num": 699,
+      "title": "Hạo Nguyệt, Ma Thần số một trên bầu trời sao? (Trung)"
+    },
+    {
+      "num": 700,
+      "title": "Hạo Nguyệt, Ma Thần Số Một Trên Bầu Trời Sao? (Hạ)"
+    },
+    {
+      "num": 701,
+      "title": "Kỹ Năng Lĩnh Vực, Vũ Khúc Thần Quang (Thượng)"
+    },
+    {
+      "num": 702,
+      "title": "Kỹ năng lĩnh vực, Vũ điệu Thần Quang (Trung)"
+    },
+    {
+      "num": 703,
+      "title": "Kỹ năng lĩnh vực, Vũ khúc Thần Quang (Hạ)"
+    },
+    {
+      "num": 704,
+      "title": "Thú Thần Chiến Phong Thần (Thượng)"
+    },
+    {
+      "num": 705,
+      "title": "Thú Thần Chiến Phong Thần (Trung)"
+    },
+    {
+      "num": 706,
+      "title": "Thú Thần Chiến Phong Thần (Hạ)"
+    },
+    {
+      "num": 707,
+      "title": "Trí Tuệ! Nữ Chiến Thần Đẫm Máu (Thượng)"
+    },
+    {
+      "num": 708,
+      "title": "Trí tuệ! Nữ Chiến Thần Đẫm Máu (Trung)"
+    },
+    {
+      "num": 709,
+      "title": "Trí tuệ! Nữ chiến thần đẫm máu (Hạ)"
+    },
+    {
+      "num": 710,
+      "title": "Linh hồn được thanh tẩy của đóa sen thịnh thế (Thượng)"
+    },
+    {
+      "num": 711,
+      "title": "Linh hồn được thanh tẩy bởi đóa sen thịnh thế (Trung)"
+    },
+    {
+      "num": 712,
+      "title": "Linh Hồn Tẩy Luyện Của Thịnh Thế Liên Hoa (Hạ)"
+    },
+    {
+      "num": 713,
+      "title": "Kiếm Tím Vàng Hạo Nguyệt (Thượng)"
+    },
+    {
+      "num": 714,
+      "title": "Kiếm Tử Kim Hạo Nguyệt (Hạ)"
+    },
+    {
+      "num": 715,
+      "title": "Thanh Tử Kim Hạo Nguyệt đáng sợ (Thượng)"
+    },
+    {
+      "num": 716,
+      "title": "Thanh Kiếm Tím Vàng Hạo Nguyệt Đáng Sợ (Trung)"
+    },
+    {
+      "num": 717,
+      "title": "Thanh kiếm Tử Kim Hạo Nguyệt đáng sợ (Hạ)"
+    },
+    {
+      "num": 718,
+      "title": "Vượt xa dẫn trước (Thượng)"
+    },
+    {
+      "num": 719,
+      "title": "Dẫn trước một khoảng xa (Trung)"
+    },
+    {
+      "num": 720,
+      "title": "Dẫn trước một khoảng xa (Hạ)"
+    },
+    {
+      "num": 721,
+      "title": "Mẹo khéo của Long Hạo Thần (Thượng)"
+    },
+    {
+      "num": 722,
+      "title": "Mưu kế khéo léo của Long Hạo Thần (Trung)"
+    },
+    {
+      "num": 723,
+      "title": "Mưu kế khéo léo của Long Hạo Thần (Hạ)"
+    },
+    {
+      "num": 724,
+      "title": "Chủ tịch Liên bang (Thượng)"
+    },
+    {
+      "num": 725,
+      "title": "Chủ tịch Liên bang (Trung) MM Sau khi trận chiến lĩnh vực kết thúc vào hôm qua, Trần Hoành Vũ đã từng bày tỏ sự bất mãn. Vì vậy, lúc này ông đột nhiên đứng ra nêu ý kiến, lập tức khiến mọi người giật mình. Tất cả đều không hẹn mà cùng nhìn về phía ông."
+    },
+    {
+      "num": 726,
+      "title": "Chủ tịch Liên bang (Hạ)"
+    },
+    {
+      "num": 727,
+      "title": "Thay trang bị! Ánh Bình Minh (Thượng)"
+    },
+    {
+      "num": 728,
+      "title": "Thay trang bị! Quang Chi Thần Hi (Trung)"
+    },
+    {
+      "num": 729,
+      "title": "Thay đồ! Ánh Bình Minh Rực Rỡ (Hạ)"
+    },
+    {
+      "num": 730,
+      "title": "Thiên nhân hợp nhất (Thượng)"
+    },
+    {
+      "num": 731,
+      "title": "Thiên nhân hợp nhất (Trung)"
+    },
+    {
+      "num": 732,
+      "title": "Thiên Nhân Hợp Nhất (Hạ)"
+    },
+    {
+      "num": 733,
+      "title": "Thần Ấn Vương Tọa bài xích hắn? (Thượng)"
+    },
+    {
+      "num": 734,
+      "title": "Thần Ấn Vương Tọa bài xích? (Hạ)"
+    },
+    {
+      "num": 735,
+      "title": "Khảo nghiệm của Vĩnh Hằng Dữ Sáng Tạo Chi Thần Ấn Vương Tọa (Thượng)"
+    },
+    {
+      "num": 736,
+      "title": "Khảo nghiệm của Thần Ấn Vương Tọa Vĩnh Hằng và Sáng Tạo (Trung)"
+    },
+    {
+      "num": 737,
+      "title": "Khảo nghiệm của Thần Ấn Vương Tọa Vĩnh Hằng Và Sáng Tạo (Hạ)"
+    },
+    {
+      "num": 738,
+      "title": "Y Tư Đốn Vương (Thượng)"
+    },
+    {
+      "num": 739,
+      "title": "Y Tư Đốn Vương (Trung)"
+    },
+    {
+      "num": 740,
+      "title": "Y Tư Đốn Vương (Hạ)"
+    },
+    {
+      "num": 741,
+      "title": "Nữ Vương Nguyệt Dạ Và Cây Hủy Diệt (Thượng)"
+    },
+    {
+      "num": 742,
+      "title": "Nữ Vương Nguyệt Dạ Và Cây Sinh Mệnh Hủy Diệt (Trung)"
+    },
+    {
+      "num": 743,
+      "title": "Nữ Vương Nguyệt Dạ Và Cây Hủy Diệt (Hạ)"
+    },
+    {
+      "num": 744,
+      "title": "Hồi sinh! Nụ hôn của Nhã Đình (Thượng)"
+    },
+    {
+      "num": 745,
+      "title": "Hồi sinh! Nụ hôn của Nhã Đình (Trung)"
+    },
+    {
+      "num": 746,
+      "title": "Hồi sinh! Nụ hôn của Nhã Đình (Hạ)"
+    },
+    {
+      "num": 747,
+      "title": "Nữ Vương Tinh Linh Ánh Sáng (Thượng)"
+    },
+    {
+      "num": 748,
+      "title": "Nữ Vương Tinh Linh Ánh Sáng (Trung)"
+    },
+    {
+      "num": 749,
+      "title": "Nữ Vương Tinh Linh Ánh Sáng (Hạ)"
+    },
+    {
+      "num": 750,
+      "title": "Thiên Sứ Vĩnh Hằng (Thượng)"
+    },
+    {
+      "num": 751,
+      "title": "Thiên Sứ Vĩnh Hằng (Trung)"
+    },
+    {
+      "num": 752,
+      "title": "Thiên Sứ Vĩnh Hằng (Hạ)"
+    },
+    {
+      "num": 753,
+      "title": "Long Chi Vương Tọa (Thượng)"
+    },
+    {
+      "num": 754,
+      "title": "Long Chi Vương Tọa (Hạ)"
+    },
+    {
+      "num": 755,
+      "title": "Mười vị Quân Vương (Thượng)"
+    },
+    {
+      "num": 756,
+      "title": "10 Đại Quân Vương (Trung)"
+    },
+    {
+      "num": 757,
+      "title": "10 Đại Quân Vương (Hạ)"
+    },
+    {
+      "num": 758,
+      "title": "Quang Chi Thần Hi VS Vong Linh Quân Vương (Thượng)"
+    },
+    {
+      "num": 759,
+      "title": "Quang Chi Thần Hi VS Quân Vương Vong Linh (Giữa)"
+    },
+    {
+      "num": 760,
+      "title": "Quang Chi Thần Hi VS Vong Linh Quân Vương (Hạ)"
+    },
+    {
+      "num": 761,
+      "title": "Tráng hán đầu trọc đè ngã tên béo? (Thượng)"
+    },
+    {
+      "num": 762,
+      "title": "Gã trọc đầu vạm vỡ đè ngã tên béo? (Trung)"
+    },
+    {
+      "num": 763,
+      "title": "Gã Đàn Ông Đầu Trọc Đè Ngã Tên Mập? (Hạ)"
+    },
+    {
+      "num": 764,
+      "title": "Quân bài tẩy của Long Hạo Thần, Thải Nhi! (Thượng)"
+    },
+    {
+      "num": 765,
+      "title": "Lá bài tẩy của Long Hạo Thần, Thải Nhi! (Trung)"
+    },
+    {
+      "num": 766,
+      "title": "Quân bài tẩy của Long Hạo Thần, Thải Nhi! (Hạ)"
+    },
+    {
+      "num": 767,
+      "title": "Tĩnh Lặng Chết Chóc (1) (Thượng)"
+    },
+    {
+      "num": 768,
+      "title": "Tĩnh Lặng Chết Chóc (Trung)"
+    },
+    {
+      "num": 769,
+      "title": "Tĩnh lặng chết chóc (Hạ)"
+    },
+    {
+      "num": 770,
+      "title": "8 đầu của Hạo Nguyệt (Thượng)"
+    },
+    {
+      "num": 771,
+      "title": "8 cái đầu của Hạo Nguyệt (Trung)"
+    },
+    {
+      "num": 772,
+      "title": "Tám đầu Hạo Nguyệt (Hạ)"
+    },
+    {
+      "num": 773,
+      "title": "Gặp lại Ma Thần Hoàng (Thượng)"
+    },
+    {
+      "num": 774,
+      "title": "Gặp lại Ma Thần Hoàng (Hạ)"
+    },
+    {
+      "num": 775,
+      "title": "Tinh Linh Của Thần (Thượng)"
+    },
+    {
+      "num": 776,
+      "title": "Tinh linh của thần (Trung)"
+    },
+    {
+      "num": 777,
+      "title": "Thần Chi Tinh Linh (Hạ)"
+    },
+    {
+      "num": 778,
+      "title": "Lời tiên đoán về sinh mệnh (Thượng)"
+    },
+    {
+      "num": 779,
+      "title": "Lời tiên đoán sinh mệnh (Trung)"
+    },
+    {
+      "num": 780,
+      "title": "Lời tiên tri về sinh mệnh (Hạ)"
+    },
+    {
+      "num": 781,
+      "title": "Truyền thuyết về những vị anh hùng bất tử (Thượng)"
+    },
+    {
+      "num": 782,
+      "title": "Truyền thuyết về các vị Anh Hùng Vĩnh Hằng (Trung)"
+    },
+    {
+      "num": 783,
+      "title": "Truyền Thuyết Về Các Vị Anh Hùng Vĩnh Hằng (Hạ)"
+    },
+    {
+      "num": 784,
+      "title": "Thần tượng của toàn dân (Thượng)"
+    },
+    {
+      "num": 785,
+      "title": "Thần tượng của toàn dân (Trung)"
+    },
+    {
+      "num": 786,
+      "title": "Thần tượng của toàn dân (Hạ)"
+    },
+    {
+      "num": 787,
+      "title": "Tiến vào, nơi các anh hùng vĩnh hằng yên nghỉ (Thượng)"
+    },
+    {
+      "num": 788,
+      "title": "Tiến vào, nơi các vị anh hùng vĩnh hằng yên nghỉ (Trung)"
+    },
+    {
+      "num": 789,
+      "title": "Tiến vào, nơi các vị Anh Hùng Vĩnh Hằng yên nghỉ (Hạ)"
+    },
+    {
+      "num": 790,
+      "title": "Thử thách? Hay truyền dạy? (Thượng)"
+    },
+    {
+      "num": 791,
+      "title": "Thử thách? Hay truyền dạy? (Trung)"
+    },
+    {
+      "num": 792,
+      "title": "Thử thách? Hay truyền dạy? (Hạ)"
+    },
+    {
+      "num": 793,
+      "title": "Thức thứ ba Phạm Thiên (Hạ)"
+    },
+    {
+      "num": 794,
+      "title": "Chủ động ra tay, đội quân mũi nhọn (Thượng)"
+    },
+    {
+      "num": 795,
+      "title": "Chủ Động Tấn Công, Đội Quân Mũi Nhọn (Trung)"
+    },
+    {
+      "num": 796,
+      "title": "Chủ động tấn công, đội quân mũi nhọn (Hạ)"
+    },
+    {
+      "num": 797,
+      "title": "Sát Thần Thứ (Thượng)"
+    },
+    {
+      "num": 798,
+      "title": "Thích Thần Thứ (Trung)"
+    },
+    {
+      "num": 799,
+      "title": "Sát Thần Thích (Hạ)"
+    },
+    {
+      "num": 800,
+      "title": "Khúc dạo đầu của Thánh chiến (Thượng)"
+    },
+    {
+      "num": 801,
+      "title": "Khúc dạo đầu của Thánh chiến (trung)"
+    },
+    {
+      "num": 802,
+      "title": "Khúc dạo đầu của Thánh chiến (Hạ)"
+    },
+    {
+      "num": 803,
+      "title": "Mưu tính của Ma Thần Hoàng (Thượng)"
+    },
+    {
+      "num": 804,
+      "title": "Ma Thần Hoàng đã định sẵn kế hoạch (Trung)"
+    },
+    {
+      "num": 805,
+      "title": "Mưu tính đã định của Ma Thần Hoàng (Hạ)"
+    },
+    {
+      "num": 806,
+      "title": "Nguyệt Dạ và A Bảo lần lượt xuất hiện (Thượng)"
+    },
+    {
+      "num": 807,
+      "title": "Sự xuất hiện lần lượt của Nguyệt Dạ và A Bảo (Trung)"
+    },
+    {
+      "num": 808,
+      "title": "Nguyệt Dạ và A Bảo lần lượt xuất hiện (Hạ)"
+    },
+    {
+      "num": 809,
+      "title": "Siêu thần khí của A Bảo? (Thượng)"
+    },
+    {
+      "num": 810,
+      "title": "Siêu thần khí của A Bảo? (Trung)"
+    },
+    {
+      "num": 811,
+      "title": "Siêu thần khí của A Bảo? (Hạ)"
+    },
+    {
+      "num": 812,
+      "title": "Vạn Vật Hồi Sinh phiên bản Linh Lô Trí Tuệ (Thượng)"
+    },
+    {
+      "num": 813,
+      "title": "Vạn Vật Hồi Sinh phiên bản Linh Lô Trí Tuệ (Hạ)"
+    },
+    {
+      "num": 814,
+      "title": "Đối đầu với ải Ngự Long (Thượng)"
+    },
+    {
+      "num": 815,
+      "title": "Đối đầu tại Ải Ngự Long (Trung)"
+    },
+    {
+      "num": 816,
+      "title": "Đối đầu tại Ải Ngự Long (Hạ)"
+    },
+    {
+      "num": 817,
+      "title": "Để Long Hạo Thần làm Ma Thần Hoàng? (Thượng)"
+    },
+    {
+      "num": 818,
+      "title": "Để Long Hạo Thần làm Ma Thần Hoàng? (Trung)"
+    },
+    {
+      "num": 819,
+      "title": "Để Long Hạo Thần làm Ma Thần Hoàng? (Hạ)"
+    },
+    {
+      "num": 820,
+      "title": "Đại chiến bắt đầu (Thượng)"
+    },
+    {
+      "num": 821,
+      "title": "Đại chiến bắt đầu (Trung) (3)"
+    },
+    {
+      "num": 822,
+      "title": "Đại chiến bắt đầu (Hạ)"
+    },
+    {
+      "num": 823,
+      "title": "Đòn Tấn Công Chí Mạng (Thượng)"
+    },
+    {
+      "num": 824,
+      "title": "Đòn Tấn Công Chí Mạng (Trung)"
+    },
+    {
+      "num": 825,
+      "title": "Đòn Tấn Công Chí Mạng (Hạ)"
+    },
+    {
+      "num": 826,
+      "title": "Thải Nhi Đối Đầu Tát Mễ Cơ Nạp (Thượng)"
+    },
+    {
+      "num": 827,
+      "title": "Thải Nhi VS Tát Mễ Cơ Nạp (Trung)"
+    },
+    {
+      "num": 828,
+      "title": "Thải Nhi Đối Đầu Tát Mễ Cơ Nạp (Hạ)"
+    },
+    {
+      "num": 829,
+      "title": "Tuyệt thứ bảy của Tử Thần (Thượng)"
+    },
+    {
+      "num": 830,
+      "title": "Tuyệt Thứ Bảy Trong Thất Tuyệt Tử Thần (Trung)"
+    },
+    {
+      "num": 831,
+      "title": "Tuyệt thứ bảy trong Thất Tuyệt Tử Thần (Hạ)"
+    },
+    {
+      "num": 832,
+      "title": "Tin thắng trận từ Vạn Thú Quan (Thượng)"
+    },
+    {
+      "num": 833,
+      "title": "Tin thắng trận từ Vạn Thú Quan (Hạ)"
+    },
+    {
+      "num": 834,
+      "title": "Cơn thịnh nộ của Ma Thần Hoàng (Thượng)"
+    },
+    {
+      "num": 835,
+      "title": "Cơn thịnh nộ của Ma Thần Hoàng (trung)"
+    },
+    {
+      "num": 836,
+      "title": "Cơn thịnh nộ của Ma Thần Hoàng (Hạ)"
+    },
+    {
+      "num": 837,
+      "title": "Thân thế của Long Hạo Thần? (Thượng)"
+    },
+    {
+      "num": 838,
+      "title": "Thân thế của Long Hạo Thần? (Trung)"
+    },
+    {
+      "num": 839,
+      "title": "Thân thế của Long Hạo Thần? (Hạ)"
+    },
+    {
+      "num": 840,
+      "title": "Chiến Ma Hoàng (Thượng)"
+    },
+    {
+      "num": 841,
+      "title": "Đối Đầu Ma Hoàng (Trung)"
+    },
+    {
+      "num": 842,
+      "title": "Chiến Ma Hoàng (Hạ)"
+    },
+    {
+      "num": 843,
+      "title": "Thức tỉnh! Vĩnh Hằng và Sáng Tạo Chi Thần Ấn Vương Tọa (Thượng)"
+    },
+    {
+      "num": 844,
+      "title": "Thức tỉnh! Vĩnh Hằng Và Sáng Tạo Chi Thần Ấn Vương Tọa (Trung)"
+    },
+    {
+      "num": 845,
+      "title": "Thức tỉnh! Vĩnh Hằng Và Sáng Tạo Chi Thần Ấn Vương Tọa (Hạ)"
+    },
+    {
+      "num": 846,
+      "title": "Long Phượng Hỏa Thần Trụ (Thượng)"
+    },
+    {
+      "num": 847,
+      "title": "Long Phượng Hỏa Thần Trụ (Trung)"
+    },
+    {
+      "num": 848,
+      "title": "Long Phượng Hỏa Thần Trụ (Hạ)"
+    },
+    {
+      "num": 849,
+      "title": "Giai điệu của nỗi sợ hãi và nỗi đau thương (Thượng)"
+    },
+    {
+      "num": 850,
+      "title": "Khúc nhạc của nỗi sợ hãi và đau thương (Trung)"
+    },
+    {
+      "num": 851,
+      "title": "Giai Điệu Của Nỗi Sợ Hãi Và Đau Thương (Hạ)"
+    },
+    {
+      "num": 852,
+      "title": "Bức Tranh Sáng Thế (Thượng)"
+    },
+    {
+      "num": 853,
+      "title": "Bức tranh sáng thế (hạ)"
+    },
+    {
+      "num": 854,
+      "title": "Ngọn lửa đen của Dược Ca (trung)"
+    },
+    {
+      "num": 855,
+      "title": "Ngọn lửa đen của Dược Ca (Hạ)"
+    },
+    {
+      "num": 856,
+      "title": "Tám Đầu Tử Kim Hạo Nguyệt Kiếm (Thượng)"
+    },
+    {
+      "num": 857,
+      "title": "Tám Đầu Tử Kim Hạo Nguyệt Kiếm (Trung)"
+    },
+    {
+      "num": 858,
+      "title": "Tám Đầu Tử Kim Hạo Nguyệt Kiếm (Hạ)"
+    },
+    {
+      "num": 859,
+      "title": "Bí ẩn thân thế của Long Hạo Thần (Thượng)"
+    },
+    {
+      "num": 860,
+      "title": "Bí ẩn thân thế của Long Hạo Thần (Trung)"
+    },
+    {
+      "num": 861,
+      "title": "Bí ẩn thân thế của Long Hạo Thần (Hạ)"
+    },
+    {
+      "num": 862,
+      "title": "Thần bị trời phạt, Chimera chín đầu (Thượng)"
+    },
+    {
+      "num": 863,
+      "title": "Thần bị trời phạt, Chimera chín đầu (Trung)"
+    },
+    {
+      "num": 864,
+      "title": "Thần bị trời phạt, Chimera chín đầu (Hạ)"
+    },
+    {
+      "num": 865,
+      "title": "Cuộc phản công của Hạo Nguyệt (Thượng)"
+    },
+    {
+      "num": 866,
+      "title": "Cuộc phản công của Hạo Nguyệt (Trung)"
+    },
+    {
+      "num": 867,
+      "title": "Cuộc phản công của Hạo Nguyệt (Hạ)"
+    },
+    {
+      "num": 868,
+      "title": "Trận chiến cuối cùng (Thượng)"
+    },
+    {
+      "num": 869,
+      "title": "Trận chiến cuối cùng (Trung)"
+    },
+    {
+      "num": 870,
+      "title": "Trận chiến cuối cùng (Hạ)"
+    },
+    {
+      "num": 871,
+      "title": "Hạo Nguyệt, ta chuộc tội thay ngươi (Đại kết cục)"
+    }
+  ],
+  "slug": "than_an_vuong_toa",
+  "title": "Thần Ấn Vương Tòa",
+  "author": "Đường Gia Tam Thiếu",
+  "coverColor": "#4a3b1f",
+  "synopsis": "Khi Ma tộc hoành hành, loài người dựa vào sáu đại thánh điện để tồn tại. Cậu bé Long Hạo Thần ở trấn Áo Đinh bắt đầu từ kỵ sĩ thị tòng, mang theo quyết tâm bảo vệ người thân, từng bước trưởng thành, cùng đồng đội và Thải Nhi đối đầu bảy mươi hai Ma Thần, hướng tới Thần Ấn Vương Tọa."
+}
