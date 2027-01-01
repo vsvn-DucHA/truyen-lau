@@ -1,0 +1,958 @@
+{
+  "totalChapters": 237,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Vô Danh"
+    },
+    {
+      "num": 2,
+      "title": "Vô Danh"
+    },
+    {
+      "num": 3,
+      "title": "Vô Danh"
+    },
+    {
+      "num": 4,
+      "title": "Vô Danh"
+    },
+    {
+      "num": 5,
+      "title": "Vô Danh"
+    },
+    {
+      "num": 6,
+      "title": "Vô Danh"
+    },
+    {
+      "num": 7,
+      "title": "Vô Danh"
+    },
+    {
+      "num": 8,
+      "title": "Mô Típ Thần Bí."
+    },
+    {
+      "num": 9,
+      "title": "Q.2 - Chương 1: Đột Phá."
+    },
+    {
+      "num": 10,
+      "title": "Q.2 - Chương 2: Lập Công."
+    },
+    {
+      "num": 11,
+      "title": "Q.2 - Chương 3: Phế Công"
+    },
+    {
+      "num": 12,
+      "title": "Q.2 - Chương 4: Tinh Linh"
+    },
+    {
+      "num": 13,
+      "title": "Q.2 - Chương 5: Đám Mây Chiến Tranh."
+    },
+    {
+      "num": 14,
+      "title": "Q.2 - Chương 6: Dẫn Binh."
+    },
+    {
+      "num": 15,
+      "title": "Q.2 - Chương 7: Âm Mưu Chơi Xấu."
+    },
+    {
+      "num": 16,
+      "title": "Q.2 - Chương 8: Quần Chiến."
+    },
+    {
+      "num": 17,
+      "title": "Q.3 - Chương 1: Chiến Hạm Tự Đi"
+    },
+    {
+      "num": 18,
+      "title": "Q.3 - Chương 2: Thượng Tá Cấp Trên."
+    },
+    {
+      "num": 19,
+      "title": "Q.3 - Chương 3: Đánh Cắp Bí Mật."
+    },
+    {
+      "num": 20,
+      "title": "Q.3 - Chương 4: Âm Mưu Mua Chuộc Đắc Cử."
+    },
+    {
+      "num": 21,
+      "title": "Q.3 - Chương 5: Kẻ Đầy Dã Tâm."
+    },
+    {
+      "num": 22,
+      "title": "Q.3 - Chương 6: Khu Vực Chết Chóc."
+    },
+    {
+      "num": 23,
+      "title": "Q.3 - Chương 7: Lỏng Tay Vồ Mồi"
+    },
+    {
+      "num": 24,
+      "title": "Q.3 - Chương 8: Thừa Thắng Xông Lên"
+    },
+    {
+      "num": 25,
+      "title": "Q.4 - Chương 1: Tuyến Sinh Tử ."
+    },
+    {
+      "num": 26,
+      "title": "Q.4 - Chương 2: Âm Mưu Bí Mật ."
+    },
+    {
+      "num": 27,
+      "title": "Q.4 - Chương 3: Vào Tù ."
+    },
+    {
+      "num": 28,
+      "title": "Q.4 - Chương 4: Không Thấy Mặt Trời ."
+    },
+    {
+      "num": 29,
+      "title": "Q.4 - Chương 5: Hủy Thi Diệt Tích ."
+    },
+    {
+      "num": 30,
+      "title": "Q.4 - Chương 6: Đuôi Hồ Ly ."
+    },
+    {
+      "num": 31,
+      "title": "Q.4 - Chương 7: Quên Họa Sau Lưng ."
+    },
+    {
+      "num": 32,
+      "title": "Q.4 - Chương 8: Đại Loạn Sắp Nổ Ra ."
+    },
+    {
+      "num": 33,
+      "title": "Q.5 - Chương 1: Bè Phái Đấu Nhau ."
+    },
+    {
+      "num": 34,
+      "title": "Q.5 - Chương 2: Đại Đội Phi Hành ."
+    },
+    {
+      "num": 35,
+      "title": "Q.5 - Chương 3: Tinh Linh Thực Cảnh ."
+    },
+    {
+      "num": 36,
+      "title": "Q.5 - Chương 4: Gặp Gỡ ."
+    },
+    {
+      "num": 37,
+      "title": "Q.5 - Chương 5: Rơi Vào Đâu Đây ?"
+    },
+    {
+      "num": 38,
+      "title": "Q.5 - Chương 6: Chân Tướng ."
+    },
+    {
+      "num": 39,
+      "title": "Q.5 - Chương 7: Máu Nhuộm Súng Trường ."
+    },
+    {
+      "num": 40,
+      "title": "Q.5 - Chương 8: Cổ Vũ Chém Giết ."
+    },
+    {
+      "num": 41,
+      "title": "Q.6 - Chương 1: Vô Danh"
+    },
+    {
+      "num": 42,
+      "title": "Q.6 - Chương 2: Vô Danh"
+    },
+    {
+      "num": 43,
+      "title": "Q.6 - Chương 3: Nội Tình ."
+    },
+    {
+      "num": 44,
+      "title": "Q.6 - Chương 4: Chuẩn Bị Chiến ."
+    },
+    {
+      "num": 45,
+      "title": "Q.6 - Chương 5: Chiến ."
+    },
+    {
+      "num": 46,
+      "title": "Q.6 - Chương 6: Tin Tức Đặc Biệt ."
+    },
+    {
+      "num": 47,
+      "title": "Q.6 - Chương 7: Ám Sát ."
+    },
+    {
+      "num": 48,
+      "title": "Q.6 - Chương 8: Phân Hóa Độc Lập ."
+    },
+    {
+      "num": 49,
+      "title": "Q.7 - Chương 1: Cướp Vũ Trụ ."
+    },
+    {
+      "num": 50,
+      "title": "Q.7 - Chương 2: Họp Bàn Ủ Mưu ."
+    },
+    {
+      "num": 51,
+      "title": "Q.7 - Chương 3: Âm Mưu ."
+    },
+    {
+      "num": 52,
+      "title": "Q.7 - Chương 4: Thức Tỉnh ."
+    },
+    {
+      "num": 53,
+      "title": "Q.7 - Chương 5: Giao Dịch Toàn Thắng ."
+    },
+    {
+      "num": 54,
+      "title": "Q.7 - Chương 6: Vạn La Ngân Ưng ."
+    },
+    {
+      "num": 55,
+      "title": "Q.7 - Chương 7: Bay Đến Hành Tinh Mạn Lan ."
+    },
+    {
+      "num": 56,
+      "title": "Q.7 - Chương 8: Sự Khởi Đầu Của Cuộc Gặp Gỡ Bất Ngờ."
+    },
+    {
+      "num": 57,
+      "title": "Q.8 - Chương 1: Điệp Vũ Hội."
+    },
+    {
+      "num": 58,
+      "title": "Q.8 - Chương 2: Bắt Cóc."
+    },
+    {
+      "num": 59,
+      "title": "Q.8 - Chương 3: Cuộc Chiến Sắp Bắt Đầu ."
+    },
+    {
+      "num": 60,
+      "title": "Q.8 - Chương 60: Robot Tấn Công"
+    },
+    {
+      "num": 61,
+      "title": "Hành Tinh Rác Màu Đỏ."
+    },
+    {
+      "num": 62,
+      "title": "Quan Cướp Cấu Kết"
+    },
+    {
+      "num": 63,
+      "title": "Người Đại Diện Bù Nhìn."
+    },
+    {
+      "num": 64,
+      "title": "Đen Ăn Đen"
+    },
+    {
+      "num": 65,
+      "title": "Thuê Dong Binh"
+    },
+    {
+      "num": 66,
+      "title": "Bắt Đầu Rồi"
+    },
+    {
+      "num": 67,
+      "title": "Tinh Linh Hiện Thân."
+    },
+    {
+      "num": 68,
+      "title": "Tiểu Binh Truyền Kỳ"
+    },
+    {
+      "num": 69,
+      "title": "Vạch Trần Âm Mưu."
+    },
+    {
+      "num": 70,
+      "title": "Sai Sót Ngẫu Nhiên."
+    },
+    {
+      "num": 71,
+      "title": "Khúc Nhạc Cuối Cùng."
+    },
+    {
+      "num": 72,
+      "title": "Phân Chia Lợi Ích."
+    },
+    {
+      "num": 73,
+      "title": "Bóng Đêm Điệp Huyết."
+    },
+    {
+      "num": 74,
+      "title": "Hội Nghị Bí Mật."
+    },
+    {
+      "num": 75,
+      "title": "Cướp Cũng Có Đạo Của Cướp."
+    },
+    {
+      "num": 76,
+      "title": "Quân Đoàn Nương Tử."
+    },
+    {
+      "num": 77,
+      "title": "Phái Hệ Tương Tranh"
+    },
+    {
+      "num": 78,
+      "title": "Ma Hạt Màu Trắng"
+    },
+    {
+      "num": 79,
+      "title": "Đế Đô Kinh Biến"
+    },
+    {
+      "num": 80,
+      "title": "Dã Tâm Sài Lang."
+    },
+    {
+      "num": 81,
+      "title": "Tối Nguyên Thủy Cứ Địa"
+    },
+    {
+      "num": 82,
+      "title": "Thu Phục Trò Chơi Trẻ Con."
+    },
+    {
+      "num": 83,
+      "title": "Hải Tặc Hoành Hành"
+    },
+    {
+      "num": 84,
+      "title": "Không Kích Khu Vực Thủ Đô."
+    },
+    {
+      "num": 85,
+      "title": "Thêm Dầu Vào Lửa."
+    },
+    {
+      "num": 86,
+      "title": "Có Lý Do Để Tạo Phản"
+    },
+    {
+      "num": 87,
+      "title": "Cung Đình Mật Tân."
+    },
+    {
+      "num": 88,
+      "title": "Liên Bang Băng Bàn"
+    },
+    {
+      "num": 89,
+      "title": "Sinh Nhật Tuổi 20."
+    },
+    {
+      "num": 90,
+      "title": "Tinh Hệ Vô Loạn"
+    },
+    {
+      "num": 91,
+      "title": "Đương Gia Hành Tinh Trung Châu."
+    },
+    {
+      "num": 92,
+      "title": "Phong Địa Chủ Công."
+    },
+    {
+      "num": 93,
+      "title": "Hội Nghị Lộ Thiên."
+    },
+    {
+      "num": 94,
+      "title": "Năm Người Máy."
+    },
+    {
+      "num": 95,
+      "title": "Quân Bị Sơ Thành."
+    },
+    {
+      "num": 96,
+      "title": "Mua Bán Người Vượn."
+    },
+    {
+      "num": 97,
+      "title": "Các Hoài Quỷ Thai."
+    },
+    {
+      "num": 98,
+      "title": "Âm Mưu Nịnh Bợ"
+    },
+    {
+      "num": 99,
+      "title": "Chiến Bại"
+    },
+    {
+      "num": 100,
+      "title": "Bình Đẳng"
+    },
+    {
+      "num": 101,
+      "title": "Xuất Binh Chinh Chiến"
+    },
+    {
+      "num": 102,
+      "title": "Chiếm Lĩnh Hành Tinh Hồng Sư"
+    },
+    {
+      "num": 103,
+      "title": "Chiến Lực Đại Tăng"
+    },
+    {
+      "num": 104,
+      "title": "Tạo Phản"
+    },
+    {
+      "num": 105,
+      "title": "Chiếm Hành Tinh Trung Châu"
+    },
+    {
+      "num": 106,
+      "title": "Ô Lan Thanh Giáo"
+    },
+    {
+      "num": 107,
+      "title": "Cục Thế Thiên Hạ"
+    },
+    {
+      "num": 108,
+      "title": "Mở Công Ty"
+    },
+    {
+      "num": 109,
+      "title": "Thương Nhân Tinh Tế"
+    },
+    {
+      "num": 110,
+      "title": "Thuê Nhân Viên"
+    },
+    {
+      "num": 111,
+      "title": "Ăn Cả Hai Bên"
+    },
+    {
+      "num": 112,
+      "title": "2 Chính Sách"
+    },
+    {
+      "num": 113,
+      "title": "Kế Hoạch Địa Cầu"
+    },
+    {
+      "num": 114,
+      "title": "Hiệp Ước Liên Minh"
+    },
+    {
+      "num": 115,
+      "title": "Thất Sách"
+    },
+    {
+      "num": 116,
+      "title": "Chiến Hạm Bạch Kình"
+    },
+    {
+      "num": 117,
+      "title": "Đại Đội Người Máy"
+    },
+    {
+      "num": 118,
+      "title": "Diệt Vong"
+    },
+    {
+      "num": 119,
+      "title": "Mở Rộng Bản Đồ"
+    },
+    {
+      "num": 120,
+      "title": "Phụ Thân Dị Biến"
+    },
+    {
+      "num": 121,
+      "title": "Thiên Đường Trụy Lạc"
+    },
+    {
+      "num": 122,
+      "title": "Cường Long Và Địa Đầu Xà"
+    },
+    {
+      "num": 123,
+      "title": "Ác Đấu Đường Cổ Lan"
+    },
+    {
+      "num": 124,
+      "title": "Chỉnh Trang Tái Xuất Phát"
+    },
+    {
+      "num": 125,
+      "title": "Bỏ Lỡ"
+    },
+    {
+      "num": 126,
+      "title": "Mèo Biết Nói"
+    },
+    {
+      "num": 127,
+      "title": "Bắt Cóc"
+    },
+    {
+      "num": 128,
+      "title": "Chị Em Gặp Mặt"
+    },
+    {
+      "num": 129,
+      "title": "Nhân Tài Mất Sạch"
+    },
+    {
+      "num": 130,
+      "title": "Trần Kháng Tiếp Quản"
+    },
+    {
+      "num": 131,
+      "title": "Lùng Bắt Thuốc Phiện"
+    },
+    {
+      "num": 132,
+      "title": "Tuyên Chiến"
+    },
+    {
+      "num": 133,
+      "title": "Trưng Tuyển Nhân Tài"
+    },
+    {
+      "num": 134,
+      "title": "Nhiệm Vụ Bí Mật"
+    },
+    {
+      "num": 135,
+      "title": "Chiến Hạm Bạch Kình"
+    },
+    {
+      "num": 136,
+      "title": "Pháp Quy Đại Đường"
+    },
+    {
+      "num": 137,
+      "title": "Lý Đường Giao Binh"
+    },
+    {
+      "num": 138,
+      "title": "Rửa Nhục Không Thành"
+    },
+    {
+      "num": 139,
+      "title": "Mèo Bắt Chuột"
+    },
+    {
+      "num": 140,
+      "title": "Tiêu Hóa Lý Gia"
+    },
+    {
+      "num": 141,
+      "title": "Gia Chủ Thần Bí"
+    },
+    {
+      "num": 142,
+      "title": "Cứ Điểm Di Động"
+    },
+    {
+      "num": 143,
+      "title": "Tính Toán Lại Công Lao"
+    },
+    {
+      "num": 144,
+      "title": "Liên Thủ Chế Đường"
+    },
+    {
+      "num": 145,
+      "title": "Súc Ý Ngộ Sấm"
+    },
+    {
+      "num": 146,
+      "title": "Thiểm Điện Nghịch Tập"
+    },
+    {
+      "num": 147,
+      "title": "Ngư Ông Đắc Lợi"
+    },
+    {
+      "num": 148,
+      "title": "Thăng Chức"
+    },
+    {
+      "num": 149,
+      "title": "Hải Tặc Vãn Ca"
+    },
+    {
+      "num": 150,
+      "title": "Liên Minh Phản Đường"
+    },
+    {
+      "num": 151,
+      "title": "Tiền Đồ Của Người Máy"
+    },
+    {
+      "num": 154,
+      "title": "Tranh Chấp Nội Bộ Toàn Phương Vị"
+    },
+    {
+      "num": 155,
+      "title": "Nguy Cơ Của Cứ Điểm"
+    },
+    {
+      "num": 156,
+      "title": "Tinh Vực Mãn Đốn"
+    },
+    {
+      "num": 157,
+      "title": "Phản Bội"
+    },
+    {
+      "num": 158,
+      "title": "Chủ Lực Giao Chiến"
+    },
+    {
+      "num": 159,
+      "title": "Liên Minh Tan Rã"
+    },
+    {
+      "num": 160,
+      "title": "Đẩy Lên Đỉnh Cao Vũ Trụ"
+    },
+    {
+      "num": 161,
+      "title": "Trùm Tình Báo"
+    },
+    {
+      "num": 162,
+      "title": "Bố Trí Mới Toàn Bộ"
+    },
+    {
+      "num": 163,
+      "title": "Họp Mặt"
+    },
+    {
+      "num": 164,
+      "title": "Học Tỷ"
+    },
+    {
+      "num": 165,
+      "title": "Bắt Cóc"
+    },
+    {
+      "num": 166,
+      "title": "Thông Địch (Cấu Kết Với Địch)"
+    },
+    {
+      "num": 167,
+      "title": "Nhện Máy"
+    },
+    {
+      "num": 168,
+      "title": "Ngấm Ngầm Mưu Tính"
+    },
+    {
+      "num": 169,
+      "title": "Tiếp Kiến Tổng Thống"
+    },
+    {
+      "num": 170,
+      "title": "Đoạt Quyền Thần Tốc"
+    },
+    {
+      "num": 171,
+      "title": "Thị Uy Kháng Nghị"
+    },
+    {
+      "num": 172,
+      "title": "Người Máy Số 1 Và Số 2"
+    },
+    {
+      "num": 173,
+      "title": "Tác Chiến Mặt Đất"
+    },
+    {
+      "num": 174,
+      "title": "Giết Địch Tranh Công"
+    },
+    {
+      "num": 175,
+      "title": "Chiến Sĩ Cơ Giáp Màu Đỏ"
+    },
+    {
+      "num": 176,
+      "title": "Quốc Gia Giàu Có"
+    },
+    {
+      "num": 177,
+      "title": ""
+    },
+    {
+      "num": 178,
+      "title": ""
+    },
+    {
+      "num": 179,
+      "title": "Chương 179"
+    },
+    {
+      "num": 180,
+      "title": "Chương 180"
+    },
+    {
+      "num": 181,
+      "title": "Chương 181"
+    },
+    {
+      "num": 182,
+      "title": "Chương 182"
+    },
+    {
+      "num": 183,
+      "title": "Chương 183"
+    },
+    {
+      "num": 184,
+      "title": "Chương 184"
+    },
+    {
+      "num": 185,
+      "title": "Hạm Đội Tự Sát"
+    },
+    {
+      "num": 186,
+      "title": "Đồ Sát Khu Vực Thủ Đô"
+    },
+    {
+      "num": 187,
+      "title": "Đường Long Bị Ám Sát"
+    },
+    {
+      "num": 188,
+      "title": "Khảo Hạch Phong Ba"
+    },
+    {
+      "num": 189,
+      "title": "Liên Minh Ngũ Đại"
+    },
+    {
+      "num": 190,
+      "title": "Chính Phủ Lưu Vong"
+    },
+    {
+      "num": 191,
+      "title": "Tổ Chức Usfpu"
+    },
+    {
+      "num": 192,
+      "title": "Ngựa Không Dừng Vó"
+    },
+    {
+      "num": 193,
+      "title": "Cơ Giáp Liệt Ảnh"
+    },
+    {
+      "num": 194,
+      "title": "Hổ Kình Sơ Bại"
+    },
+    {
+      "num": 195,
+      "title": "Người Trí Năng"
+    },
+    {
+      "num": 196,
+      "title": "Dụ Địch Vào Tròng"
+    },
+    {
+      "num": 197,
+      "title": "Phục Kích"
+    },
+    {
+      "num": 198,
+      "title": "Vệ Tinh Diệu Vũ"
+    },
+    {
+      "num": 199,
+      "title": "Q.14 - Chương 199: Hủy Diệt Tinh Vực"
+    },
+    {
+      "num": 200,
+      "title": "Q.14 - Chương 200: Quân Khải Vũ Đại Bại"
+    },
+    {
+      "num": 201,
+      "title": "Q.14 - Chương 201: Cạnh Tranh Gay Cấn"
+    },
+    {
+      "num": 202,
+      "title": "Q.14 - Chương 202: Ngân Ưng Đổi Chủ"
+    },
+    {
+      "num": 203,
+      "title": "Q.14 - Chương 203: Tiêu Hao Chiến"
+    },
+    {
+      "num": 204,
+      "title": "Q.14 - Chương 204: Cạnh Tranh Kết Thúc"
+    },
+    {
+      "num": 205,
+      "title": "Q.14 - Chương 205: Phản Loạn"
+    },
+    {
+      "num": 206,
+      "title": "Q.14 - Chương 206: Khôi Phục Hỗn Loạn"
+    },
+    {
+      "num": 207,
+      "title": "Q.14 - Chương 207: Bàn Cờ, Quân Cờ"
+    },
+    {
+      "num": 208,
+      "title": "Q.14 - Chương 208: Chính Quyền Xã Hội Đen"
+    },
+    {
+      "num": 209,
+      "title": "Q.14 - Chương 209: Lão Đại Phía Sau"
+    },
+    {
+      "num": 210,
+      "title": "Q.14 - Chương 210: Kế Hoạch Thu Nạp Osfpu"
+    },
+    {
+      "num": 211,
+      "title": "Q.14 - Chương 211: Sự Giúp Đỡ Của Lam Mộng Vân"
+    },
+    {
+      "num": 212,
+      "title": "Q.14 - Chương 212: Thôn Tính Đế Quốc Hổ Kình"
+    },
+    {
+      "num": 213,
+      "title": "Q.14 - Chương 213: Hạm Đội Thần Bí"
+    },
+    {
+      "num": 214,
+      "title": "Q.14 - Chương 214: Sát Nhập Ngân Ưng"
+    },
+    {
+      "num": 215,
+      "title": "Q.14 - Chương 215: Hiểu Lầm Lớn"
+    },
+    {
+      "num": 216,
+      "title": "Q.14 - Chương 216: Chuẩn Bị Đăng Cơ"
+    },
+    {
+      "num": 217,
+      "title": "Q.14 - Chương 217: Cuộc Chiến Văn Võ"
+    },
+    {
+      "num": 218,
+      "title": "Q.14 - Chương 218: Đăng Cơ"
+    },
+    {
+      "num": 219,
+      "title": "Q.14 - Chương 219: Ngũ Quốc Phân Liệt"
+    },
+    {
+      "num": 220,
+      "title": "Q.14 - Chương 220: Tam Đại Đề Đốc"
+    },
+    {
+      "num": 221,
+      "title": "Q.14 - Chương 221: Kết Minh Đối Lập"
+    },
+    {
+      "num": 222,
+      "title": "Q.14 - Chương 222: Mời Chào Đại Đường"
+    },
+    {
+      "num": 223,
+      "title": "Q.14 - Chương 223: Gia Nhập Liên Minh"
+    },
+    {
+      "num": 224,
+      "title": "Q.14 - Chương 224: Thần Quốc Hành Trình"
+    },
+    {
+      "num": 225,
+      "title": "Q.14 - Chương 225: Địa Hạ Thành"
+    },
+    {
+      "num": 226,
+      "title": "Q.14 - Chương 226: Thay Thế Người"
+    },
+    {
+      "num": 227,
+      "title": "Q.14 - Chương 227: Phá Vòng Vây"
+    },
+    {
+      "num": 228,
+      "title": "Q.14 - Chương 228: Địch Tập Kích"
+    },
+    {
+      "num": 229,
+      "title": "Q.14 - Chương 229: Giao Hỏa"
+    },
+    {
+      "num": 230,
+      "title": "Q.14 - Chương 230: Đầu Voi Đuôi Chuột"
+    },
+    {
+      "num": 231,
+      "title": "Q.14 - Chương 231: Bức Vua Thoái Vị"
+    },
+    {
+      "num": 232,
+      "title": "Q.14 - Chương 232: Trong Đại Đường Loạn"
+    },
+    {
+      "num": 233,
+      "title": "Q.14 - Chương 233: Tổng Thống Bán Nước"
+    },
+    {
+      "num": 234,
+      "title": "Q.14 - Chương 234: Âm Mưu Thu Lợi Người"
+    },
+    {
+      "num": 235,
+      "title": "Q.14 - Chương 235: Không Xác Quốc Gia"
+    },
+    {
+      "num": 236,
+      "title": "Q.14 - Chương 236: Vật Tư Chia Của"
+    },
+    {
+      "num": 237,
+      "title": "Q.14 - Chương 237: Uy Thần Diệt Thần"
+    },
+    {
+      "num": 238,
+      "title": "Q.14 - Chương 238: Đường Long Tuyển Phi"
+    },
+    {
+      "num": 239,
+      "title": "Q.14 - Chương 239: Cuối Cùng Một Trận Chiến"
+    }
+  ],
+  "slug": "tieu_binh_truyen_ky",
+  "title": "Tiểu Binh Truyền Kỳ",
+  "author": "Huyễn Vũ",
+  "coverColor": "#43536b",
+  "synopsis": "Đường Long vừa tốt nghiệp phổ thông trung học, dù gia cảnh giàu có vẫn nhất quyết nhập ngũ làm một lính bộ binh quèn, thay vì học đại học để làm cậu chủ nhỏ. Từ nhỏ hắn đã ôm dã tâm trở thành Nguyên soái thống lĩnh thiên hạ, nên tin rằng muốn làm tướng quân thì phải bắt đầu từ vị trí thấp nhất. Gia đình đời đời đơn truyền phản đối kịch liệt, còn hắn thì điểm thi quá thấp để vào Đại học Quốc phòng. Hành trình quân ngũ của chàng trai mười tám tuổi đầy tham vọng ấy bắt đầu từ phòng điều phối tân binh."
+}

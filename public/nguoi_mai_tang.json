@@ -1,0 +1,1982 @@
+{
+  "totalChapters": 493,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Thầy Chấp Sự"
+    },
+    {
+      "num": 2,
+      "title": "Thiếu niên vượt qua âm quan"
+    },
+    {
+      "num": 3,
+      "title": "Hôn lễ"
+    },
+    {
+      "num": 4,
+      "title": "Nửa đêm đưa tang"
+    },
+    {
+      "num": 5,
+      "title": "Đèn hoa sen dẫn đường đến Quỷ môn quan"
+    },
+    {
+      "num": 6,
+      "title": "Xua đuổi tà ma"
+    },
+    {
+      "num": 7,
+      "title": "Dự đoán cái chết"
+    },
+    {
+      "num": 8,
+      "title": "Âm Khí Vào Phòng"
+    },
+    {
+      "num": 9,
+      "title": "Quỷ Lột Da"
+    },
+    {
+      "num": 10,
+      "title": "Chuyện Kỳ Lạ Trong Bệnh Viện"
+    },
+    {
+      "num": 11,
+      "title": "Thay Đổi Phong Thủy"
+    },
+    {
+      "num": 12,
+      "title": "Người đàn bà điên"
+    },
+    {
+      "num": 13,
+      "title": "Dũng Cảm Chiến Đấu Với Lệ Quỷ."
+    },
+    {
+      "num": 14,
+      "title": "Tầng Ba Của Bệnh Viện."
+    },
+    {
+      "num": 15,
+      "title": "Âm khí dưới tầng hầm thứ ba"
+    },
+    {
+      "num": 16,
+      "title": "Đi Điều Tra"
+    },
+    {
+      "num": 17,
+      "title": "Tầng Hầm Thứ Ba"
+    },
+    {
+      "num": 18,
+      "title": "Trận Pháp Đại La Kim Tiên"
+    },
+    {
+      "num": 19,
+      "title": "Quỷ đạo sĩ tấn công"
+    },
+    {
+      "num": 20,
+      "title": "Thiên Cẩu"
+    },
+    {
+      "num": 21,
+      "title": "Hoạt Sát"
+    },
+    {
+      "num": 22,
+      "title": "Tiểu quỷ"
+    },
+    {
+      "num": 23,
+      "title": "Gương Quỷ"
+    },
+    {
+      "num": 24,
+      "title": "Âm vật trong gương."
+    },
+    {
+      "num": 25,
+      "title": "Trở lại tầng hầm thứ ba."
+    },
+    {
+      "num": 26,
+      "title": "Thiên Cẩu Hổ Sát"
+    },
+    {
+      "num": 27,
+      "title": "Người truyền kiếm"
+    },
+    {
+      "num": 28,
+      "title": "Xà yêu"
+    },
+    {
+      "num": 29,
+      "title": "Tinh dầu thuốc lá trừ tà"
+    },
+    {
+      "num": 30,
+      "title": "Sự Thật"
+    },
+    {
+      "num": 31,
+      "title": "Ra Ngoài Tu Luyện"
+    },
+    {
+      "num": 32,
+      "title": "Trúng Tà"
+    },
+    {
+      "num": 33,
+      "title": "Đấu pháp trong nhà"
+    },
+    {
+      "num": 34,
+      "title": "Sông Vạn Thi"
+    },
+    {
+      "num": 35,
+      "title": "Người giấy ngăn cản âm khí"
+    },
+    {
+      "num": 36,
+      "title": "Quỷ Nước"
+    },
+    {
+      "num": 37,
+      "title": "Yêu Cầu Của Nhà Tang Lễ"
+    },
+    {
+      "num": 38,
+      "title": "Người Giấy Không Điểm Mắt"
+    },
+    {
+      "num": 39,
+      "title": "Người Giấy Hóa Âm"
+    },
+    {
+      "num": 40,
+      "title": "Dùng Đao Cắt Giấy"
+    },
+    {
+      "num": 41,
+      "title": "Bạn Học Cũ"
+    },
+    {
+      "num": 42,
+      "title": "Tham Lam"
+    },
+    {
+      "num": 43,
+      "title": "Bị Quỷ Treo Cổ Đeo Bám"
+    },
+    {
+      "num": 44,
+      "title": "Nhập thể"
+    },
+    {
+      "num": 45,
+      "title": "Thái Cực Bát Quái trận trừ Nữ Sát"
+    },
+    {
+      "num": 46,
+      "title": "Tiểu Nhân Làm Ác"
+    },
+    {
+      "num": 47,
+      "title": "Gia Đình Kỳ Lạ"
+    },
+    {
+      "num": 48,
+      "title": "Không Gian Hai Chiều"
+    },
+    {
+      "num": 49,
+      "title": "Quả Cân Khóa Hồn"
+    },
+    {
+      "num": 50,
+      "title": "Hoàng đạo trưởng"
+    },
+    {
+      "num": 51,
+      "title": "Âm Dương Song Tu"
+    },
+    {
+      "num": 52,
+      "title": "Thu Phục Nữ Sát"
+    },
+    {
+      "num": 53,
+      "title": "Huyết Khí Ngút Trời"
+    },
+    {
+      "num": 54,
+      "title": "Hút Dương Khí"
+    },
+    {
+      "num": 55,
+      "title": "Ra Ngoài"
+    },
+    {
+      "num": 56,
+      "title": "Phù thủy Nam Cương"
+    },
+    {
+      "num": 57,
+      "title": "Chợ Âm Phủ"
+    },
+    {
+      "num": 58,
+      "title": "Đừng Quay Đầu Lại"
+    },
+    {
+      "num": 59,
+      "title": "Bóng Người Cao Lớn"
+    },
+    {
+      "num": 60,
+      "title": "Ông nội tới hỗ trợ"
+    },
+    {
+      "num": 61,
+      "title": "Gia Tộc Phong Thuỷ"
+    },
+    {
+      "num": 62,
+      "title": "Lão Cáo Già"
+    },
+    {
+      "num": 63,
+      "title": "Thất Sát Tướng Quân Lệnh"
+    },
+    {
+      "num": 64,
+      "title": "Giữa Đường Gặp"
+    },
+    {
+      "num": 65,
+      "title": "Quốc Lộ Không Điểm Cuối"
+    },
+    {
+      "num": 66,
+      "title": "Hữu kinh vô hiểm (bị dọa nhưng không gặp nguy)"
+    },
+    {
+      "num": 67,
+      "title": "X/ác ch/ết không cánh mà bay"
+    },
+    {
+      "num": 68,
+      "title": "Tống Tiên Sinh Xuất Chiêu"
+    },
+    {
+      "num": 69,
+      "title": "Tượng Xương Người"
+    },
+    {
+      "num": 70,
+      "title": "Ngày Hội Của Quỷ"
+    },
+    {
+      "num": 71,
+      "title": "Hát Hí Kịch Âm"
+    },
+    {
+      "num": 72,
+      "title": "Một Đao Trấn Trăm Quỷ"
+    },
+    {
+      "num": 73,
+      "title": "Giấy Vàng ở Khu Phố Tây"
+    },
+    {
+      "num": 74,
+      "title": "Cô Bé Bị Động Kinh"
+    },
+    {
+      "num": 75,
+      "title": "Yêu Vật Trong Cơ Thể"
+    },
+    {
+      "num": 76,
+      "title": "Chạy Trốn Rồi"
+    },
+    {
+      "num": 77,
+      "title": "Thi Thể Nữ Giới"
+    },
+    {
+      "num": 78,
+      "title": "Thi Thể Thối Rữa"
+    },
+    {
+      "num": 79,
+      "title": "Tầng Tầng Bí Ẩn"
+    },
+    {
+      "num": 80,
+      "title": "Hung Lâu"
+    },
+    {
+      "num": 81,
+      "title": "Địa Điểm Tự Sát"
+    },
+    {
+      "num": 82,
+      "title": "Ác Linh Sống Trên Gác Mái"
+    },
+    {
+      "num": 83,
+      "title": "Trảm Đao Đoạn Xác"
+    },
+    {
+      "num": 84,
+      "title": "Lá bùa xanh cuối cùng"
+    },
+    {
+      "num": 85,
+      "title": "Quy luật muôn hình vạn trạng trên thế gian"
+    },
+    {
+      "num": 86,
+      "title": "Chú Tần Trở Về"
+    },
+    {
+      "num": 87,
+      "title": "Linh Hồn Trở Về"
+    },
+    {
+      "num": 88,
+      "title": "Tìm Vật Mang Theo Bên Người"
+    },
+    {
+      "num": 89,
+      "title": "Âm Sát Trên Núi Thường Bàn"
+    },
+    {
+      "num": 90,
+      "title": "Tức Giận"
+    },
+    {
+      "num": 91,
+      "title": "Kiềm Chế"
+    },
+    {
+      "num": 92,
+      "title": "Không Tỉnh Giấc"
+    },
+    {
+      "num": 93,
+      "title": "Người Thủ Thôn"
+    },
+    {
+      "num": 94,
+      "title": "Sinh Thi"
+    },
+    {
+      "num": 95,
+      "title": "Một đau chém đứt"
+    },
+    {
+      "num": 96,
+      "title": "Cuộc Sống Học Thuật"
+    },
+    {
+      "num": 97,
+      "title": "Hung tướng"
+    },
+    {
+      "num": 98,
+      "title": "Nuôi tiểu quỷ"
+    },
+    {
+      "num": 99,
+      "title": "Tai họa"
+    },
+    {
+      "num": 100,
+      "title": "Sự trả thù của linh hồn trẻ sơ sinh"
+    },
+    {
+      "num": 101,
+      "title": "Số mệnh là như vậy"
+    },
+    {
+      "num": 102,
+      "title": "Trừ tà"
+    },
+    {
+      "num": 103,
+      "title": "Đạo thuật của Lý gia"
+    },
+    {
+      "num": 104,
+      "title": "Thanh Tâm Quyết"
+    },
+    {
+      "num": 105,
+      "title": "Lão Lý đến rồi"
+    },
+    {
+      "num": 106,
+      "title": "Thập Quỷ Chi Sát"
+    },
+    {
+      "num": 107,
+      "title": "Linh Hồn Bảy Ngày"
+    },
+    {
+      "num": 108,
+      "title": "Quá Khứ Của Hai Người"
+    },
+    {
+      "num": 109,
+      "title": "Thủy Linh Dưới Đất"
+    },
+    {
+      "num": 110,
+      "title": "Chuyến đi ở khu phố phía Tây"
+    },
+    {
+      "num": 111,
+      "title": "Vùng đất nặng yêu khí"
+    },
+    {
+      "num": 112,
+      "title": "Sự độc ác của đại yêu"
+    },
+    {
+      "num": 113,
+      "title": "Hấp Thụ Yêu Khí"
+    },
+    {
+      "num": 114,
+      "title": "Hai lần thảo phạt"
+    },
+    {
+      "num": 115,
+      "title": "Rượu Vào Thì Người Nhát Cũng To Gan Hơn"
+    },
+    {
+      "num": 116,
+      "title": "Tà Ngọc Phá Pháp"
+    },
+    {
+      "num": 117,
+      "title": "Cửu Long Phong Quan"
+    },
+    {
+      "num": 118,
+      "title": "Cơ Thể Yếu Ớt"
+    },
+    {
+      "num": 119,
+      "title": "Trưởng Thôn Chết Rồi"
+    },
+    {
+      "num": 120,
+      "title": "Khu Mộ Sinh Tà"
+    },
+    {
+      "num": 121,
+      "title": "Ác linh"
+    },
+    {
+      "num": 122,
+      "title": "Thi thể kỳ quái"
+    },
+    {
+      "num": 123,
+      "title": "Vẫn còn sống ư?"
+    },
+    {
+      "num": 124,
+      "title": "Chuyện bí ẩn ở linh đường"
+    },
+    {
+      "num": 125,
+      "title": "Tráo Đổi"
+    },
+    {
+      "num": 126,
+      "title": "Người ngăn cản"
+    },
+    {
+      "num": 127,
+      "title": "Số mệnh bất công"
+    },
+    {
+      "num": 128,
+      "title": "Chuyện kỳ quái ở đường quốc lộ"
+    },
+    {
+      "num": 129,
+      "title": "Quái vật trong rừng hoang"
+    },
+    {
+      "num": 130,
+      "title": "Không thấy hai cô bé đâu nữa rồi"
+    },
+    {
+      "num": 131,
+      "title": "Nhịp tim gia tăng"
+    },
+    {
+      "num": 132,
+      "title": "Hành thi"
+    },
+    {
+      "num": 133,
+      "title": "Thứ không sạch sẽ"
+    },
+    {
+      "num": 134,
+      "title": "Tòa nhà của tòa soạn"
+    },
+    {
+      "num": 135,
+      "title": "Luôn luôn dừng lại ở tầng mười bốn"
+    },
+    {
+      "num": 136,
+      "title": "Xi măng"
+    },
+    {
+      "num": 137,
+      "title": "Đóng cửa gặp qu//ỷ"
+    },
+    {
+      "num": 138,
+      "title": "Người mất tích"
+    },
+    {
+      "num": 139,
+      "title": "Đóng cọc sống"
+    },
+    {
+      "num": 140,
+      "title": "Người lạ chớ vào, người sống đừng ra"
+    },
+    {
+      "num": 141,
+      "title": "Ba cỗ quan tài"
+    },
+    {
+      "num": 142,
+      "title": "Thị trấn Minh Đức"
+    },
+    {
+      "num": 143,
+      "title": "Kiếm Thiên Sư"
+    },
+    {
+      "num": 144,
+      "title": "Một quẻ định sinh tử"
+    },
+    {
+      "num": 145,
+      "title": "Không thể thiêu cháy"
+    },
+    {
+      "num": 146,
+      "title": "Người âm đặt quan tài"
+    },
+    {
+      "num": 147,
+      "title": "Khó thoát một kiếp"
+    },
+    {
+      "num": 148,
+      "title": "Sát khí lộ ra"
+    },
+    {
+      "num": 149,
+      "title": "Người thần bí"
+    },
+    {
+      "num": 150,
+      "title": "Hắc khí biến mất"
+    },
+    {
+      "num": 151,
+      "title": "Huyết giới"
+    },
+    {
+      "num": 152,
+      "title": "Thoát khỏi thị trấn Minh Đức"
+    },
+    {
+      "num": 153,
+      "title": "Rượu rắn"
+    },
+    {
+      "num": 154,
+      "title": "Lên núi bắt rắn"
+    },
+    {
+      "num": 155,
+      "title": "Rắn dưới bia mộ"
+    },
+    {
+      "num": 156,
+      "title": "Rắn Bất Tử"
+    },
+    {
+      "num": 157,
+      "title": "Phương pháp chuộc tội"
+    },
+    {
+      "num": 158,
+      "title": "Đối Mặt Với Sự Thật"
+    },
+    {
+      "num": 159,
+      "title": "Lệ Tuôn Như Mưa"
+    },
+    {
+      "num": 160,
+      "title": "Lời Hứa"
+    },
+    {
+      "num": 161,
+      "title": "Gia cầm bị hút máu"
+    },
+    {
+      "num": 162,
+      "title": "Phi đầu giáng"
+    },
+    {
+      "num": 163,
+      "title": "Kế bắt giữ"
+    },
+    {
+      "num": 164,
+      "title": "Tình Huống Khẩn Cấp"
+    },
+    {
+      "num": 165,
+      "title": "Hóa Huyết"
+    },
+    {
+      "num": 166,
+      "title": "Căn phòng của tên Giáng Đầu Sư"
+    },
+    {
+      "num": 167,
+      "title": "Sinh - Lão - Bệnh - Tử"
+    },
+    {
+      "num": 168,
+      "title": "Hương Dầu"
+    },
+    {
+      "num": 169,
+      "title": "Ông lão trên xe"
+    },
+    {
+      "num": 170,
+      "title": "Khoác áo tang?"
+    },
+    {
+      "num": 171,
+      "title": "Lang băm giang hồ"
+    },
+    {
+      "num": 172,
+      "title": "Vạch trần bộ mặt thật"
+    },
+    {
+      "num": 173,
+      "title": "Núi hoang Tương Tây"
+    },
+    {
+      "num": 174,
+      "title": "Căn nhà nhỏ trong núi"
+    },
+    {
+      "num": 175,
+      "title": "Chuông Gọi Hồn"
+    },
+    {
+      "num": 176,
+      "title": "Vô pháp vô thiên"
+    },
+    {
+      "num": 177,
+      "title": "Người không còn máu"
+    },
+    {
+      "num": 178,
+      "title": "Chiếc tủ áo cũ"
+    },
+    {
+      "num": 179,
+      "title": "Chuyện quái dị trong tủ áo"
+    },
+    {
+      "num": 180,
+      "title": "Của Hồi Môn"
+    },
+    {
+      "num": 181,
+      "title": "Đấu Pháp Với Lệ Sát"
+    },
+    {
+      "num": 182,
+      "title": "Phản Phệ Của Lôi Quyết"
+    },
+    {
+      "num": 183,
+      "title": "Xác trong quan tài"
+    },
+    {
+      "num": 184,
+      "title": "Thi độc"
+    },
+    {
+      "num": 185,
+      "title": "Cố Tiểu Trà"
+    },
+    {
+      "num": 186,
+      "title": "Ép Quan"
+    },
+    {
+      "num": 187,
+      "title": "Xin Lỗi"
+    },
+    {
+      "num": 188,
+      "title": "Thái Tuế"
+    },
+    {
+      "num": 189,
+      "title": "Âm Sát Thành Đàn"
+    },
+    {
+      "num": 190,
+      "title": "Ánh Nắng Chính Ngọ"
+    },
+    {
+      "num": 191,
+      "title": "Khiêng Quan Tài Âm Tìm Người Ch*t Thay"
+    },
+    {
+      "num": 192,
+      "title": "Không Làm Vụ Này"
+    },
+    {
+      "num": 193,
+      "title": "Thế thân chặn đường"
+    },
+    {
+      "num": 194,
+      "title": "Phan Chiêu hồn"
+    },
+    {
+      "num": 195,
+      "title": "Hoạt động trên phố"
+    },
+    {
+      "num": 196,
+      "title": "Nghiên mực đen"
+    },
+    {
+      "num": 197,
+      "title": "Thư Quỷ"
+    },
+    {
+      "num": 198,
+      "title": "Một Phen Kiến Thức"
+    },
+    {
+      "num": 199,
+      "title": "Mực Máu"
+    },
+    {
+      "num": 200,
+      "title": "Giải tỏa"
+    },
+    {
+      "num": 201,
+      "title": "Bà cụ Vương đã chết"
+    },
+    {
+      "num": 202,
+      "title": "Oán Hồn Chạm Đất"
+    },
+    {
+      "num": 203,
+      "title": "Người Nhặt Xác"
+    },
+    {
+      "num": 204,
+      "title": "Đoản kiếm"
+    },
+    {
+      "num": 205,
+      "title": "Hóa giải sát khí"
+    },
+    {
+      "num": 206,
+      "title": "Lạc trong rừng núi"
+    },
+    {
+      "num": 207,
+      "title": "Đại yêu núi mộ"
+    },
+    {
+      "num": 208,
+      "title": "Công việc vớt xác"
+    },
+    {
+      "num": 209,
+      "title": "Vùng nước Nam Giang"
+    },
+    {
+      "num": 210,
+      "title": "Đao hồn khó khống chế"
+    },
+    {
+      "num": 211,
+      "title": "Truy Hồn Đao"
+    },
+    {
+      "num": 212,
+      "title": "Đoản Kiếm Giết Người"
+    },
+    {
+      "num": 213,
+      "title": "Cổ Trấn"
+    },
+    {
+      "num": 214,
+      "title": "Tai ương từ trên trời giáng xuống"
+    },
+    {
+      "num": 215,
+      "title": "Sai lầm vô đạo đức"
+    },
+    {
+      "num": 216,
+      "title": "Nữ Hàng Đầu Sư"
+    },
+    {
+      "num": 217,
+      "title": "Hồn tướng quân"
+    },
+    {
+      "num": 218,
+      "title": "Chồn vàng chặn đường"
+    },
+    {
+      "num": 219,
+      "title": "Oan hồn giặc Nhật"
+    },
+    {
+      "num": 220,
+      "title": "Lam Dao mất tích"
+    },
+    {
+      "num": 221,
+      "title": "Giải trừ Ấn Truy Hồn Đao"
+    },
+    {
+      "num": 222,
+      "title": "Dĩ Vãng Như Gió"
+    },
+    {
+      "num": 223,
+      "title": "Lo Hậu Sự Trước"
+    },
+    {
+      "num": 224,
+      "title": "Bức Tượng Mèo Nhỏ"
+    },
+    {
+      "num": 225,
+      "title": "Mệnh lệnh của ông nội"
+    },
+    {
+      "num": 226,
+      "title": "Quỷ nước ở thôn Tây Bàn"
+    },
+    {
+      "num": 227,
+      "title": "Thần Đả Thiết Ngưu"
+    },
+    {
+      "num": 228,
+      "title": "Quỷ Dị Sơn Động"
+    },
+    {
+      "num": 229,
+      "title": "Yêu Quái Bắt Chước Giọng Nói"
+    },
+    {
+      "num": 230,
+      "title": "Hổ Sư Tác Pháp"
+    },
+    {
+      "num": 231,
+      "title": "Sơn Hổ"
+    },
+    {
+      "num": 232,
+      "title": "Tấn công tinh thần"
+    },
+    {
+      "num": 233,
+      "title": "Phong Ấn Cửa Hang"
+    },
+    {
+      "num": 234,
+      "title": "Ma ám trong tòa nhà văn phòng"
+    },
+    {
+      "num": 235,
+      "title": "Nữ Quỷ ở Căn Số 14"
+    },
+    {
+      "num": 236,
+      "title": "Oan Hồn Giữ Cửa Tiệm"
+    },
+    {
+      "num": 237,
+      "title": "Người Bảo Vệ Già"
+    },
+    {
+      "num": 238,
+      "title": "Hành Lang Quỷ Dị"
+    },
+    {
+      "num": 239,
+      "title": "Cuộc Gọi Lúc Nửa Đêm"
+    },
+    {
+      "num": 240,
+      "title": "Lâm Tử Kiện Gặp Chuyện"
+    },
+    {
+      "num": 241,
+      "title": "Kế Hoạch Bảo Vệ"
+    },
+    {
+      "num": 242,
+      "title": "Chuyện Kỳ Quái Ở Công Trường"
+    },
+    {
+      "num": 243,
+      "title": "Oan Hồn Bãi Tha Ma"
+    },
+    {
+      "num": 244,
+      "title": "Bị Bỏ Rơi"
+    },
+    {
+      "num": 245,
+      "title": "Chuộc Tội"
+    },
+    {
+      "num": 246,
+      "title": "Đảo Phản Thiên Cang"
+    },
+    {
+      "num": 247,
+      "title": "Tìm Kiếm Thi Thể"
+    },
+    {
+      "num": 248,
+      "title": "Cao Nhân Phá Giải"
+    },
+    {
+      "num": 249,
+      "title": "Thị trấn Thái Nguyên"
+    },
+    {
+      "num": 250,
+      "title": "Thi Biến Trong Bệnh Viện"
+    },
+    {
+      "num": 251,
+      "title": "Tai Biến"
+    },
+    {
+      "num": 252,
+      "title": "Lão Đạo"
+    },
+    {
+      "num": 253,
+      "title": "Đối Thủ Của Ông Nội"
+    },
+    {
+      "num": 254,
+      "title": "Kết Giới Bảy Ngày"
+    },
+    {
+      "num": 255,
+      "title": "Huyết Thân Trợ Yêu"
+    },
+    {
+      "num": 256,
+      "title": "Cầu Gãy Trong Sương Mù"
+    },
+    {
+      "num": 257,
+      "title": "Mũi Tên Đại Tướng Quân"
+    },
+    {
+      "num": 258,
+      "title": "Một Đòn Phá Sát"
+    },
+    {
+      "num": 259,
+      "title": "Phá Kết Giới"
+    },
+    {
+      "num": 260,
+      "title": "Cái Chết Kỳ Dị"
+    },
+    {
+      "num": 261,
+      "title": "Lão Trương Gặp Tà"
+    },
+    {
+      "num": 262,
+      "title": "Hóa Thành Lươn Vàng?"
+    },
+    {
+      "num": 263,
+      "title": "Ông Nội Đến Rồi"
+    },
+    {
+      "num": 264,
+      "title": "Thủy Hầu Tử Nhập Thể"
+    },
+    {
+      "num": 265,
+      "title": "Phán Đoán Của Ông Nội"
+    },
+    {
+      "num": 266,
+      "title": "Dương hỏa trên vai"
+    },
+    {
+      "num": 267,
+      "title": "Nắn xương"
+    },
+    {
+      "num": 268,
+      "title": "Kinh nghiệm của thế hệ trước"
+    },
+    {
+      "num": 269,
+      "title": "Đường chết trên ấn đường"
+    },
+    {
+      "num": 270,
+      "title": "Bố cục phong thủy của biệt thự"
+    },
+    {
+      "num": 271,
+      "title": "Dấu máu loang lổ"
+    },
+    {
+      "num": 272,
+      "title": "Bắt kẻ thế mạng"
+    },
+    {
+      "num": 273,
+      "title": "Âm khí trong bãi đỗ xe"
+    },
+    {
+      "num": 274,
+      "title": "Nơi trấn giữ bốn phương"
+    },
+    {
+      "num": 275,
+      "title": "Một phen hú vía"
+    },
+    {
+      "num": 276,
+      "title": "Con dê chết"
+    },
+    {
+      "num": 277,
+      "title": "Đệ tử Cửu Quan"
+    },
+    {
+      "num": 278,
+      "title": "Tam Đạo Trưởng"
+    },
+    {
+      "num": 279,
+      "title": "Đại hội Cửu Quan Sơn"
+    },
+    {
+      "num": 280,
+      "title": "Lên đường"
+    },
+    {
+      "num": 281,
+      "title": "Âm Dương Thập Bát Lộ"
+    },
+    {
+      "num": 282,
+      "title": "Trong sương mù tìm đường lên núi"
+    },
+    {
+      "num": 283,
+      "title": "Người phụ nữ bị nhập xác"
+    },
+    {
+      "num": 284,
+      "title": "Linh hồn xuất khiếu"
+    },
+    {
+      "num": 285,
+      "title": "Người tầm thường"
+    },
+    {
+      "num": 286,
+      "title": "Đao kiếm sầu"
+    },
+    {
+      "num": 287,
+      "title": "Bạn cùng phòng"
+    },
+    {
+      "num": 288,
+      "title": "Vật âm của Cửu Quan Sơn"
+    },
+    {
+      "num": 289,
+      "title": "Tìm âm"
+    },
+    {
+      "num": 290,
+      "title": "Con trai hay con gái?"
+    },
+    {
+      "num": 291,
+      "title": "Trạch chết trong núi"
+    },
+    {
+      "num": 292,
+      "title": "Người giấy âm sát"
+    },
+    {
+      "num": 293,
+      "title": "Mong con thành rồng"
+    },
+    {
+      "num": 294,
+      "title": "Sự lựa chọn của người cha"
+    },
+    {
+      "num": 295,
+      "title": "Thất vọng"
+    },
+    {
+      "num": 296,
+      "title": "Nhất định phải ra tay"
+    },
+    {
+      "num": 297,
+      "title": "Tự chuốc nhục vào thân"
+    },
+    {
+      "num": 298,
+      "title": "Mọi người đều biến mất rồi?"
+    },
+    {
+      "num": 299,
+      "title": "Mọi người biến mất"
+    },
+    {
+      "num": 300,
+      "title": "Núi Vạn Quỷ"
+    },
+    {
+      "num": 301,
+      "title": "Cô gái không mặt"
+    },
+    {
+      "num": 302,
+      "title": "Đừng trả lời"
+    },
+    {
+      "num": 303,
+      "title": "Mê hoặc và ảo giác"
+    },
+    {
+      "num": 304,
+      "title": "Phong ấn hai mươi năm"
+    },
+    {
+      "num": 305,
+      "title": "Lựa chọn của cô ấy"
+    },
+    {
+      "num": 306,
+      "title": "Ác quỷ ngụy trang"
+    },
+    {
+      "num": 307,
+      "title": "Bên bờ tuyệt vọng"
+    },
+    {
+      "num": 308,
+      "title": "Đại chiến ác quỷ"
+    },
+    {
+      "num": 309,
+      "title": "Ngôi chùa trong núi"
+    },
+    {
+      "num": 310,
+      "title": "Ý nghĩa của Kim Phật"
+    },
+    {
+      "num": 311,
+      "title": "Hiểu Lâm giả"
+    },
+    {
+      "num": 312,
+      "title": "Nộ Ý"
+    },
+    {
+      "num": 313,
+      "title": "Món nợ ân tình"
+    },
+    {
+      "num": 314,
+      "title": "Tượng Phật cổ"
+    },
+    {
+      "num": 315,
+      "title": "Ma tượng?"
+    },
+    {
+      "num": 316,
+      "title": "Bí ẩn những vết thương"
+    },
+    {
+      "num": 317,
+      "title": "Người đang hoang mang"
+    },
+    {
+      "num": 318,
+      "title": "Tất cả chỉ là giả tượng"
+    },
+    {
+      "num": 319,
+      "title": "Mất kiểm soát"
+    },
+    {
+      "num": 320,
+      "title": "Tế lễ trong thôn cổ"
+    },
+    {
+      "num": 321,
+      "title": "Bí ẩn cái chết"
+    },
+    {
+      "num": 322,
+      "title": "Lời nguyền của Ma Tượng"
+    },
+    {
+      "num": 323,
+      "title": "Thành phố Lâm Hải"
+    },
+    {
+      "num": 324,
+      "title": "Duyên phận kỳ diệu"
+    },
+    {
+      "num": 325,
+      "title": "Vị khách cần được chăm sóc"
+    },
+    {
+      "num": 326,
+      "title": "Cô gái trưởng thành"
+    },
+    {
+      "num": 327,
+      "title": "Ma tượng trong bảo tàng cổ vật"
+    },
+    {
+      "num": 328,
+      "title": "Tai họa giáng xuống"
+    },
+    {
+      "num": 329,
+      "title": "Mưa đen"
+    },
+    {
+      "num": 330,
+      "title": "Đối mặt với tai họa"
+    },
+    {
+      "num": 331,
+      "title": "Điềm báo của bầy quạ"
+    },
+    {
+      "num": 332,
+      "title": "Trốn khỏi lời nguyền"
+    },
+    {
+      "num": 333,
+      "title": "Phong tỏa thành phố"
+    },
+    {
+      "num": 334,
+      "title": "Nỗi sợ lan rộng"
+    },
+    {
+      "num": 335,
+      "title": "Cố gắng chống đỡ"
+    },
+    {
+      "num": 336,
+      "title": "Kinh Thánh"
+    },
+    {
+      "num": 337,
+      "title": "Thư viện"
+    },
+    {
+      "num": 338,
+      "title": "Lên đường đi phong ấn"
+    },
+    {
+      "num": 339,
+      "title": "Ngăn cản"
+    },
+    {
+      "num": 340,
+      "title": "Phá hủy ma tượng"
+    },
+    {
+      "num": 341,
+      "title": "Thường đi bên sông, sớm muộn cũng ướt giày"
+    },
+    {
+      "num": 342,
+      "title": "Kéo người chết thay"
+    },
+    {
+      "num": 343,
+      "title": "Châm Diệt Quỷ Cửu Lôi"
+    },
+    {
+      "num": 344,
+      "title": "Được mời"
+    },
+    {
+      "num": 345,
+      "title": "Đạo sĩ giả mạo"
+    },
+    {
+      "num": 346,
+      "title": "Vùng đất thi khí nặng"
+    },
+    {
+      "num": 347,
+      "title": "Thứ quỷ quái"
+    },
+    {
+      "num": 348,
+      "title": "Mẫu sát"
+    },
+    {
+      "num": 349,
+      "title": "Có liên quan đến số mệnh"
+    },
+    {
+      "num": 350,
+      "title": "Điểu yêu"
+    },
+    {
+      "num": 351,
+      "title": "Động đất"
+    },
+    {
+      "num": 352,
+      "title": "Hố sụt khổng lồ"
+    },
+    {
+      "num": 353,
+      "title": "Đứa trẻ mất tích"
+    },
+    {
+      "num": 354,
+      "title": "Thứ gì đó đang thu hút trẻ em"
+    },
+    {
+      "num": 355,
+      "title": "Đôi mắt màu máu"
+    },
+    {
+      "num": 356,
+      "title": "Tiếng hát dưới lòng đất"
+    },
+    {
+      "num": 357,
+      "title": "Nuốt chửng mạng người"
+    },
+    {
+      "num": 358,
+      "title": "Trở về rồi sao?"
+    },
+    {
+      "num": 359,
+      "title": "Hiện tượng kỳ lạ"
+    },
+    {
+      "num": 360,
+      "title": "Đêm trăng tròn"
+    },
+    {
+      "num": 361,
+      "title": "Tù nô dưới lòng đất"
+    },
+    {
+      "num": 362,
+      "title": "Quá trình dị biến"
+    },
+    {
+      "num": 363,
+      "title": "Địa Sát"
+    },
+    {
+      "num": 364,
+      "title": "Đồng hóa dị biến"
+    },
+    {
+      "num": 365,
+      "title": "Vân Dương Quán"
+    },
+    {
+      "num": 366,
+      "title": "Cách làm của Thanh Vân"
+    },
+    {
+      "num": 367,
+      "title": "Tai họa của Ngưu Tử"
+    },
+    {
+      "num": 368,
+      "title": "Bận rộn cả buổi chiều"
+    },
+    {
+      "num": 369,
+      "title": "Dư Hi"
+    },
+    {
+      "num": 370,
+      "title": "Lý Bội Bội giận rồi"
+    },
+    {
+      "num": 371,
+      "title": "Nói về tướng số"
+    },
+    {
+      "num": 372,
+      "title": "Sự chênh lệch cao thấp"
+    },
+    {
+      "num": 373,
+      "title": "Thái Dương thổ châu"
+    },
+    {
+      "num": 374,
+      "title": "Con phố mất tích"
+    },
+    {
+      "num": 375,
+      "title": "Tuần tra"
+    },
+    {
+      "num": 376,
+      "title": "Độc tố nhện"
+    },
+    {
+      "num": 377,
+      "title": "Ngôi nhà ven sông"
+    },
+    {
+      "num": 378,
+      "title": "Ảo ảnh khi gặp mặt"
+    },
+    {
+      "num": 379,
+      "title": "Thuật che mắt"
+    },
+    {
+      "num": 380,
+      "title": "Cảnh giới vô ngã"
+    },
+    {
+      "num": 381,
+      "title": "Lên đường"
+    },
+    {
+      "num": 382,
+      "title": "Tháp Hắc Phong"
+    },
+    {
+      "num": 383,
+      "title": "Phòng đăng ký"
+    },
+    {
+      "num": 384,
+      "title": "Khiêu khích"
+    },
+    {
+      "num": 385,
+      "title": "Phong thủy cục"
+    },
+    {
+      "num": 386,
+      "title": "Phụng Thiên"
+    },
+    {
+      "num": 387,
+      "title": "Thực hiện nhiệm vụ"
+    },
+    {
+      "num": 388,
+      "title": "Thứ bí ẩn"
+    },
+    {
+      "num": 389,
+      "title": "Nội bộ Tháp Hắc Phong"
+    },
+    {
+      "num": 390,
+      "title": "Ngầm giở trò"
+    },
+    {
+      "num": 391,
+      "title": "Đan dược Hồi Khí"
+    },
+    {
+      "num": 392,
+      "title": "Hoạt sát ở vùng ngoại ô"
+    },
+    {
+      "num": 393,
+      "title": "Bỏ chạy"
+    },
+    {
+      "num": 394,
+      "title": "Ba thi thể"
+    },
+    {
+      "num": 395,
+      "title": "Suy tính của lão hồ ly"
+    },
+    {
+      "num": 396,
+      "title": "Nhiệm vụ đơn giản"
+    },
+    {
+      "num": 397,
+      "title": "Cuộc đời trắc trở"
+    },
+    {
+      "num": 398,
+      "title": "Ngăn cản"
+    },
+    {
+      "num": 399,
+      "title": "Sự quan tâm cuối cùng"
+    },
+    {
+      "num": 400,
+      "title": "Tâm ma Âm Dương"
+    },
+    {
+      "num": 401,
+      "title": "Ngũ hành biến đổi"
+    },
+    {
+      "num": 402,
+      "title": "Mua tin tức"
+    },
+    {
+      "num": 403,
+      "title": "Lam Phù dẫn lối"
+    },
+    {
+      "num": 404,
+      "title": "Hiệu ứng cá chép"
+    },
+    {
+      "num": 405,
+      "title": "Ốc đảo dưới lòng đất"
+    },
+    {
+      "num": 406,
+      "title": "Hoa tiên tử"
+    },
+    {
+      "num": 407,
+      "title": "Không có ý giết"
+    },
+    {
+      "num": 408,
+      "title": "Thả đại yêu"
+    },
+    {
+      "num": 409,
+      "title": "Báo ân"
+    },
+    {
+      "num": 410,
+      "title": "Chống Lại Cái Chết"
+    },
+    {
+      "num": 411,
+      "title": "Âm Dương Bộc Phá"
+    },
+    {
+      "num": 412,
+      "title": "Bình An Trở Về"
+    },
+    {
+      "num": 413,
+      "title": "Không Thể Ỷ Mạnh Hiếp Người"
+    },
+    {
+      "num": 414,
+      "title": "Nhà Giam Khu Đông"
+    },
+    {
+      "num": 415,
+      "title": "Thiếu chủ của Tháp Hắc Phong"
+    },
+    {
+      "num": 416,
+      "title": "Hận ý"
+    },
+    {
+      "num": 417,
+      "title": "Tuyết Tháng Mười"
+    },
+    {
+      "num": 418,
+      "title": "Tầm quan trọng của thân phận"
+    },
+    {
+      "num": 419,
+      "title": "Tam tướng lục khổng"
+    },
+    {
+      "num": 420,
+      "title": "Trận chiến của ba người"
+    },
+    {
+      "num": 421,
+      "title": "Lôi Ấn"
+    },
+    {
+      "num": 422,
+      "title": "Điện Quỷ Thần"
+    },
+    {
+      "num": 423,
+      "title": "Ân oán giữa hai bên"
+    },
+    {
+      "num": 424,
+      "title": "Người thừa kế của Quỷ Thần"
+    },
+    {
+      "num": 425,
+      "title": "Sa sút như chó"
+    },
+    {
+      "num": 426,
+      "title": "Giác ngộ của người kế thừa"
+    },
+    {
+      "num": 427,
+      "title": "Biến đổi sau ba năm"
+    },
+    {
+      "num": 428,
+      "title": "Quỷ Thần Tà Ngọc"
+    },
+    {
+      "num": 429,
+      "title": "Lễ cắt băng hả giận"
+    },
+    {
+      "num": 430,
+      "title": "Khoảng cách thân phận"
+    },
+    {
+      "num": 431,
+      "title": "Cô em gái yêu quái"
+    },
+    {
+      "num": 432,
+      "title": "Manh mối của Hội trưởng Long"
+    },
+    {
+      "num": 433,
+      "title": "Hoang Sơn – Thôn Lâm Trung"
+    },
+    {
+      "num": 434,
+      "title": "Khu rừng ác mộng"
+    },
+    {
+      "num": 435,
+      "title": "Những tín đồ tàn ác"
+    },
+    {
+      "num": 436,
+      "title": "Lành ít dữ nhiều"
+    },
+    {
+      "num": 437,
+      "title": "Nhiễm độc từ cá"
+    },
+    {
+      "num": 438,
+      "title": "Kẻ biến dị"
+    },
+    {
+      "num": 439,
+      "title": "Nửa người nửa quỷ"
+    },
+    {
+      "num": 440,
+      "title": "Nhà thờ Ánh Đỏ"
+    },
+    {
+      "num": 441,
+      "title": "Cái chết của tiền bối Cảnh Điền"
+    },
+    {
+      "num": 442,
+      "title": "Tìm đường trong núi hoang"
+    },
+    {
+      "num": 443,
+      "title": "Phía Sau Tháp Hắc Phong"
+    },
+    {
+      "num": 444,
+      "title": "Thực lực che giấu"
+    },
+    {
+      "num": 445,
+      "title": "Nói ra chân tướng?"
+    },
+    {
+      "num": 446,
+      "title": "Tránh né tai mắt"
+    },
+    {
+      "num": 447,
+      "title": "Người đàn ông bất thường"
+    },
+    {
+      "num": 448,
+      "title": "Cổ châm khống chế"
+    },
+    {
+      "num": 449,
+      "title": "Nắm bắt thời cơ"
+    },
+    {
+      "num": 450,
+      "title": "Đốm đen"
+    },
+    {
+      "num": 451,
+      "title": "Thi thể trong sân"
+    },
+    {
+      "num": 452,
+      "title": "Sát khí lan tràn"
+    },
+    {
+      "num": 453,
+      "title": "Cảnh Tiểu Tịch bị bắt"
+    },
+    {
+      "num": 454,
+      "title": "Kẻ nắm quyền thực sự"
+    },
+    {
+      "num": 455,
+      "title": "Chuyện quái dị ở chợ đen"
+    },
+    {
+      "num": 456,
+      "title": "Ngõ tối u ám"
+    },
+    {
+      "num": 457,
+      "title": "Hoạt sát cường giả"
+    },
+    {
+      "num": 458,
+      "title": "Tổ chức Quỷ Thần"
+    },
+    {
+      "num": 459,
+      "title": "Thiên tượng thay đổi"
+    },
+    {
+      "num": 460,
+      "title": "Trước cổng trường"
+    },
+    {
+      "num": 461,
+      "title": "Kẻ biết thời thế"
+    },
+    {
+      "num": 462,
+      "title": "Công việc dưới lòng đất"
+    },
+    {
+      "num": 463,
+      "title": "Một gương mặt khác"
+    },
+    {
+      "num": 464,
+      "title": "Thay đầu đổi mặt"
+    },
+    {
+      "num": 465,
+      "title": "Nhanh chóng quen biết"
+    },
+    {
+      "num": 466,
+      "title": "Cậu hai tàn bạo"
+    },
+    {
+      "num": 467,
+      "title": "Người quay lại"
+    },
+    {
+      "num": 468,
+      "title": "Phúc đẹp từ trên trời rơi xuống?"
+    },
+    {
+      "num": 469,
+      "title": "Độ tin tưởng"
+    },
+    {
+      "num": 470,
+      "title": "Nguyên nhân thực sự của bệnh"
+    },
+    {
+      "num": 471,
+      "title": "Gặp lại kẻ thù"
+    },
+    {
+      "num": 472,
+      "title": "Gia yến và trò náo loạn"
+    },
+    {
+      "num": 473,
+      "title": "Tượng Phật đá vỡ nát"
+    },
+    {
+      "num": 474,
+      "title": "Ác quỷ nhập xác"
+    },
+    {
+      "num": 475,
+      "title": "Bộc lộ bản tính"
+    },
+    {
+      "num": 476,
+      "title": "Con gái của Thịnh Cường"
+    },
+    {
+      "num": 477,
+      "title": "Người mẹ không nuôi dưỡng"
+    },
+    {
+      "num": 478,
+      "title": "Thành lập tổ chức phong thủy"
+    },
+    {
+      "num": 479,
+      "title": "Nhường nhịn lẫn nhau"
+    },
+    {
+      "num": 480,
+      "title": "Canh Xà Môn"
+    },
+    {
+      "num": 481,
+      "title": "Đến cửa bái phỏng"
+    },
+    {
+      "num": 482,
+      "title": "Manh Mối Nhà Họ Khang"
+    },
+    {
+      "num": 483,
+      "title": "Mạng nhện"
+    },
+    {
+      "num": 484,
+      "title": "Học viện Nữ sinh Chí Cao"
+    },
+    {
+      "num": 485,
+      "title": "Điểm khả nghi"
+    },
+    {
+      "num": 486,
+      "title": "Mười ba thời thần"
+    },
+    {
+      "num": 487,
+      "title": "Thánh lễ"
+    },
+    {
+      "num": 488,
+      "title": "Đội đưa tang"
+    },
+    {
+      "num": 489,
+      "title": "Tìm ra sơ hở"
+    },
+    {
+      "num": 490,
+      "title": "Ông lão bị giam cầm"
+    },
+    {
+      "num": 491,
+      "title": "Cường giả bị phong ấn"
+    },
+    {
+      "num": 492,
+      "title": "Ân oán của hai lão tiền bối"
+    },
+    {
+      "num": 493,
+      "title": "Con đường sau này (HẾT)"
+    }
+  ],
+  "slug": "nguoi_mai_tang",
+  "title": "Người Mai Táng",
+  "author": "Quỷ Môn Quan",
+  "coverColor": "#4a4a5e",
+  "synopsis": "Ngô Tử Phàm lớn lên bên ông nội Ngô Khánh Phong, thầy chấp sự nổi tiếng ở quê với tuyệt kỹ rải tiền giấy như bướm múa hoa rơi trên đường đưa tang. Nghề này có ba điều cấm kỵ không được phạm, vì những người chết mang oán khí sâu nặng rất dễ tạo thành ác quan tài nguy hiểm cho người chấp sự. Năm mười tuổi, khi trưởng làng đến nhờ ông giúp đưa tang cho một người cha bị con trai bất hiếu bỏ mặc lúc sinh thời, ông nội đã phá lệ một lần. Từ đám tang tưởng như bình thường ấy, hàng loạt chuyện linh dị kỳ quái bắt đầu ập đến, mở ra con đường mai táng đầy huyền bí và hiểm nguy của Ngô Tử Phàm."
+}

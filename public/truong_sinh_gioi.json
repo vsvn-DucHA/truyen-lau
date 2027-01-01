@@ -1,0 +1,2810 @@
+{
+  "totalChapters": 700,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Võ phá hư không"
+    },
+    {
+      "num": 2,
+      "title": "Cổ bi thiên đồ"
+    },
+    {
+      "num": 3,
+      "title": "Bát Tí Ác Long"
+    },
+    {
+      "num": 4,
+      "title": "Đảo man hoang"
+    },
+    {
+      "num": 5,
+      "title": "Trứng rồng vỏ ngọc"
+    },
+    {
+      "num": 6,
+      "title": "Man thú phát cuồng"
+    },
+    {
+      "num": 7,
+      "title": "Thiên mã đạp trăng đến"
+    },
+    {
+      "num": 8,
+      "title": "Truyền nhân bất tử"
+    },
+    {
+      "num": 9,
+      "title": "Tiến vào rừng già nguyên thủy"
+    },
+    {
+      "num": 10,
+      "title": "Sát phạt quyết đoán"
+    },
+    {
+      "num": 11,
+      "title": "Thiên nữ tái hiện"
+    },
+    {
+      "num": 12,
+      "title": "Cổ Bá Vương Long"
+    },
+    {
+      "num": 13,
+      "title": "Thiên mã cứu mạng"
+    },
+    {
+      "num": 14,
+      "title": "Vượn khổng lồ thần dị"
+    },
+    {
+      "num": 15,
+      "title": "Người và thú giao chiến"
+    },
+    {
+      "num": 16,
+      "title": "Tiếng gầm của thú"
+    },
+    {
+      "num": 17,
+      "title": "Huyệt đạo thần hóa"
+    },
+    {
+      "num": 18,
+      "title": "Ra tay vô tình"
+    },
+    {
+      "num": 19,
+      "title": "Lòng lạnh máu lạnh"
+    },
+    {
+      "num": 20,
+      "title": "Âm khí tràn ngập"
+    },
+    {
+      "num": 21,
+      "title": "Khô lâu có linh trí"
+    },
+    {
+      "num": 22,
+      "title": "Vật chết"
+    },
+    {
+      "num": 23,
+      "title": "Ba vua điện âm"
+    },
+    {
+      "num": 24,
+      "title": "Sạch sẽ gọn gàng"
+    },
+    {
+      "num": 25,
+      "title": "Từng đóa hoa máu"
+    },
+    {
+      "num": 26,
+      "title": "Vương giả bất tử"
+    },
+    {
+      "num": 27,
+      "title": "Giết chóc trong đêm trăng"
+    },
+    {
+      "num": 28,
+      "title": "Lòng cứng như sắt"
+    },
+    {
+      "num": 29,
+      "title": "Chuyện xưa về thần linh"
+    },
+    {
+      "num": 30,
+      "title": "Truyền thuyết về rồng"
+    },
+    {
+      "num": 31,
+      "title": "Dực long VS bán thần"
+    },
+    {
+      "num": 32,
+      "title": "Trường Sinh Giới hiện thực"
+    },
+    {
+      "num": 33,
+      "title": "Thất Thái Thánh Thụ"
+    },
+    {
+      "num": 34,
+      "title": "Thần dị"
+    },
+    {
+      "num": 35,
+      "title": "Năm đại cảnh giới"
+    },
+    {
+      "num": 36,
+      "title": "Cửu Trọng Thiên"
+    },
+    {
+      "num": 37,
+      "title": "Trứng bích ngọc"
+    },
+    {
+      "num": 38,
+      "title": "Công của Xà Tượng"
+    },
+    {
+      "num": 39,
+      "title": "Tu vi tinh tiến"
+    },
+    {
+      "num": 40,
+      "title": "Không cần nhịn nữa"
+    },
+    {
+      "num": 41,
+      "title": "Lấy bạo trị bạo"
+    },
+    {
+      "num": 42,
+      "title": "Rút lui"
+    },
+    {
+      "num": 43,
+      "title": "Người cây"
+    },
+    {
+      "num": 44,
+      "title": "Tiểu thú thần bí"
+    },
+    {
+      "num": 45,
+      "title": "Không thể tin nổi"
+    },
+    {
+      "num": 46,
+      "title": "Chủ nhân của Thánh Thụ"
+    },
+    {
+      "num": 47,
+      "title": "Gặp thú không ra gì"
+    },
+    {
+      "num": 48,
+      "title": "Cam lộ sinh mệnh"
+    },
+    {
+      "num": 49,
+      "title": "Phóng hỏa đốt cốc"
+    },
+    {
+      "num": 50,
+      "title": "Thần quang phong đảo"
+    },
+    {
+      "num": 51,
+      "title": "Cuộc xáo trộn lớn"
+    },
+    {
+      "num": 52,
+      "title": "Kết thúc bế quan"
+    },
+    {
+      "num": 53,
+      "title": "Ác chiến"
+    },
+    {
+      "num": 54,
+      "title": "Giẫm đạp chú sư"
+    },
+    {
+      "num": 55,
+      "title": "Âm thầm kết giao"
+    },
+    {
+      "num": 56,
+      "title": "Tiến vào ngũ trọng thiên"
+    },
+    {
+      "num": 57,
+      "title": "Liên minh báo thù"
+    },
+    {
+      "num": 58,
+      "title": "Một mình thách đấu liên minh"
+    },
+    {
+      "num": 59,
+      "title": "Người cuối cùng"
+    },
+    {
+      "num": 60,
+      "title": "Áp đảo tuyệt đối"
+    },
+    {
+      "num": 61,
+      "title": "Thánh Thụ nhập thể"
+    },
+    {
+      "num": 62,
+      "title": "Biển xương thần bi"
+    },
+    {
+      "num": 63,
+      "title": "Linh sĩ không gian"
+    },
+    {
+      "num": 64,
+      "title": "Bắc Đẩu phong thần"
+    },
+    {
+      "num": 65,
+      "title": "Chủ động"
+    },
+    {
+      "num": 66,
+      "title": "Không thể ngăn cản"
+    },
+    {
+      "num": 67,
+      "title": "Vưu vật"
+    },
+    {
+      "num": 68,
+      "title": "Đi về phía đông"
+    },
+    {
+      "num": 69,
+      "title": "Đến gần quê nhà của Kha Kha"
+    },
+    {
+      "num": 70,
+      "title": "Thông Thiên Thần Mộc"
+    },
+    {
+      "num": 71,
+      "title": "Ổ hung thú"
+    },
+    {
+      "num": 72,
+      "title": "Thánh Sơn"
+    },
+    {
+      "num": 73,
+      "title": "Chớp mắt rơi xuống địa ngục"
+    },
+    {
+      "num": 74,
+      "title": "Trứng rồng vương hệ"
+    },
+    {
+      "num": 75,
+      "title": "Vào núi tuyết"
+    },
+    {
+      "num": 76,
+      "title": "Sóng gió"
+    },
+    {
+      "num": 77,
+      "title": "Cảm ngộ"
+    },
+    {
+      "num": 78,
+      "title": "Căng như dây đàn"
+    },
+    {
+      "num": 79,
+      "title": "Trận chiến dữ dội khiến người ta run sợ"
+    },
+    {
+      "num": 80,
+      "title": "So tài ở lục trọng thiên"
+    },
+    {
+      "num": 81,
+      "title": "Tài hoa tuyệt thế"
+    },
+    {
+      "num": 82,
+      "title": "Quan tài băng trên núi tuyết"
+    },
+    {
+      "num": 83,
+      "title": "Gặp gỡ"
+    },
+    {
+      "num": 84,
+      "title": "Muốn kết minh"
+    },
+    {
+      "num": 85,
+      "title": "Đêm đẫm máu"
+    },
+    {
+      "num": 86,
+      "title": "Biến động dữ dội, trời đất nhuốm máu bay"
+    },
+    {
+      "num": 87,
+      "title": "Biến động dữ dội, long tộc khôi phục đại thần thông!"
+    },
+    {
+      "num": 88,
+      "title": "Tử Thành khủng khiếp"
+    },
+    {
+      "num": 89,
+      "title": "Lại thấy thần bi"
+    },
+    {
+      "num": 90,
+      "title": "Vĩnh trấn!"
+    },
+    {
+      "num": 91,
+      "title": "Ấn, kích, luân, quái, long"
+    },
+    {
+      "num": 92,
+      "title": "Thật sự có quỷ"
+    },
+    {
+      "num": 93,
+      "title": "Vải bọc xác"
+    },
+    {
+      "num": 94,
+      "title": "Thần quang linh hồn"
+    },
+    {
+      "num": 95,
+      "title": "Tuyệt cảnh"
+    },
+    {
+      "num": 96,
+      "title": "Tử long vương"
+    },
+    {
+      "num": 97,
+      "title": ""
+    },
+    {
+      "num": 98,
+      "title": ""
+    },
+    {
+      "num": 99,
+      "title": ""
+    },
+    {
+      "num": 100,
+      "title": ""
+    },
+    {
+      "num": 101,
+      "title": ""
+    },
+    {
+      "num": 102,
+      "title": ""
+    },
+    {
+      "num": 103,
+      "title": ""
+    },
+    {
+      "num": 104,
+      "title": ""
+    },
+    {
+      "num": 105,
+      "title": ""
+    },
+    {
+      "num": 106,
+      "title": ""
+    },
+    {
+      "num": 107,
+      "title": ""
+    },
+    {
+      "num": 108,
+      "title": ""
+    },
+    {
+      "num": 109,
+      "title": ""
+    },
+    {
+      "num": 110,
+      "title": ""
+    },
+    {
+      "num": 111,
+      "title": ""
+    },
+    {
+      "num": 112,
+      "title": ""
+    },
+    {
+      "num": 113,
+      "title": ""
+    },
+    {
+      "num": 114,
+      "title": ""
+    },
+    {
+      "num": 115,
+      "title": ""
+    },
+    {
+      "num": 116,
+      "title": ""
+    },
+    {
+      "num": 117,
+      "title": ""
+    },
+    {
+      "num": 118,
+      "title": ""
+    },
+    {
+      "num": 119,
+      "title": ""
+    },
+    {
+      "num": 120,
+      "title": ""
+    },
+    {
+      "num": 121,
+      "title": ""
+    },
+    {
+      "num": 122,
+      "title": ""
+    },
+    {
+      "num": 123,
+      "title": ""
+    },
+    {
+      "num": 124,
+      "title": ""
+    },
+    {
+      "num": 125,
+      "title": ""
+    },
+    {
+      "num": 126,
+      "title": ""
+    },
+    {
+      "num": 127,
+      "title": ""
+    },
+    {
+      "num": 128,
+      "title": ""
+    },
+    {
+      "num": 129,
+      "title": ""
+    },
+    {
+      "num": 130,
+      "title": ""
+    },
+    {
+      "num": 131,
+      "title": ""
+    },
+    {
+      "num": 132,
+      "title": ""
+    },
+    {
+      "num": 133,
+      "title": ""
+    },
+    {
+      "num": 134,
+      "title": ""
+    },
+    {
+      "num": 135,
+      "title": ""
+    },
+    {
+      "num": 136,
+      "title": ""
+    },
+    {
+      "num": 137,
+      "title": ""
+    },
+    {
+      "num": 138,
+      "title": ""
+    },
+    {
+      "num": 139,
+      "title": ""
+    },
+    {
+      "num": 140,
+      "title": ""
+    },
+    {
+      "num": 141,
+      "title": ""
+    },
+    {
+      "num": 142,
+      "title": ""
+    },
+    {
+      "num": 143,
+      "title": ""
+    },
+    {
+      "num": 144,
+      "title": ""
+    },
+    {
+      "num": 145,
+      "title": ""
+    },
+    {
+      "num": 146,
+      "title": ""
+    },
+    {
+      "num": 147,
+      "title": ""
+    },
+    {
+      "num": 148,
+      "title": ""
+    },
+    {
+      "num": 149,
+      "title": ""
+    },
+    {
+      "num": 150,
+      "title": ""
+    },
+    {
+      "num": 151,
+      "title": ""
+    },
+    {
+      "num": 152,
+      "title": ""
+    },
+    {
+      "num": 153,
+      "title": ""
+    },
+    {
+      "num": 154,
+      "title": ""
+    },
+    {
+      "num": 155,
+      "title": ""
+    },
+    {
+      "num": 156,
+      "title": ""
+    },
+    {
+      "num": 157,
+      "title": ""
+    },
+    {
+      "num": 158,
+      "title": ""
+    },
+    {
+      "num": 159,
+      "title": ""
+    },
+    {
+      "num": 160,
+      "title": ""
+    },
+    {
+      "num": 161,
+      "title": ""
+    },
+    {
+      "num": 162,
+      "title": ""
+    },
+    {
+      "num": 163,
+      "title": ""
+    },
+    {
+      "num": 164,
+      "title": ""
+    },
+    {
+      "num": 165,
+      "title": ""
+    },
+    {
+      "num": 166,
+      "title": ""
+    },
+    {
+      "num": 167,
+      "title": ""
+    },
+    {
+      "num": 168,
+      "title": ""
+    },
+    {
+      "num": 169,
+      "title": ""
+    },
+    {
+      "num": 170,
+      "title": ""
+    },
+    {
+      "num": 171,
+      "title": ""
+    },
+    {
+      "num": 172,
+      "title": ""
+    },
+    {
+      "num": 173,
+      "title": ""
+    },
+    {
+      "num": 174,
+      "title": ""
+    },
+    {
+      "num": 175,
+      "title": ""
+    },
+    {
+      "num": 176,
+      "title": ""
+    },
+    {
+      "num": 177,
+      "title": ""
+    },
+    {
+      "num": 178,
+      "title": ""
+    },
+    {
+      "num": 179,
+      "title": ""
+    },
+    {
+      "num": 180,
+      "title": ""
+    },
+    {
+      "num": 181,
+      "title": ""
+    },
+    {
+      "num": 182,
+      "title": ""
+    },
+    {
+      "num": 183,
+      "title": ""
+    },
+    {
+      "num": 184,
+      "title": ""
+    },
+    {
+      "num": 185,
+      "title": ""
+    },
+    {
+      "num": 186,
+      "title": ""
+    },
+    {
+      "num": 187,
+      "title": ""
+    },
+    {
+      "num": 188,
+      "title": ""
+    },
+    {
+      "num": 189,
+      "title": ""
+    },
+    {
+      "num": 190,
+      "title": ""
+    },
+    {
+      "num": 191,
+      "title": ""
+    },
+    {
+      "num": 192,
+      "title": ""
+    },
+    {
+      "num": 193,
+      "title": ""
+    },
+    {
+      "num": 194,
+      "title": ""
+    },
+    {
+      "num": 195,
+      "title": ""
+    },
+    {
+      "num": 196,
+      "title": ""
+    },
+    {
+      "num": 197,
+      "title": ""
+    },
+    {
+      "num": 198,
+      "title": ""
+    },
+    {
+      "num": 199,
+      "title": ""
+    },
+    {
+      "num": 200,
+      "title": ""
+    },
+    {
+      "num": 201,
+      "title": ""
+    },
+    {
+      "num": 202,
+      "title": ""
+    },
+    {
+      "num": 203,
+      "title": ""
+    },
+    {
+      "num": 204,
+      "title": ""
+    },
+    {
+      "num": 205,
+      "title": ""
+    },
+    {
+      "num": 206,
+      "title": ""
+    },
+    {
+      "num": 207,
+      "title": ""
+    },
+    {
+      "num": 208,
+      "title": ""
+    },
+    {
+      "num": 209,
+      "title": ""
+    },
+    {
+      "num": 210,
+      "title": ""
+    },
+    {
+      "num": 211,
+      "title": ""
+    },
+    {
+      "num": 212,
+      "title": ""
+    },
+    {
+      "num": 213,
+      "title": ""
+    },
+    {
+      "num": 214,
+      "title": ""
+    },
+    {
+      "num": 215,
+      "title": ""
+    },
+    {
+      "num": 216,
+      "title": ""
+    },
+    {
+      "num": 217,
+      "title": ""
+    },
+    {
+      "num": 218,
+      "title": ""
+    },
+    {
+      "num": 219,
+      "title": ""
+    },
+    {
+      "num": 220,
+      "title": ""
+    },
+    {
+      "num": 221,
+      "title": ""
+    },
+    {
+      "num": 222,
+      "title": "Thạch nhân chia chín"
+    },
+    {
+      "num": 223,
+      "title": "Đài Cửu U"
+    },
+    {
+      "num": 224,
+      "title": ""
+    },
+    {
+      "num": 225,
+      "title": ""
+    },
+    {
+      "num": 226,
+      "title": ""
+    },
+    {
+      "num": 227,
+      "title": ""
+    },
+    {
+      "num": 228,
+      "title": "Năm đại cự đầu"
+    },
+    {
+      "num": 229,
+      "title": ""
+    },
+    {
+      "num": 230,
+      "title": "Ếch ngồi đáy giếng nhìn trời"
+    },
+    {
+      "num": 231,
+      "title": ""
+    },
+    {
+      "num": 232,
+      "title": "Viên Mãn Bảo Bình!"
+    },
+    {
+      "num": 233,
+      "title": ""
+    },
+    {
+      "num": 234,
+      "title": "Kiếm sắt ngang trời!"
+    },
+    {
+      "num": 235,
+      "title": ""
+    },
+    {
+      "num": 236,
+      "title": ""
+    },
+    {
+      "num": 237,
+      "title": "Mệnh Vận Song Sinh Tử"
+    },
+    {
+      "num": 238,
+      "title": "Thiên giới và địa ngục"
+    },
+    {
+      "num": 239,
+      "title": "Tâm cảnh"
+    },
+    {
+      "num": 240,
+      "title": "Thủ đoạn"
+    },
+    {
+      "num": 241,
+      "title": "Chí Tôn"
+    },
+    {
+      "num": 242,
+      "title": ""
+    },
+    {
+      "num": 243,
+      "title": "Thần thông vô địch!"
+    },
+    {
+      "num": 244,
+      "title": "Thánh kỵ mặt trời"
+    },
+    {
+      "num": 245,
+      "title": ""
+    },
+    {
+      "num": 246,
+      "title": ""
+    },
+    {
+      "num": 247,
+      "title": ""
+    },
+    {
+      "num": 248,
+      "title": ""
+    },
+    {
+      "num": 249,
+      "title": ""
+    },
+    {
+      "num": 250,
+      "title": ""
+    },
+    {
+      "num": 251,
+      "title": ""
+    },
+    {
+      "num": 252,
+      "title": ""
+    },
+    {
+      "num": 253,
+      "title": ""
+    },
+    {
+      "num": 254,
+      "title": ""
+    },
+    {
+      "num": 255,
+      "title": ""
+    },
+    {
+      "num": 256,
+      "title": ""
+    },
+    {
+      "num": 257,
+      "title": ""
+    },
+    {
+      "num": 258,
+      "title": ""
+    },
+    {
+      "num": 259,
+      "title": ""
+    },
+    {
+      "num": 260,
+      "title": ""
+    },
+    {
+      "num": 261,
+      "title": ""
+    },
+    {
+      "num": 262,
+      "title": ""
+    },
+    {
+      "num": 263,
+      "title": ""
+    },
+    {
+      "num": 264,
+      "title": ""
+    },
+    {
+      "num": 265,
+      "title": ""
+    },
+    {
+      "num": 266,
+      "title": ""
+    },
+    {
+      "num": 267,
+      "title": ""
+    },
+    {
+      "num": 268,
+      "title": ""
+    },
+    {
+      "num": 269,
+      "title": ""
+    },
+    {
+      "num": 270,
+      "title": ""
+    },
+    {
+      "num": 271,
+      "title": ""
+    },
+    {
+      "num": 272,
+      "title": ""
+    },
+    {
+      "num": 273,
+      "title": ""
+    },
+    {
+      "num": 274,
+      "title": ""
+    },
+    {
+      "num": 275,
+      "title": ""
+    },
+    {
+      "num": 276,
+      "title": ""
+    },
+    {
+      "num": 277,
+      "title": ""
+    },
+    {
+      "num": 278,
+      "title": ""
+    },
+    {
+      "num": 279,
+      "title": ""
+    },
+    {
+      "num": 280,
+      "title": ""
+    },
+    {
+      "num": 281,
+      "title": ""
+    },
+    {
+      "num": 282,
+      "title": ""
+    },
+    {
+      "num": 283,
+      "title": ""
+    },
+    {
+      "num": 284,
+      "title": ""
+    },
+    {
+      "num": 285,
+      "title": ""
+    },
+    {
+      "num": 286,
+      "title": ""
+    },
+    {
+      "num": 287,
+      "title": ""
+    },
+    {
+      "num": 288,
+      "title": ""
+    },
+    {
+      "num": 289,
+      "title": ""
+    },
+    {
+      "num": 290,
+      "title": ""
+    },
+    {
+      "num": 291,
+      "title": ""
+    },
+    {
+      "num": 292,
+      "title": ""
+    },
+    {
+      "num": 293,
+      "title": ""
+    },
+    {
+      "num": 294,
+      "title": ""
+    },
+    {
+      "num": 295,
+      "title": ""
+    },
+    {
+      "num": 296,
+      "title": ""
+    },
+    {
+      "num": 297,
+      "title": ""
+    },
+    {
+      "num": 298,
+      "title": ""
+    },
+    {
+      "num": 299,
+      "title": ""
+    },
+    {
+      "num": 300,
+      "title": ""
+    },
+    {
+      "num": 301,
+      "title": ""
+    },
+    {
+      "num": 302,
+      "title": ""
+    },
+    {
+      "num": 303,
+      "title": ""
+    },
+    {
+      "num": 304,
+      "title": ""
+    },
+    {
+      "num": 305,
+      "title": ""
+    },
+    {
+      "num": 306,
+      "title": ""
+    },
+    {
+      "num": 307,
+      "title": ""
+    },
+    {
+      "num": 308,
+      "title": ""
+    },
+    {
+      "num": 309,
+      "title": ""
+    },
+    {
+      "num": 310,
+      "title": ""
+    },
+    {
+      "num": 311,
+      "title": ""
+    },
+    {
+      "num": 312,
+      "title": ""
+    },
+    {
+      "num": 313,
+      "title": ""
+    },
+    {
+      "num": 314,
+      "title": ""
+    },
+    {
+      "num": 315,
+      "title": ""
+    },
+    {
+      "num": 316,
+      "title": ""
+    },
+    {
+      "num": 317,
+      "title": ""
+    },
+    {
+      "num": 318,
+      "title": ""
+    },
+    {
+      "num": 319,
+      "title": ""
+    },
+    {
+      "num": 320,
+      "title": ""
+    },
+    {
+      "num": 321,
+      "title": ""
+    },
+    {
+      "num": 322,
+      "title": ""
+    },
+    {
+      "num": 323,
+      "title": ""
+    },
+    {
+      "num": 324,
+      "title": ""
+    },
+    {
+      "num": 325,
+      "title": ""
+    },
+    {
+      "num": 326,
+      "title": ""
+    },
+    {
+      "num": 327,
+      "title": ""
+    },
+    {
+      "num": 328,
+      "title": ""
+    },
+    {
+      "num": 329,
+      "title": ""
+    },
+    {
+      "num": 330,
+      "title": ""
+    },
+    {
+      "num": 331,
+      "title": ""
+    },
+    {
+      "num": 332,
+      "title": ""
+    },
+    {
+      "num": 333,
+      "title": "Đại chiến đỉnh cao ở Trường An"
+    },
+    {
+      "num": 334,
+      "title": ""
+    },
+    {
+      "num": 335,
+      "title": ""
+    },
+    {
+      "num": 336,
+      "title": ""
+    },
+    {
+      "num": 337,
+      "title": ""
+    },
+    {
+      "num": 338,
+      "title": ""
+    },
+    {
+      "num": 339,
+      "title": ""
+    },
+    {
+      "num": 340,
+      "title": ""
+    },
+    {
+      "num": 341,
+      "title": "Sức mạnh có thể chống chọi trực diện với Hoàng Nê Đài"
+    },
+    {
+      "num": 342,
+      "title": "Máu chảy nghìn dặm"
+    },
+    {
+      "num": 343,
+      "title": ""
+    },
+    {
+      "num": 344,
+      "title": ""
+    },
+    {
+      "num": 345,
+      "title": ""
+    },
+    {
+      "num": 346,
+      "title": ""
+    },
+    {
+      "num": 347,
+      "title": ""
+    },
+    {
+      "num": 348,
+      "title": ""
+    },
+    {
+      "num": 349,
+      "title": ""
+    },
+    {
+      "num": 350,
+      "title": ""
+    },
+    {
+      "num": 351,
+      "title": ""
+    },
+    {
+      "num": 352,
+      "title": ""
+    },
+    {
+      "num": 353,
+      "title": ""
+    },
+    {
+      "num": 354,
+      "title": ""
+    },
+    {
+      "num": 355,
+      "title": ""
+    },
+    {
+      "num": 356,
+      "title": ""
+    },
+    {
+      "num": 357,
+      "title": ""
+    },
+    {
+      "num": 358,
+      "title": ""
+    },
+    {
+      "num": 359,
+      "title": ""
+    },
+    {
+      "num": 360,
+      "title": ""
+    },
+    {
+      "num": 361,
+      "title": ""
+    },
+    {
+      "num": 362,
+      "title": ""
+    },
+    {
+      "num": 363,
+      "title": ""
+    },
+    {
+      "num": 364,
+      "title": ""
+    },
+    {
+      "num": 365,
+      "title": ""
+    },
+    {
+      "num": 366,
+      "title": ""
+    },
+    {
+      "num": 367,
+      "title": ""
+    },
+    {
+      "num": 368,
+      "title": ""
+    },
+    {
+      "num": 369,
+      "title": ""
+    },
+    {
+      "num": 370,
+      "title": ""
+    },
+    {
+      "num": 371,
+      "title": ""
+    },
+    {
+      "num": 372,
+      "title": ""
+    },
+    {
+      "num": 373,
+      "title": ""
+    },
+    {
+      "num": 374,
+      "title": ""
+    },
+    {
+      "num": 375,
+      "title": ""
+    },
+    {
+      "num": 376,
+      "title": ""
+    },
+    {
+      "num": 377,
+      "title": ""
+    },
+    {
+      "num": 378,
+      "title": ""
+    },
+    {
+      "num": 379,
+      "title": ""
+    },
+    {
+      "num": 380,
+      "title": ""
+    },
+    {
+      "num": 381,
+      "title": ""
+    },
+    {
+      "num": 382,
+      "title": ""
+    },
+    {
+      "num": 383,
+      "title": ""
+    },
+    {
+      "num": 384,
+      "title": ""
+    },
+    {
+      "num": 385,
+      "title": ""
+    },
+    {
+      "num": 386,
+      "title": ""
+    },
+    {
+      "num": 387,
+      "title": ""
+    },
+    {
+      "num": 388,
+      "title": ""
+    },
+    {
+      "num": 389,
+      "title": ""
+    },
+    {
+      "num": 390,
+      "title": ""
+    },
+    {
+      "num": 391,
+      "title": ""
+    },
+    {
+      "num": 392,
+      "title": ""
+    },
+    {
+      "num": 393,
+      "title": ""
+    },
+    {
+      "num": 394,
+      "title": ""
+    },
+    {
+      "num": 395,
+      "title": ""
+    },
+    {
+      "num": 396,
+      "title": ""
+    },
+    {
+      "num": 397,
+      "title": ""
+    },
+    {
+      "num": 398,
+      "title": ""
+    },
+    {
+      "num": 399,
+      "title": ""
+    },
+    {
+      "num": 400,
+      "title": ""
+    },
+    {
+      "num": 401,
+      "title": ""
+    },
+    {
+      "num": 402,
+      "title": ""
+    },
+    {
+      "num": 403,
+      "title": ""
+    },
+    {
+      "num": 404,
+      "title": ""
+    },
+    {
+      "num": 405,
+      "title": ""
+    },
+    {
+      "num": 406,
+      "title": ""
+    },
+    {
+      "num": 407,
+      "title": ""
+    },
+    {
+      "num": 408,
+      "title": ""
+    },
+    {
+      "num": 409,
+      "title": ""
+    },
+    {
+      "num": 410,
+      "title": ""
+    },
+    {
+      "num": 411,
+      "title": ""
+    },
+    {
+      "num": 412,
+      "title": ""
+    },
+    {
+      "num": 413,
+      "title": ""
+    },
+    {
+      "num": 414,
+      "title": ""
+    },
+    {
+      "num": 415,
+      "title": ""
+    },
+    {
+      "num": 416,
+      "title": ""
+    },
+    {
+      "num": 417,
+      "title": ""
+    },
+    {
+      "num": 418,
+      "title": ""
+    },
+    {
+      "num": 419,
+      "title": ""
+    },
+    {
+      "num": 420,
+      "title": ""
+    },
+    {
+      "num": 421,
+      "title": ""
+    },
+    {
+      "num": 422,
+      "title": ""
+    },
+    {
+      "num": 423,
+      "title": ""
+    },
+    {
+      "num": 424,
+      "title": ""
+    },
+    {
+      "num": 425,
+      "title": ""
+    },
+    {
+      "num": 426,
+      "title": ""
+    },
+    {
+      "num": 427,
+      "title": ""
+    },
+    {
+      "num": 428,
+      "title": ""
+    },
+    {
+      "num": 429,
+      "title": ""
+    },
+    {
+      "num": 430,
+      "title": ""
+    },
+    {
+      "num": 431,
+      "title": ""
+    },
+    {
+      "num": 432,
+      "title": ""
+    },
+    {
+      "num": 433,
+      "title": ""
+    },
+    {
+      "num": 434,
+      "title": ""
+    },
+    {
+      "num": 435,
+      "title": ""
+    },
+    {
+      "num": 436,
+      "title": ""
+    },
+    {
+      "num": 437,
+      "title": ""
+    },
+    {
+      "num": 438,
+      "title": ""
+    },
+    {
+      "num": 439,
+      "title": ""
+    },
+    {
+      "num": 440,
+      "title": ""
+    },
+    {
+      "num": 441,
+      "title": ""
+    },
+    {
+      "num": 442,
+      "title": ""
+    },
+    {
+      "num": 443,
+      "title": ""
+    },
+    {
+      "num": 444,
+      "title": ""
+    },
+    {
+      "num": 445,
+      "title": ""
+    },
+    {
+      "num": 446,
+      "title": ""
+    },
+    {
+      "num": 447,
+      "title": ""
+    },
+    {
+      "num": 448,
+      "title": ""
+    },
+    {
+      "num": 449,
+      "title": ""
+    },
+    {
+      "num": 450,
+      "title": ""
+    },
+    {
+      "num": 451,
+      "title": ""
+    },
+    {
+      "num": 452,
+      "title": ""
+    },
+    {
+      "num": 453,
+      "title": ""
+    },
+    {
+      "num": 454,
+      "title": ""
+    },
+    {
+      "num": 455,
+      "title": ""
+    },
+    {
+      "num": 456,
+      "title": ""
+    },
+    {
+      "num": 457,
+      "title": ""
+    },
+    {
+      "num": 458,
+      "title": ""
+    },
+    {
+      "num": 459,
+      "title": ""
+    },
+    {
+      "num": 460,
+      "title": ""
+    },
+    {
+      "num": 461,
+      "title": ""
+    },
+    {
+      "num": 462,
+      "title": ""
+    },
+    {
+      "num": 463,
+      "title": ""
+    },
+    {
+      "num": 464,
+      "title": ""
+    },
+    {
+      "num": 465,
+      "title": ""
+    },
+    {
+      "num": 466,
+      "title": ""
+    },
+    {
+      "num": 467,
+      "title": ""
+    },
+    {
+      "num": 468,
+      "title": ""
+    },
+    {
+      "num": 469,
+      "title": ""
+    },
+    {
+      "num": 470,
+      "title": ""
+    },
+    {
+      "num": 471,
+      "title": ""
+    },
+    {
+      "num": 472,
+      "title": ""
+    },
+    {
+      "num": 473,
+      "title": ""
+    },
+    {
+      "num": 474,
+      "title": ""
+    },
+    {
+      "num": 475,
+      "title": ""
+    },
+    {
+      "num": 476,
+      "title": ""
+    },
+    {
+      "num": 477,
+      "title": ""
+    },
+    {
+      "num": 478,
+      "title": ""
+    },
+    {
+      "num": 479,
+      "title": ""
+    },
+    {
+      "num": 480,
+      "title": ""
+    },
+    {
+      "num": 481,
+      "title": ""
+    },
+    {
+      "num": 482,
+      "title": ""
+    },
+    {
+      "num": 483,
+      "title": "Toàn là tổ thần binh!"
+    },
+    {
+      "num": 484,
+      "title": "Tiểu thú tiểu thú Kha Kha khiến người ta thổ huyết"
+    },
+    {
+      "num": 485,
+      "title": "Nửa viên xương đá"
+    },
+    {
+      "num": 486,
+      "title": "Tổ thần đời trước"
+    },
+    {
+      "num": 487,
+      "title": "Vào Tổ Tỉnh"
+    },
+    {
+      "num": 488,
+      "title": "Đường tới nơi tà ác nhất"
+    },
+    {
+      "num": 489,
+      "title": "Con thú nhỏ trắng như tuyết nghịch thiên thứ hai"
+    },
+    {
+      "num": 490,
+      "title": "Kha Kha ra tay"
+    },
+    {
+      "num": 491,
+      "title": "Tương tác với ba của Kha Kha"
+    },
+    {
+      "num": 492,
+      "title": "Các dị giới tổ thần cùng đến"
+    },
+    {
+      "num": 493,
+      "title": "Đại chiến nơi tà ác nhất"
+    },
+    {
+      "num": 494,
+      "title": "Thần uy của Thất Lạc Viên"
+    },
+    {
+      "num": 495,
+      "title": "Kha Ba ra tay"
+    },
+    {
+      "num": 496,
+      "title": "Tam Giới Luân Chuyển!"
+    },
+    {
+      "num": 497,
+      "title": "Võ Tổ tái hiện!"
+    },
+    {
+      "num": 498,
+      "title": "Cửu Trọng Thiên cái thế"
+    },
+    {
+      "num": 499,
+      "title": "Võ Tổ truyền pháp"
+    },
+    {
+      "num": 500,
+      "title": "Vĩnh Hằng Chi Quang"
+    },
+    {
+      "num": 501,
+      "title": "Tổ thần đối quyết"
+    },
+    {
+      "num": 502,
+      "title": "Động loạn bắt đầu"
+    },
+    {
+      "num": 503,
+      "title": ""
+    },
+    {
+      "num": 504,
+      "title": ""
+    },
+    {
+      "num": 505,
+      "title": ""
+    },
+    {
+      "num": 506,
+      "title": ""
+    },
+    {
+      "num": 507,
+      "title": ""
+    },
+    {
+      "num": 508,
+      "title": ""
+    },
+    {
+      "num": 509,
+      "title": ""
+    },
+    {
+      "num": 510,
+      "title": ""
+    },
+    {
+      "num": 511,
+      "title": ""
+    },
+    {
+      "num": 512,
+      "title": ""
+    },
+    {
+      "num": 513,
+      "title": ""
+    },
+    {
+      "num": 514,
+      "title": ""
+    },
+    {
+      "num": 515,
+      "title": ""
+    },
+    {
+      "num": 516,
+      "title": ""
+    },
+    {
+      "num": 517,
+      "title": ""
+    },
+    {
+      "num": 518,
+      "title": ""
+    },
+    {
+      "num": 519,
+      "title": ""
+    },
+    {
+      "num": 520,
+      "title": ""
+    },
+    {
+      "num": 521,
+      "title": ""
+    },
+    {
+      "num": 522,
+      "title": ""
+    },
+    {
+      "num": 523,
+      "title": ""
+    },
+    {
+      "num": 524,
+      "title": ""
+    },
+    {
+      "num": 525,
+      "title": ""
+    },
+    {
+      "num": 526,
+      "title": ""
+    },
+    {
+      "num": 527,
+      "title": ""
+    },
+    {
+      "num": 528,
+      "title": ""
+    },
+    {
+      "num": 529,
+      "title": ""
+    },
+    {
+      "num": 530,
+      "title": ""
+    },
+    {
+      "num": 531,
+      "title": ""
+    },
+    {
+      "num": 532,
+      "title": ""
+    },
+    {
+      "num": 533,
+      "title": ""
+    },
+    {
+      "num": 534,
+      "title": ""
+    },
+    {
+      "num": 535,
+      "title": ""
+    },
+    {
+      "num": 536,
+      "title": ""
+    },
+    {
+      "num": 537,
+      "title": ""
+    },
+    {
+      "num": 538,
+      "title": ""
+    },
+    {
+      "num": 539,
+      "title": ""
+    },
+    {
+      "num": 540,
+      "title": ""
+    },
+    {
+      "num": 541,
+      "title": ""
+    },
+    {
+      "num": 542,
+      "title": ""
+    },
+    {
+      "num": 543,
+      "title": ""
+    },
+    {
+      "num": 544,
+      "title": ""
+    },
+    {
+      "num": 545,
+      "title": ""
+    },
+    {
+      "num": 546,
+      "title": ""
+    },
+    {
+      "num": 547,
+      "title": ""
+    },
+    {
+      "num": 548,
+      "title": ""
+    },
+    {
+      "num": 549,
+      "title": ""
+    },
+    {
+      "num": 550,
+      "title": ""
+    },
+    {
+      "num": 551,
+      "title": ""
+    },
+    {
+      "num": 552,
+      "title": ""
+    },
+    {
+      "num": 553,
+      "title": ""
+    },
+    {
+      "num": 554,
+      "title": ""
+    },
+    {
+      "num": 555,
+      "title": ""
+    },
+    {
+      "num": 556,
+      "title": ""
+    },
+    {
+      "num": 557,
+      "title": ""
+    },
+    {
+      "num": 558,
+      "title": ""
+    },
+    {
+      "num": 559,
+      "title": ""
+    },
+    {
+      "num": 560,
+      "title": ""
+    },
+    {
+      "num": 561,
+      "title": ""
+    },
+    {
+      "num": 562,
+      "title": ""
+    },
+    {
+      "num": 563,
+      "title": ""
+    },
+    {
+      "num": 564,
+      "title": "Khách từ Thiên Giới!"
+    },
+    {
+      "num": 565,
+      "title": ""
+    },
+    {
+      "num": 566,
+      "title": ""
+    },
+    {
+      "num": 567,
+      "title": ""
+    },
+    {
+      "num": 568,
+      "title": ""
+    },
+    {
+      "num": 569,
+      "title": ""
+    },
+    {
+      "num": 570,
+      "title": "Mượn thân truyền đạo"
+    },
+    {
+      "num": 571,
+      "title": ""
+    },
+    {
+      "num": 572,
+      "title": ""
+    },
+    {
+      "num": 573,
+      "title": ""
+    },
+    {
+      "num": 574,
+      "title": ""
+    },
+    {
+      "num": 575,
+      "title": ""
+    },
+    {
+      "num": 576,
+      "title": ""
+    },
+    {
+      "num": 577,
+      "title": ""
+    },
+    {
+      "num": 578,
+      "title": ""
+    },
+    {
+      "num": 579,
+      "title": ""
+    },
+    {
+      "num": 580,
+      "title": ""
+    },
+    {
+      "num": 581,
+      "title": ""
+    },
+    {
+      "num": 582,
+      "title": ""
+    },
+    {
+      "num": 583,
+      "title": ""
+    },
+    {
+      "num": 584,
+      "title": ""
+    },
+    {
+      "num": 585,
+      "title": ""
+    },
+    {
+      "num": 586,
+      "title": ""
+    },
+    {
+      "num": 587,
+      "title": ""
+    },
+    {
+      "num": 588,
+      "title": ""
+    },
+    {
+      "num": 589,
+      "title": ""
+    },
+    {
+      "num": 590,
+      "title": "Cha Kha Kha giáng lâm, đại khai sát giới!"
+    },
+    {
+      "num": 591,
+      "title": "Thiên Cổ Vạn Giới!"
+    },
+    {
+      "num": 592,
+      "title": "Anh của dấu ấn đại đạo vô thượng!"
+    },
+    {
+      "num": 593,
+      "title": "Cha Kha Kha VS thủy tổ dị giới"
+    },
+    {
+      "num": 594,
+      "title": "Chư thiên huyễn diệt"
+    },
+    {
+      "num": 595,
+      "title": ""
+    },
+    {
+      "num": 596,
+      "title": "Mở trời, khai đất, chôn người!"
+    },
+    {
+      "num": 597,
+      "title": ""
+    },
+    {
+      "num": 598,
+      "title": ""
+    },
+    {
+      "num": 599,
+      "title": ""
+    },
+    {
+      "num": 600,
+      "title": ""
+    },
+    {
+      "num": 601,
+      "title": ""
+    },
+    {
+      "num": 602,
+      "title": ""
+    },
+    {
+      "num": 603,
+      "title": ""
+    },
+    {
+      "num": 604,
+      "title": ""
+    },
+    {
+      "num": 605,
+      "title": ""
+    },
+    {
+      "num": 606,
+      "title": ""
+    },
+    {
+      "num": 607,
+      "title": ""
+    },
+    {
+      "num": 608,
+      "title": ""
+    },
+    {
+      "num": 609,
+      "title": ""
+    },
+    {
+      "num": 610,
+      "title": ""
+    },
+    {
+      "num": 611,
+      "title": ""
+    },
+    {
+      "num": 612,
+      "title": ""
+    },
+    {
+      "num": 613,
+      "title": ""
+    },
+    {
+      "num": 614,
+      "title": ""
+    },
+    {
+      "num": 615,
+      "title": ""
+    },
+    {
+      "num": 616,
+      "title": ""
+    },
+    {
+      "num": 617,
+      "title": ""
+    },
+    {
+      "num": 618,
+      "title": ""
+    },
+    {
+      "num": 619,
+      "title": ""
+    },
+    {
+      "num": 620,
+      "title": ""
+    },
+    {
+      "num": 621,
+      "title": ""
+    },
+    {
+      "num": 622,
+      "title": ""
+    },
+    {
+      "num": 623,
+      "title": ""
+    },
+    {
+      "num": 624,
+      "title": ""
+    },
+    {
+      "num": 625,
+      "title": ""
+    },
+    {
+      "num": 626,
+      "title": ""
+    },
+    {
+      "num": 627,
+      "title": ""
+    },
+    {
+      "num": 628,
+      "title": ""
+    },
+    {
+      "num": 629,
+      "title": ""
+    },
+    {
+      "num": 630,
+      "title": ""
+    },
+    {
+      "num": 631,
+      "title": ""
+    },
+    {
+      "num": 632,
+      "title": ""
+    },
+    {
+      "num": 633,
+      "title": ""
+    },
+    {
+      "num": 634,
+      "title": ""
+    },
+    {
+      "num": 635,
+      "title": ""
+    },
+    {
+      "num": 636,
+      "title": ""
+    },
+    {
+      "num": 637,
+      "title": ""
+    },
+    {
+      "num": 638,
+      "title": ""
+    },
+    {
+      "num": 639,
+      "title": ""
+    },
+    {
+      "num": 640,
+      "title": ""
+    },
+    {
+      "num": 641,
+      "title": ""
+    },
+    {
+      "num": 642,
+      "title": ""
+    },
+    {
+      "num": 643,
+      "title": ""
+    },
+    {
+      "num": 644,
+      "title": ""
+    },
+    {
+      "num": 645,
+      "title": ""
+    },
+    {
+      "num": 646,
+      "title": ""
+    },
+    {
+      "num": 647,
+      "title": ""
+    },
+    {
+      "num": 648,
+      "title": ""
+    },
+    {
+      "num": 649,
+      "title": ""
+    },
+    {
+      "num": 650,
+      "title": ""
+    },
+    {
+      "num": 651,
+      "title": ""
+    },
+    {
+      "num": 652,
+      "title": "Ma tính bất hủ"
+    },
+    {
+      "num": 653,
+      "title": ""
+    },
+    {
+      "num": 654,
+      "title": ""
+    },
+    {
+      "num": 655,
+      "title": ""
+    },
+    {
+      "num": 656,
+      "title": ""
+    },
+    {
+      "num": 657,
+      "title": ""
+    },
+    {
+      "num": 658,
+      "title": ""
+    },
+    {
+      "num": 659,
+      "title": ""
+    },
+    {
+      "num": 660,
+      "title": ""
+    },
+    {
+      "num": 661,
+      "title": ""
+    },
+    {
+      "num": 662,
+      "title": ""
+    },
+    {
+      "num": 663,
+      "title": ""
+    },
+    {
+      "num": 664,
+      "title": ""
+    },
+    {
+      "num": 665,
+      "title": ""
+    },
+    {
+      "num": 666,
+      "title": ""
+    },
+    {
+      "num": 667,
+      "title": ""
+    },
+    {
+      "num": 668,
+      "title": ""
+    },
+    {
+      "num": 669,
+      "title": ""
+    },
+    {
+      "num": 670,
+      "title": ""
+    },
+    {
+      "num": 671,
+      "title": ""
+    },
+    {
+      "num": 672,
+      "title": ""
+    },
+    {
+      "num": 673,
+      "title": ""
+    },
+    {
+      "num": 674,
+      "title": ""
+    },
+    {
+      "num": 675,
+      "title": ""
+    },
+    {
+      "num": 676,
+      "title": ""
+    },
+    {
+      "num": 677,
+      "title": ""
+    },
+    {
+      "num": 678,
+      "title": ""
+    },
+    {
+      "num": 679,
+      "title": ""
+    },
+    {
+      "num": 680,
+      "title": ""
+    },
+    {
+      "num": 681,
+      "title": ""
+    },
+    {
+      "num": 682,
+      "title": ""
+    },
+    {
+      "num": 683,
+      "title": ""
+    },
+    {
+      "num": 684,
+      "title": ""
+    },
+    {
+      "num": 685,
+      "title": ""
+    },
+    {
+      "num": 686,
+      "title": ""
+    },
+    {
+      "num": 687,
+      "title": ""
+    },
+    {
+      "num": 688,
+      "title": ""
+    },
+    {
+      "num": 689,
+      "title": ""
+    },
+    {
+      "num": 690,
+      "title": ""
+    },
+    {
+      "num": 691,
+      "title": ""
+    },
+    {
+      "num": 692,
+      "title": ""
+    },
+    {
+      "num": 693,
+      "title": ""
+    },
+    {
+      "num": 694,
+      "title": ""
+    },
+    {
+      "num": 695,
+      "title": ""
+    },
+    {
+      "num": 696,
+      "title": ""
+    },
+    {
+      "num": 697,
+      "title": ""
+    },
+    {
+      "num": 698,
+      "title": ""
+    },
+    {
+      "num": 699,
+      "title": ""
+    },
+    {
+      "num": 700,
+      "title": ""
+    }
+  ],
+  "slug": "truong_sinh_gioi",
+  "title": "Trường Sinh Giới",
+  "author": "Thần Đông",
+  "coverColor": "#37574a",
+  "synopsis": "Thế gian này, ai có thể không chết? Trường sinh bất lão là khát vọng muôn đời của nhân loại, từ hồng nhan tuyệt sắc đến đế vương nắm giữ giang sơn cũng không thoát khỏi sinh lão bệnh tử. Đêm trăng tròn tại Côn Lôn Hồng Trần Phong, khi thần nữ Lan Nặc chuẩn bị phá toái hư không, Tiêu Thần mình đầy máu lại bị thiên nữ hoàng gia Triệu Lâm Nhi dẫn người truy sát đến cùng đường. Cuộc đào vong sinh tử ấy vô tình cuốn hắn vào bí ẩn trường sinh lưu truyền từ thời Lão Tử, Trang Tử, mở ra hành trình bước vào một thế giới hoàn toàn khác."
+}

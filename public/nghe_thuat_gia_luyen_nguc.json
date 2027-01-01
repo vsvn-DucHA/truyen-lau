@@ -1,0 +1,5010 @@
+{
+  "totalChapters": 1250,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "1: Tiết Tử 1"
+    },
+    {
+      "num": 2,
+      "title": "2: Tiết Tử 2"
+    },
+    {
+      "num": 3,
+      "title": "3: Tiết Tử 3"
+    },
+    {
+      "num": 4,
+      "title": "4: Tiết Tử 4"
+    },
+    {
+      "num": 5,
+      "title": "5: Tiết Tử 4"
+    },
+    {
+      "num": 6,
+      "title": "6: Kho Tiền Tiết Kiệm 2"
+    },
+    {
+      "num": 7,
+      "title": "7: Kho Tiền Tiết Kiệm 3"
+    },
+    {
+      "num": 8,
+      "title": "8: Kho Tiền Tiết Kiệm 4"
+    },
+    {
+      "num": 9,
+      "title": "9: Lại Tới 1"
+    },
+    {
+      "num": 10,
+      "title": "10: Lại Tới 2"
+    },
+    {
+      "num": 11,
+      "title": "11: Quái Vật 1"
+    },
+    {
+      "num": 12,
+      "title": "12: Quái Vật 2"
+    },
+    {
+      "num": 13,
+      "title": "13: Quái Vật 3"
+    },
+    {
+      "num": 14,
+      "title": "14: Ép Hỏi 1"
+    },
+    {
+      "num": 15,
+      "title": "15: Ép Hỏi 2"
+    },
+    {
+      "num": 16,
+      "title": "16: Một Người Không Có Phần Diễn 1"
+    },
+    {
+      "num": 17,
+      "title": "17: Một Người Không Có Phần Diễn 2"
+    },
+    {
+      "num": 18,
+      "title": "18: Chạy Trốn 1"
+    },
+    {
+      "num": 19,
+      "title": "19: Chạy Trốn 2"
+    },
+    {
+      "num": 20,
+      "title": "20: Gặp Người"
+    },
+    {
+      "num": 21,
+      "title": "21: Sứ Giả Nhìn Trộm 1"
+    },
+    {
+      "num": 22,
+      "title": "22: Sứ Giả Nhìn Trộm 2"
+    },
+    {
+      "num": 23,
+      "title": "23: Thiên Trụy 1"
+    },
+    {
+      "num": 24,
+      "title": "24: Thiên Trụy 2"
+    },
+    {
+      "num": 25,
+      "title": "25: Tiếp Địch 1"
+    },
+    {
+      "num": 26,
+      "title": "26: Tiếp Địch 2"
+    },
+    {
+      "num": 27,
+      "title": "27: Một Màn Kịch 1"
+    },
+    {
+      "num": 28,
+      "title": "28: Một Màn Kịch 2"
+    },
+    {
+      "num": 29,
+      "title": "29: Đêm Và Ngày 1"
+    },
+    {
+      "num": 30,
+      "title": "30: Đêm Và Ngày 2"
+    },
+    {
+      "num": 31,
+      "title": "31: Ám Vụ Trấn 1"
+    },
+    {
+      "num": 32,
+      "title": "32: Ám Vụ Trấn 2"
+    },
+    {
+      "num": 33,
+      "title": "33: Tử Vong Lan Tràn 1"
+    },
+    {
+      "num": 34,
+      "title": "34: Tử Vong Lan Tràn 2"
+    },
+    {
+      "num": 35,
+      "title": "35: Gác Đêm 1"
+    },
+    {
+      "num": 36,
+      "title": "36: Gác Đêm 2"
+    },
+    {
+      "num": 37,
+      "title": "37: Bắt Đầu! 1"
+    },
+    {
+      "num": 38,
+      "title": "38: Bắt Đầu! 2"
+    },
+    {
+      "num": 39,
+      "title": "39: Tiên Nhân Phủ Ngã Đỉnh 1"
+    },
+    {
+      "num": 40,
+      "title": "40: Tiên Nhân Phủ Ngã Đỉnh"
+    },
+    {
+      "num": 41,
+      "title": "41: Kết Phát Thụ Trường Sinh 1"
+    },
+    {
+      "num": 42,
+      "title": "42: Kết Phát Thụ Trường Sinh 2"
+    },
+    {
+      "num": 43,
+      "title": "43: Kết Phát Thụ Trường Sinh 3"
+    },
+    {
+      "num": 44,
+      "title": "44: Cuốn Sách Người Gác Đêm"
+    },
+    {
+      "num": 45,
+      "title": "45: Binh Khí 1"
+    },
+    {
+      "num": 46,
+      "title": "46: Binh Khí 2"
+    },
+    {
+      "num": 47,
+      "title": "47: Cửu U 1"
+    },
+    {
+      "num": 48,
+      "title": "48: Cửu U 2"
+    },
+    {
+      "num": 49,
+      "title": "49: Vì Điểm Diễn 1"
+    },
+    {
+      "num": 50,
+      "title": "50: Vì Điểm Diễn 2"
+    },
+    {
+      "num": 51,
+      "title": "Chuyện cũ năm xưa"
+    },
+    {
+      "num": 52,
+      "title": "Đáy vực (1)"
+    },
+    {
+      "num": 53,
+      "title": "Đáy vực (1)"
+    },
+    {
+      "num": 54,
+      "title": "Đáy vực (2)"
+    },
+    {
+      "num": 55,
+      "title": "Đêm dài"
+    },
+    {
+      "num": 56,
+      "title": "Mật thất và mật thất (1)"
+    },
+    {
+      "num": 57,
+      "title": "Mật thất và mật thất (2)"
+    },
+    {
+      "num": 58,
+      "title": "Bức tượng cùng thần thông hư không (1)"
+    },
+    {
+      "num": 59,
+      "title": "Bức tượng cùng thần thông hư không (2)"
+    },
+    {
+      "num": 60,
+      "title": "Sống lại"
+    },
+    {
+      "num": 61,
+      "title": "Sống lại"
+    },
+    {
+      "num": 62,
+      "title": "Bắt đầu lại từ đầu (1)"
+    },
+    {
+      "num": 63,
+      "title": "Bắt đầu lại từ đầu (2)"
+    },
+    {
+      "num": 64,
+      "title": "Người thổi lửa (1)"
+    },
+    {
+      "num": 65,
+      "title": "Người thổi lửa (2)"
+    },
+    {
+      "num": 66,
+      "title": "Hắn đơ máy (1)"
+    },
+    {
+      "num": 67,
+      "title": "Hắn đơ máy (2)"
+    },
+    {
+      "num": 68,
+      "title": "Thần thông: Kiến Văn Như Danh"
+    },
+    {
+      "num": 69,
+      "title": "Nhập phái (1)"
+    },
+    {
+      "num": 70,
+      "title": "Nhập phái (2)"
+    },
+    {
+      "num": 71,
+      "title": "Sửa đổi phù"
+    },
+    {
+      "num": 72,
+      "title": "Bại lộ! (1)"
+    },
+    {
+      "num": 73,
+      "title": "Bại lộ! (2)"
+    },
+    {
+      "num": 74,
+      "title": "Bại lộ! (3)"
+    },
+    {
+      "num": 75,
+      "title": "Đến rồi! (1)"
+    },
+    {
+      "num": 76,
+      "title": "Đến rồi! (2)"
+    },
+    {
+      "num": 77,
+      "title": "Nữ sĩ Thống Khổ (1)"
+    },
+    {
+      "num": 78,
+      "title": "Nữ sĩ Thống Khổ (2)"
+    },
+    {
+      "num": 79,
+      "title": "Chúa tể Chân Hồng (1)"
+    },
+    {
+      "num": 80,
+      "title": "Chúa tể Chân Hồng (2)"
+    },
+    {
+      "num": 81,
+      "title": "Nói chuyện cùng chiến đấu"
+    },
+    {
+      "num": 82,
+      "title": "Chúng Sinh thuật (1)"
+    },
+    {
+      "num": 83,
+      "title": "Chúng Sinh thuật (2)"
+    },
+    {
+      "num": 84,
+      "title": "Ngươi cần chạm vào nó (1)"
+    },
+    {
+      "num": 85,
+      "title": "Ngươi cần chạm vào nó (2)"
+    },
+    {
+      "num": 86,
+      "title": "Bí mật! (1)"
+    },
+    {
+      "num": 87,
+      "title": "Bí mật! (2)"
+    },
+    {
+      "num": 88,
+      "title": "Đao và thuật"
+    },
+    {
+      "num": 89,
+      "title": "Tiềm nhập giả"
+    },
+    {
+      "num": 90,
+      "title": ""
+    },
+    {
+      "num": 91,
+      "title": "Máu và áo"
+    },
+    {
+      "num": 92,
+      "title": "Thống Khổ và Tra Tấn"
+    },
+    {
+      "num": 93,
+      "title": "Thống Khổ và Tra Tấn"
+    },
+    {
+      "num": 94,
+      "title": "Vẫn luôn trốn tránh, ta đã mệt mỏi!"
+    },
+    {
+      "num": 95,
+      "title": "Giáng lâm"
+    },
+    {
+      "num": 96,
+      "title": "Kiếm đạo chân chủng"
+    },
+    {
+      "num": 97,
+      "title": "Ngươi đã tiến vào kịch bản ẩn."
+    },
+    {
+      "num": 98,
+      "title": "Đều giết"
+    },
+    {
+      "num": 99,
+      "title": "Trong nóng ngoài lạnh"
+    },
+    {
+      "num": 100,
+      "title": "Còn có ba người nữa... đều giết..."
+    },
+    {
+      "num": 101,
+      "title": "Tranh cướp đạo lữ"
+    },
+    {
+      "num": 102,
+      "title": "Cựu thần phản bội"
+    },
+    {
+      "num": 103,
+      "title": "Vậy chúng ta trở về tìm nàng đi!"
+    },
+    {
+      "num": 104,
+      "title": "Vạn quỷ"
+    },
+    {
+      "num": 105,
+      "title": "Nhìn ngươi rất giống ma đầu."
+    },
+    {
+      "num": 106,
+      "title": "Chân tướng!"
+    },
+    {
+      "num": 107,
+      "title": "Ngươi muốn làm cái gì?"
+    },
+    {
+      "num": 108,
+      "title": "Thiên nữ tới giúp"
+    },
+    {
+      "num": 109,
+      "title": "Kiếm tu Lý Trường Tuyết"
+    },
+    {
+      "num": 110,
+      "title": "Không phải độc Song Tình kiếp đã bị giải rồi sao?"
+    },
+    {
+      "num": 111,
+      "title": "Ngồi đối diện"
+    },
+    {
+      "num": 112,
+      "title": ""
+    },
+    {
+      "num": 113,
+      "title": "Tặng kiếm"
+    },
+    {
+      "num": 114,
+      "title": "Vô địch"
+    },
+    {
+      "num": 115,
+      "title": ""
+    },
+    {
+      "num": 116,
+      "title": "Thần linh"
+    },
+    {
+      "num": 117,
+      "title": ""
+    },
+    {
+      "num": 118,
+      "title": "Thế thân của thần linh"
+    },
+    {
+      "num": 119,
+      "title": "Hóa ra mình cũng có trên bảng."
+    },
+    {
+      "num": 120,
+      "title": "Đặt cược linh hồn"
+    },
+    {
+      "num": 121,
+      "title": "Chiến đấu không công bằng"
+    },
+    {
+      "num": 122,
+      "title": "Làm cách nào để một quả trứng gà tạo thành tổn thương đối với Tề Luật?"
+    },
+    {
+      "num": 123,
+      "title": ""
+    },
+    {
+      "num": 124,
+      "title": "Lựa chọn tên thật!"
+    },
+    {
+      "num": 125,
+      "title": "Lần đầu tiên lên sân khấu"
+    },
+    {
+      "num": 126,
+      "title": "Ra bài"
+    },
+    {
+      "num": 127,
+      "title": "Liễu Bình? Hay là thằng hề?"
+    },
+    {
+      "num": 128,
+      "title": "Ngục linh"
+    },
+    {
+      "num": 129,
+      "title": "Thị thần"
+    },
+    {
+      "num": 130,
+      "title": ""
+    },
+    {
+      "num": 131,
+      "title": ""
+    },
+    {
+      "num": 132,
+      "title": "Tâm hỏa"
+    },
+    {
+      "num": 133,
+      "title": ""
+    },
+    {
+      "num": 134,
+      "title": "Chúng ta thử một lần, được chứ?"
+    },
+    {
+      "num": 135,
+      "title": "Giải đề"
+    },
+    {
+      "num": 136,
+      "title": "Thế giới diệt vong tam trọng tấu"
+    },
+    {
+      "num": 137,
+      "title": ""
+    },
+    {
+      "num": 138,
+      "title": "Nham thạch không tồn tại"
+    },
+    {
+      "num": 139,
+      "title": "Xác định Thị thần!"
+    },
+    {
+      "num": 140,
+      "title": "Ngươi sẽ biến thành một cái cây."
+    },
+    {
+      "num": 141,
+      "title": "Con mồi"
+    },
+    {
+      "num": 142,
+      "title": "Sau này ngươi có thể gọi ta là Yana"
+    },
+    {
+      "num": 143,
+      "title": "Tạo hình cùng bom"
+    },
+    {
+      "num": 144,
+      "title": "Thằng hề đối kỵ sĩ!"
+    },
+    {
+      "num": 145,
+      "title": ""
+    },
+    {
+      "num": 146,
+      "title": "Thẻ Linh cùng Ma vương!"
+    },
+    {
+      "num": 147,
+      "title": "Xuyên tạc pháp tắc đã kết thúc!"
+    },
+    {
+      "num": 148,
+      "title": "Canh bạc của các Ma Vương"
+    },
+    {
+      "num": 149,
+      "title": ""
+    },
+    {
+      "num": 150,
+      "title": ""
+    },
+    {
+      "num": 151,
+      "title": "Song phương bỗng tiếp cận!"
+    },
+    {
+      "num": 152,
+      "title": "Điều kiện của Ma Vương!"
+    },
+    {
+      "num": 153,
+      "title": "Canh bạc Tử đấu sắp xuất hiện kết quả cuối cùng!"
+    },
+    {
+      "num": 154,
+      "title": "Khinh nhờn của Huyết kỵ sĩ"
+    },
+    {
+      "num": 155,
+      "title": "Cứ như vậy, sớm muộn cũng có thể tìm ra hắn!"
+    },
+    {
+      "num": 156,
+      "title": "Thẻ bài cuối cùng của Thằng hề"
+    },
+    {
+      "num": 157,
+      "title": "Tài sản cùng chức nghiệp"
+    },
+    {
+      "num": 158,
+      "title": ""
+    },
+    {
+      "num": 159,
+      "title": "Nữ sĩ Thống Khổ"
+    },
+    {
+      "num": 160,
+      "title": ""
+    },
+    {
+      "num": 161,
+      "title": "Giao thủ"
+    },
+    {
+      "num": 162,
+      "title": "Chính là một Thần khí: Chiếc roi tra tấn cùng thống khổ!"
+    },
+    {
+      "num": 163,
+      "title": "Cạm bẫy của Thần linh"
+    },
+    {
+      "num": 164,
+      "title": "Linh cẩu"
+    },
+    {
+      "num": 165,
+      "title": "Nơi này chính là Vĩnh Dạ, cũng là Tử giới."
+    },
+    {
+      "num": 166,
+      "title": "Bọn chúng đang bảo vệ Nữ thần Thống Khổ."
+    },
+    {
+      "num": 167,
+      "title": "Thánh giả, Thần linh, Thần linh thời đại trước"
+    },
+    {
+      "num": 168,
+      "title": "Đuổi giết cùng tiến về"
+    },
+    {
+      "num": 169,
+      "title": ""
+    },
+    {
+      "num": 170,
+      "title": "Không thể nào"
+    },
+    {
+      "num": 171,
+      "title": "Lựa chọn của Miêu yêu"
+    },
+    {
+      "num": 172,
+      "title": "Ta chỉ cho các ngươi ba phút, ba phút sau, quái vật sẽ tới..."
+    },
+    {
+      "num": 173,
+      "title": "Hiệp khách"
+    },
+    {
+      "num": 174,
+      "title": "Đốt tiền"
+    },
+    {
+      "num": 175,
+      "title": ""
+    },
+    {
+      "num": 176,
+      "title": "Ngoài ý muốn hay không?"
+    },
+    {
+      "num": 177,
+      "title": ""
+    },
+    {
+      "num": 178,
+      "title": "Chúa tể Tiên Huyết"
+    },
+    {
+      "num": 179,
+      "title": ""
+    },
+    {
+      "num": 180,
+      "title": "Thần trụ Luyện Ngục cùng Thần trụ Vĩnh Dạ"
+    },
+    {
+      "num": 181,
+      "title": "Andrea"
+    },
+    {
+      "num": 182,
+      "title": ""
+    },
+    {
+      "num": 183,
+      "title": "Tạm thời yên ổn"
+    },
+    {
+      "num": 184,
+      "title": "Ác Mộng thức tỉnh"
+    },
+    {
+      "num": 185,
+      "title": ""
+    },
+    {
+      "num": 186,
+      "title": "Sự quyết đoán của Liễu Bình"
+    },
+    {
+      "num": 187,
+      "title": "Danh hiệu mới"
+    },
+    {
+      "num": 188,
+      "title": "Chuyển đổi chức nghiệp"
+    },
+    {
+      "num": 189,
+      "title": ""
+    },
+    {
+      "num": 190,
+      "title": "Các Thánh giả"
+    },
+    {
+      "num": 191,
+      "title": "Cố gắng vì có thể triệu hồi Anh linh ra chiến đấu!"
+    },
+    {
+      "num": 192,
+      "title": ""
+    },
+    {
+      "num": 193,
+      "title": ""
+    },
+    {
+      "num": 194,
+      "title": "Vừa nhìn cũng biết cái tên này là Hổ yêu!"
+    },
+    {
+      "num": 195,
+      "title": "Đều tới"
+    },
+    {
+      "num": 196,
+      "title": "Vậy mà có thể chuyển đổi theo tâm sao?"
+    },
+    {
+      "num": 197,
+      "title": "Đều do Ma Chủ"
+    },
+    {
+      "num": 198,
+      "title": ""
+    },
+    {
+      "num": 199,
+      "title": "Chuyện của năm đó"
+    },
+    {
+      "num": 200,
+      "title": ""
+    },
+    {
+      "num": 201,
+      "title": "Đến rồi!"
+    },
+    {
+      "num": 202,
+      "title": "Gặp mặt!"
+    },
+    {
+      "num": 203,
+      "title": "Cửu mệnh Miêu yêu"
+    },
+    {
+      "num": 204,
+      "title": ""
+    },
+    {
+      "num": 205,
+      "title": ""
+    },
+    {
+      "num": 206,
+      "title": "Cùng chiến đấu!"
+    },
+    {
+      "num": 207,
+      "title": "Là sách thẻ..."
+    },
+    {
+      "num": 208,
+      "title": ""
+    },
+    {
+      "num": 209,
+      "title": "Quyền trượng"
+    },
+    {
+      "num": 210,
+      "title": "Bắt đầu hủy diệt"
+    },
+    {
+      "num": 211,
+      "title": ""
+    },
+    {
+      "num": 212,
+      "title": "Tin tức siêu việt thời không"
+    },
+    {
+      "num": 213,
+      "title": ""
+    },
+    {
+      "num": 214,
+      "title": "Thần kỹ"
+    },
+    {
+      "num": 215,
+      "title": ""
+    },
+    {
+      "num": 216,
+      "title": "Viện binh!"
+    },
+    {
+      "num": 217,
+      "title": "Truyền nhân của Thuật đao, thực sự là danh bất hư truyền."
+    },
+    {
+      "num": 218,
+      "title": "Lại là một lần gặp mặt nhiệt liệt"
+    },
+    {
+      "num": 219,
+      "title": "Tâm ma"
+    },
+    {
+      "num": 220,
+      "title": "Thần kỹ"
+    },
+    {
+      "num": 221,
+      "title": "Tiếp theo, mới thậ"
+    },
+    {
+      "num": 222,
+      "title": ""
+    },
+    {
+      "num": 223,
+      "title": "Chúng ta cùng lên"
+    },
+    {
+      "num": 224,
+      "title": ""
+    },
+    {
+      "num": 225,
+      "title": "Chiến trường"
+    },
+    {
+      "num": 226,
+      "title": "Chúng thần Hoàng Tuyền"
+    },
+    {
+      "num": 227,
+      "title": ""
+    },
+    {
+      "num": 228,
+      "title": ""
+    },
+    {
+      "num": 229,
+      "title": "Cảm ơn mọi người"
+    },
+    {
+      "num": 230,
+      "title": ""
+    },
+    {
+      "num": 231,
+      "title": "Kích hoạt!"
+    },
+    {
+      "num": 232,
+      "title": "Anh linh che chở"
+    },
+    {
+      "num": 233,
+      "title": ""
+    },
+    {
+      "num": 234,
+      "title": "Nhậm chức"
+    },
+    {
+      "num": 235,
+      "title": "Hình như nó có gì đó là lạ."
+    },
+    {
+      "num": 236,
+      "title": "Các thiếu niên"
+    },
+    {
+      "num": 237,
+      "title": "Đối phương còn là Kỵ sĩ hệ trị liệu!"
+    },
+    {
+      "num": 238,
+      "title": "Hấp thu linh hồn"
+    },
+    {
+      "num": 239,
+      "title": "Kế thừa linh tính"
+    },
+    {
+      "num": 240,
+      "title": "Đăng Thần chiến tới sớm!"
+    },
+    {
+      "num": 241,
+      "title": "Áo nghĩa - Long Nha!"
+    },
+    {
+      "num": 242,
+      "title": "Nhược điểm cùng bí mật"
+    },
+    {
+      "num": 243,
+      "title": "Thu lấy thẻ bài"
+    },
+    {
+      "num": 244,
+      "title": ""
+    },
+    {
+      "num": 245,
+      "title": "Giảng hòa?"
+    },
+    {
+      "num": 246,
+      "title": ""
+    },
+    {
+      "num": 247,
+      "title": "Ma quỷ xuất hiện!"
+    },
+    {
+      "num": 248,
+      "title": "Gia nhập"
+    },
+    {
+      "num": 249,
+      "title": ""
+    },
+    {
+      "num": 250,
+      "title": "Long tộc"
+    },
+    {
+      "num": 251,
+      "title": ""
+    },
+    {
+      "num": 252,
+      "title": "Xung đột"
+    },
+    {
+      "num": 253,
+      "title": ""
+    },
+    {
+      "num": 254,
+      "title": "Cưỡng chế chiêu mộ"
+    },
+    {
+      "num": 255,
+      "title": "Tăng cấp"
+    },
+    {
+      "num": 256,
+      "title": ""
+    },
+    {
+      "num": 257,
+      "title": "Đánh thức thủ vệ!"
+    },
+    {
+      "num": 258,
+      "title": ""
+    },
+    {
+      "num": 259,
+      "title": "Hộ tống và thoát đi!"
+    },
+    {
+      "num": 260,
+      "title": ""
+    },
+    {
+      "num": 261,
+      "title": "Chân tướng và khế ước!"
+    },
+    {
+      "num": 262,
+      "title": "Tiền công"
+    },
+    {
+      "num": 263,
+      "title": ""
+    },
+    {
+      "num": 264,
+      "title": "Sách Thất Lạc"
+    },
+    {
+      "num": 265,
+      "title": "Chức nghiệp Kỵ sĩ đã thất truyền!"
+    },
+    {
+      "num": 266,
+      "title": ""
+    },
+    {
+      "num": 267,
+      "title": "Nghe lén!"
+    },
+    {
+      "num": 268,
+      "title": "Tấm thẻ bài này rất đặc biệt."
+    },
+    {
+      "num": 269,
+      "title": "Thẻ lên cấp"
+    },
+    {
+      "num": 270,
+      "title": "Chương 270"
+    },
+    {
+      "num": 271,
+      "title": "Có khó khăn"
+    },
+    {
+      "num": 272,
+      "title": ""
+    },
+    {
+      "num": 273,
+      "title": "Không phải người"
+    },
+    {
+      "num": 274,
+      "title": "Thám thính"
+    },
+    {
+      "num": 275,
+      "title": ""
+    },
+    {
+      "num": 276,
+      "title": "Thuật quyết - hoàn thành!"
+    },
+    {
+      "num": 277,
+      "title": "Công bằng"
+    },
+    {
+      "num": 278,
+      "title": ""
+    },
+    {
+      "num": 279,
+      "title": "Kẻ địch của Danh Sách"
+    },
+    {
+      "num": 280,
+      "title": "Lập đức thụ nhân."
+    },
+    {
+      "num": 281,
+      "title": "Làm sao... là ngươi..."
+    },
+    {
+      "num": 282,
+      "title": "Chủ nhân mới"
+    },
+    {
+      "num": 283,
+      "title": ""
+    },
+    {
+      "num": 284,
+      "title": "Sách thẻ"
+    },
+    {
+      "num": 285,
+      "title": ""
+    },
+    {
+      "num": 286,
+      "title": ""
+    },
+    {
+      "num": 287,
+      "title": "Đêm trước ký sinh"
+    },
+    {
+      "num": 288,
+      "title": ""
+    },
+    {
+      "num": 289,
+      "title": "Chắp nối"
+    },
+    {
+      "num": 290,
+      "title": "Sao ta lại không thấy được các nhà tự nhiên học khác?"
+    },
+    {
+      "num": 291,
+      "title": "Thứ này được gọi là trò chơi điện tử."
+    },
+    {
+      "num": 292,
+      "title": "Gia nhập"
+    },
+    {
+      "num": 293,
+      "title": ""
+    },
+    {
+      "num": 294,
+      "title": "Điều tra"
+    },
+    {
+      "num": 295,
+      "title": "Cứu Tử Phù Thương"
+    },
+    {
+      "num": 296,
+      "title": ""
+    },
+    {
+      "num": 297,
+      "title": "Thánh thạch"
+    },
+    {
+      "num": 298,
+      "title": ""
+    },
+    {
+      "num": 299,
+      "title": "Người tốt!"
+    },
+    {
+      "num": 300,
+      "title": ""
+    },
+    {
+      "num": 301,
+      "title": "Chém giết"
+    },
+    {
+      "num": 302,
+      "title": ""
+    },
+    {
+      "num": 303,
+      "title": "Đường hầm"
+    },
+    {
+      "num": 304,
+      "title": "Thánh Xan thuật!"
+    },
+    {
+      "num": 305,
+      "title": "Càn Nguyên Thông Bảo?"
+    },
+    {
+      "num": 306,
+      "title": ""
+    },
+    {
+      "num": 307,
+      "title": "Đột biến"
+    },
+    {
+      "num": 308,
+      "title": ""
+    },
+    {
+      "num": 309,
+      "title": "Đuổi cùng trốn"
+    },
+    {
+      "num": 310,
+      "title": "Gió tuyết, tầng băng, vách đá đều biến mất."
+    },
+    {
+      "num": 311,
+      "title": "Nơi Lưu Vong"
+    },
+    {
+      "num": 312,
+      "title": "Giết cùng cứu"
+    },
+    {
+      "num": 313,
+      "title": ""
+    },
+    {
+      "num": 314,
+      "title": "Năng lực sơ cấp"
+    },
+    {
+      "num": 315,
+      "title": "Vì sao lại gọi ta là tiểu tử thối?"
+    },
+    {
+      "num": 316,
+      "title": "Chức nghiệp trị liệu?"
+    },
+    {
+      "num": 317,
+      "title": "Trảm địch đều có thưởng!"
+    },
+    {
+      "num": 318,
+      "title": "Thời không bao phủ và giá trị thật sự của Liễu Bình"
+    },
+    {
+      "num": 319,
+      "title": "Nghi thức, đã hoàn thành!"
+    },
+    {
+      "num": 320,
+      "title": "Sự kiện lịch sử tiếp sau"
+    },
+    {
+      "num": 321,
+      "title": "Thiên Thanh mâu"
+    },
+    {
+      "num": 322,
+      "title": "Có muốn đánh với ta hay không?"
+    },
+    {
+      "num": 323,
+      "title": "Thu phục"
+    },
+    {
+      "num": 324,
+      "title": "Tù phạm"
+    },
+    {
+      "num": 325,
+      "title": "Thử một lần xem sao"
+    },
+    {
+      "num": 326,
+      "title": "Phòng giam"
+    },
+    {
+      "num": 327,
+      "title": "Đó chính là phạm vi của tra tấn"
+    },
+    {
+      "num": 328,
+      "title": "Cút ngay, mau cút đi, thằng ăn mày!"
+    },
+    {
+      "num": 329,
+      "title": "Nữ Yêu Rừng Rậm"
+    },
+    {
+      "num": 330,
+      "title": "Ta thích như vậy"
+    },
+    {
+      "num": 331,
+      "title": "Yên tâm, giao cho ta"
+    },
+    {
+      "num": 332,
+      "title": "Ta bị trúng bẫy"
+    },
+    {
+      "num": 333,
+      "title": "Dị biến đột nhiên sinh ra ――"
+    },
+    {
+      "num": 334,
+      "title": "Tiến đến!"
+    },
+    {
+      "num": 335,
+      "title": "Phong ấn!"
+    },
+    {
+      "num": 336,
+      "title": "Sao các ngươi đều tới đây?"
+    },
+    {
+      "num": 337,
+      "title": "Đoàn tụ"
+    },
+    {
+      "num": 338,
+      "title": "Không thể ngăn cản... Nô dịch linh hồn..."
+    },
+    {
+      "num": 339,
+      "title": "Đuổi kịp, đừng lười biếng"
+    },
+    {
+      "num": 340,
+      "title": "Mười lăm linh hồn"
+    },
+    {
+      "num": 341,
+      "title": "Vô Hạ"
+    },
+    {
+      "num": 342,
+      "title": "Rốt cuộc là ai sáng tạo ra chúng sinh?"
+    },
+    {
+      "num": 343,
+      "title": "Sổ tay giải phẫu"
+    },
+    {
+      "num": 344,
+      "title": "Còn vật cưỡi nữa!"
+    },
+    {
+      "num": 345,
+      "title": "Ma quỷ biết rồi thì đã làm sao?"
+    },
+    {
+      "num": 346,
+      "title": "Thù lao gấp đôi"
+    },
+    {
+      "num": 347,
+      "title": "Ngu xuẩn!"
+    },
+    {
+      "num": 348,
+      "title": "Nữ vương"
+    },
+    {
+      "num": 349,
+      "title": "Mình cần giúp đỡ!"
+    },
+    {
+      "num": 350,
+      "title": "Bí mật của tù phạm"
+    },
+    {
+      "num": 351,
+      "title": "Kiếm ngắn"
+    },
+    {
+      "num": 352,
+      "title": "Đây là thẻ bài đề nghị của ngươi?"
+    },
+    {
+      "num": 353,
+      "title": "Hạ cánh khẩn cấp"
+    },
+    {
+      "num": 354,
+      "title": "Thành công!"
+    },
+    {
+      "num": 355,
+      "title": "Các nhà tự nhiên học"
+    },
+    {
+      "num": 356,
+      "title": "Mạc Ngư, thất bại!"
+    },
+    {
+      "num": 357,
+      "title": "Lừa đảo?"
+    },
+    {
+      "num": 358,
+      "title": "Ma vương và Thụ tinh linh"
+    },
+    {
+      "num": 359,
+      "title": "Hộp cát (sandbox) của Ngu Giả"
+    },
+    {
+      "num": 360,
+      "title": "Không có chữ viết của loài người"
+    },
+    {
+      "num": 361,
+      "title": "Giới thiệu về Danh Sách Ngu Giả mã số 3-6912"
+    },
+    {
+      "num": 362,
+      "title": "Nói chuyện"
+    },
+    {
+      "num": 363,
+      "title": "Xin hãy cung cấp chứng cứ"
+    },
+    {
+      "num": 364,
+      "title": "Biện pháp khẩn cấp"
+    },
+    {
+      "num": 365,
+      "title": "Chờ ta ở bên ngoài đường biên giới"
+    },
+    {
+      "num": 366,
+      "title": "Báo thù vì Thụ tinh linh"
+    },
+    {
+      "num": 367,
+      "title": "Tạm thời ngươi đừng lộ diện"
+    },
+    {
+      "num": 368,
+      "title": "Cái gọi là lực vạn vật hấp dẫn…"
+    },
+    {
+      "num": 369,
+      "title": "Đi trong Vĩnh Dạ"
+    },
+    {
+      "num": 370,
+      "title": "Đã từ bỏ năng lực này"
+    },
+    {
+      "num": 371,
+      "title": "Trọng cấu danh sách"
+    },
+    {
+      "num": 372,
+      "title": "Đó là Hỏa Nha"
+    },
+    {
+      "num": 373,
+      "title": "Tiền đồ quang minh"
+    },
+    {
+      "num": 374,
+      "title": "Tử linh hồn và con rối"
+    },
+    {
+      "num": 375,
+      "title": "Răng giả..."
+    },
+    {
+      "num": 376,
+      "title": "Đồ Linh giả"
+    },
+    {
+      "num": 377,
+      "title": "Thực sự là không có thời gian!"
+    },
+    {
+      "num": 378,
+      "title": "Con Rối Vong Hồn"
+    },
+    {
+      "num": 379,
+      "title": "Không chỉ muốn ăn hai trái cây non xanh kia, còn muốn ăn ta nữa?"
+    },
+    {
+      "num": 380,
+      "title": "Bàn riêng"
+    },
+    {
+      "num": 381,
+      "title": "An toàn!"
+    },
+    {
+      "num": 382,
+      "title": "Hốc cây"
+    },
+    {
+      "num": 383,
+      "title": "Vua lừa gạt và con rối tử vong"
+    },
+    {
+      "num": 384,
+      "title": "Gặp lại"
+    },
+    {
+      "num": 385,
+      "title": "Thập Tự Trảm"
+    },
+    {
+      "num": 386,
+      "title": "Xin hãy tiếp tục thu thập hồn lực"
+    },
+    {
+      "num": 387,
+      "title": "Trảm pháp Liễu Bình!"
+    },
+    {
+      "num": 388,
+      "title": "Tiến triển của giải phẫu học"
+    },
+    {
+      "num": 389,
+      "title": "Ngươi hứa đi"
+    },
+    {
+      "num": 390,
+      "title": "Xương sống của rồng"
+    },
+    {
+      "num": 391,
+      "title": "Bí ẩn"
+    },
+    {
+      "num": 392,
+      "title": "Nơi này lại có phản đồ?"
+    },
+    {
+      "num": 393,
+      "title": "Phản đồ"
+    },
+    {
+      "num": 394,
+      "title": "Con rối của Lilith"
+    },
+    {
+      "num": 395,
+      "title": "Ngươi là người trị liệu"
+    },
+    {
+      "num": 396,
+      "title": "Phân biệt"
+    },
+    {
+      "num": 397,
+      "title": "Là ta lỗ mãng"
+    },
+    {
+      "num": 398,
+      "title": "Hai bậc thầy Thẻ Bài"
+    },
+    {
+      "num": 399,
+      "title": "Đây là kỹ xảo như thế nào!"
+    },
+    {
+      "num": 400,
+      "title": "Thuấn Trảm"
+    },
+    {
+      "num": 401,
+      "title": "Thẻ bài này bán thế nào?"
+    },
+    {
+      "num": 402,
+      "title": "Danh sách quyết đấu"
+    },
+    {
+      "num": 403,
+      "title": "Nghĩ cách cứu viện"
+    },
+    {
+      "num": 404,
+      "title": "Tất cả côn trùng đều đã chết"
+    },
+    {
+      "num": 405,
+      "title": "Kết bạn mà đi"
+    },
+    {
+      "num": 406,
+      "title": "Chúc mừng sinh nhật bạn!"
+    },
+    {
+      "num": 407,
+      "title": "Chuẩn bị trước khi thăng cấp"
+    },
+    {
+      "num": 408,
+      "title": "Thực sự là lãng mạn mà, đi chết đi"
+    },
+    {
+      "num": 409,
+      "title": "Năng lực bị ngắt quãng"
+    },
+    {
+      "num": 410,
+      "title": "Mũ miện"
+    },
+    {
+      "num": 411,
+      "title": "Vậy chúng ta càng có hy vọng!"
+    },
+    {
+      "num": 412,
+      "title": "Tranh thủ thời gian!"
+    },
+    {
+      "num": 413,
+      "title": "Chúng ta đi về phía Tây Bắc đi"
+    },
+    {
+      "num": 414,
+      "title": "Ngày 27 tháng 8"
+    },
+    {
+      "num": 415,
+      "title": "Đạo tặc cấp thấp"
+    },
+    {
+      "num": 416,
+      "title": "Tầm quan trọng của thân phận"
+    },
+    {
+      "num": 417,
+      "title": "Xuân Phong Trảm!"
+    },
+    {
+      "num": 418,
+      "title": "Đánh cuộc"
+    },
+    {
+      "num": 419,
+      "title": "Đại đạo tặc"
+    },
+    {
+      "num": 420,
+      "title": "Nhiệm vụ gì?"
+    },
+    {
+      "num": 421,
+      "title": "Gia nhập"
+    },
+    {
+      "num": 422,
+      "title": "Tiến vào"
+    },
+    {
+      "num": 423,
+      "title": "Nhanh, giết ta, cầu xin các ngươi đó!"
+    },
+    {
+      "num": 424,
+      "title": "Cửa giáo đường"
+    },
+    {
+      "num": 425,
+      "title": "Thù này tất báo!"
+    },
+    {
+      "num": 426,
+      "title": "Cửa Phong Ấn"
+    },
+    {
+      "num": 427,
+      "title": "Chia đều…"
+    },
+    {
+      "num": 428,
+      "title": "Ta là ai?"
+    },
+    {
+      "num": 429,
+      "title": "Có thể thăng cấp!"
+    },
+    {
+      "num": 430,
+      "title": "Quá vô nghĩa"
+    },
+    {
+      "num": 431,
+      "title": "Ràng buộc!"
+    },
+    {
+      "num": 432,
+      "title": "Đừng có suy nghĩ không an phận"
+    },
+    {
+      "num": 433,
+      "title": "Gặp trên đường đi"
+    },
+    {
+      "num": 434,
+      "title": "Ngươi nghe ta nói!"
+    },
+    {
+      "num": 435,
+      "title": "Tu đạo viện!"
+    },
+    {
+      "num": 436,
+      "title": "Nhân loại cuối và binh khí"
+    },
+    {
+      "num": 437,
+      "title": "Song Thủ Trọng Kiếm..."
+    },
+    {
+      "num": 438,
+      "title": "Đây là đao gì?"
+    },
+    {
+      "num": 439,
+      "title": "Giết như thế nào?"
+    },
+    {
+      "num": 440,
+      "title": "Ma quỷ đột kích!"
+    },
+    {
+      "num": 441,
+      "title": "Nó không cần trái tim cũng có thể mạnh lên"
+    },
+    {
+      "num": 442,
+      "title": "Chuyển thế!"
+    },
+    {
+      "num": 443,
+      "title": "Chúng ta xuống biển đi"
+    },
+    {
+      "num": 444,
+      "title": "Tìm được ta"
+    },
+    {
+      "num": 445,
+      "title": "Tiến hóa nhanh như vậy?"
+    },
+    {
+      "num": 446,
+      "title": "Tiến hóa"
+    },
+    {
+      "num": 447,
+      "title": "Đối mặt!"
+    },
+    {
+      "num": 448,
+      "title": "Thế giới văn minh khoa học kỹ thuật"
+    },
+    {
+      "num": 449,
+      "title": "Icon thứ ba"
+    },
+    {
+      "num": 450,
+      "title": "Chiến tranh giữa thẻ bài sư (Phiên bản đơn giản)!"
+    },
+    {
+      "num": 451,
+      "title": "Nơi lưu vong"
+    },
+    {
+      "num": 452,
+      "title": "Chiến tranh giữa thẻ bài sư (Chính thức)"
+    },
+    {
+      "num": 453,
+      "title": "Khốn kiếp! Ta muốn giết ngươi!"
+    },
+    {
+      "num": 454,
+      "title": "Kỳ Quỷ thuật"
+    },
+    {
+      "num": 455,
+      "title": "Thành phố Cơ Giới có thể tin được không?"
+    },
+    {
+      "num": 456,
+      "title": "Vì nó đã chết"
+    },
+    {
+      "num": 457,
+      "title": "Ma quỷ đột kích!"
+    },
+    {
+      "num": 458,
+      "title": "Chiếu sáng lên người khác"
+    },
+    {
+      "num": 459,
+      "title": "Thủ lĩnh đã trở lại"
+    },
+    {
+      "num": 460,
+      "title": "Đoàn đội gặp mặt"
+    },
+    {
+      "num": 461,
+      "title": "Làm nổ pháo đài Phù Không"
+    },
+    {
+      "num": 462,
+      "title": "Dạ Nguyện"
+    },
+    {
+      "num": 463,
+      "title": "Cực kỳ cảm tạ"
+    },
+    {
+      "num": 464,
+      "title": "Diễn viên quần chúng đầu tiên!"
+    },
+    {
+      "num": 465,
+      "title": "Bí mật không thể lắng nghe!"
+    },
+    {
+      "num": 466,
+      "title": "Nó đã biến mất"
+    },
+    {
+      "num": 467,
+      "title": "Rừng cây"
+    },
+    {
+      "num": 468,
+      "title": "Ngươi đã tiến vào vòng phỏng vấn"
+    },
+    {
+      "num": 469,
+      "title": "Danh sách Mộng Cảnh"
+    },
+    {
+      "num": 470,
+      "title": "Long Sáo Giáp!"
+    },
+    {
+      "num": 471,
+      "title": "Bí mật của Ác Mộng"
+    },
+    {
+      "num": 472,
+      "title": "Phán đoán của Ma Vương"
+    },
+    {
+      "num": 473,
+      "title": "Động Tất Chi Đồ"
+    },
+    {
+      "num": 474,
+      "title": "Đây hẳn là tà vật"
+    },
+    {
+      "num": 475,
+      "title": "Liễu Bình, cho ta mượn đao"
+    },
+    {
+      "num": 476,
+      "title": "Không gian chấn động!"
+    },
+    {
+      "num": 477,
+      "title": "Con rối"
+    },
+    {
+      "num": 478,
+      "title": "Bắt đầu liên tục thăng cấp"
+    },
+    {
+      "num": 479,
+      "title": "Màn đêm"
+    },
+    {
+      "num": 480,
+      "title": "Ác Mộng"
+    },
+    {
+      "num": 481,
+      "title": "Cũng phải phản kháng lại chúng nó!"
+    },
+    {
+      "num": 482,
+      "title": "Lưỡi đao đồng thau"
+    },
+    {
+      "num": 483,
+      "title": "Trói buộc!"
+    },
+    {
+      "num": 484,
+      "title": "Thấy được chân thật"
+    },
+    {
+      "num": 485,
+      "title": "Hồn lực: 300"
+    },
+    {
+      "num": 486,
+      "title": "Ban tặng của thần trụ"
+    },
+    {
+      "num": 487,
+      "title": "Thẻ Bài Sư Thời Gian"
+    },
+    {
+      "num": 488,
+      "title": "Trận này do ta đánh"
+    },
+    {
+      "num": 489,
+      "title": "Gặp lại thẻ bài!"
+    },
+    {
+      "num": 490,
+      "title": "Ngươi đoán thử xem?"
+    },
+    {
+      "num": 491,
+      "title": "Thẻ Bài Sư giằng co"
+    },
+    {
+      "num": 492,
+      "title": "Tất cả đều đã biến mất"
+    },
+    {
+      "num": 493,
+      "title": "Tế Chiến • Vạn Vật Bác Đoạt!"
+    },
+    {
+      "num": 494,
+      "title": "Hắn đã chết"
+    },
+    {
+      "num": 495,
+      "title": "Không hề nhỏ yếu"
+    },
+    {
+      "num": 496,
+      "title": "Thiên Đích Vô Pháp • Bí Trảm Tam Thức"
+    },
+    {
+      "num": 497,
+      "title": "Thành ý"
+    },
+    {
+      "num": 498,
+      "title": "Về thành"
+    },
+    {
+      "num": 499,
+      "title": "Là Ma Vương"
+    },
+    {
+      "num": 500,
+      "title": "Ma Vương"
+    },
+    {
+      "num": 501,
+      "title": "Phá cục"
+    },
+    {
+      "num": 502,
+      "title": "Cám ơn Đoàn trưởng"
+    },
+    {
+      "num": 503,
+      "title": "Đi Luyện Ngục!"
+    },
+    {
+      "num": 504,
+      "title": "Thế giới Phổ Tích"
+    },
+    {
+      "num": 505,
+      "title": "Thật không dám tưởng tượng"
+    },
+    {
+      "num": 506,
+      "title": "Từng người hành động"
+    },
+    {
+      "num": 507,
+      "title": "Ở tầng một tháp nhọn"
+    },
+    {
+      "num": 508,
+      "title": "Mượn đầu người để dùng một chút"
+    },
+    {
+      "num": 509,
+      "title": "Thẻ bài nô lệ"
+    },
+    {
+      "num": 510,
+      "title": "Chạy nhanh đi!"
+    },
+    {
+      "num": 511,
+      "title": "Còn cần hoàn thiện thêm một bước"
+    },
+    {
+      "num": 512,
+      "title": "Chỉnh sửa kỹ năng"
+    },
+    {
+      "num": 513,
+      "title": "Mặt trời chói chang"
+    },
+    {
+      "num": 514,
+      "title": "Nơi này là..."
+    },
+    {
+      "num": 515,
+      "title": "Quốc gia"
+    },
+    {
+      "num": 516,
+      "title": "Sự kiện hủy diệt"
+    },
+    {
+      "num": 517,
+      "title": "Hoa Tình Không!"
+    },
+    {
+      "num": 518,
+      "title": "Đi, giết nó đi"
+    },
+    {
+      "num": 519,
+      "title": "Nhân loại không thể khống chế"
+    },
+    {
+      "num": 520,
+      "title": "Giao chiến"
+    },
+    {
+      "num": 521,
+      "title": "Đao bằng đồng thau, Trấn Ngục!"
+    },
+    {
+      "num": 522,
+      "title": "Thay đổi"
+    },
+    {
+      "num": 523,
+      "title": "Bạch Lang"
+    },
+    {
+      "num": 524,
+      "title": "Quá khứ, hiện tại và tương lai"
+    },
+    {
+      "num": 525,
+      "title": "Thiếu niên khởi hành"
+    },
+    {
+      "num": 526,
+      "title": "Thuật pháp không thể nói dối"
+    },
+    {
+      "num": 527,
+      "title": "Hiểu biết của chúng ta đối với chúng quá ít"
+    },
+    {
+      "num": 528,
+      "title": "Bạn học mới, chiến hữu mới"
+    },
+    {
+      "num": 529,
+      "title": "Vậy còn chưa đủ sao?"
+    },
+    {
+      "num": 530,
+      "title": "Thế giới bị chiếm lĩnh và..."
+    },
+    {
+      "num": 531,
+      "title": "Thuyết minh nhiệm vụ"
+    },
+    {
+      "num": 532,
+      "title": "Phương pháp chuẩn mực để thay đổi vận mệnh"
+    },
+    {
+      "num": 533,
+      "title": "Thầy, còn cái gì cần dặn dò sao?"
+    },
+    {
+      "num": 534,
+      "title": "Gia nhập giới giải trí đi, thiếu niên!"
+    },
+    {
+      "num": 535,
+      "title": "Ta thật sự gia nhập giới giải trí!"
+    },
+    {
+      "num": 536,
+      "title": "Vô lễ"
+    },
+    {
+      "num": 537,
+      "title": "Phát sóng trực tiếp chiến đấu!"
+    },
+    {
+      "num": 538,
+      "title": "Là một Liễu Bình khác!"
+    },
+    {
+      "num": 539,
+      "title": "Hai trận chiến đấu"
+    },
+    {
+      "num": 540,
+      "title": "Vỏ đao thanh đồng!"
+    },
+    {
+      "num": 541,
+      "title": "Tại sao cái này vẫn là giả?"
+    },
+    {
+      "num": 542,
+      "title": "Kiến Diệt"
+    },
+    {
+      "num": 543,
+      "title": "Mở Miệng!"
+    },
+    {
+      "num": 544,
+      "title": "Vô số nấm mồ bị chôn giấu dưới lòng đất..."
+    },
+    {
+      "num": 545,
+      "title": "Thủ đoạn chân chính!"
+    },
+    {
+      "num": 546,
+      "title": "Cái chết của chúa cứu thế"
+    },
+    {
+      "num": 547,
+      "title": "Liễu Bình, chuyển phát nhanh!"
+    },
+    {
+      "num": 548,
+      "title": "Phiền não tuổi 15"
+    },
+    {
+      "num": 549,
+      "title": "Cứ như không xảy ra chuyện gì"
+    },
+    {
+      "num": 550,
+      "title": "Bàn tay máu"
+    },
+    {
+      "num": 551,
+      "title": "Vật thể không rõ và trụ đồng thau"
+    },
+    {
+      "num": 552,
+      "title": "Rốt cục là người nào đánh thức trụ đồng thau?"
+    },
+    {
+      "num": 553,
+      "title": "Đụng vào!"
+    },
+    {
+      "num": 554,
+      "title": "Thánh trụ chúc phúc!"
+    },
+    {
+      "num": 555,
+      "title": "Rất phiền phức..."
+    },
+    {
+      "num": 556,
+      "title": "Đánh giá"
+    },
+    {
+      "num": 557,
+      "title": "Đồng bạn"
+    },
+    {
+      "num": 558,
+      "title": "Ta đã ngửi thấy mùi BBQnướng"
+    },
+    {
+      "num": 559,
+      "title": "Từng người chiến đấu"
+    },
+    {
+      "num": 560,
+      "title": "Xuất hiện"
+    },
+    {
+      "num": 561,
+      "title": "Ta là Valdo đến từ Luyện Ngục"
+    },
+    {
+      "num": 562,
+      "title": "Ma thần và giáo hội!"
+    },
+    {
+      "num": 563,
+      "title": "Ngươi là nữ chủ giáo"
+    },
+    {
+      "num": 564,
+      "title": "Thời gian quá ngắn"
+    },
+    {
+      "num": 565,
+      "title": "Đột sinh"
+    },
+    {
+      "num": 566,
+      "title": "Tứ Thánh Trụ và Thần trụ Hư Không"
+    },
+    {
+      "num": 567,
+      "title": "Hiện tại, trở về!"
+    },
+    {
+      "num": 568,
+      "title": "Chính là Lưỡi Đao Hư Vô!"
+    },
+    {
+      "num": 569,
+      "title": "Kết minh"
+    },
+    {
+      "num": 570,
+      "title": "Vỏ đao Tứ Thánh Trụ"
+    },
+    {
+      "num": 571,
+      "title": "Nghênh chiến!"
+    },
+    {
+      "num": 572,
+      "title": "Ngươi đã tăng lên cấp 50"
+    },
+    {
+      "num": 573,
+      "title": "Bạch Lang! Ngươi ở nơi nào?"
+    },
+    {
+      "num": 574,
+      "title": "Trước khi thế giới này sụp đổ, ai sóng vai với ta"
+    },
+    {
+      "num": 575,
+      "title": "Đây mới là sức mạnh chân chính"
+    },
+    {
+      "num": 576,
+      "title": "Ký kết! Minh ước Cựu Nhật!"
+    },
+    {
+      "num": 577,
+      "title": "Đứng đầu Cựu Thần thoải mái"
+    },
+    {
+      "num": 578,
+      "title": "Vậy vì sao phải hủy diệt?"
+    },
+    {
+      "num": 579,
+      "title": "Thoát đi"
+    },
+    {
+      "num": 580,
+      "title": "Không có bất cứ hy vọng nào"
+    },
+    {
+      "num": 581,
+      "title": "Tuần Hành Ngày và Đêm"
+    },
+    {
+      "num": 582,
+      "title": "Bí trảm tam thức"
+    },
+    {
+      "num": 583,
+      "title": "Phát hiện một thân phận có thể dùng được"
+    },
+    {
+      "num": 584,
+      "title": "“Lần đầu tiên xuất hiện"
+    },
+    {
+      "num": 585,
+      "title": "Chân Không Trảm Pháp Hư Trảm Nhất Thức!"
+    },
+    {
+      "num": 586,
+      "title": "Dùng hết sức để nói chuyện với nhau"
+    },
+    {
+      "num": 587,
+      "title": "Nhân ngư"
+    },
+    {
+      "num": 588,
+      "title": "Tâm tư quá độc ác!"
+    },
+    {
+      "num": 589,
+      "title": "Liên thủ!"
+    },
+    {
+      "num": 590,
+      "title": "Nghi thức thức tỉnh Kỳ Quỷ"
+    },
+    {
+      "num": 591,
+      "title": "Ngươi làm giặc cướp bao lâu rồi?"
+    },
+    {
+      "num": 592,
+      "title": "Là nước mưa!"
+    },
+    {
+      "num": 593,
+      "title": "Đốt lửa"
+    },
+    {
+      "num": 594,
+      "title": "Địch tới"
+    },
+    {
+      "num": 595,
+      "title": "Xác sống"
+    },
+    {
+      "num": 596,
+      "title": "Ngươi chính là người trẻ tuổi chơi lửa đó sao?"
+    },
+    {
+      "num": 597,
+      "title": "Giết người rồi!"
+    },
+    {
+      "num": 598,
+      "title": "Còn người thì vì sao lại nhập giáo?"
+    },
+    {
+      "num": 599,
+      "title": "Vĩnh biệt"
+    },
+    {
+      "num": 600,
+      "title": "Kẻ địch chân chính"
+    },
+    {
+      "num": 601,
+      "title": "Học võ"
+    },
+    {
+      "num": 602,
+      "title": "Đạo pháp!"
+    },
+    {
+      "num": 603,
+      "title": "Hoán Linh đao pháp"
+    },
+    {
+      "num": 604,
+      "title": "Sơ Nhiên (Chớm cháy)"
+    },
+    {
+      "num": 605,
+      "title": "Ngươi đã đạt được Trấn Ngục Đạo"
+    },
+    {
+      "num": 606,
+      "title": "Bí mật của giao diện thao tác anh linh!"
+    },
+    {
+      "num": 607,
+      "title": "Vận mệnh ban cho"
+    },
+    {
+      "num": 608,
+      "title": "Hắn chưa từng chăm trẻ con bao giờ cả! !!"
+    },
+    {
+      "num": 609,
+      "title": "Tượng thần"
+    },
+    {
+      "num": 610,
+      "title": "Thu tay không được"
+    },
+    {
+      "num": 611,
+      "title": "Nhiệm vụ Ngọn lửa hủy diệt tiến triển thuận lợi"
+    },
+    {
+      "num": 612,
+      "title": "Sư phụ, con đã trở về"
+    },
+    {
+      "num": 613,
+      "title": "Thủy chi Pháp Tắc thức tỉnh"
+    },
+    {
+      "num": 614,
+      "title": "Quyển sách"
+    },
+    {
+      "num": 615,
+      "title": "Bọn chúng đang sợ cái gì?"
+    },
+    {
+      "num": 616,
+      "title": "Bệ hạ tin được các đại môn phái sao?"
+    },
+    {
+      "num": 617,
+      "title": "Các ngươi muốn bao nhiêu?"
+    },
+    {
+      "num": 618,
+      "title": "Cuộc chiến khi hai thế giới giao thoa"
+    },
+    {
+      "num": 619,
+      "title": "Loài người, thật đáng buồn"
+    },
+    {
+      "num": 620,
+      "title": "Gặp địch"
+    },
+    {
+      "num": 621,
+      "title": "Sư phụ, con không sao"
+    },
+    {
+      "num": 622,
+      "title": "Vào cung"
+    },
+    {
+      "num": 623,
+      "title": "Một thế giới khác!"
+    },
+    {
+      "num": 624,
+      "title": "Một thế giới khác!"
+    },
+    {
+      "num": 625,
+      "title": "Gặp rắc rối! Đêm càng đen tối."
+    },
+    {
+      "num": 626,
+      "title": "Đứa trẻ không khóc nữa"
+    },
+    {
+      "num": 627,
+      "title": "Thần kỳ vậy sao"
+    },
+    {
+      "num": 628,
+      "title": "Núi Quy Tàng Liễu Bình đứng trước một tảng đá lớn."
+    },
+    {
+      "num": 629,
+      "title": "Ngươi đã đưa ra lựa chọn"
+    },
+    {
+      "num": 630,
+      "title": "Quyền hành Kỳ Quỷ!"
+    },
+    {
+      "num": 631,
+      "title": "Thế giới này... Hình như không có biên giới"
+    },
+    {
+      "num": 632,
+      "title": "Ta là truyền nhân của ai?"
+    },
+    {
+      "num": 633,
+      "title": "Thế giới này tan biến"
+    },
+    {
+      "num": 634,
+      "title": "Đầu với nữ quỷ!"
+    },
+    {
+      "num": 635,
+      "title": "Bí mật của thế giới phong ấn"
+    },
+    {
+      "num": 636,
+      "title": "Tranh chấp"
+    },
+    {
+      "num": 637,
+      "title": "Đây là nhận thức chung"
+    },
+    {
+      "num": 638,
+      "title": "Toái Thi Vạn Đoạn"
+    },
+    {
+      "num": 639,
+      "title": "Đấu Trường Hư Không Thành Giới biến mất"
+    },
+    {
+      "num": 640,
+      "title": "Tìm!"
+    },
+    {
+      "num": 641,
+      "title": "Nhan Minh nói không sai, bắt đầu đi"
+    },
+    {
+      "num": 642,
+      "title": "Xin lấy cho ta một bộ bài"
+    },
+    {
+      "num": 643,
+      "title": "Cuộc chiến đã sắp đặt trước"
+    },
+    {
+      "num": 644,
+      "title": "Phàm nhân dạo bước"
+    },
+    {
+      "num": 645,
+      "title": "Rốt cuộc ngươi là ai?"
+    },
+    {
+      "num": 646,
+      "title": "Sức mạnh Tứ Thánh thức tỉnh"
+    },
+    {
+      "num": 647,
+      "title": "Ta sẽ giết sạch các ngươi"
+    },
+    {
+      "num": 648,
+      "title": "Đấu một trận!"
+    },
+    {
+      "num": 649,
+      "title": "Ngươi biến trở về thành chính mình"
+    },
+    {
+      "num": 650,
+      "title": "Chuyện năm đó"
+    },
+    {
+      "num": 651,
+      "title": "Dung hợp!"
+    },
+    {
+      "num": 652,
+      "title": "Thành công!"
+    },
+    {
+      "num": 653,
+      "title": "Mang đầu của hắn trở về gặp ta!"
+    },
+    {
+      "num": 654,
+      "title": "Bổ sung văn minh!"
+    },
+    {
+      "num": 655,
+      "title": "Ta làm người"
+    },
+    {
+      "num": 656,
+      "title": "Bởi vì ta giết ả ta, và..."
+    },
+    {
+      "num": 657,
+      "title": "Cục diện chưa bao giờ đoán trước được"
+    },
+    {
+      "num": 658,
+      "title": "Thế giới đã bị hủy diệt!"
+    },
+    {
+      "num": 659,
+      "title": "Sức mạnh nảy sinh!"
+    },
+    {
+      "num": 660,
+      "title": "Thành phố dưới lòng đất, ảo thuật gia, nữ anh"
+    },
+    {
+      "num": 661,
+      "title": "Ngươi rất lạ mặt"
+    },
+    {
+      "num": 662,
+      "title": "Hoan nghênh trở về"
+    },
+    {
+      "num": 663,
+      "title": "Tìm kiếm"
+    },
+    {
+      "num": 664,
+      "title": ""
+    },
+    {
+      "num": 665,
+      "title": "Niệm quỷ quyết đấu!"
+    },
+    {
+      "num": 666,
+      "title": "Ba trận chiến!"
+    },
+    {
+      "num": 667,
+      "title": "Ta luôn trốn trong tác của ngươi đấy"
+    },
+    {
+      "num": 668,
+      "title": "Ta không muốn chết"
+    },
+    {
+      "num": 669,
+      "title": "hủng tộc Hỏa cổ xưa đã thức tỉnh"
+    },
+    {
+      "num": 670,
+      "title": "Bí ẩn và gặp lại!"
+    },
+    {
+      "num": 671,
+      "title": "Khi một con"
+    },
+    {
+      "num": 672,
+      "title": "Người Báo Tang"
+    },
+    {
+      "num": 673,
+      "title": "Bắt đầu kết nối mạng"
+    },
+    {
+      "num": 674,
+      "title": "Hoàn toàn chuyển hóa thành cơ thể nhân tạo"
+    },
+    {
+      "num": 675,
+      "title": "Trang viên"
+    },
+    {
+      "num": 676,
+      "title": "Quyển sách Đáy Biển, pháp tắc Kỳ Quỷ vương cấp' là gì?"
+    },
+    {
+      "num": 677,
+      "title": "Thánh Vương"
+    },
+    {
+      "num": 678,
+      "title": "Ta... Cần... Thời gian... Thích ứng"
+    },
+    {
+      "num": 679,
+      "title": "Tiến đến phía trước"
+    },
+    {
+      "num": 680,
+      "title": "Vậy vì sao người nguyện ý kết minh với ta?"
+    },
+    {
+      "num": 681,
+      "title": "Minh hữu"
+    },
+    {
+      "num": 682,
+      "title": "Tiến đến"
+    },
+    {
+      "num": 683,
+      "title": "Quả táo vàng!"
+    },
+    {
+      "num": 684,
+      "title": "Chúng sinh có tội"
+    },
+    {
+      "num": 685,
+      "title": "Ngươi thật sự nghĩ vậy?"
+    },
+    {
+      "num": 686,
+      "title": "Lo cho mình trước đi!"
+    },
+    {
+      "num": 687,
+      "title": "Chiến tranh bắt đầu"
+    },
+    {
+      "num": 688,
+      "title": "Bàn về thần trụ"
+    },
+    {
+      "num": 689,
+      "title": "Thiền Y tỷ, đừng mà!"
+    },
+    {
+      "num": 690,
+      "title": "Là Kẻ cầm dù!"
+    },
+    {
+      "num": 691,
+      "title": "Bẫy rập"
+    },
+    {
+      "num": 692,
+      "title": "Báo tang dây dưa"
+    },
+    {
+      "num": 693,
+      "title": "Mộng Yểm Hành Giả"
+    },
+    {
+      "num": 694,
+      "title": "Ma nữ mê hoặc"
+    },
+    {
+      "num": 695,
+      "title": "Hành Giả, Vai Hồ và Kỵ Sĩ"
+    },
+    {
+      "num": 696,
+      "title": "Hình tượng nhân loại"
+    },
+    {
+      "num": 697,
+      "title": "Hộp Ác Mộng"
+    },
+    {
+      "num": 698,
+      "title": "Người không được hoan nghênh"
+    },
+    {
+      "num": 699,
+      "title": "Ngươi không nên nhắm vào trẻ con"
+    },
+    {
+      "num": 700,
+      "title": "Vui vẻ nói cười"
+    },
+    {
+      "num": 701,
+      "title": "Nói tiếp"
+    },
+    {
+      "num": 702,
+      "title": "Danh sách bí mật"
+    },
+    {
+      "num": 703,
+      "title": "Hắn ta bị danh sách giết chết!"
+    },
+    {
+      "num": 704,
+      "title": "Địa cung Ác Mộng tán thành phương thức này"
+    },
+    {
+      "num": 705,
+      "title": "Cứu người"
+    },
+    {
+      "num": 706,
+      "title": "Lão tử bị đánh bại -- Chỉ dùng một chiều!"
+    },
+    {
+      "num": 707,
+      "title": "Vậy ngươi muốn đánh thế nào?"
+    },
+    {
+      "num": 708,
+      "title": "Chư Giới chi Linh"
+    },
+    {
+      "num": 709,
+      "title": "Thế giới"
+    },
+    {
+      "num": 710,
+      "title": "Chính là nơi này!"
+    },
+    {
+      "num": 711,
+      "title": "Cái giá của lưu lạc sinh tử"
+    },
+    {
+      "num": 712,
+      "title": "Thánh kỵ sĩ... quả nhiên là một tên ngây thơ"
+    },
+    {
+      "num": 713,
+      "title": "Chiến đấu của Liễu Bình"
+    },
+    {
+      "num": 714,
+      "title": "Quy tắc: Ghép đôi cừu nhân"
+    },
+    {
+      "num": 715,
+      "title": "Thân phận Ác Mộng!"
+    },
+    {
+      "num": 716,
+      "title": "Muốn chạy cũng không chạy nổi!"
+    },
+    {
+      "num": 717,
+      "title": "Thế giới bên trong, rất hỗn loạn"
+    },
+    {
+      "num": 718,
+      "title": "Tử đấu mà vận mệnh đã định trước"
+    },
+    {
+      "num": 719,
+      "title": "Ngươi gọi hắn ta là Archie?"
+    },
+    {
+      "num": 720,
+      "title": "Một mảnh vảy, 3000 thần"
+    },
+    {
+      "num": 721,
+      "title": "Ra đi, ta biết người ở nơi này"
+    },
+    {
+      "num": 722,
+      "title": "Lần này chắc chắn sẽ thành công"
+    },
+    {
+      "num": 723,
+      "title": "Tìm giúp đỡ"
+    },
+    {
+      "num": 724,
+      "title": "Thế giới"
+    },
+    {
+      "num": 725,
+      "title": "Chính là nơi này!"
+    },
+    {
+      "num": 726,
+      "title": "Cái giá của lưu lạc sinh tử"
+    },
+    {
+      "num": 727,
+      "title": "Xâm lược"
+    },
+    {
+      "num": 728,
+      "title": "Không nên giết người, trừ khi được ta cho phép"
+    },
+    {
+      "num": 729,
+      "title": "Chiến đấu của Liễu Bình"
+    },
+    {
+      "num": 730,
+      "title": "Chỉ là người không biết mà thôi"
+    },
+    {
+      "num": 731,
+      "title": "Thân phận Ác Mộng!"
+    },
+    {
+      "num": 732,
+      "title": "Đây là ngụy trang cần thiết"
+    },
+    {
+      "num": 733,
+      "title": "gươi thật muốn làm nô lệ của ta?"
+    },
+    {
+      "num": 734,
+      "title": "Một mảnh vảy, 3000 thần"
+    },
+    {
+      "num": 735,
+      "title": "Hoàng Lương"
+    },
+    {
+      "num": 736,
+      "title": "Ta chính là Linh hồn Danh sách Địa cung Ác Mộng"
+    },
+    {
+      "num": 737,
+      "title": "Cùng tiến lên!"
+    },
+    {
+      "num": 738,
+      "title": "Tìm giúp đỡ"
+    },
+    {
+      "num": 739,
+      "title": "Chấp pháp giả Hắc Ám"
+    },
+    {
+      "num": 740,
+      "title": "Thân phận sương mù"
+    },
+    {
+      "num": 741,
+      "title": "Để lại cho ta 30%"
+    },
+    {
+      "num": 742,
+      "title": "Vảy giáp"
+    },
+    {
+      "num": 743,
+      "title": "Đạt được!"
+    },
+    {
+      "num": 744,
+      "title": "Tương lai..."
+    },
+    {
+      "num": 745,
+      "title": "Thủ đoạn của Liễu Bình"
+    },
+    {
+      "num": 746,
+      "title": "Lần gặp đầu tiên"
+    },
+    {
+      "num": 747,
+      "title": "Mảnh chiến giáp lành lặn không tổn hao gì"
+    },
+    {
+      "num": 748,
+      "title": "Thế giới là của ta"
+    },
+    {
+      "num": 749,
+      "title": "Thủ lĩnh, ngươi đã đến rồi!"
+    },
+    {
+      "num": 750,
+      "title": "Khoa học kỹ thuật là một tội ác!"
+    },
+    {
+      "num": 751,
+      "title": "Là chủng tộc hư không!"
+    },
+    {
+      "num": 752,
+      "title": "Kẻ địch có hơi nhiều..."
+    },
+    {
+      "num": 753,
+      "title": "Không thành vấn đề!"
+    },
+    {
+      "num": 754,
+      "title": "Chủ trang viên"
+    },
+    {
+      "num": 755,
+      "title": "Đó là một loại sở thích sưu tầm"
+    },
+    {
+      "num": 756,
+      "title": "Hai cái vảy trao đổi vị trí!"
+    },
+    {
+      "num": 757,
+      "title": "Ác Mộng"
+    },
+    {
+      "num": 758,
+      "title": "Cây và Quần áo"
+    },
+    {
+      "num": 759,
+      "title": "Chờ ngươi chứ sao"
+    },
+    {
+      "num": 760,
+      "title": "Bí mật kiếp trước chưa đạt được"
+    },
+    {
+      "num": 761,
+      "title": "Ngoài ta còn ai!"
+    },
+    {
+      "num": 762,
+      "title": "Thế giới song song"
+    },
+    {
+      "num": 763,
+      "title": "Em chắc chứ?"
+    },
+    {
+      "num": 764,
+      "title": "Tranh đoạt lịch sử!"
+    },
+    {
+      "num": 765,
+      "title": "Gia nhập võ quán"
+    },
+    {
+      "num": 766,
+      "title": "Gia nhập võ quán"
+    },
+    {
+      "num": 767,
+      "title": "Thử thách sinh tồn"
+    },
+    {
+      "num": 768,
+      "title": "Huyết Tâm Lưu pháp"
+    },
+    {
+      "num": 769,
+      "title": "Thế Giới chi Linh"
+    },
+    {
+      "num": 770,
+      "title": "Thế thì xin lỗi, chúng ta đi nhanh thôi"
+    },
+    {
+      "num": 771,
+      "title": "Ngươi có biện pháp không?"
+    },
+    {
+      "num": 772,
+      "title": "Chiến thuật kéo dài!"
+    },
+    {
+      "num": 773,
+      "title": "Con dấu"
+    },
+    {
+      "num": 774,
+      "title": "Ân công ty thị, nghĩa bạc vân thiện"
+    },
+    {
+      "num": 775,
+      "title": "Còn chừng hai mươi giây nữa là hắn sẽ tỉnh"
+    },
+    {
+      "num": 776,
+      "title": "Tiểu võ sư Huyết Tâm Lưu Phái kia đâu?"
+    },
+    {
+      "num": 777,
+      "title": "Vì sao ngươi không né?"
+    },
+    {
+      "num": 778,
+      "title": "Liễu Bình chiến đấu"
+    },
+    {
+      "num": 779,
+      "title": "Các ngươi đi đi"
+    },
+    {
+      "num": 780,
+      "title": "Là chuột hay là chim chóc gì"
+    },
+    {
+      "num": 781,
+      "title": "Sao ngươi lại được Linh ưu ái kia chứ?"
+    },
+    {
+      "num": 782,
+      "title": "Hai trận chiến đấu"
+    },
+    {
+      "num": 783,
+      "title": "Giá trị của Sơ Vân Thường"
+    },
+    {
+      "num": 784,
+      "title": "Các vị, ta đi trước một bước"
+    },
+    {
+      "num": 785,
+      "title": "Mất quá nhiều thời gian đi!"
+    },
+    {
+      "num": 786,
+      "title": "Thoải mái chút, Sơ Vân Thường"
+    },
+    {
+      "num": 787,
+      "title": "Lời hay khó khuyên quỷ đáng chết"
+    },
+    {
+      "num": 788,
+      "title": "Cùng nghênh chiến đi"
+    },
+    {
+      "num": 789,
+      "title": "Cô ấy ở đâu?"
+    },
+    {
+      "num": 790,
+      "title": "Đàn bà khốn nạn!"
+    },
+    {
+      "num": 791,
+      "title": "Giằng co"
+    },
+    {
+      "num": 792,
+      "title": "Nhảy ra"
+    },
+    {
+      "num": 793,
+      "title": "Ba vị đại nhân!"
+    },
+    {
+      "num": 794,
+      "title": "Có trăn trối gì không?"
+    },
+    {
+      "num": 795,
+      "title": "Giới chi tranh"
+    },
+    {
+      "num": 796,
+      "title": "Thật là thuật pháp tà ác"
+    },
+    {
+      "num": 797,
+      "title": "Sợ hãi"
+    },
+    {
+      "num": 798,
+      "title": "Làm sao bây giờ? Hình như không ai tin người cả"
+    },
+    {
+      "num": 799,
+      "title": "Bồi thường"
+    },
+    {
+      "num": 800,
+      "title": "Tất cả võ giả rời đi"
+    },
+    {
+      "num": 801,
+      "title": "Huyết Tâm Võ Lưu"
+    },
+    {
+      "num": 802,
+      "title": "Quang tổng diệu tổ đành dựa hết vào con"
+    },
+    {
+      "num": 803,
+      "title": "Ác Mộng là có hương của ta"
+    },
+    {
+      "num": 804,
+      "title": "Đây là sức mạnh Kỳ Quỷ thượng tầng vượt xa thực lực của nó!"
+    },
+    {
+      "num": 805,
+      "title": "Quan tài... Hơn nữa nhìn rất quen thuộc..."
+    },
+    {
+      "num": 806,
+      "title": "Ác Mộng Chung Thôn Thần Giả"
+    },
+    {
+      "num": 807,
+      "title": "Thế giới trước mắt có xác suất 100% sẽ bị hủy diệt!"
+    },
+    {
+      "num": 808,
+      "title": "Ác Mộng thể!"
+    },
+    {
+      "num": 809,
+      "title": "Thi thể đầy trời ngã xuống mặt đất"
+    },
+    {
+      "num": 810,
+      "title": "Hồn lực Kỳ Quỷ hiện tại: 5 điểm"
+    },
+    {
+      "num": 811,
+      "title": "Nó đang chạy tới!"
+    },
+    {
+      "num": 812,
+      "title": ""
+    },
+    {
+      "num": 813,
+      "title": "Thế giới này gặp chuyện lớn rồi"
+    },
+    {
+      "num": 814,
+      "title": "Thẻ bài!"
+    },
+    {
+      "num": 815,
+      "title": "Gặp lại"
+    },
+    {
+      "num": 816,
+      "title": "Ăn sạch! Ta đã ăn sạch rồi!"
+    },
+    {
+      "num": 817,
+      "title": "Thôn Thần giả thể sơ sinh đâu rồi?"
+    },
+    {
+      "num": 818,
+      "title": "Hi vọng"
+    },
+    {
+      "num": 819,
+      "title": "Thì ra là thế"
+    },
+    {
+      "num": 820,
+      "title": "Cho người huyết mạch Ác Mộng đấy!"
+    },
+    {
+      "num": 821,
+      "title": "Thu hồi nó, trả năng lực quẻ thuật của ta lại đi!"
+    },
+    {
+      "num": 822,
+      "title": "Đây là cơ hội duy nhất!"
+    },
+    {
+      "num": 823,
+      "title": "Tuyệt vọng và hy vọng"
+    },
+    {
+      "num": 824,
+      "title": "Đàn chó hoang này đều là yêu!"
+    },
+    {
+      "num": 825,
+      "title": "Đoán mệnh"
+    },
+    {
+      "num": 826,
+      "title": "Chỉ cần ba mươi đồng?"
+    },
+    {
+      "num": 827,
+      "title": "Về sau để chúng nó nhóm lửa nấu cơm"
+    },
+    {
+      "num": 828,
+      "title": "Công đức"
+    },
+    {
+      "num": 829,
+      "title": "Bọn họ thật sự nghiêm túc?"
+    },
+    {
+      "num": 830,
+      "title": "Tử kiếp"
+    },
+    {
+      "num": 831,
+      "title": "Ai lại muốn làm cường đạo!"
+    },
+    {
+      "num": 832,
+      "title": "Cái gọi là thánh nhân"
+    },
+    {
+      "num": 833,
+      "title": "Lòng người khó dò"
+    },
+    {
+      "num": 834,
+      "title": "Lòng người khó dò"
+    },
+    {
+      "num": 835,
+      "title": "Giúp mọi người làm điều tốt"
+    },
+    {
+      "num": 836,
+      "title": "Sinh tử dị tượng"
+    },
+    {
+      "num": 837,
+      "title": "Thánh nhân Phong Vũ"
+    },
+    {
+      "num": 838,
+      "title": "Ngươi là ai? Quái vật vừa rồi là cái gì?"
+    },
+    {
+      "num": 839,
+      "title": "Cảm xúc"
+    },
+    {
+      "num": 840,
+      "title": "Ngươi lừa gạt chính người"
+    },
+    {
+      "num": 841,
+      "title": "Liễu Bình xuất hiện hai loại nhân cách!"
+    },
+    {
+      "num": 842,
+      "title": "Khiêu chiến"
+    },
+    {
+      "num": 843,
+      "title": "Hiệp ước Lục Đạo"
+    },
+    {
+      "num": 844,
+      "title": "Triều Tiên Thánh Tượng"
+    },
+    {
+      "num": 845,
+      "title": "Con Rối Vong Hồn!"
+    },
+    {
+      "num": 846,
+      "title": "Giết hơi nhanh..."
+    },
+    {
+      "num": 847,
+      "title": "Đại lão giáng lâm"
+    },
+    {
+      "num": 848,
+      "title": "Cám ơn hai vị"
+    },
+    {
+      "num": 849,
+      "title": "Thu người!"
+    },
+    {
+      "num": 850,
+      "title": "Gặp lại Nữ sĩ Thống Khổ"
+    },
+    {
+      "num": 851,
+      "title": "Xin lỗi ta không thể tiếp đãi"
+    },
+    {
+      "num": 852,
+      "title": "Bức tượng chủ mẫu"
+    },
+    {
+      "num": 853,
+      "title": "Làm sao mới có thể có được điểm công đức đây?"
+    },
+    {
+      "num": 854,
+      "title": "Đừng nóng giận mà..."
+    },
+    {
+      "num": 855,
+      "title": "Ta rất thích người đó!"
+    },
+    {
+      "num": 856,
+      "title": "Mình đã lấy được thế giới tu hành!"
+    },
+    {
+      "num": 857,
+      "title": "Chúng thần Địa Ngục"
+    },
+    {
+      "num": 858,
+      "title": "Nếu như... có thể ăn hắn..."
+    },
+    {
+      "num": 859,
+      "title": "Người có nguyện ý giúp đỡ hay không?"
+    },
+    {
+      "num": 860,
+      "title": "Ma chú kia vẫn ở trong cơ thể nàng!"
+    },
+    {
+      "num": 861,
+      "title": "Yana là con người"
+    },
+    {
+      "num": 862,
+      "title": "Ăn hắn!"
+    },
+    {
+      "num": 863,
+      "title": "Khủng khiếp"
+    },
+    {
+      "num": 864,
+      "title": "Viên đá ma chú tình yêu!"
+    },
+    {
+      "num": 865,
+      "title": "Chúng thần Địa Ngục (Hạ trung) “Các vị, xin lỗi không tiếp được một chút."
+    },
+    {
+      "num": 866,
+      "title": "Rốt cuộc hẳn mạnh đến mức nào?"
+    },
+    {
+      "num": 867,
+      "title": "Không... Ai tới... Ai tới giúp ta một chút..."
+    },
+    {
+      "num": 868,
+      "title": "Tới nào, Chủ Mẫu Tàn Nhẫn ngu xuẩn"
+    },
+    {
+      "num": 869,
+      "title": "Ta phải nắm chặt thời gian..."
+    },
+    {
+      "num": 870,
+      "title": "Lần tụ hội này còn có một mục đích"
+    },
+    {
+      "num": 871,
+      "title": "Có vẻ rất thú vị..."
+    },
+    {
+      "num": 872,
+      "title": "Thần kỹ Vong Xuyên"
+    },
+    {
+      "num": 873,
+      "title": "Nàng tới là để hỗ trợ!"
+    },
+    {
+      "num": 874,
+      "title": "Thượng Khuy Thiên Đạo"
+    },
+    {
+      "num": 875,
+      "title": "Chúng thần Địa Ngục!"
+    },
+    {
+      "num": 876,
+      "title": "Bí ẩn!"
+    },
+    {
+      "num": 877,
+      "title": "Nó đã rơi vào điên cuồng, có đúng không?"
+    },
+    {
+      "num": 878,
+      "title": "Đánh cược và tử cục!"
+    },
+    {
+      "num": 879,
+      "title": "Xúi giục và lừa gạt"
+    },
+    {
+      "num": 880,
+      "title": "Chúng ta đi xử lý quỷ"
+    },
+    {
+      "num": 881,
+      "title": "Không phải chỉ có một con tới"
+    },
+    {
+      "num": 882,
+      "title": "Thật mạnh... Rốt cục nó là cái gì?"
+    },
+    {
+      "num": 883,
+      "title": "Luận bàn?"
+    },
+    {
+      "num": 884,
+      "title": "Công thủ đồng minh"
+    },
+    {
+      "num": 885,
+      "title": "Còn chưa tận hưng à?"
+    },
+    {
+      "num": 886,
+      "title": "Nhân tộc đang giao chiến với quái vật Ác Mộng!"
+    },
+    {
+      "num": 887,
+      "title": "Bọn chúng đang chờ đợi"
+    },
+    {
+      "num": 888,
+      "title": "Giết chóc làm vui"
+    },
+    {
+      "num": 889,
+      "title": "Sợ hãi"
+    },
+    {
+      "num": 890,
+      "title": "Tình huống hiện tại của bà ta là sao vậy?"
+    },
+    {
+      "num": 891,
+      "title": "Vô cùng tiếc nuối"
+    },
+    {
+      "num": 892,
+      "title": "Tranh đấu cuối cùng"
+    },
+    {
+      "num": 893,
+      "title": "Tạo vật"
+    },
+    {
+      "num": 894,
+      "title": "Ngân hàng là của chúng ta"
+    },
+    {
+      "num": 895,
+      "title": "Medea?"
+    },
+    {
+      "num": 896,
+      "title": "Chủ nhân yên tâm, ta hiểu"
+    },
+    {
+      "num": 897,
+      "title": "Từ giờ trở đi, ta sẽ bất động"
+    },
+    {
+      "num": 898,
+      "title": "Một mình nàng không được!"
+    },
+    {
+      "num": 899,
+      "title": "Ngô ác ác ác úc –– Chết cho ta"
+    },
+    {
+      "num": 900,
+      "title": "Gây chuyện!"
+    },
+    {
+      "num": 901,
+      "title": "Liễu Bình chân chính!"
+    },
+    {
+      "num": 902,
+      "title": "Vì sao ta nói thật thì lại không ai tin?"
+    },
+    {
+      "num": 903,
+      "title": "Tiếp theo để người giết"
+    },
+    {
+      "num": 904,
+      "title": "Quyền trượng"
+    },
+    {
+      "num": 905,
+      "title": "Kiếp sau chú ý hơn đi"
+    },
+    {
+      "num": 906,
+      "title": "Bảo khố thật giả"
+    },
+    {
+      "num": 907,
+      "title": "Bí mật và tiên đoán"
+    },
+    {
+      "num": 908,
+      "title": "Dao động thu thẻ bài... Tìm được tọa độ"
+    },
+    {
+      "num": 909,
+      "title": "Đuổi và trốn!"
+    },
+    {
+      "num": 910,
+      "title": "Ăn cơm"
+    },
+    {
+      "num": 911,
+      "title": "Đối mặt Ác Mộng!"
+    },
+    {
+      "num": 912,
+      "title": "Không có cách nào"
+    },
+    {
+      "num": 913,
+      "title": "Lại là chiêu này!"
+    },
+    {
+      "num": 914,
+      "title": "Đánh thức!"
+    },
+    {
+      "num": 915,
+      "title": "Mọi thứ, kết thúc"
+    },
+    {
+      "num": 916,
+      "title": "Lưu luyến"
+    },
+    {
+      "num": 917,
+      "title": "Đều tới Vĩnh Dạ"
+    },
+    {
+      "num": 918,
+      "title": "Đã tới giờ"
+    },
+    {
+      "num": 919,
+      "title": "Quốc gia Vĩnh Dạ!"
+    },
+    {
+      "num": 920,
+      "title": "Đây cũng là thù lao sao?"
+    },
+    {
+      "num": 921,
+      "title": "Làm cho khổ trong thế gian đều hóa thành ngọt"
+    },
+    {
+      "num": 922,
+      "title": "Nó thuộc về"
+    },
+    {
+      "num": 923,
+      "title": "Gặp phải trên đường"
+    },
+    {
+      "num": 924,
+      "title": "Đây là tìm đường chết!"
+    },
+    {
+      "num": 925,
+      "title": "Thế giới dưới đáy cột này có lớn không?"
+    },
+    {
+      "num": 926,
+      "title": "Công đức hiện giờ: 0"
+    },
+    {
+      "num": 927,
+      "title": "Ngươi bắt con son dương kia làm gì?"
+    },
+    {
+      "num": 928,
+      "title": "Giết như thế nào?"
+    },
+    {
+      "num": 929,
+      "title": "Kiến Văn Như Thần!"
+    },
+    {
+      "num": 930,
+      "title": "Quân viễn chinh nhân loại"
+    },
+    {
+      "num": 931,
+      "title": "Là quái vật Ác Mộng Chủng"
+    },
+    {
+      "num": 932,
+      "title": "Trị số đã được xác định!"
+    },
+    {
+      "num": 933,
+      "title": "Công huân và sinh tử"
+    },
+    {
+      "num": 934,
+      "title": "Vì kéo dài Nhân tộc, xin hãy toàn lực ứng phó đi!"
+    },
+    {
+      "num": 935,
+      "title": "Danh sách quân viễn chinh"
+    },
+    {
+      "num": 936,
+      "title": "Lúc trước là ta đề bạt người, mà cuối cùng người lại giết ta"
+    },
+    {
+      "num": 937,
+      "title": "Quỷ ảnh tội nghiệp"
+    },
+    {
+      "num": 938,
+      "title": "Chìa khóa bảo tàng Long tộc"
+    },
+    {
+      "num": 939,
+      "title": "Lời thì thầm của Long tộc"
+    },
+    {
+      "num": 940,
+      "title": "Ai nói ta không có dũng khí?"
+    },
+    {
+      "num": 941,
+      "title": "Là giật kinh phong à?"
+    },
+    {
+      "num": 942,
+      "title": "Gặp phải!"
+    },
+    {
+      "num": 943,
+      "title": "Chiến Trảm"
+    },
+    {
+      "num": 944,
+      "title": "Áo giáp da hình rồng"
+    },
+    {
+      "num": 945,
+      "title": "Đây là một âm mưu"
+    },
+    {
+      "num": 946,
+      "title": "Lựa chọn!"
+    },
+    {
+      "num": 947,
+      "title": "Bí kiếm Chấn Trảm"
+    },
+    {
+      "num": 948,
+      "title": "Aland là Kiếm Thánh!"
+    },
+    {
+      "num": 949,
+      "title": "Hư ảo?"
+    },
+    {
+      "num": 950,
+      "title": "Thuật pháp Thánh Linh - Hư Ảo chi Khu"
+    },
+    {
+      "num": 951,
+      "title": "Nơi mai táng"
+    },
+    {
+      "num": 952,
+      "title": "“Lừa gạt"
+    },
+    {
+      "num": 953,
+      "title": "Bãi cỏ"
+    },
+    {
+      "num": 954,
+      "title": "Ta muốn thử xem"
+    },
+    {
+      "num": 955,
+      "title": "Thời khắc đã định sẵn trong lịch sử! (1)"
+    },
+    {
+      "num": 956,
+      "title": "Thời khắc đã định sẵn trong lịch sử! (2)"
+    },
+    {
+      "num": 957,
+      "title": "Trở về"
+    },
+    {
+      "num": 958,
+      "title": "Trở về (2)"
+    },
+    {
+      "num": 959,
+      "title": "Cái chết của Aland"
+    },
+    {
+      "num": 960,
+      "title": "Độ kiếp"
+    },
+    {
+      "num": 961,
+      "title": "Thiên kiếp, đao thuật và chiến hữu mới"
+    },
+    {
+      "num": 962,
+      "title": "Một nơi không thể biết! (1)"
+    },
+    {
+      "num": 963,
+      "title": "Một nơi không thể biết! (2)"
+    },
+    {
+      "num": 964,
+      "title": "Cơm công tác"
+    },
+    {
+      "num": 965,
+      "title": "Đoàn đội thiết kế chiến đấu! (1)"
+    },
+    {
+      "num": 966,
+      "title": "Đoàn đội thiết kế chiến đấu! (2)"
+    },
+    {
+      "num": 967,
+      "title": "880"
+    },
+    {
+      "num": 968,
+      "title": "Loạn Tinh (1)"
+    },
+    {
+      "num": 969,
+      "title": "Loạn Tinh (2)"
+    },
+    {
+      "num": 970,
+      "title": "Thế giới chân thật"
+    },
+    {
+      "num": 971,
+      "title": "Thế giới chân thật (2)"
+    },
+    {
+      "num": 972,
+      "title": "Huyết nhục"
+    },
+    {
+      "num": 973,
+      "title": "Lão nhân và thiếu niên"
+    },
+    {
+      "num": 974,
+      "title": "Lão nhân và thiếu niên (2)"
+    },
+    {
+      "num": 975,
+      "title": "Thần thánh giả!"
+    },
+    {
+      "num": 976,
+      "title": "Thần thánh giả! (2)"
+    },
+    {
+      "num": 977,
+      "title": "Hiện hóa"
+    },
+    {
+      "num": 978,
+      "title": "Thất bại thì sao?"
+    },
+    {
+      "num": 979,
+      "title": "Thù lao chân chính của thượng đế!"
+    },
+    {
+      "num": 980,
+      "title": "Ta muốn thử xem"
+    },
+    {
+      "num": 981,
+      "title": "Ngươi là quái vật gì?"
+    },
+    {
+      "num": 982,
+      "title": "Thời khắc đã định sẵn trong lịch sử!"
+    },
+    {
+      "num": 983,
+      "title": "Các ngươi là... Vì sao lại có nhiều người như vậy!"
+    },
+    {
+      "num": 984,
+      "title": "Trở về"
+    },
+    {
+      "num": 985,
+      "title": "Đây là Kiếm Thánh!"
+    },
+    {
+      "num": 986,
+      "title": "Cái chết của Aland"
+    },
+    {
+      "num": 987,
+      "title": "Thiên kiếp, đao thuật và chiến hữu mới"
+    },
+    {
+      "num": 988,
+      "title": "Ta là người máy do Aland đổi lấy trước khi chết"
+    },
+    {
+      "num": 989,
+      "title": "Một nơi không thể biết!"
+    },
+    {
+      "num": 990,
+      "title": "Cơm công tác"
+    },
+    {
+      "num": 991,
+      "title": "Năm trăm người"
+    },
+    {
+      "num": 992,
+      "title": "Lại dẫn đầu một điểm"
+    },
+    {
+      "num": 993,
+      "title": "0901"
+    },
+    {
+      "num": 994,
+      "title": "880"
+    },
+    {
+      "num": 995,
+      "title": "Loạn Tinh"
+    },
+    {
+      "num": 996,
+      "title": "Thế giới chân thật"
+    },
+    {
+      "num": 997,
+      "title": "Huyết nhục"
+    },
+    {
+      "num": 998,
+      "title": "Sức mạnh “Đặc hiệu sư"
+    },
+    {
+      "num": 999,
+      "title": "Lão nhân và thiếu niên"
+    },
+    {
+      "num": 1000,
+      "title": "Đừng từ bỏ nó"
+    },
+    {
+      "num": 1001,
+      "title": "Thần thánh giả!"
+    },
+    {
+      "num": 1002,
+      "title": "Hiện hóa"
+    },
+    {
+      "num": 1003,
+      "title": "Thất bại thì sao?"
+    },
+    {
+      "num": 1004,
+      "title": "Thù lao chân chính của thương để!"
+    },
+    {
+      "num": 1005,
+      "title": "Hương Phân Khởi Bạo"
+    },
+    {
+      "num": 1006,
+      "title": "Uy lực liên thủ"
+    },
+    {
+      "num": 1007,
+      "title": "Thẻ bài thánh quốc"
+    },
+    {
+      "num": 1008,
+      "title": "Đi cứu minh hữu của ngươi đi!"
+    },
+    {
+      "num": 1009,
+      "title": "Thẻ bài thánh quốc"
+    },
+    {
+      "num": 1010,
+      "title": "Luyện Ngục Cựu Thần đã chết"
+    },
+    {
+      "num": 1011,
+      "title": "Thật suy yếu..."
+    },
+    {
+      "num": 1012,
+      "title": "Trốn tìm"
+    },
+    {
+      "num": 1013,
+      "title": "Nơi đó là chuồng ngựa"
+    },
+    {
+      "num": 1014,
+      "title": "Sổ đen?"
+    },
+    {
+      "num": 1015,
+      "title": "Chủ ý của thượng để"
+    },
+    {
+      "num": 1016,
+      "title": "Là quái vật hình người kia!"
+    },
+    {
+      "num": 1017,
+      "title": "Xem ra phải chiến đấu, Liễu Bình"
+    },
+    {
+      "num": 1018,
+      "title": "Ngươi đã bị “Trực Tử Âm Giới' công kích"
+    },
+    {
+      "num": 1019,
+      "title": "Đầu người ăn rất ngon, cảm tạ"
+    },
+    {
+      "num": 1020,
+      "title": "Gái - Đại Địa chi Mẫu"
+    },
+    {
+      "num": 1021,
+      "title": "Những kẻ phụng dưỡng Ác Mộng và các vị vua"
+    },
+    {
+      "num": 1022,
+      "title": "Những kẻ phụng dưỡng Ác Mộng và các vị vua"
+    },
+    {
+      "num": 1023,
+      "title": "Kẻ địch trông như thế nào?"
+    },
+    {
+      "num": 1024,
+      "title": "Chủ nhân, có gì sai bảo?"
+    },
+    {
+      "num": 1025,
+      "title": "Đi vòng vèo!"
+    },
+    {
+      "num": 1026,
+      "title": "Triệu hoán đến từ thiên đường"
+    },
+    {
+      "num": 1027,
+      "title": "Tìm bài"
+    },
+    {
+      "num": 1028,
+      "title": "Tìm kiếm thế giới song song an toàn"
+    },
+    {
+      "num": 1029,
+      "title": "Đây là ––thuật pháp nhân quả của ta?"
+    },
+    {
+      "num": 1030,
+      "title": "Thoát thân!"
+    },
+    {
+      "num": 1031,
+      "title": "Chúng ta đi giết nó!"
+    },
+    {
+      "num": 1032,
+      "title": "Ta là chức nghiệp cận chiến"
+    },
+    {
+      "num": 1033,
+      "title": "Hiển ảnh"
+    },
+    {
+      "num": 1034,
+      "title": "Đó là thi thể của số 03!"
+    },
+    {
+      "num": 1035,
+      "title": "Trong một vạn không có lấy một"
+    },
+    {
+      "num": 1036,
+      "title": "Dục vọng ăn"
+    },
+    {
+      "num": 1037,
+      "title": "Binh chủng u linh"
+    },
+    {
+      "num": 1038,
+      "title": "Đạo thuật Kỳ Quỷ cấp Vương!"
+    },
+    {
+      "num": 1039,
+      "title": "Hợp lực thần thánh và sáng tạo!"
+    },
+    {
+      "num": 1040,
+      "title": "Hợp lực thần thánh và sáng tạo!"
+    },
+    {
+      "num": 1041,
+      "title": "Song tử gánh vác vận mệnh!"
+    },
+    {
+      "num": 1042,
+      "title": "Cứu vớt Jenny!"
+    },
+    {
+      "num": 1043,
+      "title": "Cứu vớt Jenny!"
+    },
+    {
+      "num": 1044,
+      "title": "Một trong Song Tử Tử Vong"
+    },
+    {
+      "num": 1045,
+      "title": "Bị phát hiện!"
+    },
+    {
+      "num": 1046,
+      "title": "Trận chiến không thú vị"
+    },
+    {
+      "num": 1047,
+      "title": "Liên kết giữa quá khứ và tương lai!"
+    },
+    {
+      "num": 1048,
+      "title": "Xà Phu Chi Vẫn!"
+    },
+    {
+      "num": 1049,
+      "title": "Tội Ngục Quân Vương"
+    },
+    {
+      "num": 1050,
+      "title": "Vạn Đồng Giới Chủ!"
+    },
+    {
+      "num": 1051,
+      "title": "Chủng loại yêu tà"
+    },
+    {
+      "num": 1052,
+      "title": "Chủng loại yêu tà (2)"
+    },
+    {
+      "num": 1053,
+      "title": "Sinh mạng thể thế giới! (1)"
+    },
+    {
+      "num": 1054,
+      "title": "Trận chung kết bịt mắt trốn tìm!"
+    },
+    {
+      "num": 1055,
+      "title": "Trận chung kết bịt mắt trốn tìm!"
+    },
+    {
+      "num": 1056,
+      "title": "Đại nhân... tha mạng!"
+    },
+    {
+      "num": 1057,
+      "title": "Người mật báo chết!"
+    },
+    {
+      "num": 1058,
+      "title": "Yêu cầu của Tứ Đại pháp tắc!"
+    },
+    {
+      "num": 1059,
+      "title": "Gia nhập cuộc thi đi!"
+    },
+    {
+      "num": 1060,
+      "title": "Yêu cầu của Tứ Đại pháp tắc!"
+    },
+    {
+      "num": 1061,
+      "title": "Khảo nghiệm – Dục vọng cắn nuốt"
+    },
+    {
+      "num": 1062,
+      "title": "Khảo nghiệm!"
+    },
+    {
+      "num": 1063,
+      "title": "Thánh Linh là hy vọng duy nhất của chúng ta"
+    },
+    {
+      "num": 1064,
+      "title": "Năm đó đã xảy ra cái gì?"
+    },
+    {
+      "num": 1065,
+      "title": "Nó muốn giết chết kẻ khiêu khích này!"
+    },
+    {
+      "num": 1066,
+      "title": "Nơi cội nguồn của thế giới"
+    },
+    {
+      "num": 1067,
+      "title": "Đạo danh: Bách Nạp"
+    },
+    {
+      "num": 1068,
+      "title": "Sơ Ngữ Tru Tinh"
+    },
+    {
+      "num": 1069,
+      "title": "Là bao nhiêu vạn năm?"
+    },
+    {
+      "num": 1070,
+      "title": "Yêu tinh xuất hiện!"
+    },
+    {
+      "num": 1071,
+      "title": "Vì sao chọn nàng?"
+    },
+    {
+      "num": 1072,
+      "title": "Thế giới • Minh Thần kiếp"
+    },
+    {
+      "num": 1073,
+      "title": "Chiến đấu với tận thế!"
+    },
+    {
+      "num": 1074,
+      "title": "Thú Vương kiếp!"
+    },
+    {
+      "num": 1075,
+      "title": "Ngươi ám chỉ cái gì?"
+    },
+    {
+      "num": 1076,
+      "title": "Mẹ ở thiên quốc có khỏe không?"
+    },
+    {
+      "num": 1077,
+      "title": "Ngày đầu tiên"
+    },
+    {
+      "num": 1078,
+      "title": "Ở bên cạnh nhân loại... An toàn?"
+    },
+    {
+      "num": 1079,
+      "title": "Giá trị của Rita"
+    },
+    {
+      "num": 1080,
+      "title": "Hợp tác!"
+    },
+    {
+      "num": 1081,
+      "title": "Quá ngây thơ rồi"
+    },
+    {
+      "num": 1082,
+      "title": "Người ghi bàn mấu chốt chính là ta!"
+    },
+    {
+      "num": 1083,
+      "title": "Đặc chiến!"
+    },
+    {
+      "num": 1084,
+      "title": "Tận thế đã buông xuống!"
+    },
+    {
+      "num": 1085,
+      "title": "Chư Ác chi Chủng"
+    },
+    {
+      "num": 1086,
+      "title": "Đây là đạo của chúng ta"
+    },
+    {
+      "num": 1087,
+      "title": "Giọt máu đầu tiên"
+    },
+    {
+      "num": 1088,
+      "title": "Lần đầu lấy máu"
+    },
+    {
+      "num": 1089,
+      "title": "Thành Hoàng thần"
+    },
+    {
+      "num": 1090,
+      "title": "Nó mạnh lên"
+    },
+    {
+      "num": 1091,
+      "title": "Ma Đạo chi Chủ gia nhập!"
+    },
+    {
+      "num": 1092,
+      "title": "Nhưng nó là rồng!"
+    },
+    {
+      "num": 1093,
+      "title": "Ám Diệt Long Chú"
+    },
+    {
+      "num": 1094,
+      "title": "Tinh thể thay đổi"
+    },
+    {
+      "num": 1095,
+      "title": "Thế giới của Liễu Bình!"
+    },
+    {
+      "num": 1096,
+      "title": "Nhân loại biến dị sắp ra tay"
+    },
+    {
+      "num": 1097,
+      "title": "Lần này ta tới là vì giết nó"
+    },
+    {
+      "num": 1098,
+      "title": "Thì ra các ngươi đang đùa giỡn?"
+    },
+    {
+      "num": 1099,
+      "title": "Tay áo càn khôn"
+    },
+    {
+      "num": 1100,
+      "title": "Muốn hết"
+    },
+    {
+      "num": 1101,
+      "title": "Thế giới như vậy xuất hiện từ khi nào?"
+    },
+    {
+      "num": 1102,
+      "title": "Một mình đầu"
+    },
+    {
+      "num": 1103,
+      "title": "Là tay áo càn khôn"
+    },
+    {
+      "num": 1104,
+      "title": "Những chủ thuộc tính thế giới của hẳn là Cấm Tuyệt!"
+    },
+    {
+      "num": 1105,
+      "title": "Tận thế Thời Không đa trọng giáng xuống"
+    },
+    {
+      "num": 1106,
+      "title": "Ba phút đã đến"
+    },
+    {
+      "num": 1107,
+      "title": "Giao thủ!"
+    },
+    {
+      "num": 1108,
+      "title": "Các chúa tể Ác Mộng khác cũng như thế"
+    },
+    {
+      "num": 1109,
+      "title": "Ngươi ra đây!"
+    },
+    {
+      "num": 1110,
+      "title": "Phân thắng bại"
+    },
+    {
+      "num": 1111,
+      "title": "Chư thiên vạn giới chỉ có một Thánh Linh"
+    },
+    {
+      "num": 1112,
+      "title": "Hủy diệt..."
+    },
+    {
+      "num": 1113,
+      "title": "Mộng Cảnh mới vào"
+    },
+    {
+      "num": 1114,
+      "title": "Khảo nghiệm tiến đến!"
+    },
+    {
+      "num": 1115,
+      "title": "Khảo nghiệm tiến đến!"
+    },
+    {
+      "num": 1116,
+      "title": "Sự nghiệp của ta"
+    },
+    {
+      "num": 1117,
+      "title": "Sigrid và bảo vật"
+    },
+    {
+      "num": 1118,
+      "title": "Người gấu lại rất thích lửa"
+    },
+    {
+      "num": 1119,
+      "title": "Võ công thiên hạ"
+    },
+    {
+      "num": 1120,
+      "title": "Chuẩn bị chiến đấu"
+    },
+    {
+      "num": 1121,
+      "title": "Khảo nghiệm"
+    },
+    {
+      "num": 1122,
+      "title": "Đây là Mộng Cảnh thuộc về người"
+    },
+    {
+      "num": 1123,
+      "title": "Cô Mệnh"
+    },
+    {
+      "num": 1124,
+      "title": "Dự triệu"
+    },
+    {
+      "num": 1125,
+      "title": "Tháp nhọn"
+    },
+    {
+      "num": 1126,
+      "title": "Liễu muội muội diễn quá tốt luôn!"
+    },
+    {
+      "num": 1127,
+      "title": "Vực sâu"
+    },
+    {
+      "num": 1128,
+      "title": "Cấm Tuyệt!"
+    },
+    {
+      "num": 1129,
+      "title": "Thần linh sao... Vậy đương nhiên là Yana"
+    },
+    {
+      "num": 1130,
+      "title": "Phệ chủ"
+    },
+    {
+      "num": 1131,
+      "title": "Côn đồ"
+    },
+    {
+      "num": 1132,
+      "title": "Ngươi lặp lại lần nữa?"
+    },
+    {
+      "num": 1133,
+      "title": "Giết người"
+    },
+    {
+      "num": 1134,
+      "title": "Chắc chắn sẽ bị đào thải!"
+    },
+    {
+      "num": 1135,
+      "title": "Là chiếc nhẫn chữa khỏi kia!"
+    },
+    {
+      "num": 1136,
+      "title": "Thay đổi quá khứ"
+    },
+    {
+      "num": 1137,
+      "title": "Hộ Nữ chi Thần"
+    },
+    {
+      "num": 1138,
+      "title": "Kế hoạch là cái gì?"
+    },
+    {
+      "num": 1139,
+      "title": "Tất cả dấu vết chiến đấu biến mất"
+    },
+    {
+      "num": 1140,
+      "title": "Ta muốn thế giới này"
+    },
+    {
+      "num": 1141,
+      "title": "Hoạt động"
+    },
+    {
+      "num": 1142,
+      "title": "Tát nó!"
+    },
+    {
+      "num": 1143,
+      "title": "Năm phút cuối cùng"
+    },
+    {
+      "num": 1144,
+      "title": "Ta chỉ cần ra tay là có thể giết chết người"
+    },
+    {
+      "num": 1145,
+      "title": "Bị đào thải!"
+    },
+    {
+      "num": 1146,
+      "title": "Gài ta?"
+    },
+    {
+      "num": 1147,
+      "title": "Là Trấn Ngục Đao!"
+    },
+    {
+      "num": 1148,
+      "title": "Mình đã chết hay là còn tồn tại"
+    },
+    {
+      "num": 1149,
+      "title": "Không thể đụng vào..."
+    },
+    {
+      "num": 1150,
+      "title": "Mảnh giáp đầu tiên"
+    },
+    {
+      "num": 1151,
+      "title": "Độ khó khăn sinh tồn tăng cao"
+    },
+    {
+      "num": 1152,
+      "title": "Hắn đã chết"
+    },
+    {
+      "num": 1153,
+      "title": "Song giáp"
+    },
+    {
+      "num": 1154,
+      "title": "Thu phục một ít tôi tớ"
+    },
+    {
+      "num": 1155,
+      "title": "Ngươi đã đến thời khắc mới bắt đầu"
+    },
+    {
+      "num": 1156,
+      "title": "Đến nơi"
+    },
+    {
+      "num": 1157,
+      "title": "Chấn Trảm"
+    },
+    {
+      "num": 1158,
+      "title": "Chân tướng của thế giới"
+    },
+    {
+      "num": 1159,
+      "title": "Chân tướng của thế giới"
+    },
+    {
+      "num": 1160,
+      "title": "Không phải chúng ta, là người"
+    },
+    {
+      "num": 1161,
+      "title": "Khởi điểm lịch sử"
+    },
+    {
+      "num": 1162,
+      "title": "Tử vong"
+    },
+    {
+      "num": 1163,
+      "title": "Khinh thể chi vương"
+    },
+    {
+      "num": 1164,
+      "title": "Mộng Cảnh"
+    },
+    {
+      "num": 1165,
+      "title": "Lựa chọn"
+    },
+    {
+      "num": 1166,
+      "title": "Đại sa mạc!"
+    },
+    {
+      "num": 1167,
+      "title": "Tứ thánh trụ hình thành!"
+    },
+    {
+      "num": 1168,
+      "title": "Cùng đến!"
+    },
+    {
+      "num": 1169,
+      "title": "Tất cả cảm quan đều bị che lấp"
+    },
+    {
+      "num": 1170,
+      "title": "Sự thay đổi kỷ nguyên"
+    },
+    {
+      "num": 1171,
+      "title": "Chú ý, thượng đế đã chết"
+    },
+    {
+      "num": 1172,
+      "title": "Con đường của hai bên"
+    },
+    {
+      "num": 1173,
+      "title": "Thông linh!"
+    },
+    {
+      "num": 1174,
+      "title": "Cửu U"
+    },
+    {
+      "num": 1175,
+      "title": "Hai vai hề!"
+    },
+    {
+      "num": 1176,
+      "title": "Nghênh đón vận mệnh của ngươi"
+    },
+    {
+      "num": 1177,
+      "title": "Nên mở tiệc chúc mừng"
+    },
+    {
+      "num": 1178,
+      "title": "Tiếp cận bí mật kia"
+    },
+    {
+      "num": 1179,
+      "title": "Rốt cục cất giấu bí mật gì?"
+    },
+    {
+      "num": 1180,
+      "title": "Bí mật về cánh cửa thế giới"
+    },
+    {
+      "num": 1181,
+      "title": "Không cần bái sư"
+    },
+    {
+      "num": 1182,
+      "title": "Huyết Vũ tiên tử"
+    },
+    {
+      "num": 1183,
+      "title": "Huyết Vũ tiên tử"
+    },
+    {
+      "num": 1184,
+      "title": "Linh ngọc bị ma hóa"
+    },
+    {
+      "num": 1185,
+      "title": "Thánh bia cấm kỵ"
+    },
+    {
+      "num": 1186,
+      "title": "Đáp lại của thuật (1)"
+    },
+    {
+      "num": 1187,
+      "title": "Đáp lại của thuật (2)"
+    },
+    {
+      "num": 1188,
+      "title": "Khảo nghiệm đã định sẵn (1)"
+    },
+    {
+      "num": 1189,
+      "title": "Khảo nghiệm đã định sẵn (2)"
+    },
+    {
+      "num": 1190,
+      "title": "Hư Không Thần Trụ bị hủy diệt (1)"
+    },
+    {
+      "num": 1191,
+      "title": "Hư Không Thần Trụ bị hủy diệt (2)"
+    },
+    {
+      "num": 1192,
+      "title": "Địa điểm"
+    },
+    {
+      "num": 1193,
+      "title": "Người thủ hộ Mộng Cảnh (1)"
+    },
+    {
+      "num": 1194,
+      "title": "Người thủ hộ Mộng Cảnh (2)"
+    },
+    {
+      "num": 1195,
+      "title": "Sống lại! (1)"
+    },
+    {
+      "num": 1196,
+      "title": "Sống lại! (2)"
+    },
+    {
+      "num": 1197,
+      "title": "Phía trên Vĩnh Dạ! (1)"
+    },
+    {
+      "num": 1198,
+      "title": "Phía trên Vĩnh Dạ! (2)"
+    },
+    {
+      "num": 1199,
+      "title": "Vị tồn tại kia"
+    },
+    {
+      "num": 1200,
+      "title": "Tù nhân đầu tiên (1)"
+    },
+    {
+      "num": 1201,
+      "title": "Tù nhân đầu tiên (2)"
+    },
+    {
+      "num": 1202,
+      "title": "Bộ xương khô, long, người trị liệu và gấu trúc (1)"
+    },
+    {
+      "num": 1203,
+      "title": "Bộ xương khô, long, người trị liệu và gấu trúc (2)"
+    },
+    {
+      "num": 1204,
+      "title": "Bộ xương khô, long, người trị liệu và gấu trúc (3)"
+    },
+    {
+      "num": 1205,
+      "title": "Thế giới chỉ có thể đánh tay chân?"
+    },
+    {
+      "num": 1206,
+      "title": "Tử vong không đủ"
+    },
+    {
+      "num": 1207,
+      "title": "Đại ân cả đời khó quên"
+    },
+    {
+      "num": 1208,
+      "title": "Ngươi sợ mình sẽ trầm mê trong đó?"
+    },
+    {
+      "num": 1209,
+      "title": "Thánh bia cấm kỵ"
+    },
+    {
+      "num": 1210,
+      "title": "Nguy hiểm."
+    },
+    {
+      "num": 1211,
+      "title": "Liên tục triệu hoán!"
+    },
+    {
+      "num": 1212,
+      "title": "Cánh cửa đồng thau (1)"
+    },
+    {
+      "num": 1213,
+      "title": "Cánh cửa đồng thau (2)"
+    },
+    {
+      "num": 1214,
+      "title": "Tuyến thế giới (1)"
+    },
+    {
+      "num": 1215,
+      "title": "Tuyến thế giới (2)"
+    },
+    {
+      "num": 1216,
+      "title": "Hí Kịch Sư và pho tượng (1)"
+    },
+    {
+      "num": 1217,
+      "title": "Hí Kịch Sư và pho tượng (2)"
+    },
+    {
+      "num": 1218,
+      "title": "Ta thật thất vọng (1)"
+    },
+    {
+      "num": 1219,
+      "title": "Ta thật thất vọng (2)"
+    },
+    {
+      "num": 1220,
+      "title": "Tù nhân Trĩ Thiên Nữ"
+    },
+    {
+      "num": 1221,
+      "title": "Đi tới"
+    },
+    {
+      "num": 1222,
+      "title": "Ngôi chợ đổ nát (1)"
+    },
+    {
+      "num": 1223,
+      "title": "Ngôi chợ đổ nát (2)"
+    },
+    {
+      "num": 1224,
+      "title": "Ta có đẹp hay không?"
+    },
+    {
+      "num": 1225,
+      "title": "Ta biết (1)"
+    },
+    {
+      "num": 1226,
+      "title": "Ta biết"
+    },
+    {
+      "num": 1227,
+      "title": "Ca kịch"
+    },
+    {
+      "num": 1228,
+      "title": "Đang tiến vào Mộng Cảnh, xin hãy chờ một chút"
+    },
+    {
+      "num": 1229,
+      "title": "Cấp cứu!"
+    },
+    {
+      "num": 1230,
+      "title": "Giao lưu về bí mật"
+    },
+    {
+      "num": 1231,
+      "title": "Trĩ Thiên Nữ (1)"
+    },
+    {
+      "num": 1232,
+      "title": "Trĩ Thiên Nữ (2)"
+    },
+    {
+      "num": 1233,
+      "title": "Chưa từng tiếp xúc! (1)"
+    },
+    {
+      "num": 1234,
+      "title": "Chưa từng tiếp xúc! (2)"
+    },
+    {
+      "num": 1235,
+      "title": "Bí mật phi thăng!"
+    },
+    {
+      "num": 1236,
+      "title": "Đa tạ các vị"
+    },
+    {
+      "num": 1237,
+      "title": "Nữ vu (1)"
+    },
+    {
+      "num": 1238,
+      "title": "Nữ vu (2)"
+    },
+    {
+      "num": 1239,
+      "title": "Cứu người!"
+    },
+    {
+      "num": 1240,
+      "title": "Ngươi đạt được tư cách tham chiến"
+    },
+    {
+      "num": 1241,
+      "title": "Cho những người đó đi, để nàng sống lại"
+    },
+    {
+      "num": 1242,
+      "title": "Thuật thời gian cuối cùng!"
+    },
+    {
+      "num": 1243,
+      "title": "Võ kinh và hoa sen (1)"
+    },
+    {
+      "num": 1244,
+      "title": "Võ kinh và hoa sen (2)"
+    },
+    {
+      "num": 1245,
+      "title": "Nắm giữ sức mạnh! !!"
+    },
+    {
+      "num": 1246,
+      "title": "Ma chủ!"
+    },
+    {
+      "num": 1247,
+      "title": "Nhảy lên đi, kim giây!"
+    },
+    {
+      "num": 1248,
+      "title": "Chiến thần! (Đại kết cục) (1)"
+    },
+    {
+      "num": 1249,
+      "title": "Chiến thần! (Đại kết cục) (2)"
+    },
+    {
+      "num": 1250,
+      "title": "Chiến thần! (Đại kết cục) (3)"
+    }
+  ],
+  "slug": "nghe_thuat_gia_luyen_nguc",
+  "title": "Nghệ Thuật Gia Luyện Ngục",
+  "author": "Yên Hỏa Thành Thành",
+  "coverColor": "#7a3b3b",
+  "synopsis": "Năm Thái Bình 181, trận quyết chiến giữa Nhân tộc và yêu ma bước vào thời khắc sinh tử khi đại quân yêu ma bất ngờ đánh thẳng vào doanh địa chủ tướng, khiến vận mệnh Nhân tộc ngàn cân treo sợi tóc. Trên tầng mây cao, một người đàn ông bí ẩn bứt từng cánh hoa để quyết định cứu hay không cứu một người, bởi cứu hắn đồng nghĩa chính mình phải chết. Khi cánh hoa cuối cùng rơi xuống, hắn định bỏ đi, nhưng tiếng trống trận và tiếng kêu cứu vang dội từ chiến trường lại khiến cục diện đổi chiều. Câu chuyện của Liễu Bình, người trong khoảnh khắc máu rơi đã nhìn lại toàn bộ cuộc đời mình, từ đó chính thức mở ra."
+}

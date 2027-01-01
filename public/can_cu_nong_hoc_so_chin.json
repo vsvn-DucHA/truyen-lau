@@ -1,0 +1,810 @@
+{
+  "totalChapters": 200,
+  "chapters": [
+    {
+      "num": 1,
+      "title": "Chương 1"
+    },
+    {
+      "num": 2,
+      "title": "Chương 2"
+    },
+    {
+      "num": 3,
+      "title": "Chương 3"
+    },
+    {
+      "num": 4,
+      "title": "Chương 4"
+    },
+    {
+      "num": 5,
+      "title": "Chương 5"
+    },
+    {
+      "num": 6,
+      "title": "Chương 6"
+    },
+    {
+      "num": 7,
+      "title": "Chương 7"
+    },
+    {
+      "num": 8,
+      "title": "Chương 8"
+    },
+    {
+      "num": 9,
+      "title": "9: Phong Tỏa Thành Phố"
+    },
+    {
+      "num": 10,
+      "title": "Chương 10"
+    },
+    {
+      "num": 11,
+      "title": "Chương 11"
+    },
+    {
+      "num": 12,
+      "title": "12: Có Phân Gà Không"
+    },
+    {
+      "num": 13,
+      "title": "13: Xem Bắt Heo"
+    },
+    {
+      "num": 14,
+      "title": "14: Bản Tin"
+    },
+    {
+      "num": 15,
+      "title": "15: Lá Bạc Hà Bén Rễ"
+    },
+    {
+      "num": 16,
+      "title": "16: Đóa Hoa Máu"
+    },
+    {
+      "num": 17,
+      "title": "17: Phòng Thẩm Vấn"
+    },
+    {
+      "num": 18,
+      "title": "18: Vi Khuẩn Gây Khô Héo"
+    },
+    {
+      "num": 19,
+      "title": "19: Đáp Áp Của Người Xem"
+    },
+    {
+      "num": 20,
+      "title": "20: Bên Trong Nhóm Chat"
+    },
+    {
+      "num": 21,
+      "title": "21: Gà Nướng Và Dưa Hấu"
+    },
+    {
+      "num": 22,
+      "title": "22: Căn Cứ Số Năm Tuyển Dụng"
+    },
+    {
+      "num": 23,
+      "title": "23: Thu Hoạch Thiên Ma"
+    },
+    {
+      "num": 24,
+      "title": "24: Hệ Thực Vật Dị Biến Cấp C"
+    },
+    {
+      "num": 25,
+      "title": "25: Dị Sát Đội"
+    },
+    {
+      "num": 26,
+      "title": "26: Tổ Mối"
+    },
+    {
+      "num": 27,
+      "title": "27: Tôi Không Phải Anh Họ Của Cô"
+    },
+    {
+      "num": 28,
+      "title": "28: Trước Không Loạn Được Giờ Cũng Không Loạn"
+    },
+    {
+      "num": 29,
+      "title": "29: Triệu Phong Hòa"
+    },
+    {
+      "num": 30,
+      "title": "30: Giả Vờ"
+    },
+    {
+      "num": 31,
+      "title": "31: Canh Tác Cây Trồng Cộng Sinh"
+    },
+    {
+      "num": 32,
+      "title": "32: Đàn Dê Của Chu Viện Trưởng"
+    },
+    {
+      "num": 33,
+      "title": "33: Lưới Vây Lông Dê"
+    },
+    {
+      "num": 34,
+      "title": "34: Không Có Mối Vua"
+    },
+    {
+      "num": 35,
+      "title": "35: Chủy Thủ Ba Cạnh"
+    },
+    {
+      "num": 36,
+      "title": "36: Người Vắt Sữa Bò"
+    },
+    {
+      "num": 37,
+      "title": "37: Bệnh Đốm Lá Ở Lê"
+    },
+    {
+      "num": 38,
+      "title": "38: Dùng Thuốc Là Bước Cuối Cùng"
+    },
+    {
+      "num": 39,
+      "title": "39: Id Phiên Bản Tàn Sát"
+    },
+    {
+      "num": 40,
+      "title": "40: Sát Hạch Cán Bộ Trồng Trọt"
+    },
+    {
+      "num": 41,
+      "title": "41: Quyển Sách Ký Họa"
+    },
+    {
+      "num": 42,
+      "title": "42: Kỳ Nghỉ Cuối Kỳ"
+    },
+    {
+      "num": 43,
+      "title": "43: Tôi Đã Lớn"
+    },
+    {
+      "num": 44,
+      "title": "44: Bột Dinh Dưỡng"
+    },
+    {
+      "num": 45,
+      "title": "45: Không Được Ăn"
+    },
+    {
+      "num": 46,
+      "title": "46: Bài Thi Ngoài Phạm Vi"
+    },
+    {
+      "num": 47,
+      "title": "47: Bồi Thường Cho Cô Cái Mới"
+    },
+    {
+      "num": 48,
+      "title": "48: Cán Bộ Trồng Trọt Số 168"
+    },
+    {
+      "num": 49,
+      "title": "49: Thư Mời"
+    },
+    {
+      "num": 50,
+      "title": "50: Số 02"
+    },
+    {
+      "num": 51,
+      "title": "Tulip dị biến"
+    },
+    {
+      "num": 52,
+      "title": "Bong gân"
+    },
+    {
+      "num": 53,
+      "title": "Đưa tôi đi theo luôn"
+    },
+    {
+      "num": 54,
+      "title": "Thuốc bột hoa Tulip"
+    },
+    {
+      "num": 55,
+      "title": "Mở sát hạch vượt cấp"
+    },
+    {
+      "num": 56,
+      "title": "Đừng hiểu chuyện như vậy"
+    },
+    {
+      "num": 57,
+      "title": "Thông báo nhiệm vụ"
+    },
+    {
+      "num": 58,
+      "title": "Thành lập tổ đội"
+    },
+    {
+      "num": 59,
+      "title": "Dị sát đội thì không được"
+    },
+    {
+      "num": 60,
+      "title": "Đơn đồng ý nghỉ phép"
+    },
+    {
+      "num": 61,
+      "title": "Bọ cánh cứng lúa mì"
+    },
+    {
+      "num": 62,
+      "title": "Cỏ đuôi cáo"
+    },
+    {
+      "num": 63,
+      "title": "Cây cơm nguội răng"
+    },
+    {
+      "num": 64,
+      "title": "Cây hoa quế tiến cấp"
+    },
+    {
+      "num": 65,
+      "title": "Trời đã tối"
+    },
+    {
+      "num": 66,
+      "title": "Psilocybin"
+    },
+    {
+      "num": 67,
+      "title": "Khuẩn nấm màu vàng"
+    },
+    {
+      "num": 68,
+      "title": "Cạnh tranh"
+    },
+    {
+      "num": 69,
+      "title": "Cộng sinh có ích"
+    },
+    {
+      "num": 70,
+      "title": "Chọc tổ gà lôi"
+    },
+    {
+      "num": 71,
+      "title": "Xảy ra chuyện"
+    },
+    {
+      "num": 72,
+      "title": "Triệu Ly Nông"
+    },
+    {
+      "num": 73,
+      "title": "Cây hoa gỗ lim"
+    },
+    {
+      "num": 74,
+      "title": "Rình mò"
+    },
+    {
+      "num": 75,
+      "title": "Anh từng có ảo giác"
+    },
+    {
+      "num": 76,
+      "title": "Có thứ đào tẩu"
+    },
+    {
+      "num": 77,
+      "title": "Cây tuyết tùng núi Thạch Hoàng"
+    },
+    {
+      "num": 78,
+      "title": "Lời đồn dân gian"
+    },
+    {
+      "num": 79,
+      "title": "Gân mạch của đất"
+    },
+    {
+      "num": 80,
+      "title": "Cây dướng dị biến cấp A"
+    },
+    {
+      "num": 81,
+      "title": "Cây liễu rũ dị biến cấp A"
+    },
+    {
+      "num": 82,
+      "title": "Phân tán"
+    },
+    {
+      "num": 83,
+      "title": "Sói đói"
+    },
+    {
+      "num": 84,
+      "title": "Lệ dương"
+    },
+    {
+      "num": 85,
+      "title": "Ngôi sao"
+    },
+    {
+      "num": 86,
+      "title": "Vết sẹo"
+    },
+    {
+      "num": 87,
+      "title": "Trúng độc"
+    },
+    {
+      "num": 88,
+      "title": "Cái chết trong âm thầm"
+    },
+    {
+      "num": 89,
+      "title": "Giống như trúng độc"
+    },
+    {
+      "num": 90,
+      "title": "Lần sau nhớ đậy nắp"
+    },
+    {
+      "num": 91,
+      "title": "Máy kéo hình gà"
+    },
+    {
+      "num": 92,
+      "title": "Rau mùi"
+    },
+    {
+      "num": 93,
+      "title": "Báo động"
+    },
+    {
+      "num": 94,
+      "title": "Điểm cống hiến luận văn"
+    },
+    {
+      "num": 95,
+      "title": "Sinh viên Căn cứ nông học số chín"
+    },
+    {
+      "num": 96,
+      "title": "Máy vi tính cũ"
+    },
+    {
+      "num": 97,
+      "title": "Bệnh cháy lá sớm"
+    },
+    {
+      "num": 98,
+      "title": "Lục bình"
+    },
+    {
+      "num": 99,
+      "title": "Tay phải"
+    },
+    {
+      "num": 100,
+      "title": "Không đau sao?"
+    },
+    {
+      "num": 101,
+      "title": "Bóng ma tâm lý"
+    },
+    {
+      "num": 102,
+      "title": "Chúc ngủ ngon"
+    },
+    {
+      "num": 103,
+      "title": "Mở ra quyền hạn"
+    },
+    {
+      "num": 104,
+      "title": "Nghiên cứu viên thế hệ đầu tiên"
+    },
+    {
+      "num": 105,
+      "title": "Cuộc họp hỏi đáp hay sát hạch?"
+    },
+    {
+      "num": 106,
+      "title": "Đào chân tường"
+    },
+    {
+      "num": 107,
+      "title": "Mọi người đừng đến"
+    },
+    {
+      "num": 108,
+      "title": "Dải màu trắng"
+    },
+    {
+      "num": 109,
+      "title": "Gói dinh dưỡng"
+    },
+    {
+      "num": 110,
+      "title": "Nó không phải kẻ thao túng chân chính"
+    },
+    {
+      "num": 111,
+      "title": "Bên trong Khâu thành có tồn tại ý thức"
+    },
+    {
+      "num": 112,
+      "title": "9 phút 43 giây"
+    },
+    {
+      "num": 113,
+      "title": "Vật bài xích"
+    },
+    {
+      "num": 114,
+      "title": "Hố vạn cốt"
+    },
+    {
+      "num": 115,
+      "title": "Ngã xuống"
+    },
+    {
+      "num": 116,
+      "title": "Mạng lưới kết nối cây cối"
+    },
+    {
+      "num": 117,
+      "title": "Nó sẽ chết"
+    },
+    {
+      "num": 118,
+      "title": "Nhận ra điều gì"
+    },
+    {
+      "num": 119,
+      "title": "Năng lượng nhiễu ảnh"
+    },
+    {
+      "num": 120,
+      "title": "Màn cửa liễu rũ"
+    },
+    {
+      "num": 121,
+      "title": "Tân dị sát đội"
+    },
+    {
+      "num": 122,
+      "title": "Nhân tố tăng trưởng"
+    },
+    {
+      "num": 123,
+      "title": "Kim gen"
+    },
+    {
+      "num": 124,
+      "title": "Diễn thế"
+    },
+    {
+      "num": 125,
+      "title": "Đàn chim ruồi"
+    },
+    {
+      "num": 126,
+      "title": "Hoa chuông"
+    },
+    {
+      "num": 127,
+      "title": "Đưa mọi người trở về"
+    },
+    {
+      "num": 128,
+      "title": "Hạng mục Phương Châu"
+    },
+    {
+      "num": 129,
+      "title": "Bọn họ may mắn hơn chúng ta"
+    },
+    {
+      "num": 130,
+      "title": "Người thân với thực vật dị biến"
+    },
+    {
+      "num": 131,
+      "title": "Tôi không sao, chỉ là buồn ngủ thôi"
+    },
+    {
+      "num": 132,
+      "title": "Bên ngoài có tuyết rơi"
+    },
+    {
+      "num": 133,
+      "title": "Dung Đông Hào"
+    },
+    {
+      "num": 134,
+      "title": "Bức xạ áp suất cao"
+    },
+    {
+      "num": 135,
+      "title": "Muốn đi đâu, đều có thể tự mình đi"
+    },
+    {
+      "num": 136,
+      "title": "Thần giao cách cảm"
+    },
+    {
+      "num": 137,
+      "title": "Đội trưởng, tài khoản của anh bị hack?"
+    },
+    {
+      "num": 138,
+      "title": "Những sự kiện đã qua"
+    },
+    {
+      "num": 139,
+      "title": "Thật không may, con chip đã mất hiệu lực"
+    },
+    {
+      "num": 140,
+      "title": "Chúng ta ở cùng một phe"
+    },
+    {
+      "num": 141,
+      "title": "Thế giới rừng cây"
+    },
+    {
+      "num": 142,
+      "title": "Anh ta đã giết"
+    },
+    {
+      "num": 143,
+      "title": "Đốm sáng"
+    },
+    {
+      "num": 144,
+      "title": "Hàng mẫu của em bị trộm"
+    },
+    {
+      "num": 145,
+      "title": "Lễ hội vây quét"
+    },
+    {
+      "num": 146,
+      "title": "Lan truyền"
+    },
+    {
+      "num": 147,
+      "title": "Kẹo"
+    },
+    {
+      "num": 148,
+      "title": "Lời chúc"
+    },
+    {
+      "num": 149,
+      "title": "Hình bóng"
+    },
+    {
+      "num": 150,
+      "title": "Bụi cây màu xanh đậm"
+    },
+    {
+      "num": 151,
+      "title": "Tín hiệu"
+    },
+    {
+      "num": 152,
+      "title": "Mười phút"
+    },
+    {
+      "num": 153,
+      "title": "Nói dối"
+    },
+    {
+      "num": 154,
+      "title": "Hậu quả"
+    },
+    {
+      "num": 155,
+      "title": "Vị lão giả"
+    },
+    {
+      "num": 156,
+      "title": "Sư huynh"
+    },
+    {
+      "num": 157,
+      "title": "Mọi người đã khác"
+    },
+    {
+      "num": 158,
+      "title": "Cô lấy sự tự tin ở đâu"
+    },
+    {
+      "num": 159,
+      "title": "Cảnh báo"
+    },
+    {
+      "num": 160,
+      "title": "Động vật dị biến"
+    },
+    {
+      "num": 161,
+      "title": "Cái chết của Diêu Thành"
+    },
+    {
+      "num": 162,
+      "title": "Thời gian không còn nhiều"
+    },
+    {
+      "num": 163,
+      "title": "Nơi trú ẩn"
+    },
+    {
+      "num": 164,
+      "title": "Cậu ấy không biết ngài?"
+    },
+    {
+      "num": 165,
+      "title": "Trưởng bối"
+    },
+    {
+      "num": 166,
+      "title": "Mẹ nuôi"
+    },
+    {
+      "num": 167,
+      "title": "Thượng nội thành hỗn loạn"
+    },
+    {
+      "num": 168,
+      "title": "Ức chế huyết thống"
+    },
+    {
+      "num": 169,
+      "title": "Cây bút"
+    },
+    {
+      "num": 170,
+      "title": "Bóng người"
+    },
+    {
+      "num": 171,
+      "title": "Suỵt"
+    },
+    {
+      "num": 172,
+      "title": "Uống sữa do ngài nấu"
+    },
+    {
+      "num": 173,
+      "title": "Cậu là đối tượng thí nghiệm của ngài ấy?"
+    },
+    {
+      "num": 174,
+      "title": "Cậu có vết đỏ"
+    },
+    {
+      "num": 175,
+      "title": "… giống Đồng Đồng"
+    },
+    {
+      "num": 176,
+      "title": "“Thẳng thắn”"
+    },
+    {
+      "num": 177,
+      "title": "Phong hòa tẫn khởi"
+    },
+    {
+      "num": 178,
+      "title": "Trở về vị trí ban đầu"
+    },
+    {
+      "num": 179,
+      "title": "Không đúng"
+    },
+    {
+      "num": 180,
+      "title": "Đám rêu dị biến"
+    },
+    {
+      "num": 181,
+      "title": "Tiêu hao tinh thần"
+    },
+    {
+      "num": 182,
+      "title": "Văn kiện tuyệt mật"
+    },
+    {
+      "num": 183,
+      "title": "Bản thảo"
+    },
+    {
+      "num": 184,
+      "title": "[Tìm thấy rồi…]"
+    },
+    {
+      "num": 185,
+      "title": "Ảnh chụp"
+    },
+    {
+      "num": 186,
+      "title": "Đối tượng thí nghiệm số 0"
+    },
+    {
+      "num": 187,
+      "title": "Máy nghe nhạc"
+    },
+    {
+      "num": 188,
+      "title": "Rời đi"
+    },
+    {
+      "num": 189,
+      "title": "Tụ họp"
+    },
+    {
+      "num": 190,
+      "title": "Bà tiểu Triệu"
+    },
+    {
+      "num": 191,
+      "title": "Bạch tuộc mộc nhĩ"
+    },
+    {
+      "num": 192,
+      "title": "Đi trước đi, tôi ở lại"
+    },
+    {
+      "num": 193,
+      "title": "Tiểu Triệu, trò tỉnh rồi"
+    },
+    {
+      "num": 194,
+      "title": "Cảm ứng"
+    },
+    {
+      "num": 195,
+      "title": "Sư huynh sai rồi"
+    },
+    {
+      "num": 196,
+      "title": "Cái chết"
+    },
+    {
+      "num": 197,
+      "title": "Tiến hóa toàn diện (Hoàn chính văn)"
+    },
+    {
+      "num": 198,
+      "title": "Ngoại truyện (Phần 1)"
+    },
+    {
+      "num": 199,
+      "title": "Ngoại truyện (Phần 2)"
+    },
+    {
+      "num": 200,
+      "title": "Ngoại truyện (Phần 3) (Hoàn toàn văn)"
+    }
+  ],
+  "slug": "can_cu_nong_hoc_so_chin",
+  "title": "Căn Cứ Nông Học Số Chín",
+  "author": "Hồng Thứ Bắc",
+  "coverColor": "#4f6b4a",
+  "synopsis": "Triệu Ly Nông tỉnh lại trên một chuyến tàu lạ, giữa ánh nắng chói chang và những hành khách trẻ tuổi gầy gò, trầm mặc đến căng thẳng. Ngoài cửa sổ, rừng núi hoang vu trải dài nhưng mặt đất gần đường ray lại vàng đen, trống trơn đến mức không một ngọn cỏ nào mọc được. Chàng trai ngồi cạnh gọi cô là bạn học và nhắc đến căn cứ đích đến, trong khi chính cô vẫn chưa hiểu chuyện gì đã xảy ra. Hành trình tới Căn Cứ Nông Học Số Chín từ đó mở ra một thế giới khoa huyễn đầy bí ẩn và nguy cơ."
+}
